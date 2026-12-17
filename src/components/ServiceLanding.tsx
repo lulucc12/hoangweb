@@ -14,6 +14,7 @@ import {
   Scale,
   TriangleAlert,
 } from 'lucide-react';
+import CitationAssets180 from '@/components/CitationAssets180';
 import Disclaimer from '@/components/Disclaimer';
 import { ContactActionLink } from '@/components/ContactActionLink';
 import { servicePages, type ServicePage } from '@/lib/service-pages';
@@ -233,6 +234,8 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
           </div>
         </div>
       </section>
+
+      {page.slug === 'mo-khoa-facebook-vo-hieu-hoa' ? <CitationAssets180 /> : null}
 
       {/* Bước qua kênh chính thức */}
       <section className="bg-white py-12 md:py-16">
