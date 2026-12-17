@@ -41,10 +41,10 @@ export default async function NewsPage({
         <p className="mb-3 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.22em] text-gold-300">
           <Newspaper className="h-4 w-4" aria-hidden="true" /> Tin tức
         </p>
-        <h1 className="mx-auto mb-6 max-w-4xl text-3xl font-bold leading-tight sm:text-4xl">
+        <h1 className="mx-auto mb-6 max-w-4xl text-3xl font-bold leading-tight text-white sm:text-4xl">
           Tin tức &amp; phân tích bảo mật mạng xã hội
         </h1>
-        <p className="mx-auto max-w-2xl text-primary-200">
+        <p className="mx-auto max-w-2xl text-base leading-8 text-primary-100">
           Chính sách Meta, lừa đảo chiếm tài khoản, đình chỉ 180 ngày, Fanpage/BM và giả mạo
           thương hiệu. Bài tin/phân tích mới được cập nhật tại đây; bài nền liên quan được ghi rõ
           nhãn để phân biệt với bài hướng dẫn xử lý từng tình huống.
@@ -56,7 +56,7 @@ export default async function NewsPage({
             className={`inline-flex min-h-[48px] items-center rounded-full border px-4 py-2.5 text-sm font-bold transition ${
               !activeGroup
                 ? 'border-gold-500 bg-gold-500 text-primary-950'
-                : 'border-gold-400/60 bg-white/10 text-white hover:bg-gold-500 hover:text-primary-950'
+                : 'border-gold-300/80 bg-primary-950/70 text-white shadow-sm hover:bg-gold-500 hover:text-primary-950'
             }`}
           >
             Tất cả ({posts.length} bài)
@@ -69,7 +69,7 @@ export default async function NewsPage({
               className={`inline-flex min-h-[48px] items-center rounded-full border px-4 py-2.5 text-sm font-bold transition ${
                 activeGroup?.id === group.id
                   ? 'border-gold-500 bg-gold-500 text-primary-950'
-                  : 'border-gold-400/60 bg-white/10 text-white hover:bg-gold-500 hover:text-primary-950'
+                  : 'border-gold-300/80 bg-primary-950/70 text-white shadow-sm hover:bg-gold-500 hover:text-primary-950'
               }`}
             >
               {group.label} ({group.posts.length} bài)
@@ -81,7 +81,7 @@ export default async function NewsPage({
             Đang xem {visibleCount} bài thuộc nhóm {activeGroup.label}. Bấm “Tất cả” để xem mọi nhóm.
           </p>
         )}
-        <p className="mx-auto mt-6 max-w-2xl text-sm text-primary-200">
+        <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-primary-100">
           Cần hướng dẫn xử lý theo đúng tình huống của bạn?{' '}
           <Link href="/blog" className="font-bold text-gold-300 underline-offset-4 hover:underline">
             Xem Bài viết / Hướng dẫn
