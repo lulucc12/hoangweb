@@ -7,6 +7,10 @@ export const defaultDescription =
 export const defaultKeywords = [
   "tư vấn khủng hoảng truyền thông",
   "khôi phục tài khoản facebook",
+  "tài khoản facebook bị khóa",
+  "tài khoản facebook bị hack",
+  "gỡ bài bóc phốt",
+  "xử lý khủng hoảng truyền thông",
   "khiếu nại nội dung",
   "bảo vệ danh tiếng",
   "quản trị rủi ro truyền thông",
@@ -17,7 +21,7 @@ export function createMetadata({
   description = defaultDescription,
   path = "/",
   keywords = [],
-  image = "/og-image.svg",
+  image = "/og-image.png",
 }: {
   title: string;
   description?: string;

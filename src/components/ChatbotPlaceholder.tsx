@@ -8,7 +8,7 @@ export default function ChatbotPlaceholder() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="fixed bottom-24 right-6 z-50">
+    <div className="fixed bottom-40 right-4 sm:right-6 md:bottom-24 z-50">
       {isOpen ? (
         <div className="w-80 sm:w-96 bg-white rounded-2xl shadow-lg border border-neutral-200 overflow-hidden animate-fade-in">
           {/* Header */}

@@ -17,7 +17,7 @@ export default function ZaloPopup() {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="fixed bottom-24 right-6 z-60 flex flex-col items-end gap-3 md:bottom-6">
+    <div className="fixed bottom-20 right-4 sm:right-6 z-60 flex flex-col items-end gap-3 md:bottom-6">
       {isOpen ? (
         <div className="w-72 overflow-hidden rounded-[28px] border border-slate-200 bg-white/95 shadow-2xl backdrop-blur-xl">
           <div className="flex items-center justify-between gap-3 px-4 py-4 bg-primary-800 text-white">

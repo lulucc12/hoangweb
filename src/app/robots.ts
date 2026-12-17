@@ -2,12 +2,7 @@ import { MetadataRoute } from 'next';
 
 export default function robots(): MetadataRoute.Robots {
   return {
-    rules: {
-      userAgent: '*',
-      allow: '/',
-      disallow: ['/api/', '/_next/', '/static/', '/*.json$'],
-    },
+    rules: { userAgent: '*', allow: '/', disallow: ['/api/', '/admin'] },
     sitemap: 'https://www.crisisshield.biz.vn/sitemap.xml',
-    host: 'https://www.crisisshield.biz.vn',
   };
 }

@@ -12,6 +12,7 @@ import {
 } from '@/components/home/HomeSections';
 import ConsultationRequestForm from '@/components/ConsultationRequestForm';
 import QuickContactCta from '@/components/QuickContactCta';
+import Link from 'next/link';
 
 const caseCards = [
   {
@@ -50,38 +51,47 @@ export default function HomePage() {
   return (
     <div className="bg-neutral-50">
       <HeroSection />
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-20 relative z-10">
-        <div className="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-5 text-center text-slate-900">
-          <div className="rounded-xl border border-slate-200 bg-white p-4 shadow-sm">
-            <div className="text-2xl font-bold text-primary-900">1500+</div>
-            <div className="text-xs text-slate-500 mt-1">Hồ sơ đã xử lý</div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 sm:mt-16 relative z-10">
+        <div className="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 text-center text-slate-900">
+          <div className="stat-luxe rounded-2xl border border-gold-500/40 bg-white p-5 shadow-sm">
+            <div className="stat-num text-[1.85rem] font-extrabold">1500+</div>
+            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Hồ sơ đã xử lý thực tế</div>
           </div>
-          <div className="rounded-xl border border-slate-200 bg-neutral-50 p-3 shadow-sm">
-            <div className="text-2xl font-bold text-primary-900">85%+</div>
-            <div className="text-xs text-slate-500 mt-1">Tỉ lệ thành công</div>
+          <div className="stat-luxe rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="stat-num text-[1.85rem] font-extrabold">85%+</div>
+            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Tỉ lệ thành công</div>
           </div>
-          <div className="rounded-xl border border-slate-200 bg-neutral-50 p-3 shadow-sm">
-            <div className="text-2xl font-bold text-primary-900">200+</div>
-            <div className="text-xs text-slate-500 mt-1">Doanh nghiệp phục vụ</div>
+          <div className="stat-luxe rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="stat-num text-[1.85rem] font-extrabold">200+</div>
+            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Doanh nghiệp đã phục vụ</div>
           </div>
-          <div className="rounded-xl border border-slate-200 bg-neutral-50 p-3 shadow-sm">
-            <div className="text-2xl font-bold text-primary-900">30p - 48h</div>
-            <div className="text-xs text-slate-500 mt-1">Phản hồi sơ bộ</div>
+          <div className="stat-luxe rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
+            <div className="stat-num text-[1.85rem] font-extrabold">30p–48h</div>
+            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Phản hồi sơ bộ ban đầu</div>
           </div>
+        </div>
+        <div className="reveal mt-14 max-w-3xl">
+          <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold-600 mb-3">Bạn đang gặp tình huống nào?</p>
+          <h2 className="heading-luxe text-2xl md:text-3xl font-bold text-slate-900 mb-3">Chọn đúng vấn đề của bạn — nhận định hướng bước đầu tiên</h2>
+          <p className="text-base leading-8 text-slate-600">Mỗi sự cố có nguyên nhân và kênh xử lý khác nhau. Đánh giá đúng ngay từ đầu giúp bạn tránh thao tác sai làm mất bằng chứng, tránh gửi khiếu nại sai kênh và rút ngắn thời gian chờ trong mù mờ.</p>
         </div>
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {caseCards.map((card) => (
-            <div key={card.title} className="rounded-3xl border border-slate-200 bg-white p-4 shadow-sm overflow-hidden transition-transform duration-200 hover:-translate-y-1 hover:shadow-md">
+            <div key={card.title} className="case-card reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm overflow-hidden transition duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-gold-500/60">
               <div className="mb-3 overflow-hidden rounded-3xl bg-white shadow-sm">
                 <img
                   src={card.image}
                   alt={card.title}
-                  className="h-36 w-full object-cover rounded-none transition-transform duration-300 hover:scale-105"
+                  className="h-44 sm:h-40 w-full object-cover rounded-none transition-transform duration-300 hover:scale-105"
                   loading="lazy"
+                  width={400}
+                  height={300}
+                  decoding="async"
                 />
               </div>
-              <h3 className="text-base font-semibold text-slate-900 mb-1">{card.title}</h3>
-              <p className="text-xs text-slate-600">{card.subtitle}</p>
+              <h3 className="text-[17px] font-bold leading-7 text-slate-900 mb-1.5">{card.title}</h3>
+              <p className="text-[15px] leading-7 text-slate-600">{card.subtitle}</p>
+              <Link href="/contact" className="mt-4 inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-primary-950 px-4 py-3 text-[15px] font-bold text-white transition hover:bg-primary-800">Tôi đang gặp tình huống này <span aria-hidden>→</span></Link>
             </div>
           ))}
         </div>
@@ -94,15 +104,15 @@ export default function HomePage() {
 
       
 
-      <section className="py-24 bg-neutral-50">
+      <section className="py-14 sm:py-20 bg-neutral-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl border border-slate-200 bg-white p-8 md:p-10 shadow-sm">
+          <div className="card-luxe reveal rounded-3xl border border-slate-200 bg-white p-6 sm:p-8 md:p-10 shadow-sm">
             <div className="grid gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
               <div>
-                <p className="text-sm font-semibold uppercase tracking-[0.28em] text-primary-700 mb-3">Thông tin pháp lý</p>
+                <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold-600 mb-3">Thông tin pháp lý</p>
                 <h2 className="text-2xl md:text-3xl font-semibold text-slate-900 mb-4">Xử lý dựa trên bằng chứng, quy trình và điều kiện thực tế</h2>
                 <p className="text-base leading-8 text-slate-600">
-                  Mọi phương án được xây dựng trên cơ sở đánh giá tình huống, hồ sơ bằng chứng và quy định hiện hành để giảm rủi ro không cần thiết.
+                  Mọi phương án được xây dựng trên cơ sở đánh giá tình huống, hồ sơ bằng chứng và quy định hiện hành để giảm rủi ro không cần thiết. Không đơn vị nào có thể cam kết chắc chắn nền tảng sẽ khôi phục — điều làm được là chuẩn bị hồ sơ đúng, đủ và nộp đúng kênh chính thức, đồng thời nói rõ giới hạn ngay từ đầu.
                 </p>
               </div>
               <div className="grid gap-4 sm:grid-cols-2">
@@ -114,7 +124,7 @@ export default function HomePage() {
                 ].map((item) => (
                   <div key={item.title} className="rounded-2xl border border-slate-200 bg-neutral-50 p-5">
                     <h3 className="text-base font-semibold text-slate-900 mb-2">{item.title}</h3>
-                    <p className="text-sm leading-7 text-slate-600">{item.desc}</p>
+                    <p className="text-[15px] leading-7 text-slate-600">{item.desc}</p>
                   </div>
                 ))}
               </div>
@@ -123,52 +133,52 @@ export default function HomePage() {
         </div>
       </section>
 
-      <section className="py-24 bg-primary-900 text-white">
+      <section className="section-luxe-dark py-14 sm:py-20 bg-primary-950 text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-14">
-            <h2 className="text-2xl md:text-3xl font-bold mb-4 text-slate-100">
-              Giải pháp Khủng hoảng Nhanh - Đúng Quy trình Pháp lý
+            <h2 className="heading-luxe heading-luxe-center text-2xl md:text-3xl font-bold mb-4 text-slate-100">
+              Vì sao khách hàng tin chọn Crisis Shield khi sự cố xảy ra?
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
             <div className="text-center">
-              <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <Zap className="w-8 h-8 text-primary-300" />
+              <div className="icon-glow w-16 h-16 bg-white/10 ring-1 ring-gold-500/50 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <Zap className="w-8 h-8 text-gold-400" />
               </div>
-              <div className="text-xl font-bold mb-2">Phản hồi 30 phút</div>
+              <div className="text-xl font-bold mb-2">Tiếp nhận yêu cầu 24/7</div><p className="text-[15px] leading-7 text-primary-100">Gọi hoặc nhắn Zalo để mô tả sự cố và nhận hướng dẫn bước đầu.</p>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <FileText className="w-8 h-8 text-primary-300" />
+              <div className="icon-glow w-16 h-16 bg-white/10 ring-1 ring-gold-500/50 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <FileText className="w-8 h-8 text-gold-400" />
               </div>
-              <div className="text-xl font-bold mb-2">Hồ sơ chuẩn pháp lý</div>
+              <div className="text-xl font-bold mb-2">Hồ sơ chuẩn pháp lý</div><p className="text-[15px] leading-7 text-primary-100">Bằng chứng và yêu cầu được sắp xếp theo quy định của nền tảng.</p>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <Clock className="w-8 h-8 text-primary-300" />
+              <div className="icon-glow w-16 h-16 bg-white/10 ring-1 ring-gold-500/50 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <Clock className="w-8 h-8 text-gold-400" />
               </div>
-              <div className="text-xl font-bold mb-2">Theo dõi 24/7</div>
+              <div className="text-xl font-bold mb-2">Theo dõi tiến độ</div><p className="text-[15px] leading-7 text-primary-100">Cập nhật tình trạng hồ sơ thay vì để khách hàng chờ trong im lặng.</p>
             </div>
             <div className="text-center">
-              <div className="w-16 h-16 bg-white/10 rounded-2xl flex items-center justify-center mx-auto mb-4">
-                <Shield className="w-8 h-8 text-primary-300" />
+              <div className="icon-glow w-16 h-16 bg-white/10 ring-1 ring-gold-500/50 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                <Shield className="w-8 h-8 text-gold-400" />
               </div>
-              <div className="text-xl font-bold mb-2">Báo cáo chi tiết</div>
+              <div className="text-xl font-bold mb-2">Báo cáo chi tiết</div><p className="text-[15px] leading-7 text-primary-100">Kết quả, lý do và phương án tiếp theo được trình bày rõ ràng.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="py-24 bg-white">
+      <section className="py-14 sm:py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-3xl border border-slate-200 bg-neutral-50 p-8 md:p-10 shadow-sm">
+          <div className="card-luxe reveal rounded-3xl border border-slate-200 bg-neutral-50 p-6 sm:p-8 md:p-10 shadow-sm">
             <div className="grid gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:items-start">
               <div>
-                <p className="text-sm font-semibold uppercase tracking-[0.28em] text-primary-700 mb-3">Tư vấn nhanh</p>
-                <h2 className="text-2xl md:text-3xl font-semibold text-slate-900 mb-4">Nhận hướng dẫn xử lý sự cố tài khoản và nội dung ngay hôm nay</h2>
+                <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold-600 mb-3">Tư vấn nhanh</p>
+                <h2 className="text-2xl md:text-3xl font-semibold text-slate-900 mb-4">Đừng để sự cố lan xa thêm — nhận hướng dẫn xử lý ngay hôm nay</h2>
                 <p className="text-base leading-8 text-slate-600">
-                  Điền thông tin bên dưới để được hỗ trợ định hướng phương án phù hợp với tình huống của bạn, từ khôi phục tài khoản, khiếu nại nội dung đến kiểm soát danh tiếng.
+                  Để lại thông tin bên dưới, đội ngũ sẽ đánh giá tình huống và định hướng phương án phù hợp: khôi phục tài khoản, khiếu nại nội dung hay kiểm soát danh tiếng. Sợ lộ thông tin? Mọi trao đổi được giữ bảo mật. Chưa biết bắt đầu từ đâu? Đó chính là việc của chúng tôi. Đã tự khiếu nại mà chưa có kết quả? Chúng tôi rà soát lại hồ sơ và kênh xử lý cho bạn. Chi phí được báo riêng qua tin nhắn/Zalo sau khi đánh giá từng trường hợp, rõ ràng trước khi bắt đầu.
                 </p>
               </div>
               <div className="rounded-3xl border border-slate-200 bg-white p-4 sm:p-6 shadow-sm">

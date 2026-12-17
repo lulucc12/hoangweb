@@ -4,12 +4,12 @@ import { ContactActionLink } from '@/components/ContactActionLink';
 
 export default function StickyBottomBar() {
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-50 flex md:hidden bg-white border-t border-[#E2E8F0] shadow-[0_-2px_8px_rgba(15,23,42,0.04)]">
-      <ContactActionLink action="call" source="Sticky Bottom Bar" className="flex-1 flex items-center justify-center gap-2 py-4 text-slate-700 font-medium border-r border-[#E2E8F0] rounded-none hover:bg-[#F8FAFC] transition-colors">
-        📞 Gọi tư vấn
+    <div className="fixed bottom-0 left-0 right-0 z-50 flex md:hidden bg-primary-950 border-t border-gold-500/40 shadow-[0_-8px_24px_rgba(10,26,51,0.25)] pb-[env(safe-area-inset-bottom)]">
+      <ContactActionLink action="call" source="Sticky Bottom Bar" className="flex-1 flex items-center justify-center gap-2 min-h-[60px] py-3.5 text-[17px] text-primary-950 font-bold bg-gold-500 rounded-none active:bg-gold-400 transition-colors">
+        <Phone className="w-5 h-5" /> Gọi tư vấn
       </ContactActionLink>
-      <ContactActionLink action="zalo" source="Sticky Bottom Bar" className="flex-1 flex items-center justify-center gap-2 py-4 text-slate-700 font-medium rounded-none hover:bg-[#F8FAFC] transition-colors">
-        💬 Trao đổi Zalo
+      <ContactActionLink action="zalo" source="Sticky Bottom Bar" className="flex-1 flex items-center justify-center gap-2 min-h-[60px] py-3.5 text-[17px] text-white font-bold rounded-none active:bg-primary-900 transition-colors">
+        Trao đổi Zalo
       </ContactActionLink>
     </div>
   );

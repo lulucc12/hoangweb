@@ -1,11 +1,5 @@
 import { Shield, MessageCircle, Clock, FileText, CheckCircle } from 'lucide-react';
 
-export const metadata = {
-  title: 'FAQ - Câu hỏi thường gặp | Crisis Shield',
-  description:
-    'Câu hỏi thường gặp về khôi phục tài khoản, khiếu nại nội dung vi phạm, quản trị danh tiếng và xử lý khủng hoảng truyền thông.',
-};
-
 const faqs = [
   {
     question: 'Làm sao biết tài khoản Facebook bị khóa hay bị hack?',
@@ -40,18 +34,40 @@ const faqs = [
   {
     question: 'Chi phí dịch vụ được xác định thế nào?',
     answer:
-      'Chi phí phụ thuộc vào mức độ phức tạp, số lượng kênh và loại sự cố. Sau khi nhận được mô tả tình huống, chúng tôi sẽ báo giá cụ thể và minh bạch trước khi bắt đầu.',
+      'Chi phí phụ thuộc vào mức độ phức tạp, số lượng kênh và loại sự cố nên không có bảng giá chung. Sau khi đánh giá hồ sơ, chúng tôi báo giá riêng qua tin nhắn/Zalo, rõ ràng trước khi bắt đầu để bạn cân nhắc.',
   },
   {
     question: 'Tại sao nên sử dụng dịch vụ chuyên môn thay vì tự xử lý?',
     answer:
       'Xử lý sai bước có thể khiến tình huống nghiêm trọng hơn hoặc mất bằng chứng. Đội ngũ chuyên môn giúp chọn kênh phù hợp, chuẩn bị hồ sơ chính xác và kiểm soát rủi ro truyền thông hiệu quả.',
   },
+  {
+    question: 'Tôi có phải đưa mật khẩu hoặc mã xác thực không?',
+    answer:
+      'Không. Không bao giờ đưa mật khẩu, mã xác thực hay mã khôi phục cho bất kỳ ai. Crisis Shield chỉ cần mô tả tình huống, ảnh chụp màn hình thông báo và thông tin chính chủ cần thiết để đánh giá hồ sơ; các bước xác minh do chính bạn thực hiện trên kênh chính thức của nền tảng.',
+  },
+  {
+    question: 'Tài khoản bị đình chỉ 180 ngày thì còn kịp kháng nghị không?',
+    answer:
+      'Hãy chụp lại nguyên màn hình thông báo và kiểm tra thời hạn Facebook nêu. Với nhiều trường hợp đình chỉ, Meta cho thời gian kháng nghị trong hạn hiển thị trên màn hình; quá hạn hoặc kháng nghị không thành công có thể dẫn tới vô hiệu hóa vĩnh viễn. Đừng gửi kháng nghị vội khi giấy tờ chưa khớp tên, ngày sinh và ảnh trên tài khoản.',
+  },
+  {
+    question: 'Fanpage bị mất quyền quản trị, BM bị chuyển đi thì xử lý thế nào?',
+    answer:
+      'Trước hết khôi phục tài khoản cá nhân quản trị nếu bị hack, sau đó rà soát quyền Fanpage, danh mục doanh nghiệp (BM) và người còn quyền hợp lệ để chọn đúng kênh khiếu nại của Meta. Cần bằng chứng chính chủ như giấy tờ doanh nghiệp, lịch sử quản trị và ảnh chụp màn hình thay đổi quyền.',
+  },
+  {
+    question: 'Bị bóc phốt, xuyên tạc thì cần giữ bằng chứng gì trước khi nhắn tin?',
+    answer:
+      'Giữ đường dẫn bài viết, tên và mã tài khoản đăng, thời điểm đăng, ảnh chụp màn hình toàn bộ nội dung và lượt chia sẻ. Nội dung quan trọng nên cân nhắc lập vi bằng. Không đăng bài đáp trả xúc phạm vì dễ làm vụ việc lan rộng.',
+  },
 ];
 
 export default function FAQPage() {
+  const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) };
   return (
     <div className="bg-neutral-50">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <section className="bg-primary-900 py-20 text-white text-center">
         <div className="max-w-4xl mx-auto px-4">
           <h1 className="text-4xl sm:text-5xl font-bold mb-4 text-slate-100">FAQ - Câu hỏi thường gặp</h1>

@@ -6,19 +6,19 @@ import { ContactActionLink } from '@/components/ContactActionLink';
 
 export default function Footer() {
   return (
-    <footer className="bg-primary-950 text-white pt-16 pb-28 md:pb-8">
+    <footer className="bg-primary-950 text-white pt-16 pb-32 md:pb-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="rounded-2xl border border-primary-800/70 bg-primary-900/60 p-6 mb-10">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div>
-              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-primary-300">Cần hỗ trợ ngay</p>
+              <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold-400">Cần hỗ trợ ngay</p>
               <h3 className="text-xl font-bold text-white">Đội ngũ tư vấn đang sẵn sàng phản hồi trong giờ hành chính</h3>
             </div>
             <div className="flex flex-col sm:flex-row gap-3">
-              <ContactActionLink action="call" source="Footer" className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-4 py-2.5 font-semibold text-primary-900 transition hover:bg-primary-50">
+              <ContactActionLink action="call" source="Footer" className="inline-flex items-center justify-center gap-2 min-h-[52px] rounded-xl bg-gold-500 px-5 py-3 font-bold text-primary-950 transition hover:bg-gold-400">
                 <Phone className="w-4 h-4" /> Gọi hotline
               </ContactActionLink>
-              <ContactActionLink action="zalo" source="Footer" className="inline-flex items-center justify-center gap-2 rounded-xl border border-primary-700 bg-primary-800/70 px-4 py-2.5 font-semibold text-white transition hover:bg-primary-700">
+              <ContactActionLink action="zalo" source="Footer" className="inline-flex items-center justify-center gap-2 min-h-[52px] rounded-xl border border-white/25 bg-white/10 px-5 py-3 font-bold text-white transition hover:bg-white/15">
                 <MessageCircle className="w-4 h-4" /> Nhắn Zalo
               </ContactActionLink>
             </div>
@@ -29,24 +29,24 @@ export default function Footer() {
           {/* Company Info */}
           <div className="lg:col-span-2">
             <div className="flex items-center gap-3 mb-4">
-              <div className="w-12 h-12 bg-primary-800 rounded-lg flex items-center justify-center">
-                <Shield className="w-7 h-7 text-white" />
+              <div className="w-12 h-12 bg-primary-900 ring-1 ring-gold-500/60 rounded-xl flex items-center justify-center">
+                <Shield className="w-7 h-7 text-gold-400" />
               </div>
               <div>
                 <div className="text-xl font-bold">CRISIS SHIELD</div>
-                <div className="text-sm text-primary-300">Consulting & Advisory</div>
+                <div className="text-sm text-gold-400">Consulting & Advisory</div>
               </div>
             </div>
-            <p className="text-neutral-400 mb-6 max-w-md">
+            <p className="text-neutral-300 mb-6 max-w-md">
               Đơn vị tư vấn chuyên nghiệp về xử lý khủng hoảng truyền thông, kiểm soát rủi ro và ứng phó sự cố tài khoản trên môi trường mạng.
             </p>
-            <div className="space-y-3 text-neutral-400">
+            <div className="space-y-3 text-neutral-300">
               <div className="flex items-center gap-2">
-                <Phone className="w-4 h-4 text-primary-300" />
+                <Phone className="w-4 h-4 text-gold-400" />
                 <ContactActionLink action="call" source="Footer contact" className="hover:text-white transition-colors font-bold">0877 852 153</ContactActionLink>
               </div>
               <div className="flex items-center gap-2">
-                <Mail className="w-4 h-4 text-primary-300" />
+                <Mail className="w-4 h-4 text-gold-400" />
                 <a href="mailto:contact@crisisshield.biz.vn" className="hover:text-white transition-colors">contact@crisisshield.biz.vn</a>
               </div>
               <div className="flex items-center gap-2 pt-2">
@@ -75,7 +75,7 @@ export default function Footer() {
           {/* Quick Links */}
           <div>
             <h3 className="font-bold text-lg mb-4">Dịch vụ chính</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-1">
               {[
                 { label: 'Xử lý tài khoản Facebook bị khóa', href: '/services' },
                 { label: 'Khiếu nại bóc phốt và tin đồn', href: '/services/defamation' },
@@ -88,7 +88,7 @@ export default function Footer() {
                   {item.href === '/services/defamation' ? (
                     <a
                       href={item.href}
-                      className="text-neutral-400 hover:text-white transition-colors flex items-center gap-1"
+                      className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 py-1.5 text-[15px] leading-6"
                     >
                       <ChevronRight className="w-3 h-3" />
                       {item.label}
@@ -96,7 +96,7 @@ export default function Footer() {
                   ) : (
                     <Link
                       href={item.href}
-                      className="text-neutral-400 hover:text-white transition-colors flex items-center gap-1"
+                      className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 py-1.5 text-[15px] leading-6"
                     >
                       <ChevronRight className="w-3 h-3" />
                       {item.label}
@@ -110,7 +110,7 @@ export default function Footer() {
           {/* Quick Links 2 */}
           <div>
             <h3 className="font-bold text-lg mb-4">Liên kết</h3>
-            <ul className="space-y-3">
+            <ul className="space-y-1">
               {[
                 { label: 'Trang chủ', href: '/' },
                 { label: 'Quy trình xử lý', href: '/process' },
@@ -124,7 +124,7 @@ export default function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-neutral-400 hover:text-white transition-colors flex items-center gap-1"
+                    className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 py-1.5 text-[15px] leading-6"
                   >
                     <ChevronRight className="w-3 h-3" />
                     {item.label}
@@ -135,14 +135,14 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-8 text-sm text-neutral-400 space-y-2">
+        <div className="mt-8 text-sm text-neutral-300 space-y-2">
           <p><span className="font-semibold text-neutral-300">Đơn vị vận hành:</span> TƯ VẤN TRUYỀN THÔNG HOÀNG NGUYỄN</p>
           <p><span className="font-semibold text-neutral-300">Tên viết tắt:</span> HOANG NGUYEN CRISIS SHIELD MEDIA</p>
           <p><span className="font-semibold text-neutral-300">Hình thức hoạt động:</span> Cung cấp dịch vụ trực tuyến trên phạm vi toàn quốc</p>
           <p><span className="font-semibold text-neutral-300">Mã số thuế:</span> 8887207810</p>
           <p><span className="font-semibold text-neutral-300">Đại diện:</span> Ông Nguyễn Văn Hoàng</p>
           <div className="flex items-center gap-2 pt-1">
-            <MapPin className="w-4 h-4 text-primary-300" />
+            <MapPin className="w-4 h-4 text-gold-400" />
             <span>Phú Lạc, Thái Nguyên, Việt Nam</span>
           </div>
         </div>

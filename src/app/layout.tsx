@@ -16,9 +16,9 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = createMetadata({
-  title: "Tư vấn & Xử lý Khủng hoảng Truyền thông | Hỗ trợ Thủ tục Khiếu nại Bảo vệ Danh tiếng",
+  title: "Xử lý khủng hoảng truyền thông & khôi phục Facebook",
   description:
-    "Chuyên tư vấn chiến lược truyền thông, hỗ trợ thủ tục khiếu nại bảo vệ bản quyền/thương hiệu, quản trị danh tiếng doanh nghiệp. Hotline 24/7: 0877 852 153.",
+    "Tài khoản Facebook bị khóa, bị hack hoặc nội dung sai sự thật đang lan? Crisis Shield đánh giá hồ sơ, khiếu nại đúng kênh chính thức, bảo mật thông tin. Hotline/Zalo 0877 852 153.",
   keywords: [
     "hỗ trợ khiếu nại bảo vệ thương hiệu",
     "quản trị danh tiếng doanh nghiệp",
@@ -43,7 +43,7 @@ export default function RootLayout({
       </head>
       <body className="min-h-full flex flex-col bg-neutral-50">
         <Header />
-        <main className="flex-1 pt-20">{children}</main>
+        <main className="flex-1 pt-16 sm:pt-[72px]">{children}</main>
         <Footer />
         <ChatbotPlaceholder />
         <ZaloPopup />

@@ -7,7 +7,7 @@ export function LocalBusinessSchema() {
     name: 'Crisis Shield - Tư vấn & Xử lý Khủng hoảng Truyền thông',
     description:
       'Chuyên gia tư vấn khủng hoảng truyền thông, hỗ trợ thủ tục khiếu nại bảo vệ bản quyền/thương hiệu, quản trị danh tiếng doanh nghiệp. Hotline 24/7: 0877 852 153.',
-    url: 'https://crisisshield.biz.vn',
+    url: 'https://www.crisisshield.biz.vn',
     telephone: '+84877852153',
     email: 'contact@crisisshield.biz.vn',
     areaServed: 'VN',
@@ -45,7 +45,7 @@ export function ServiceSchema() {
     provider: {
       '@type': 'LocalBusiness',
       name: 'Crisis Shield',
-      url: 'https://crisisshield.biz.vn',
+      url: 'https://www.crisisshield.biz.vn',
     },
     areaServed: 'VN',
     hasOfferCatalog: {
@@ -91,28 +91,11 @@ export function ServiceSchema() {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
 }
 
-export function ReviewSchema() {
-  const schema = {
-    '@context': 'https://schema.org',
-    '@type': 'Product',
-    name: 'Crisis Shield - Tư vấn & Xử lý Khủng hoảng Truyền thông',
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      bestRating: '5',
-      ratingCount: '150',
-    },
-  };
-
-  return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />;
-}
-
 export default function JsonLd() {
   return (
     <>
       <LocalBusinessSchema />
       <ServiceSchema />
-      <ReviewSchema />
       <OrganizationSchema />
     </>
   );
@@ -123,10 +106,8 @@ export function OrganizationSchema() {
     '@context': 'https://schema.org',
     '@type': 'Organization',
     name: 'Crisis Shield',
-    legalName: 'Crisis Shield Consulting',
-    url: 'https://crisisshield.biz.vn',
-    logo: 'https://crisisshield.biz.vn/logo.png',
-    foundingDate: '2017',
+    url: 'https://www.crisisshield.biz.vn',
+    logo: 'https://www.crisisshield.biz.vn/brand-logo.png',
     contactPoint: [
       {
         '@type': 'ContactPoint',

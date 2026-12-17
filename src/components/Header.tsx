@@ -25,27 +25,27 @@ export default function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-[60] pointer-events-auto bg-[rgba(255,255,255,0.82)] backdrop-blur-xl border-b border-[#E2E8F0] shadow-[0_2px_8px_rgba(15,23,42,0.04)] transition-colors">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-[72px]">
+        <div className="flex items-center justify-between h-16 sm:h-[72px]">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-4 hover:opacity-95 transition-opacity">
-            <div className="w-10 h-10 bg-primary-900 rounded-xl flex items-center justify-center flex-shrink-0">
-              <Shield className="w-5 h-5 text-white" />
+          <Link href="/" className="flex items-center gap-3 sm:gap-4 hover:opacity-95 min-w-0 transition-opacity">
+            <div className="w-11 h-11 shrink-0 bg-primary-950 ring-1 ring-gold-500/60 rounded-xl flex items-center justify-center flex-shrink-0">
+              <Shield className="w-5 h-5 text-gold-400" />
             </div>
             <div className="flex flex-col min-w-0">
               <div className="text-base sm:text-lg font-semibold text-neutral-950 leading-tight tracking-[0.01em] antialiased">CRISIS SHIELD</div>
-              <div className="text-[10px] sm:text-[11px] uppercase text-neutral-500 tracking-[0.18em] whitespace-nowrap">Xử lý khủng hoảng truyền thông</div>
+              <div className="hidden min-[420px]:max-xl:block 2xl:block text-[10px] sm:text-[11px] uppercase text-neutral-600 tracking-[0.14em] whitespace-nowrap">Xử lý khủng hoảng truyền thông</div>
             </div>
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <nav className="hidden xl:flex items-center gap-5 2xl:gap-7 text-[15px] whitespace-nowrap">
             {navItems.map((item) => (
               <Link
                 key={item.id}
                 href={item.href}
                 className={`font-medium transition-colors duration-150 py-2 px-1 ${
                   currentPage === item.id
-                    ? 'text-primary-900 border-b-2 border-primary-800'
+                    ? 'text-primary-950 border-b-2 border-gold-500'
                     : 'text-neutral-700 hover:text-primary-800'
                 }`}
               >
@@ -55,14 +55,14 @@ export default function Header() {
           </nav>
 
           {/* Emergency Button */}
-          <div className="relative hidden md:block">
+          <div className="relative hidden xl:block">
             <button
               onClick={() => setShowEmergency(!showEmergency)}
-              className="btn-emergency inline-flex items-center gap-2 rounded-xl bg-primary-900 px-4 py-2.5 font-semibold text-white shadow-[0_12px_30px_rgba(33,57,87,0.12)] transition duration-150 hover:bg-primary-950 focus-visible:ring-primary-500 focus-visible:ring-2"
+              className="btn-emergency inline-flex items-center gap-2 rounded-xl bg-gold-500 px-4 py-3 font-bold text-primary-950 whitespace-nowrap shadow-[0_12px_30px_rgba(33,57,87,0.12)] transition duration-150 hover:bg-gold-400 focus-visible:ring-gold-600 focus-visible:ring-2"
             >
-              <Phone className="w-5 h-5 text-white" />
+              <Phone className="w-5 h-5" />
               TƯ VẤN KHẨN CẤP
-              <ChevronDown className="w-4 h-4 text-white" />
+              <ChevronDown className="w-4 h-4" />
             </button>
 
             {showEmergency && (
@@ -80,7 +80,7 @@ export default function Header() {
                 <ContactActionLink
                   action="zalo"
                   source="Header dropdown"
-                  className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 font-medium text-white bg-primary-700 transition-colors duration-150 hover:bg-primary-800 w-full"
+                  className="inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 font-medium text-white bg-primary-950 transition-colors duration-150 hover:bg-primary-900 w-full py-3.5 text-base font-bold"
                 >
                   <MessageCircle className="w-5 h-5 text-primary-700" />
                   Nhắn tin Zalo ngay
@@ -98,7 +98,9 @@ export default function Header() {
           {/* Mobile Menu Button */}
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="lg:hidden relative z-[70] inline-flex rounded-xl bg-primary-900 border border-primary-900 p-2.5 text-white shadow-[0_12px_30px_rgba(33,57,87,0.12)] transition duration-150 ease-out hover:bg-primary-800 pointer-events-auto"
+            aria-label={isMenuOpen ? "Đóng menu" : "Mở menu"}
+            aria-expanded={isMenuOpen}
+            className="xl:hidden relative z-[70] shrink-0 inline-flex rounded-xl bg-primary-900 border border-primary-900 p-2.5 text-white shadow-[0_12px_30px_rgba(33,57,87,0.12)] transition duration-150 ease-out hover:bg-primary-800 pointer-events-auto"
           >
             {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -106,14 +108,14 @@ export default function Header() {
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="lg:hidden pb-4 border-t border-[#E2E8F0]">
+          <div className="xl:hidden max-h-[calc(100dvh-4rem)] overflow-y-auto pb-6 border-t border-[#E2E8F0]">
             <nav className="flex flex-col gap-3 pt-4">
               {navItems.map((item) => (
                 <Link
                   key={item.id}
                   href={item.href}
                   onClick={() => setIsMenuOpen(false)}
-                  className={`text-left px-4 py-2 rounded-lg font-medium transition-colors ${
+                  className={`text-left px-4 py-3.5 rounded-xl text-[17px] font-semibold transition-colors ${
                     currentPage === item.id
                       ? 'bg-primary-50 text-primary-800'
                       : 'text-neutral-700 hover:bg-neutral-100'
@@ -138,7 +140,7 @@ export default function Header() {
                 <ContactActionLink
                   action="zalo"
                   source="Header mobile"
-                  className="flex items-center justify-center gap-2 rounded-lg bg-primary-700 px-4 py-2.5 font-medium text-white transition-colors hover:bg-primary-800 w-full"
+                  className="flex items-center justify-center gap-2 rounded-lg bg-primary-950 px-4 py-3.5 font-bold text-white transition-colors hover:bg-primary-900 w-full text-base"
                 >
                   <MessageCircle className="w-4 h-4 text-primary-700" />
                   Nhắn tin Zalo
