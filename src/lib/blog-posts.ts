@@ -13,6 +13,7 @@ export type BlogPost = {
   readTime: string;
   image: string;
   keywords: string[];
+  tags: string[];
   intro: string[];
   sections: BlogSection[];
   related: string[];
@@ -32,6 +33,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-facebook-disabled.png',
     keywords: ['facebook bị đình chỉ 180 ngày', 'kháng nghị facebook 180 ngày', 'facebook bị vô hiệu hóa'],
+    tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa', 'Giấy tờ khớp'],
     intro: [
       'Trả lời ngay: nếu màn hình đăng nhập còn hiện thông báo đình chỉ kèm số ngày còn lại để kháng nghị, bạn vẫn còn cơ hội. Meta cho chủ tài khoản một khoảng thời gian để yêu cầu xem xét lại; quá hạn đó hoặc kháng nghị bị từ chối sau khi rà soát, tài khoản có thể bị vô hiệu hóa vĩnh viễn và không yêu cầu xem xét lại được nữa.',
       'Vì vậy việc cần làm không phải là thử nhiều cách cùng lúc, mà là chuẩn bị đúng một lần: thiết bị quen, giấy tờ thật khớp thông tin tài khoản, rồi bấm kháng nghị ngay trên màn hình thông báo.',
@@ -86,6 +88,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-account-hacked.png',
     keywords: ['facebook bị hack', 'facebook bị hack đổi email', 'lấy lại facebook bị hack'],
+    tags: ['Bị hack'],
     intro: [
       'Trả lời ngay: bị hack đổi cả email và số điện thoại vẫn còn đường lấy lại. Khi email của tài khoản bị đổi, Facebook gửi một thư tới địa chỉ email cũ kèm liên kết đặc biệt để hoàn tác việc đổi email và bảo vệ tài khoản. Ngoài ra, trang khôi phục chính thức facebook.com/hacked được Meta làm ra đúng cho tình huống này.',
       'Giờ đầu tiên quan trọng vì kẻ gian có thể tiếp tục đổi thông tin, nhắn tin lừa bạn bè hoặc chiếm Fanpage. Làm theo thứ tự dưới đây, bình tĩnh và chỉ qua kênh chính thức.',
@@ -142,6 +145,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '8 phút',
     image: '/card-crisis.png',
     keywords: ['mất quyền quản trị fanpage', 'lấy lại fanpage', 'mất quyền bm facebook'],
+    tags: ['Fanpage', 'BM'],
     intro: [
       'Trả lời ngay: trước khi gửi yêu cầu hỗ trợ, hãy xác định bạn mất quyền ở cấp nào. Chỉ mất quyền trên một Fanpage, mất toàn quyền trong Business Manager (nay gọi là danh mục doanh nghiệp), tài khoản cá nhân bị hack kéo theo, hay tài sản bị Meta hạn chế vì vi phạm chính sách. Bốn tình huống này đi bốn đường khác nhau; gửi sai đường chỉ làm mất thời gian.',
       'Cách nhanh nhất vẫn là nội bộ: nếu trong công ty còn người giữ toàn quyền, người đó cấp lại quyền cho bạn trong vài phút. Chỉ khi không còn ai giữ toàn quyền mới cần tới quy trình tranh chấp quyền của Meta.',
@@ -207,6 +211,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '8 phút',
     image: '/card-reputation.png',
     keywords: ['bị bóc phốt', 'gỡ bài bóc phốt', 'bị xuyên tạc trên facebook', 'bị bôi nhọ trên mạng xã hội'],
+    tags: ['Bóc phốt'],
     intro: [
       'Trả lời ngay: giữ bằng chứng trước, phản ứng sau. Chụp và quay lại toàn bộ bài đăng, bình luận, lượt chia sẻ kèm đường dẫn, tên và mã tài khoản người đăng, thời điểm đăng. Với nội dung quan trọng, lập vi bằng để ghi nhận nội dung đang hiển thị tại thời điểm lập; đây là nguồn chứng cứ chắc chắn hơn ảnh chụp tự làm khi vụ việc đi xa hơn.',
       'Sau khi đã cố định chứng cứ, bạn có ba con đường chạy song song được: báo cáo nền tảng, yêu cầu người đăng gỡ bỏ và cải chính bằng văn bản, và hướng pháp lý khi nội dung sai sự thật gây thiệt hại thật.',
@@ -265,6 +270,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '6 phút',
     image: '/card-facebook-disabled.png',
     keywords: ['khóa facebook 282', 'khóa facebook 956', 'checkpoint 282', 'két sắt tím 956'],
+    tags: ['Khóa 282', 'Khóa 956', 'Đình chỉ 180 ngày', 'Vô hiệu hóa'],
     intro: [
       'Trả lời ngay: 956 thường là khóa bảo mật tạm thời khi hệ thống phát hiện đăng nhập bất thường; 282 thường gắn với màn hình đình chỉ 180 ngày chờ kháng nghị xác minh danh tính; vô hiệu hóa vĩnh viễn là trạng thái cuối khi quá hạn kháng nghị, kháng nghị bị từ chối hoặc vi phạm nghiêm trọng. Ba trạng thái này khác nhau về cơ hội và cách xử lý.',
       'Lưu ý: 282 và 956 không phải tên chính thức của Meta, mà là cách cộng đồng gọi tắt theo ba số cuối của đường dẫn màn hình kiểm tra. Điều quan trọng là đọc đúng thông báo trên màn hình của bạn, không chỉ dựa vào con số người khác gọi.',
@@ -319,6 +325,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-reputation.png',
     keywords: ['gỡ review xấu', 'đánh giá ảo google maps', 'review 1 sao ảo', 'gỡ đánh giá xấu facebook'],
+    tags: ['Review xấu'],
     intro: [
       'Trả lời ngay: chủ doanh nghiệp không tự xóa được bất kỳ đánh giá nào, kể cả đánh giá xấu. Google và Facebook chỉ gỡ những đánh giá vi phạm chính sách của họ, như spam và nội dung giả mạo, xung đột lợi ích, nội dung không phù hợp hoặc thông tin sai sự thật có căn cứ chứng minh. Đánh giá tiêu cực thật từ khách hàng thật thì không gỡ được bằng báo cáo; cách xử lý là phản hồi chuyên nghiệp và khắc phục.',
       'Vì vậy bước đầu tiên luôn là phân loại: đâu là khách thật đang phàn nàn, đâu là đánh giá ảo cần báo cáo. Trộn hai loại này vào một hồ sơ sẽ làm yêu cầu gỡ mất sức thuyết phục.',
@@ -373,6 +380,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-crisis.png',
     keywords: ['tài khoản giả mạo thương hiệu', 'giả mạo fanpage', 'khiếu nại mạo danh tiktok', 'báo cáo tài khoản giả mạo facebook'],
+    tags: ['Giả mạo thương hiệu'],
     intro: [
       'Trả lời ngay: thu thập bằng chứng trước khi báo cáo, vì tài khoản giả thường xóa bài, đổi tên hoặc khóa trang ngay khi bị phát hiện. Sau đó báo cáo mạo danh đối với chính tài khoản giả, và gửi thêm khiếu nại nhãn hiệu hoặc bản quyền nếu họ dùng logo, tên thương hiệu đã đăng ký hoặc sao chép nội dung của bạn.',
       'Không cần có giấy chứng nhận nhãn hiệu mới báo cáo mạo danh được. Nhưng nếu có đăng ký nhãn hiệu, khiếu nại sở hữu trí tuệ sẽ có thêm căn cứ mạnh, nhất là khi tài khoản giả bán hàng, thu tiền của khách.',
@@ -432,6 +440,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '8 phút',
     image: '/card-crisis.png',
     keywords: ['khủng hoảng truyền thông', 'xử lý khủng hoảng truyền thông', 'khủng hoảng truyền thông doanh nghiệp'],
+    tags: ['Khủng hoảng truyền thông'],
     intro: [
       'Trả lời ngay: trong 24 giờ đầu, doanh nghiệp cần xác minh sự thật, lập nhóm xử lý với một người phát ngôn duy nhất, thống nhất thông điệp, phản hồi trên chính kênh phát sinh sự việc và cập nhật đúng hẹn đã hứa. Chưa có kết luận cuối cùng vẫn phải có thông báo ghi nhận sự việc; im lặng thường bị hiểu là thừa nhận hoặc thiếu tôn trọng khách hàng.',
       'Ngược lại, phát ngôn vội khi chưa xác minh, đổ lỗi, xóa bình luận hàng loạt hoặc để nhiều người phát ngôn mâu thuẫn nhau là cách nhanh nhất biến một sự cố thành khủng hoảng niềm tin.',
@@ -488,6 +497,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-facebook-disabled.png',
     keywords: ['giấy tờ không khớp facebook', 'kháng nghị facebook lệch ngày sinh', 'facebook bị vô hiệu hóa giấy tờ không khớp tên'],
+    tags: ['Giấy tờ khớp', 'Vô hiệu hóa', 'Đình chỉ 180 ngày'],
     intro: [
       'Trả lời ngay: giấy tờ không khớp không tự động nghĩa là hết cơ hội, nhưng mức độ lệch quyết định rất nhiều. Lệch dấu tiếng Việt, lệch thứ tự họ tên hoặc tên thường gọi gần với tên thật thường dễ giải trình hơn nhiều so với tài khoản mang tên hoàn toàn khác, biệt danh không liên quan, hoặc ngày sinh khai sai hẳn so với giấy tờ.',
       'Điều không được làm là sửa ảnh giấy tờ, mượn giấy tờ của người khác hay tạo giấy tờ giả để cho khớp. Việc đó biến một hồ sơ yếu thành hồ sơ không trung thực và có thể làm mất luôn cơ hội xem xét lại. Cách đúng là nộp giấy tờ thật của chính chủ tài khoản, kèm giải trình ngắn gọn nếu màn hình kháng nghị có ô trình bày.',
@@ -551,6 +561,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-facebook-disabled.png',
     keywords: ['kháng nghị facebook bị từ chối', 'facebook vô hiệu hóa vĩnh viễn còn kháng nghị được không', 'kháng nghị facebook không thành công'],
+    tags: ['Kháng nghị bị từ chối', 'Đình chỉ 180 ngày', 'Vô hiệu hóa'],
     intro: [
       'Trả lời ngay: còn đường hay không phụ thuộc vào thông báo Meta gửi cho chính tài khoản của bạn. Nếu màn hình đăng nhập hoặc mục chất lượng tài khoản còn hiện lựa chọn yêu cầu xem xét lại, bổ sung thông tin hay kháng nghị thêm, bạn vẫn còn một lượt chính thức và cần chuẩn bị kỹ hơn lần trước. Nếu thông báo ghi rõ tài khoản đã bị vô hiệu hóa vĩnh viễn và không thể yêu cầu xem xét lại, thì không còn kênh chính thức nào để gửi tiếp.',
       'Phân biệt hai trạng thái này trước khi làm bất cứ việc gì khác. Rất nhiều người mất tiền cho những lời hứa mở khóa sau quyết định cuối, trong khi việc cần làm lúc đó là bảo vệ Fanpage, BM và dữ liệu khách hàng còn lại.',
@@ -612,6 +623,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-account-hacked.png',
     keywords: ['facebook bị hack mất email số điện thoại', 'lấy lại facebook không còn email', 'facebook bị hack đổi hết thông tin'],
+    tags: ['Bị hack'],
     intro: [
       'Trả lời ngay: vẫn còn khả năng lấy lại, kể cả khi kẻ gian đã đổi cả email và số điện thoại trên tài khoản. Ba thứ còn giúp được bạn là hộp thư của email cũ từng gắn với tài khoản, thiết bị bạn vẫn dùng để đăng nhập trước đây, và giấy tờ tùy thân khớp thông tin tài khoản để xác minh danh tính khi hệ thống yêu cầu.',
       'Khả năng thành công giảm dần theo thời gian kẻ gian kiểm soát tài khoản, nên hãy xử lý ngay và chỉ qua kênh chính thức của Meta, theo đúng thứ tự dưới đây.',
@@ -678,6 +690,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '6 phút',
     image: '/card-account-hacked.png',
     keywords: ['lừa đảo lấy lại tài khoản facebook', 'dịch vụ mở khóa facebook lừa đảo', 'đòi mã xác thực facebook'],
+    tags: ['Bị hack', 'Lừa đảo mở khóa'],
     intro: [
       'Trả lời ngay: ba dấu hiệu phải dừng ngay là đòi mật khẩu, đòi mã xác thực gửi về điện thoại hoặc email của bạn, và đòi đặt cọc trước kèm cam kết chắc chắn lấy lại được. Không quy trình chính thức nào của Meta cần bạn đưa mật khẩu hay mã xác thực cho một người thứ ba; ai có hai thứ đó là có thể chiếm luôn tài khoản của bạn.',
       'Khi tài khoản bị khóa hoặc bị hack, tâm lý hoảng loạn khiến nhiều người mất thêm tiền và mất luôn quyền kiểm soát tài khoản vào tay kẻ lừa đảo. Bài này giúp bạn nhận diện sớm và biết cách xử lý nếu đã lỡ đưa thông tin.',
@@ -742,6 +755,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '8 phút',
     image: '/card-crisis.png',
     keywords: ['nhân viên cũ giữ fanpage', 'agency không bàn giao fanpage', 'đòi lại quyền quản trị fanpage'],
+    tags: ['Fanpage'],
     intro: [
       'Trả lời ngay: hãy đi theo ba nấc. Đầu tiên, gửi yêu cầu bàn giao bằng văn bản tới người đang giữ toàn quyền, nêu rõ thời hạn. Nếu họ không hợp tác và trong công ty không còn ai giữ toàn quyền, chuẩn bị hồ sơ chứng minh doanh nghiệp sở hữu Trang rồi gửi tranh chấp quyền quản trị qua kênh chính thức của Meta. Song song, rà soát hợp đồng lao động hoặc hợp đồng agency để biết quyền sở hữu tài sản số đã được thỏa thuận thế nào.',
       'Không hack ngược, không mua quyền từ người giữ Trang và không đưa mật khẩu cho dịch vụ hứa lấy lại nhanh. Những cách đó vừa rủi ro vừa làm yếu vị thế của chính doanh nghiệp khi tranh chấp đi xa hơn.',
@@ -811,6 +825,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '8 phút',
     image: '/card-ads-issue.png',
     keywords: ['tài khoản quảng cáo bị hạn chế', 'bm bị khóa', 'khiếu nại tài khoản quảng cáo facebook', 'business manager bị hạn chế'],
+    tags: ['BM', 'Tài khoản quảng cáo'],
     intro: [
       'Trả lời ngay: hãy xác định hạn chế đang nằm ở cấp nào. Tài khoản quảng cáo bị hạn chế thường do quảng cáo hoặc trang đích vi phạm chính sách quảng cáo và chỉ ảnh hưởng tài khoản đó. BM, nay gọi là danh mục doanh nghiệp, bị hạn chế sẽ ảnh hưởng nhiều tài sản trong đó cùng lúc. Còn mất quyền truy cập BM vì bị gỡ quyền hoặc bị hack lại là chuyện khác hẳn và đi đường tranh chấp quyền, không phải khiếu nại hạn chế.',
       'Gửi khiếu nại đúng cấp, kèm bằng chứng đã khắc phục nguyên nhân, là cách duy nhất qua kênh chính thức. Tạo tài khoản quảng cáo hoặc BM mới để né hạn chế có thể bị coi là hành vi lách hệ thống và khiến tình trạng nặng hơn.',
@@ -877,6 +892,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-reputation.png',
     keywords: ['lập vi bằng facebook', 'vi bằng bóc phốt', 'vi bằng nội dung mạng xã hội'],
+    tags: ['Bóc phốt', 'Vi bằng'],
     intro: [
       'Trả lời ngay: nên cân nhắc lập vi bằng khi nội dung bóc phốt sai sự thật đang lan truyền, gây thiệt hại thật cho cá nhân hoặc doanh nghiệp, và có khả năng bạn sẽ khiếu nại nền tảng, yêu cầu gỡ bỏ, cải chính hoặc xử lý theo hướng pháp lý. Vi bằng do thừa phát lại lập, ghi nhận nội dung, hình ảnh, đường dẫn đang hiển thị tại thời điểm lập; đây là nguồn chứng cứ để cơ quan có thẩm quyền xem xét, chắc chắn hơn ảnh chụp màn hình tự làm.',
       'Điều vi bằng không làm được là kết luận nội dung bóc phốt đúng hay sai, hay buộc nền tảng gỡ bài. Nó cố định chứng cứ; phần xử lý tiếp theo vẫn đi qua báo cáo nền tảng, yêu cầu gỡ bỏ bằng văn bản hoặc hướng pháp lý phù hợp.',
@@ -938,6 +954,7 @@ export const blogPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-content-removed.png',
     keywords: ['báo cáo nội dung sai sự thật facebook', 'báo cáo bài viết facebook bị từ chối', 'report bài bôi nhọ facebook'],
+    tags: ['Bóc phốt'],
     intro: [
       'Trả lời ngay: báo cáo bị từ chối phần lớn vì chọn sai mục, không phải vì nội dung không sai. Facebook xét từng báo cáo theo chính sách của mục bạn chọn: mạo danh xét khác quấy rối, lộ thông tin cá nhân xét khác thông tin sai lệch. Việc đầu tiên là phân loại đúng bản chất nội dung, cố định bằng chứng, rồi mới bấm báo cáo kèm mô tả ngắn gọn điểm sai sự thật.',
       'Cũng cần biết giới hạn: không phải nội dung sai sự thật nào cũng bị gỡ qua nút báo cáo. Một số trường hợp cần thêm yêu cầu gỡ bỏ bằng văn bản tới người đăng hoặc hướng pháp lý, nhất là khi nội dung xâm phạm danh dự, uy tín và gây thiệt hại thật.',
@@ -1004,6 +1021,7 @@ export const legacyPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-facebook-disabled.png',
     keywords: ['facebook bị vô hiệu hóa', 'khôi phục tài khoản facebook'],
+    tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa'],
     intro: ['Tài khoản Facebook bị khóa đột ngột, bị hack hoặc mất quyền truy cập khiến bạn không thể đăng nhập và liên lạc với khách hàng. Bài này tóm tắt quy trình cốt lõi; trường hợp đình chỉ 180 ngày, hãy đọc bài chuyên sâu về kháng nghị trong hạn.'],
     sections: [
       { heading: 'Quy trình cốt lõi', bullets: ['Xác minh danh tính và thu thập bằng chứng: email, số điện thoại liên kết, giấy tờ tùy thân, ảnh màn hình lỗi đăng nhập.', 'Soạn hồ sơ khôi phục đúng nguyên nhân, bằng chứng và yêu cầu hỗ trợ qua kênh chính thức.', 'Theo dõi phản hồi, bổ sung thông tin khi nền tảng yêu cầu và chờ quyết định cuối cùng từ Meta.'] },
@@ -1020,6 +1038,7 @@ export const legacyPosts: BlogPost[] = [
     readTime: '5 phút',
     image: '/card-reputation.png',
     keywords: ['đánh giá ảo fanpage', 'thông tin sai lệch facebook'],
+    tags: ['Review xấu', 'Fanpage'],
     intro: ['Đánh giá ảo và thông tin sai lệch trên Fanpage ảnh hưởng trực tiếp tới quyết định của khách hàng mới. Việc đầu tiên là phân loại đúng đâu là phản ánh thật, đâu là nội dung vi phạm chính sách nền tảng.'],
     sections: [
       { heading: 'Cách xử lý', bullets: ['Tập hợp bằng chứng: thời điểm đăng, tài khoản nghi vấn, nội dung sao chép hoặc sai sự thật.', 'Soạn hồ sơ khiếu nại dựa trên chính sách spam và hành vi không xác thực của Meta.', 'Gửi qua kênh chính thức, lưu mã báo cáo và theo dõi phản hồi.'] },
@@ -1036,6 +1055,7 @@ export const legacyPosts: BlogPost[] = [
     readTime: '8 phút',
     image: '/card-crisis.png',
     keywords: ['giả mạo tiktok', 'bảo vệ thương hiệu tiktok'],
+    tags: ['Giả mạo thương hiệu'],
     intro: ['Thương hiệu bị sao chép video, lập tài khoản giả mạo để điều hướng khách hàng là rủi ro ngày càng phổ biến trên TikTok. Cần cố định bằng chứng trước khi báo cáo.'],
     sections: [
       { heading: 'Quy trình khiếu nại', bullets: ['Tổng hợp bằng chứng sở hữu: video gốc, thời điểm đăng tải, giấy tờ doanh nghiệp và nhãn hiệu nếu có.', 'Báo cáo mạo danh và gửi khiếu nại sở hữu trí tuệ qua biểu mẫu chính thức của TikTok.', 'Cảnh báo khách hàng trên kênh chính thức và theo dõi tài khoản giả xuất hiện lại.'] },
@@ -1052,6 +1072,7 @@ export const legacyPosts: BlogPost[] = [
     readTime: '10 phút',
     image: '/card-reputation.png',
     keywords: ['tin đồn thất thiệt google', 'gỡ bài sai sự thật google'],
+    tags: ['Bóc phốt', 'Khủng hoảng truyền thông'],
     intro: ['Bài viết sai sự thật hiển thị ngay trên kết quả tìm kiếm Google gây thiệt hại uy tín kéo dài. Cần đánh giá tính pháp lý và chứng cứ trước khi gửi yêu cầu gỡ bỏ.'],
     sections: [
       { heading: 'Cách tiếp cận', bullets: ['Xác định nội dung sai sự thật, mức độ xâm phạm danh dự, uy tín và chứng cứ liên quan.', 'Gửi yêu cầu gỡ bỏ tới đơn vị chủ quản và nền tảng theo chính sách hỗ trợ của Google.', 'Quản trị danh tiếng bằng nội dung chính thức, chính xác để khách hàng có nguồn đối chiếu.'] },
@@ -1068,6 +1089,7 @@ export const legacyPosts: BlogPost[] = [
     readTime: '6 phút',
     image: '/card-reputation.png',
     keywords: ['luật an ninh mạng', 'khiếu nại nội dung tiêu cực'],
+    tags: ['Bóc phốt'],
     intro: ['Bài viết cung cấp căn cứ pháp lý cơ bản tại Việt Nam giúp cá nhân và tổ chức hiểu quyền của mình khi bị công kích trên không gian mạng.'],
     sections: [
       { heading: 'Việc cần làm', bullets: ['Thu thập chứng cứ số: đường dẫn, thời điểm, tài khoản đăng và nội dung đầy đủ.', 'Cân nhắc lập vi bằng với nội dung quan trọng trước khi bị xóa.', 'Chọn hướng xử lý khớp mục tiêu: báo cáo nền tảng, yêu cầu gỡ bỏ, hành chính, dân sự hoặc hình sự khi đủ dấu hiệu.'] },
@@ -1084,6 +1106,7 @@ export const legacyPosts: BlogPost[] = [
     readTime: '7 phút',
     image: '/card-crisis.png',
     keywords: ['giám sát truyền thông', 'social monitoring'],
+    tags: ['Khủng hoảng truyền thông'],
     intro: ['Phát hiện sớm là chìa khóa của xử lý khủng hoảng. Theo dõi nhắc tên thương hiệu giúp doanh nghiệp nắm dấu hiệu rủi ro từ khi còn nhỏ.'],
     sections: [
       { heading: 'Thiết lập tối thiểu', bullets: ['Theo dõi tên thương hiệu, sản phẩm, lãnh đạo và từ khóa nhạy cảm trên các nền tảng chính.', 'Phân loại mức độ: phản ánh thường, dấu hiệu lan truyền, khủng hoảng thật.', 'Có sẵn đầu mối xử lý và mẫu thông báo ban đầu cho tình huống chính.'] },
@@ -1100,6 +1123,7 @@ export const legacyPosts: BlogPost[] = [
     readTime: '9 phút',
     image: '/card-reputation.png',
     keywords: ['bảo vệ uy tín cá nhân', 'khủng hoảng uy tín'],
+    tags: ['Khủng hoảng truyền thông', 'Giả mạo thương hiệu'],
     intro: ['Uy tín cá nhân trên môi trường số cần được bảo vệ trước khi sự cố xảy ra, không chỉ xử lý khi bài bóc phốt đã lan rộng.'],
     sections: [
       { heading: 'Việc nên làm ngay', bullets: ['Khóa chặt tài khoản chính thức: mật khẩu riêng, xác thực hai yếu tố, rà soát quyền quản trị.', 'Công khai kênh chính thức duy nhất để khách hàng đối chiếu khi có tài khoản giả mạo.', 'Chuẩn bị sẵn cách cố định bằng chứng và đầu mối hỗ trợ khi có nội dung xuyên tạc.'] },

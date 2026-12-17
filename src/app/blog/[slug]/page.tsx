@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
+import BlogTags from '@/components/BlogTags';
 import { createMetadata } from '@/lib/seo';
 import { allBlogPosts, getBlogPost } from '@/lib/blog-posts';
 
@@ -29,6 +30,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       name: 'Crisis Shield',
       logo: { '@type': 'ImageObject', url: 'https://www.crisisshield.biz.vn/brand-logo.png' },
     },
+    keywords: post.tags.join(', '),
     mainEntityOfPage: `https://www.crisisshield.biz.vn/blog/${slug}`,
   };
   const breadcrumbSchema = {
@@ -52,7 +54,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       </nav>
       <span className="text-xs font-semibold text-primary-800 bg-primary-50 px-3 py-1 rounded-full">{post.category}</span>
       <h1 className="text-4xl font-bold my-6 text-primary-900 leading-tight">{post.title}</h1>
-      <p className="text-sm text-neutral-500 mb-8">{post.readTime} đọc · Crisis Shield</p>
+      <p className="text-sm text-neutral-500 mb-5">{post.readTime} đọc · Crisis Shield</p>
+      <div className="mb-8">
+        <BlogTags tags={post.tags} />
+      </div>
       <img src={post.image} alt={post.title} width={1200} height={630} loading="lazy" decoding="async" className="w-full h-80 object-cover rounded-2xl mb-10" />
       <div className="text-lg leading-relaxed text-neutral-700 space-y-10">
         <div className="space-y-5">
@@ -76,6 +81,12 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </section>
         ))}
       </div>
+
+      <section aria-labelledby="post-tags-title" className="mt-14 rounded-2xl border border-neutral-200 bg-neutral-50 p-6 sm:p-8">
+        <h2 id="post-tags-title" className="mb-2 text-xl font-bold text-primary-900">Thẻ bài viết</h2>
+        <p className="mb-5 text-sm leading-relaxed text-neutral-600">Bấm một thẻ để xem các bài cùng tình huống.</p>
+        <BlogTags tags={post.tags} />
+      </section>
 
       {post.serviceLink && (
         <section className="mt-14 rounded-2xl border border-primary-200 bg-primary-50 p-8">
@@ -110,7 +121,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 <h3 className="text-lg font-semibold text-primary-900 leading-snug mt-4 mb-3">
                   <Link href={`/blog/${relatedPost.slug}`} className="hover:text-primary-800">{relatedPost.title}</Link>
                 </h3>
-                <p className="text-sm text-neutral-600 leading-relaxed">{relatedPost.excerpt}</p>
+                <p className="text-sm text-neutral-600 leading-relaxed mb-5">{relatedPost.excerpt}</p>
+                <BlogTags tags={relatedPost.tags} label={`Thẻ của bài ${relatedPost.title}`} />
               </article>
             ))}
           </div>
@@ -143,7 +155,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: post.title,
     description: post.description,
     path: `/blog/${slug}`,
-    keywords: post.keywords,
+    keywords: [...post.keywords, ...post.tags],
     image: post.image,
   });
 }

@@ -1,5 +1,6 @@
 'use client';
 
+import BlogTags from '@/components/BlogTags';
 import { AlertTriangle, Clock, FileText, Globe, Lock, MessageCircle, Shield, ShieldCheck, Users, Zap } from 'lucide-react';
 import ProcessTimeline from '@/components/ProcessTimeline';
 import {
@@ -58,42 +59,42 @@ const featuredArticles = [
     title: 'Facebook bị đình chỉ 180 ngày: còn kịp kháng nghị không, giấy tờ cần khớp gì?',
     excerpt: 'Còn trong hạn đếm ngược trên màn hình là còn cửa kháng nghị. Điều quyết định là giấy tờ khớp thông tin tài khoản và gửi đúng quy trình ngay từ lần đầu.',
     href: '/blog/facebook-dinh-chi-180-ngay-khang-nghi',
-    tag: 'Đình chỉ 180 ngày',
+    tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa', 'Giấy tờ khớp'],
     image: '/card-facebook-disabled.png',
   },
   {
     title: 'Giấy tờ không khớp tên, ngày sinh khi kháng nghị Facebook bị vô hiệu hóa: xử lý thế nào?',
     excerpt: 'Lệch dấu, lệch thứ tự tên khác hẳn tài khoản mang tên người khác hoặc ngày sinh khai sai. Phân biệt đúng mức lệch trước khi gửi kháng nghị quyết định cơ hội còn lại.',
     href: '/blog/giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook',
-    tag: 'Đình chỉ 180 ngày',
+    tags: ['Giấy tờ khớp', 'Vô hiệu hóa', 'Đình chỉ 180 ngày'],
     image: '/card-facebook-disabled.png',
   },
   {
     title: 'Khóa Facebook 282, 956 là gì? Khác vô hiệu hóa vĩnh viễn thế nào?',
     excerpt: '282 và 956 là cách cộng đồng gọi tắt theo số đuôi đường dẫn kiểm tra của Meta. Nhận biết đúng dạng khóa giúp bạn không đi nhầm hướng xử lý.',
     href: '/blog/khoa-facebook-282-956-la-gi',
-    tag: 'Khóa 282 / 956',
+    tags: ['Khóa 282', 'Khóa 956', 'Đình chỉ 180 ngày', 'Vô hiệu hóa'],
     image: '/card-facebook-disabled.png',
   },
   {
     title: 'Facebook bị hack đổi email, số điện thoại: làm ngay trong giờ đầu tiên',
     excerpt: 'Kẻ gian đổi email, số điện thoại chưa phải là hết đường. Email cũ của bạn thường nhận được thư hoàn tác, và trang khôi phục chính thức của Meta xử lý đúng tình huống này.',
     href: '/blog/facebook-bi-hack-doi-email-so-dien-thoai',
-    tag: 'Bị hack',
+    tags: ['Bị hack'],
     image: '/card-account-hacked.png',
   },
   {
     title: 'Mất quyền quản trị Fanpage, BM bị chuyển: phân biệt mất quyền, bị hack, bị Meta hạn chế',
     excerpt: 'Mất quyền Fanpage, bị hack chiếm BM và bị Meta hạn chế tài sản trông giống nhau nhưng xử lý hoàn toàn khác nhau. Xác định đúng loại sự cố trước khi gửi bất kỳ yêu cầu nào.',
     href: '/blog/mat-quyen-quan-tri-fanpage-bm',
-    tag: 'Fanpage & BM',
+    tags: ['Fanpage', 'BM'],
     image: '/card-crisis.png',
   },
   {
     title: 'Bị bóc phốt, xuyên tạc trên Facebook: giữ bằng chứng, lập vi bằng và khiếu nại thế nào?',
     excerpt: 'Việc đầu tiên khi bị bóc phốt không phải là đăng bài đáp trả, mà là giữ bằng chứng. Bài đăng có thể bị xóa bất cứ lúc nào, và mọi con đường xử lý đều cần chứng cứ.',
     href: '/blog/bi-boc-phot-xuyen-tac-giu-bang-chung',
-    tag: 'Bóc phốt / danh tiếng',
+    tags: ['Bóc phốt'],
     image: '/card-reputation.png',
   },
 ];
@@ -159,15 +160,21 @@ export default function HomePage() {
         </div>
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {featuredArticles.map((article) => (
-            <Link key={article.href} href={article.href} aria-label={`Đọc bài: ${article.title}`} className="case-card reveal group block overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:border-gold-500/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">
-              <img src={article.image} alt="" className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
+            <article key={article.href} className="case-card reveal group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:border-gold-500/60 hover:shadow-xl">
+              <Link href={article.href} aria-label={`Đọc bài: ${article.title}`} className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-gold-500">
+                <img src={article.image} alt="" className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
+              </Link>
               <div className="p-5">
-                <span className="mb-3 inline-block rounded-full bg-primary-50 px-3 py-1 text-xs font-bold text-primary-800">{article.tag}</span>
-                <h3 className="mb-2 text-[17px] font-bold leading-7 text-slate-900 group-hover:text-primary-800">{article.title}</h3>
+                <div className="mb-4">
+                  <BlogTags tags={article.tags} label={`Thẻ của bài ${article.title}`} />
+                </div>
+                <h3 className="mb-2 text-[17px] font-bold leading-7 text-slate-900 group-hover:text-primary-800">
+                  <Link href={article.href} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">{article.title}</Link>
+                </h3>
                 <p className="text-[15px] leading-7 text-slate-600">{article.excerpt}</p>
-                <span className="mt-4 inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-gold-500 px-4 py-3 text-[15px] font-bold text-primary-950">Đọc bài hướng dẫn <span aria-hidden>→</span></span>
+                <Link href={article.href} className="mt-4 inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-gold-500 px-4 py-3 text-[15px] font-bold text-primary-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">Đọc bài hướng dẫn <span aria-hidden>→</span></Link>
               </div>
-            </Link>
+            </article>
           ))}
         </div>
       </section>

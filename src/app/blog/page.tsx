@@ -1,5 +1,6 @@
 import { ChevronRight } from 'lucide-react';
 import Link from 'next/link';
+import BlogTags from '@/components/BlogTags';
 import QuickContactCta from '@/components/QuickContactCta';
 import { allBlogPosts, type BlogPost } from '@/lib/blog-posts';
 
@@ -32,8 +33,8 @@ const groups: { id: string; label: string; description: string; match: (post: Bl
   },
 ];
 
-function groupPosts() {
-  const remaining = [...allBlogPosts];
+function groupPosts(posts: BlogPost[]) {
+  const remaining = [...posts];
   return groups
     .map((group) => {
       const posts = remaining.filter(group.match);
@@ -43,8 +44,12 @@ function groupPosts() {
     .filter((group) => group.posts.length > 0);
 }
 
-export default function BlogPage() {
-  const grouped = groupPosts();
+export default async function BlogPage({ searchParams }: { searchParams: Promise<{ tag?: string }> }) {
+  const { tag } = await searchParams;
+  const allTags = [...new Set(allBlogPosts.flatMap((post) => post.tags))];
+  const activeTag = tag && allTags.includes(tag) ? tag : undefined;
+  const visiblePosts = activeTag ? allBlogPosts.filter((post) => post.tags.includes(activeTag)) : allBlogPosts;
+  const grouped = groupPosts(visiblePosts);
 
   return (
     <div className="bg-neutral-50 pt-24 pb-24">
@@ -67,6 +72,30 @@ export default function BlogPage() {
             </a>
           ))}
         </nav>
+        <nav aria-label="Lọc bài viết theo thẻ" className="mx-auto mt-6 flex max-w-4xl flex-wrap justify-center gap-2">
+          <Link
+            href="/blog"
+            aria-current={!activeTag ? 'page' : undefined}
+            className={`inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-2 text-xs font-bold transition ${!activeTag ? 'border-gold-500 bg-gold-500 text-primary-950' : 'border-white/30 bg-white/5 text-white hover:border-gold-400 hover:text-gold-300'}`}
+          >
+            Tất cả bài viết
+          </Link>
+          {allTags.map((item) => (
+            <Link
+              key={item}
+              href={`/blog?tag=${encodeURIComponent(item)}`}
+              aria-current={activeTag === item ? 'page' : undefined}
+              className={`inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-2 text-xs font-bold transition ${activeTag === item ? 'border-gold-500 bg-gold-500 text-primary-950' : 'border-white/30 bg-white/5 text-white hover:border-gold-400 hover:text-gold-300'}`}
+            >
+              #{item} ({allBlogPosts.filter((post) => post.tags.includes(item)).length})
+            </Link>
+          ))}
+        </nav>
+        {activeTag && (
+          <p className="mx-auto mt-5 max-w-2xl text-sm font-semibold text-gold-300">
+            Đang lọc {visiblePosts.length} bài theo thẻ #{activeTag}. Bấm “Tất cả bài viết” để bỏ lọc.
+          </p>
+        )}
       </section>
 
       <section className="mx-auto max-w-7xl px-4 py-14 sm:px-6 sm:py-20 lg:px-8">
@@ -84,27 +113,30 @@ export default function BlogPage() {
             </div>
             <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
               {group.posts.map((post) => (
-                <Link
+                <article
                   key={post.slug}
-                  href={`/blog/${post.slug}`}
-                  aria-label={`Đọc bài: ${post.title}`}
-                  className="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500"
+                  className="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl"
                 >
-                  <img src={post.image} alt="" className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
+                  <Link href={`/blog/${post.slug}`} aria-label={`Đọc bài: ${post.title}`} className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-gold-500">
+                    <img src={post.image} alt="" className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
+                  </Link>
                   <div className="flex flex-1 flex-col p-6">
                     <span className="mb-4 w-max rounded-full bg-primary-50 px-3 py-1 text-xs font-bold text-primary-800">
                       {post.category}
                     </span>
                     <h3 className="mb-3 text-xl font-bold leading-snug text-primary-900 group-hover:text-primary-700">
-                      {post.title}
+                      <Link href={`/blog/${post.slug}`} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">{post.title}</Link>
                     </h3>
-                    <p className="mb-6 flex-1 text-sm leading-relaxed text-neutral-600">{post.excerpt}</p>
+                    <p className="mb-5 flex-1 text-sm leading-relaxed text-neutral-600">{post.excerpt}</p>
+                    <div className="mb-5">
+                      <BlogTags tags={post.tags} label={`Thẻ của bài ${post.title}`} />
+                    </div>
                     <p className="mb-4 text-xs text-neutral-500">{post.readTime} đọc</p>
-                    <span className="inline-flex min-h-[48px] w-max items-center gap-1 rounded-xl bg-gold-500 px-4 py-3 text-sm font-bold text-primary-950">
+                    <Link href={`/blog/${post.slug}`} className="inline-flex min-h-[48px] w-max items-center gap-1 rounded-xl bg-gold-500 px-4 py-3 text-sm font-bold text-primary-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">
                       Đọc bài hướng dẫn <ChevronRight className="h-4 w-4" aria-hidden="true" />
-                    </span>
+                    </Link>
                   </div>
-                </Link>
+                </article>
               ))}
             </div>
           </section>

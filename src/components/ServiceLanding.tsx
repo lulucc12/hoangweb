@@ -14,9 +14,11 @@ import {
   Scale,
   TriangleAlert,
 } from 'lucide-react';
+import BlogTags from '@/components/BlogTags';
 import CitationAssets180 from '@/components/CitationAssets180';
 import Disclaimer from '@/components/Disclaimer';
 import { ContactActionLink } from '@/components/ContactActionLink';
+import { getBlogPost } from '@/lib/blog-posts';
 import { servicePages, type ServicePage } from '@/lib/service-pages';
 import { siteName, siteUrl } from '@/lib/seo';
 
@@ -330,21 +332,27 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
             Bài viết liên quan — bấm thẻ để đọc chi tiết
           </h2>
           <div className="grid gap-5 md:grid-cols-2">
-            {page.blogLinks.map((blog) => (
-              <Link
-                key={blog.slug}
-                href={`/blog/${blog.slug}`}
-                className="card-luxe group block rounded-2xl border border-neutral-200 p-6 transition hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500"
-                aria-label={`Đọc bài: ${blog.title}`}
-              >
-                <h3 className="mb-2 text-lg font-bold leading-7 text-primary-900 group-hover:text-primary-700">{blog.title}</h3>
-                <p className="mb-4 text-sm leading-7 text-neutral-600">{blog.note}</p>
-                <span className="inline-flex items-center gap-1.5 text-sm font-bold text-gold-600">
-                  Đọc bài hướng dẫn
-                  <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                </span>
-              </Link>
-            ))}
+            {page.blogLinks.map((blog) => {
+              const tags = getBlogPost(blog.slug)?.tags ?? [];
+              return (
+                <article
+                  key={blog.slug}
+                  className="card-luxe group rounded-2xl border border-neutral-200 p-6 transition hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl"
+                >
+                  <h3 className="mb-2 text-lg font-bold leading-7 text-primary-900 group-hover:text-primary-700">
+                    <Link href={`/blog/${blog.slug}`} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">{blog.title}</Link>
+                  </h3>
+                  <p className="mb-5 text-sm leading-7 text-neutral-600">{blog.note}</p>
+                  <div className="mb-5">
+                    <BlogTags tags={tags} label={`Thẻ của bài ${blog.title}`} />
+                  </div>
+                  <Link href={`/blog/${blog.slug}`} aria-label={`Đọc bài: ${blog.title}`} className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-bold text-gold-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">
+                    Đọc bài hướng dẫn
+                    <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                  </Link>
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
