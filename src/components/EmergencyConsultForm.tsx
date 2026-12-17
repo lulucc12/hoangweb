@@ -96,7 +96,7 @@ export default function EmergencyConsultForm() {
     return (
       <button
         onClick={() => setIsOpen(true)}
-        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700/20 bg-slate-900 px-4 py-2.5 text-white font-semibold shadow-sm transition duration-300 ease-out hover:bg-slate-800"
+        className="fixed bottom-6 right-6 z-50 inline-flex items-center justify-center gap-2 rounded-xl border border-slate-700/20 min-h-[56px] bg-primary-900 px-5 py-3 ring-1 ring-gold-500/60 text-white font-semibold shadow-sm transition duration-300 ease-out hover:bg-slate-800"
         aria-label="Mở form tư vấn khẩn cấp"
       >
         <Zap className="w-6 h-6" />
@@ -108,9 +108,9 @@ export default function EmergencyConsultForm() {
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
-      <div className="bg-white rounded-xl max-w-md w-full max-h-[90vh] overflow-y-auto shadow-lg animate-slide-up">
+      <div className="w-full max-w-md rounded-3xl bg-white max-h-[90vh] overflow-y-auto shadow-lg animate-slide-up">
         {/* Header */}
-        <div className="bg-gradient-to-r from-red-600 to-red-500 rounded-t-xl p-6 text-white relative">
+        <div className="page-hero rounded-t-3xl p-6 text-white relative">
           <button
             onClick={() => setIsOpen(false)}
             className="absolute top-4 right-4 inline-flex h-10 w-10 items-center justify-center rounded-xl bg-white/20 transition duration-200 ease-out hover:bg-white/30"
@@ -123,7 +123,7 @@ export default function EmergencyConsultForm() {
               <Zap className="w-7 h-7" />
             </div>
             <h2 className="text-2xl font-bold mb-1">Tư Vấn Khẩn Cấp</h2>
-            <p className="text-red-100 text-sm">Phản hồi trong 30 phút — 24/7</p>
+            <p className="text-base text-primary-100">Phản hồi trong 30 phút — 24/7</p>
           </div>
         </div>
 
@@ -150,7 +150,7 @@ export default function EmergencyConsultForm() {
               value={formData.name}
               onChange={(e) => setFormData({ ...formData, name: e.target.value })}
               placeholder="Họ và Tên của bạn"
-              className="w-full rounded-2xl border border-neutral-300 bg-white px-4 py-3 text-sm transition focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-neutral-50 disabled:cursor-not-allowed"
+              className="w-full rounded-2xl border border-neutral-300 bg-white min-h-[56px] px-4 py-3.5 text-base transition focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-transparent disabled:bg-neutral-50 disabled:cursor-not-allowed"
             />
           </div>
 
@@ -166,7 +166,7 @@ export default function EmergencyConsultForm() {
               value={formData.phone}
               onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
               placeholder="Số điện thoại của bạn"
-              className="w-full rounded-2xl border border-neutral-300 bg-white px-4 py-3 text-sm transition focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-neutral-50 disabled:cursor-not-allowed"
+              className="w-full rounded-2xl border border-neutral-300 bg-white min-h-[56px] px-4 py-3.5 text-base transition focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-transparent disabled:bg-neutral-50 disabled:cursor-not-allowed"
             />
           </div>
 
@@ -179,7 +179,7 @@ export default function EmergencyConsultForm() {
               disabled={isSubmitted}
               value={formData.service}
               onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-              className="w-full rounded-2xl border border-neutral-300 bg-white px-4 py-3 text-sm transition focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-neutral-50 disabled:cursor-not-allowed"
+              className="w-full rounded-2xl border border-neutral-300 bg-white min-h-[56px] px-4 py-3.5 text-base transition focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-transparent disabled:bg-neutral-50 disabled:cursor-not-allowed"
             >
               {services.map((s) => (
                 <option key={s} value={s}>{s}</option>
@@ -199,7 +199,7 @@ export default function EmergencyConsultForm() {
               value={formData.message}
               onChange={(e) => setFormData({ ...formData, message: e.target.value })}
               placeholder="Ví dụ: Link bài Facebook bóc phốt sai sự thật... TikTok clip ghép nội dung xuyên tạc... Kết quả Google Search hiện bài báo cũ sai sự thật..."
-              className="w-full rounded-2xl border border-neutral-300 bg-white px-4 py-3 text-sm transition focus:outline-none focus:ring-2 focus:ring-red-500 focus:border-transparent disabled:bg-neutral-50 disabled:cursor-not-allowed resize-none"
+              className="w-full rounded-2xl border border-neutral-300 bg-white min-h-[56px] px-4 py-3.5 text-base transition focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-transparent disabled:bg-neutral-50 disabled:cursor-not-allowed resize-none"
             ></textarea>
           </div>
 
@@ -209,7 +209,7 @@ export default function EmergencyConsultForm() {
             className={`w-full inline-flex items-center justify-center gap-3 rounded-xl px-5 py-4 text-lg font-semibold transition duration-200 ease-out ${
               isSubmitting || isSubmitted
                 ? 'cursor-not-allowed bg-neutral-400'
-                : 'bg-gradient-to-r from-red-600 to-red-500 text-white shadow-sm hover:bg-red-700 hover:from-red-500 hover:to-red-400 hover:shadow-md'
+                : 'btn-gold-shine text-primary-950'
             }`}
           >
             {isSubmitting ? (
@@ -230,7 +230,7 @@ export default function EmergencyConsultForm() {
             )}
           </button>
 
-          <p className="text-[11px] text-center text-neutral-500">
+          <p className="text-center text-sm leading-6 text-neutral-700">
             🔒 Cam kết bảo mật thông tin • Phản hồi nhanh trong giờ hành chính • Kết quả do nền tảng quyết định
           </p>
 
@@ -238,14 +238,14 @@ export default function EmergencyConsultForm() {
             <ContactActionLink
               action="call"
               source="Emergency Form"
-              className="flex items-center gap-2 text-red-600 font-semibold hover:text-red-700"
+              className="inline-flex min-h-[48px] items-center gap-2 font-bold text-primary-900"
             >
               Gọi: 0877 852 153
             </ContactActionLink>
             <ContactActionLink
               action="zalo"
               source="Emergency Form"
-              className="flex items-center gap-2 text-blue-600 font-semibold hover:text-blue-700"
+              className="inline-flex min-h-[48px] items-center gap-2 font-bold text-primary-900"
             >
               <MessageCircle className="w-5 h-5" />
               Nhắn Zalo

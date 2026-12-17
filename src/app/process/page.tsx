@@ -99,15 +99,15 @@ export default function ProcessPage() {
   return (
     <div className="bg-neutral-50 pt-20">
       {/* Hero */}
-      <section className="bg-gradient-to-br from-primary-800 to-primary-900 py-20">
+      <section className="page-hero py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <div className="inline-flex items-center gap-2 bg-white/10 text-white px-4 py-2 rounded-full text-sm font-medium mb-8">
             Quy trình hỗ trợ khiếu nại chuẩn pháp lý
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-6">
+          <h1 className="hero-title text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
             Quy Trình Tư Vấn Xử Lý Khủng Hoảng Truyền Thông<br />và Sự Cố Tài Khoản Facebook
           </h1>
-          <p className="text-lg text-slate-100 max-w-2xl mx-auto">
+          <p className="text-lg leading-8 text-primary-100 max-w-3xl mx-auto">
             Phương pháp ứng phó với các sự cố truyền thông, nội dung tiêu cực và tài khoản bị ảnh hưởng theo tiêu chuẩn nền tảng — minh bạch, có căn cứ pháp lý và phù hợp với từng tình huống.
           </p>
         </div>
@@ -120,9 +120,9 @@ export default function ProcessPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-neutral-50">
+      <section className="py-12 bg-neutral-50 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-subtle">
+          <div className="sub-card p-6 sm:p-8">
             <div className="grid gap-10 lg:grid-cols-3">
               <div className="lg:col-span-2">
                 <h2 className="text-3xl font-bold text-primary-900 mb-4">Quy trình ứng phó sự cố và kiểm soát rủi ro truyền thông</h2>
@@ -130,12 +130,12 @@ export default function ProcessPage() {
                   Khi sự cố xuất hiện, yếu tố quan trọng nhất là đánh giá nhanh, chuẩn bị hồ sơ và triển khai phương án ứng phó đúng kênh hỗ trợ của nền tảng.
                 </p>
               </div>
-              <div className="rounded-xl border border-[#E2E8F0] bg-white p-8 text-slate-900">
+              <div className="rounded-3xl bg-primary-900 p-6 text-white sm:p-8">
                 <h3 className="text-xl font-bold mb-4">3 bước khôi phục nhanh</h3>
-                <ul className="space-y-5 text-sm text-slate-600 list-none">
-                  <li className="relative pl-5 before:absolute before:left-0 before:top-1/2 before:-translate-y-1/2 before:h-2 before:w-2 before:rounded-full before:bg-blue-600 first-letter:text-transparent">• Xác minh email/SĐT liên kết và thu thập ảnh giấy tờ.</li>
-                  <li className="relative pl-5 before:absolute before:left-0 before:top-1/2 before:-translate-y-1/2 before:h-2 before:w-2 before:rounded-full before:bg-blue-600 first-letter:text-transparent">• Soạn hồ sơ khôi phục theo mẫu Meta, gửi yêu cầu chính thức.</li>
-                  <li className="relative pl-5 before:absolute before:left-0 before:top-1/2 before:-translate-y-1/2 before:h-2 before:w-2 before:rounded-full before:bg-blue-600 first-letter:text-transparent">• Theo dõi ticket và bổ sung thông tin khi nền tảng yêu cầu.</li>
+                <ul className="space-y-5 text-base leading-7 text-primary-100 list-none">
+                  <li className="relative pl-5 before:absolute before:left-0 before:top-1/2 before:-translate-y-1/2 before:h-2 before:w-2 before:rounded-full before:bg-gold-400 first-letter:text-transparent">• Xác minh email/SĐT liên kết và thu thập ảnh giấy tờ.</li>
+                  <li className="relative pl-5 before:absolute before:left-0 before:top-1/2 before:-translate-y-1/2 before:h-2 before:w-2 before:rounded-full before:bg-gold-400 first-letter:text-transparent">• Soạn hồ sơ khôi phục theo mẫu Meta, gửi yêu cầu chính thức.</li>
+                  <li className="relative pl-5 before:absolute before:left-0 before:top-1/2 before:-translate-y-1/2 before:h-2 before:w-2 before:rounded-full before:bg-gold-400 first-letter:text-transparent">• Theo dõi ticket và bổ sung thông tin khi nền tảng yêu cầu.</li>
                 </ul>
               </div>
             </div>
@@ -144,7 +144,7 @@ export default function ProcessPage() {
       </section>
 
       {/* Process Steps */}
-      <section className="py-22">
+      <section className="py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {steps.map((step, index) => {
             const Icon = step.icon;
@@ -152,7 +152,7 @@ export default function ProcessPage() {
             const isEven = index % 2 === 0;
 
             return (
-              <div key={step.step} className="mb-16 last:mb-0">
+              <div key={step.step} className="sub-card mb-6 p-6 last:mb-0 sm:p-8">
                 <div className={`flex flex-col ${isEven ? 'lg:flex-row' : 'lg:flex-row-reverse'} gap-8 items-center`}>
                   {/* Content */}
                   <div className="flex-1">
@@ -194,9 +194,9 @@ export default function ProcessPage() {
                   </div>
 
                   {/* Visual */}
-                  <div className="flex-1 max-w-md">
+                  <div className="hidden flex-1 max-w-md lg:block">
                     <div className={`${colors.bg} rounded-3xl flex items-center justify-center relative aspect-square`}>
-                      <div className="text-[180px] font-bold text-white/20">{step.step}</div>
+                      <div className="text-[180px] font-bold text-primary-900/10">{step.step}</div>
                       <Icon className={`w-24 h-24 ${colors.text} absolute`} />
                     </div>
                   </div>
@@ -215,49 +215,49 @@ export default function ProcessPage() {
       </section>
 
       {/* Outcomes - Transparency */}
-      <section className="py-20 bg-neutral-50">
+      <section className="py-12 bg-neutral-50 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-2xl font-bold text-primary-900 text-center mb-14">
             Kết Quả Có Thể Xảy Ra — Minh Bạch Từ Đầu
           </h2>
           <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white p-8 rounded-2xl border border-neutral-200 shadow-[0_10px_30px_rgba(15,23,42,0.04)]">
+            <div className="sub-card p-6 sm:p-8">
               <div className="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-4">
                 <CheckCircle className="w-6 h-6 text-green-600" />
               </div>
               <h3 className="font-bold text-green-800 mb-2">Nền tảng gỡ bài</h3>
-              <p className="text-sm text-green-700">Khiếu nại được chấp thuận, nội dung vi phạm bị gỡ bỏ. Đội ngũ giám sát 30 ngày và theo dõi khả năng tái đăng.</p>
+              <p className="text-base leading-7 text-neutral-700">Khiếu nại được chấp thuận, nội dung vi phạm bị gỡ bỏ. Đội ngũ giám sát 30 ngày và theo dõi khả năng tái đăng.</p>
             </div>
-            <div className="bg-white p-6 rounded-2xl border border-neutral-200 shadow-[0_10px_30px_rgba(15,23,42,0.04)]">
+            <div className="sub-card p-6 sm:p-8">
               <div className="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center mb-4">
                 <AlertTriangle className="w-6 h-6 text-yellow-600" />
               </div>
               <h3 className="font-bold text-yellow-800 mb-2">Nền tảng từ chối / Yêu cầu bổ sung</h3>
-              <p className="text-sm text-yellow-700">Hỗ trợ appeal lần 2 với bằng chứng mạnh hơn, hoặc đề xuất biện pháp thay thế phù hợp.</p>
+              <p className="text-base leading-7 text-neutral-700">Hỗ trợ appeal lần 2 với bằng chứng mạnh hơn, hoặc đề xuất biện pháp thay thế phù hợp.</p>
             </div>
-            <div className="bg-white p-6 rounded-2xl border border-neutral-200 shadow-[0_10px_30px_rgba(15,23,42,0.04)]">
+            <div className="sub-card p-6 sm:p-8">
               <div className="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
                 <Target className="w-6 h-6 text-blue-600" />
               </div>
               <h3 className="font-bold text-blue-800 mb-2">Biện pháp thay thế (Khi không gỡ được)</h3>
-              <p className="text-sm text-blue-700">SEO đẩy xuống kết quả tìm kiếm, báo chí phản biện, khiếu nại Bộ TT&TT/tòa án — tư vấn lộ pháp phù hợp với mục tiêu bảo vệ uy tín.</p>
+              <p className="text-base leading-7 text-neutral-700">SEO đẩy xuống kết quả tìm kiếm, báo chí phản biện, khiếu nại Bộ TT&TT/tòa án — tư vấn lộ pháp phù hợp với mục tiêu bảo vệ uy tín.</p>
             </div>
           </div>
         </div>
       </section>
 
-      <section className="py-20">
+      <section className="py-12 sm:py-16">
         <QuickContactCta />
       </section>
 
       {/* Important Notice */}
-      <section className="py-20 bg-amber-50">
+      <section className="py-12 bg-amber-50 sm:py-16">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-start gap-4">
             <AlertTriangle className="w-6 h-6 text-amber-600 mt-1 flex-shrink-0" />
             <div>
               <h3 className="font-bold text-amber-800 mb-2">Lưu ý quan trọng về quy trình khiếu nại</h3>
-              <ul className="text-amber-700 text-sm space-y-2">
+              <ul className="text-base leading-8 text-amber-900 space-y-2">
                 <li>- Quyết định cuối cùng thuộc về nền tảng nơi nội dung được đăng tải</li>
                 <li>- Chúng tôi xây dựng hồ sơ đầy đủ, nộp đúng quy trình nhằm tăng cơ hội phản hồi tích cực</li>
                 <li>- Trong trường hợp từ chối, sẽ tư vấn các biện pháp thay thế</li>
@@ -269,26 +269,26 @@ export default function ProcessPage() {
       </section>
 
       {/* CTA */}
-      <section className="py-20 bg-gradient-to-r from-red-600 to-red-700">
+      <section className="section-luxe-dark py-14 sm:py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
             Cần hỗ trợ khiếu nại nội dung hoặc khôi phục tài khoản?
           </h2>
-          <p className="text-red-100 mb-8">
+          <p className="mb-8 text-lg text-primary-100">
             Gửi thông tin để đội ngũ đánh giá nhanh và hỗ trợ xây dựng hồ sơ khiếu nại chính xác.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <ContactActionLink
               action="call"
               source="Process CTA"
-              className="inline-flex items-center justify-center gap-2 bg-white text-red-600 font-bold px-8 py-4 rounded-xl text-lg hover:bg-red-50 transition-colors"
+              className="btn-gold-shine inline-flex min-h-[60px] items-center justify-center gap-2 rounded-2xl px-8 py-4 text-lg font-bold text-primary-950"
             >
               Gọi: 0877 852 153
             </ContactActionLink>
             <ContactActionLink
               action="zalo"
               source="Process CTA"
-              className="inline-flex items-center justify-center gap-2 bg-blue-500 text-white font-semibold px-8 py-4 rounded-xl text-lg hover:bg-blue-600 transition-colors"
+              className="btn-zalo-glow inline-flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border border-white/25 px-8 py-4 text-lg font-bold text-white"
             >
               <MessageCircle className="w-6 h-6" />
               Gửi link qua Zalo

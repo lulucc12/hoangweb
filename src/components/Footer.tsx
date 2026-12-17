@@ -8,7 +8,7 @@ export default function Footer() {
   return (
     <footer className="bg-primary-950 text-white pt-16 pb-32 md:pb-10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="rounded-2xl border border-primary-800/70 bg-primary-900/60 p-6 mb-10">
+        <div className="section-luxe-dark mb-10 rounded-3xl border border-gold-500/35 p-6 sm:p-8">
           <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
             <div>
               <p className="text-sm font-semibold uppercase tracking-[0.25em] text-gold-400">Cần hỗ trợ ngay</p>
@@ -54,7 +54,7 @@ export default function Footer() {
                   href="https://t.me/CrisisShieldVN"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center rounded-full border border-primary-700 bg-primary-900/70 px-3 py-1.5 text-sm font-medium text-primary-100 transition-colors hover:border-primary-500 hover:text-white"
+                  className="inline-flex items-center rounded-full border border-primary-700 bg-primary-900/70 min-h-[44px] px-4 py-2.5 text-sm font-semibold text-primary-100 transition-colors hover:border-primary-500 hover:text-white"
                 >
                   Telegram: @CrisisShieldVN
                 </a>
@@ -64,7 +64,7 @@ export default function Footer() {
                   href="https://web.facebook.com/hoangdvfb24"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center rounded-full border border-primary-700 bg-primary-900/70 px-3 py-1.5 text-sm font-medium text-primary-100 transition-colors hover:border-primary-500 hover:text-white"
+                  className="inline-flex items-center rounded-full border border-primary-700 bg-primary-900/70 min-h-[44px] px-4 py-2.5 text-sm font-semibold text-primary-100 transition-colors hover:border-primary-500 hover:text-white"
                 >
                   Facebook: Hoàng Nguyễn
                 </a>
@@ -77,18 +77,18 @@ export default function Footer() {
             <h3 className="font-bold text-lg mb-4">Dịch vụ chính</h3>
             <ul className="space-y-1">
               {[
-                { label: 'Xử lý tài khoản Facebook bị khóa', href: '/services' },
+                { label: 'Mở khóa Facebook bị vô hiệu hóa', href: '/services/mo-khoa-facebook-vo-hieu-hoa' },
                 { label: 'Khiếu nại bóc phốt và tin đồn', href: '/services/defamation' },
-                { label: 'Bảo vệ danh tiếng doanh nghiệp', href: '/services' },
-                { label: 'Giám sát & phản ứng khủng hoảng', href: '/services' },
-                { label: 'Soạn hồ sơ khiếu nại nền tảng', href: '/services' },
+                { label: 'Khôi phục Facebook bị hack', href: '/services/khoi-phuc-facebook-bi-hack' },
+                { label: 'Mất quyền quản trị Fanpage', href: '/services/mat-quyen-quan-tri-fanpage' },
+                { label: 'Mất quyền BM / tài khoản quảng cáo', href: '/services/mat-quyen-bm-tai-khoan-quang-cao' },
                 { label: 'Đào tạo xử lý sự cố truyền thông', href: '/services' },
               ].map((item) => (
                 <li key={item.label}>
                   {item.href === '/services/defamation' ? (
                     <a
                       href={item.href}
-                      className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 py-1.5 text-[15px] leading-6"
+                      className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 min-h-[44px] py-2.5 text-base leading-6"
                     >
                       <ChevronRight className="w-3 h-3" />
                       {item.label}
@@ -96,7 +96,7 @@ export default function Footer() {
                   ) : (
                     <Link
                       href={item.href}
-                      className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 py-1.5 text-[15px] leading-6"
+                      className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 min-h-[44px] py-2.5 text-base leading-6"
                     >
                       <ChevronRight className="w-3 h-3" />
                       {item.label}
@@ -124,7 +124,7 @@ export default function Footer() {
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 py-1.5 text-[15px] leading-6"
+                    className="text-neutral-300 hover:text-gold-300 transition-colors flex items-center gap-1.5 min-h-[44px] py-2.5 text-base leading-6"
                   >
                     <ChevronRight className="w-3 h-3" />
                     {item.label}
@@ -150,7 +150,7 @@ export default function Footer() {
         {/* Maps */}
         <div className="mt-8 border-t border-primary-800 pt-8">
           <h3 className="font-bold text-lg mb-4">Google Maps</h3>
-          <div className="w-full h-64 rounded-lg overflow-hidden border border-primary-700">
+          <div className="h-64 w-full overflow-hidden rounded-3xl border border-primary-700">
             <iframe
               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119102.58319694115!2d105.62678685117187!3d21.603332000000006!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31352e46b3cf5569%3A0x67137f828114f40f!2sPh%C3%BA%20L%E1%BA%A1c%2C%20%C4%90%E1%BA%A1i%20T%E1%BB%AB%2C%20Th%C3%A1i%20Nguy%C3%AAn%2C%20Vi%E1%BB%87t%20Nam!5e0!3m2!1svi!2s!4v1722026400000!5m2!1svi!2s"
               width="100%"
@@ -165,7 +165,7 @@ export default function Footer() {
         </div>
 
         {/* Copyright */}
-        <div className="border-t border-primary-800 pt-8 mt-8 text-center text-neutral-500 text-sm">
+        <div className="mt-8 border-t border-primary-800 pt-8 text-center text-base text-neutral-300">
           <p>© 2026 Crisis Shield | Hotline: 0877 852 153. Tất cả quyền được bảo lưu.</p>
         </div>
       </div>

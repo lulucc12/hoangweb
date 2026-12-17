@@ -3,10 +3,10 @@ import QuickContactCta from '@/components/QuickContactCta';
 
 export default function PrivacyPage() {
   return (
-    <div className="max-w-4xl mx-auto px-4 py-20 text-neutral-800">
-      <h1 className="text-4xl font-bold mb-8">Chính sách Bảo mật Thông tin</h1>
+    <div className="bg-neutral-50 pb-16 pt-24 sm:pb-20"><div className="mx-auto max-w-4xl px-4 sm:px-6">
+      <header className="page-hero mb-8 rounded-3xl px-6 py-10 text-white sm:px-10"><p className="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-gold-300">Crisis Shield</p><h1 className="hero-title text-4xl font-bold leading-tight">Chính sách Bảo mật Thông tin</h1></header>
       
-      <div className="prose prose-lg max-w-none space-y-8">
+      <div className="legal-prose sub-card space-y-8 p-6 sm:p-10">
         <p>Tại <strong>Crisis Shield</strong>, chúng tôi hiểu rằng thông tin của bạn là tài sản quý giá nhất. Chúng tôi cam kết bảo mật tuyệt đối mọi thông tin khách hàng trong quá trình tư vấn và hỗ trợ thủ tục xử lý khủng hoảng truyền thông.</p>
 
         <h2 className="text-2xl font-bold">1. Phạm vi thu thập thông tin</h2>
@@ -60,6 +60,7 @@ export default function PrivacyPage() {
         </p>
       </div>
 
-    </div>
+      <div className="mt-10"><QuickContactCta /></div>
+    </div></div>
   );
 }

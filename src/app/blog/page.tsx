@@ -53,7 +53,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
 
   return (
     <div className="bg-neutral-50 pt-24 pb-24">
-      <section className="bg-primary-900 px-4 py-16 text-center text-white sm:py-20">
+      <section className="page-hero px-4 py-14 text-center text-white sm:py-20">
         <p className="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-gold-300">Bài viết / Hướng dẫn</p>
         <h1 className="mx-auto mb-6 max-w-4xl text-3xl font-bold leading-tight sm:text-4xl">
           Kiến thức xử lý sự cố Facebook &amp; khủng hoảng truyền thông
@@ -76,7 +76,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
           <Link
             href="/blog"
             aria-current={!activeTag ? 'page' : undefined}
-            className={`inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-2 text-xs font-bold transition ${!activeTag ? 'border-gold-500 bg-gold-500 text-primary-950' : 'border-white/30 bg-white/5 text-white hover:border-gold-400 hover:text-gold-300'}`}
+            className={`inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-2 text-sm font-bold transition ${!activeTag ? 'border-gold-500 bg-gold-500 text-primary-950' : 'border-white/30 bg-white/5 text-white hover:border-gold-400 hover:text-gold-300'}`}
           >
             Tất cả bài viết
           </Link>
@@ -85,7 +85,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
               key={item}
               href={`/blog?tag=${encodeURIComponent(item)}`}
               aria-current={activeTag === item ? 'page' : undefined}
-              className={`inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-2 text-xs font-bold transition ${activeTag === item ? 'border-gold-500 bg-gold-500 text-primary-950' : 'border-white/30 bg-white/5 text-white hover:border-gold-400 hover:text-gold-300'}`}
+              className={`inline-flex min-h-[44px] items-center rounded-full border px-3.5 py-2 text-sm font-bold transition ${activeTag === item ? 'border-gold-500 bg-gold-500 text-primary-950' : 'border-white/30 bg-white/5 text-white hover:border-gold-400 hover:text-gold-300'}`}
             >
               #{item} ({allBlogPosts.filter((post) => post.tags.includes(item)).length})
             </Link>
@@ -121,7 +121,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
                     <img src={post.image} alt="" className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
                   </Link>
                   <div className="flex flex-1 flex-col p-6">
-                    <span className="mb-4 w-max rounded-full bg-primary-50 px-3 py-1 text-xs font-bold text-primary-800">
+                    <span className="mb-4 w-max rounded-full bg-primary-50 px-3 py-1 text-sm font-bold text-primary-800">
                       {post.category}
                     </span>
                     <h3 className="mb-3 text-xl font-bold leading-snug text-primary-900 group-hover:text-primary-700">
@@ -131,7 +131,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
                     <div className="mb-5">
                       <BlogTags tags={post.tags} label={`Thẻ của bài ${post.title}`} />
                     </div>
-                    <p className="mb-4 text-xs text-neutral-500">{post.readTime} đọc</p>
+                    <p className="mb-4 text-sm font-medium text-neutral-600">{post.readTime} đọc</p>
                     <Link href={`/blog/${post.slug}`} className="inline-flex min-h-[48px] w-max items-center gap-1 rounded-xl bg-gold-500 px-4 py-3 text-sm font-bold text-primary-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">
                       Đọc bài hướng dẫn <ChevronRight className="h-4 w-4" aria-hidden="true" />
                     </Link>

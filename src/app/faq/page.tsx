@@ -1,4 +1,5 @@
-import { Shield, MessageCircle, Clock, FileText, CheckCircle } from 'lucide-react';
+import { Shield, MessageCircle, Clock, FileText, ChevronDown, Phone } from 'lucide-react';
+import { ContactActionLink } from '@/components/ContactActionLink';
 
 const faqs = [
   {
@@ -68,32 +69,30 @@ export default function FAQPage() {
   return (
     <div className="bg-neutral-50">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <section className="bg-primary-900 py-20 text-white text-center">
+      <section className="page-hero py-14 text-center text-white sm:py-20">
         <div className="max-w-4xl mx-auto px-4">
-          <h1 className="text-4xl sm:text-5xl font-bold mb-4 text-slate-100">FAQ - Câu hỏi thường gặp</h1>
-          <p className="text-base sm:text-lg text-primary-200">
+          <h1 className="hero-title mb-4 text-4xl font-bold sm:text-5xl">FAQ - Câu hỏi thường gặp</h1>
+          <p className="text-lg leading-8 text-primary-100">
             Các trả lời nhanh về khôi phục tài khoản, khiếu nại nội dung và xử lý khủng hoảng truyền thông.
           </p>
         </div>
       </section>
 
-      <section className="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-16 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-[1fr_0.45fr]">
-          <div className="space-y-6">
-            {faqs.map((item) => (
-              <div key={item.question} className="rounded-3xl border border-neutral-200 p-6 shadow-sm bg-white">
-                <div className="flex items-center gap-3 mb-4">
-                  <span className="w-10 h-10 rounded-2xl bg-primary-100 text-primary-800 grid place-items-center">
-                    <CheckCircle className="w-5 h-5" />
-                  </span>
-                  <h2 className="text-xl font-semibold text-primary-900">{item.question}</h2>
-                </div>
-                <p className="text-neutral-600 leading-relaxed">{item.answer}</p>
-              </div>
+          <div className="space-y-4">
+            {faqs.map((item, index) => (
+              <details key={item.question} open={index === 0} className="faq-item sub-card overflow-hidden">
+                <summary className="flex min-h-[64px] cursor-pointer items-center justify-between gap-4 px-5 py-4 sm:px-6">
+                  <span className="text-lg font-bold leading-7 text-primary-900">{item.question}</span>
+                  <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-primary-900 text-gold-300"><ChevronDown className="faq-chevron h-5 w-5" /></span>
+                </summary>
+                <p className="border-t border-neutral-100 px-5 py-5 text-base leading-8 text-neutral-700 sm:px-6">{item.answer}</p>
+              </details>
             ))}
           </div>
 
-          <aside className="rounded-3xl border border-neutral-200 bg-neutral-50 p-6">
+          <aside className="sub-card h-fit p-6 lg:sticky lg:top-28">
             <div className="mb-6">
               <div className="inline-flex items-center gap-2 rounded-full bg-primary-100 px-4 py-2 text-sm font-semibold text-primary-900 mb-3">
                 <Shield className="w-4 h-4" />
@@ -133,17 +132,21 @@ export default function FAQPage() {
               </div>
             </div>
 
-            <div className="rounded-3xl bg-white p-5 border border-primary-200">
-              <h3 className="text-lg font-semibold text-primary-900 mb-3">Nên làm gì tiếp theo?</h3>
-              <p className="text-neutral-600 mb-4">
+            <div className="section-luxe-dark rounded-3xl p-6 text-white">
+              <h3 className="mb-3 text-xl font-bold text-white">Nên làm gì tiếp theo?</h3>
+              <p className="mb-5 leading-7 text-primary-100">
                 Gửi mô tả ngắn tình huống, link tài khoản hoặc link nội dung vi phạm. Chúng tôi sẽ liên hệ lại và tư vấn bước xử lý tiếp theo.
               </p>
               <a
                 href="/contact"
-                className="inline-flex w-full items-center justify-center rounded-2xl bg-primary-800 px-5 py-3.5 text-sm font-semibold text-white shadow-[0_12px_28px_rgba(2,6,23,0.12)] transition-all duration-200 ease-out hover:-translate-y-0.5 hover:bg-primary-700 hover:shadow-[0_16px_36px_rgba(2,6,23,0.16)]"
+                className="btn-gold-shine inline-flex min-h-[56px] w-full items-center justify-center rounded-2xl px-5 py-3.5 font-bold text-primary-950"
               >
                 Đến trang liên hệ
               </a>
+              <div className="mt-3 grid grid-cols-2 gap-3">
+                <ContactActionLink action="call" source="FAQ" className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-2xl border border-white/25 bg-white/10 px-3 font-bold text-white"><Phone className="h-5 w-5" /> Gọi ngay</ContactActionLink>
+                <ContactActionLink action="zalo" source="FAQ" className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-2xl border border-white/25 bg-white/10 px-3 font-bold text-white"><MessageCircle className="h-5 w-5" /> Nhắn Zalo</ContactActionLink>
+              </div>
             </div>
           </aside>
         </div>

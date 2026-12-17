@@ -82,12 +82,12 @@ export default function ServicesPage() {
 
   return (
     <div className="bg-neutral-50 pt-20">
-      <section className="bg-gradient-to-br from-primary-800 to-primary-900 py-20">
+      <section className="page-hero py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+          <h1 className="hero-title text-4xl md:text-5xl font-bold mb-6">
             Tư vấn Khủng Hoảng Truyền Thông & Xử Lý Sự Cố Tài Khoản Facebook
           </h1>
-          <p className="text-lg text-primary-200 max-w-2xl mx-auto">
+          <p className="text-lg leading-8 text-primary-100 max-w-3xl mx-auto">
             Cung cấp tư vấn nghiệp vụ, xây dựng hồ sơ và triển khai phương án ứng phó phù hợp cho doanh nghiệp, tổ chức và cá nhân khi gặp sự cố truyền thông hoặc tài khoản trên môi trường mạng.
           </p>
         </div>
@@ -102,7 +102,7 @@ export default function ServicesPage() {
 
       <section className="py-16 bg-neutral-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-[2rem] border border-slate-200 bg-white p-8 md:p-10 shadow-subtle">
+          <div className="sub-card p-6 sm:p-8 md:p-10">
             <div className="grid gap-10 lg:grid-cols-[1.1fr_0.9fr] items-start">
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full bg-primary-100 px-3 py-1 text-sm font-semibold text-primary-800 mb-4">
@@ -119,9 +119,9 @@ export default function ServicesPage() {
                   <li className="flex items-start gap-2"><Check className="w-5 h-5 text-green-500 mt-0.5" />Hỗ trợ chuẩn bị thông tin cần thiết để tăng khả năng kiểm soát và phục hồi hiệu quả.</li>
                 </ul>
               </div>
-              <div className="rounded-2xl bg-primary-900 p-8 text-white">
+              <div className="section-luxe-dark rounded-3xl p-6 text-white sm:p-8">
                 <h3 className="text-xl font-bold mb-4">Thông tin nên chuẩn bị</h3>
-                <ul className="space-y-3 text-sm text-primary-100">
+                <ul className="space-y-4 text-base leading-7 text-primary-100">
                   <li>• Email hoặc số điện thoại liên kết với tài khoản</li>
                   <li>• Ảnh CCCD/CMND hoặc giấy tờ xác minh danh tính</li>
                   <li>• Màn hình lỗi đăng nhập, thông báo khóa hoặc cảnh báo bảo mật</li>
@@ -152,12 +152,12 @@ export default function ServicesPage() {
               <Link
                 key={service.slug}
                 href={service.path}
-                className="card-luxe group rounded-2xl border border-neutral-200 p-6 md:p-7"
+                className="sub-card group block p-6 md:p-7"
               >
                 <h3 className="text-lg font-bold leading-7 text-primary-900 mb-2 group-hover:text-primary-700">
                   {service.cardTitle}
                 </h3>
-                <p className="text-sm leading-7 text-neutral-600 mb-4">{service.cardDescription}</p>
+                <p className="mb-5 text-base leading-7 text-neutral-700">{service.cardDescription}</p>
                 <span className="inline-flex items-center gap-1.5 text-sm font-bold text-gold-600">
                   Xem hướng xử lý
                   <ArrowRight className="w-4 h-4" />
@@ -168,22 +168,22 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-20">
+      <section className="py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-center mb-14 text-primary-900">Quy trình Nghiệp vụ Theo Nền Tảng</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {platformProcedures.map((procedure) => (
-              <div key={procedure.platform} className="bg-white rounded-2xl border border-neutral-200/80 p-8 shadow-[0_10px_30px_rgba(15,23,42,0.04)] hover:shadow-[0_16px_40px_rgba(15,23,42,0.08)] transition-all">
+              <div key={procedure.platform} className="sub-card p-6 sm:p-8">
                 <h3 className="text-xl font-bold text-primary-900 mb-4">{procedure.platform}</h3>
                 <ul className="space-y-2 mb-4">
                   {procedure.measures.map((measure, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm text-neutral-600">
+                    <li key={i} className="flex items-start gap-3 text-base leading-7 text-neutral-700">
                       <Check className="w-4 h-4 text-green-500 mt-0.5" />
                       {measure}
                     </li>
                   ))}
                 </ul>
-                <div className="bg-neutral-50 rounded-lg p-3 text-xs text-neutral-500">
+                <div className="rounded-2xl bg-primary-50 p-4 text-sm leading-6 text-neutral-700">
                   <strong>Căn cứ:</strong> {procedure.legalBasis}
                 </div>
               </div>
@@ -192,28 +192,28 @@ export default function ServicesPage() {
         </div>
       </section>
 
-      <section className="py-20 bg-neutral-50">
+      <section className="py-12 bg-neutral-50 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="text-3xl font-bold text-center mb-14 text-primary-900">Gói Giải pháp Tư vấn</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
             {packages.map((pkg) => (
-              <div key={pkg.name} className={`bg-white rounded-2xl p-8 border border-neutral-200/80 shadow-[0_10px_30px_rgba(15,23,42,0.05)] transition-all ${pkg.highlight ? 'ring-1 ring-primary-200 relative' : ''}`}>
+              <div key={pkg.name} className={`sub-card p-6 sm:p-8 ${pkg.highlight ? 'relative border-gold-500 ring-2 ring-gold-500/40' : ''}`}>
                 {pkg.highlight && (
-                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-primary-500 text-white text-xs font-bold px-3 py-1 rounded-full">
+                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold-500 text-primary-950 text-sm font-bold px-4 py-1.5 rounded-full">
                     Phổ biến nhất
                   </div>
                 )}
                 <h3 className="text-xl font-bold mb-2">{pkg.name}</h3>
-                <p className="text-sm text-neutral-500 mb-6">{pkg.subtitle}</p>
+                <p className="mb-6 text-base leading-7 text-neutral-700">{pkg.subtitle}</p>
                 <ul className="space-y-3 mb-8">
                   {pkg.features.map((feature, i) => (
-                    <li key={i} className="flex items-start gap-3 text-sm">
+                    <li key={i} className="flex items-start gap-3 text-base leading-7 text-neutral-800">
                       <Check className="w-5 h-5 text-green-500" />
                       {feature}
                     </li>
                   ))}
                 </ul>
-                <ContactActionLink action="zalo" source="Services package" className="block w-full text-center bg-primary-800 text-white py-3 rounded-xl font-bold">Nhận tư vấn miễn phí</ContactActionLink>
+                <ContactActionLink action="zalo" source="Services package" className="btn-gold-shine flex min-h-[56px] w-full items-center justify-center rounded-2xl px-5 py-3 text-center font-bold text-primary-950">Nhận tư vấn miễn phí</ContactActionLink>
               </div>
             ))}
           </div>
@@ -225,26 +225,26 @@ export default function ServicesPage() {
       </section>
 
       {/* CTA Liên hệ Đồng bộ */}
-      <section className="py-20 bg-gradient-to-r from-red-600 to-red-700">
+      <section className="section-luxe-dark py-14 sm:py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
             Cần Tư vấn Quản trị Danh tiếng?
           </h2>
-          <p className="text-red-100 mb-8">
+          <p className="mb-8 text-lg text-primary-100">
             Liên hệ trực tiếp để được tư vấn chuyên sâu
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <ContactActionLink
               action="call"
               source="Services CTA"
-              className="inline-flex items-center justify-center gap-2 bg-white text-red-600 font-bold px-8 py-4 rounded-xl text-lg hover:bg-red-50 transition-colors"
+              className="btn-gold-shine inline-flex min-h-[60px] items-center justify-center gap-2 rounded-2xl px-8 py-4 text-lg font-bold text-primary-950"
             >
               Gọi: 0877 852 153
             </ContactActionLink>
             <ContactActionLink
               action="zalo"
               source="Services CTA"
-              className="inline-flex items-center justify-center gap-2 bg-blue-500 text-white font-semibold px-8 py-4 rounded-xl text-lg hover:bg-blue-600 transition-colors"
+              className="btn-zalo-glow inline-flex min-h-[60px] items-center justify-center gap-2 rounded-2xl border border-white/25 px-8 py-4 text-lg font-bold text-white"
             >
               <MessageCircle className="w-6 h-6" />
               Nhắn Zalo: 0877 852 153

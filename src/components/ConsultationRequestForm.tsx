@@ -91,7 +91,7 @@ export default function ConsultationRequestForm({ source = 'Trang Chủ', classN
         </div>
       )}
 
-      <label className="block mb-1 font-semibold">Họ và Tên *</label>
+      <label className="mb-2 block text-base font-bold text-primary-900">Họ và Tên *</label>
       <input
         required
         value={formData.name}
@@ -100,7 +100,7 @@ export default function ConsultationRequestForm({ source = 'Trang Chủ', classN
         className="w-full rounded-2xl border border-neutral-300 bg-white px-4 py-3.5 mb-4 text-base min-h-[52px] transition focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-transparent"
       />
 
-      <label className="block mb-1 font-semibold">Số Điện Thoại / Zalo *</label>
+      <label className="mb-2 block text-base font-bold text-primary-900">Số Điện Thoại / Zalo *</label>
       <input
         required
         value={formData.phone}
@@ -109,7 +109,7 @@ export default function ConsultationRequestForm({ source = 'Trang Chủ', classN
         className="w-full rounded-2xl border border-neutral-300 bg-white px-4 py-3.5 mb-4 text-base min-h-[52px] transition focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-transparent"
       />
 
-      <label className="block mb-1 font-semibold">Dịch vụ cần tư vấn</label>
+      <label className="mb-2 block text-base font-bold text-primary-900">Dịch vụ cần tư vấn</label>
       <select
         value={formData.service}
         onChange={(e) => setFormData({ ...formData, service: e.target.value })}
@@ -122,7 +122,7 @@ export default function ConsultationRequestForm({ source = 'Trang Chủ', classN
         <option>Tư vấn & Đào tạo nội bộ</option>
       </select>
 
-      <label className="block mb-1 font-semibold">Mô tả tình huống *</label>
+      <label className="mb-2 block text-base font-bold text-primary-900">Mô tả tình huống *</label>
       <textarea
         required
         rows={2}
@@ -152,7 +152,7 @@ export default function ConsultationRequestForm({ source = 'Trang Chủ', classN
         )}
       </button>
 
-      <p className="text-[13px] leading-6 text-center text-neutral-600 mt-3">
+      <p className="mt-4 text-center text-sm leading-6 text-neutral-700">
         🔒 Bảo mật thông tin • Không bao giờ yêu cầu mật khẩu hay mã xác thực • Phản hồi trong giờ hành chính • Kết quả cuối cùng phụ thuộc vào quy trình và quyết định của nền tảng
       </p>
     </form>

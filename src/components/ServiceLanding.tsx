@@ -127,11 +127,11 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
         <div className="hero-aurora" aria-hidden="true" />
         <div className="relative mx-auto max-w-5xl px-4 py-14 sm:px-6 md:py-20 lg:px-8">
           <nav aria-label="Đường dẫn" className="mb-6 flex flex-wrap items-center gap-1 text-sm text-primary-200">
-            <Link href="/" className="py-1 hover:text-white">
+            <Link href="/" className="inline-flex min-h-[44px] items-center py-2 hover:text-white">
               Trang chủ
             </Link>
             <ChevronRight className="h-4 w-4 shrink-0" aria-hidden="true" />
-            <Link href="/services" className="py-1 hover:text-white">
+            <Link href="/services" className="inline-flex min-h-[44px] items-center py-2 hover:text-white">
               Dịch vụ
             </Link>
             <ChevronRight className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -170,21 +170,21 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
             <div className="card-luxe rounded-2xl border border-neutral-200 p-6">
               <KeyRound className="icon-glow mb-4 h-11 w-11 rounded-xl bg-primary-900 p-2.5 text-gold-300" aria-hidden="true" />
               <h2 className="mb-2 text-lg font-bold text-primary-900">Không hỏi mật khẩu, mã xác thực</h2>
-              <p className="text-sm leading-7 text-neutral-600">
+              <p className="text-base leading-7 text-neutral-700">
                 Mọi bước đều thực hiện trên tài khoản của chính bạn qua kênh chính thức của nền tảng. Ai hỏi mật khẩu hoặc mã xác thực đều là dấu hiệu rủi ro.
               </p>
             </div>
             <div className="card-luxe rounded-2xl border border-neutral-200 p-6">
               <Scale className="icon-glow mb-4 h-11 w-11 rounded-xl bg-primary-900 p-2.5 text-gold-300" aria-hidden="true" />
               <h2 className="mb-2 text-lg font-bold text-primary-900">Quyết định cuối thuộc nền tảng</h2>
-              <p className="text-sm leading-7 text-neutral-600">
+              <p className="text-base leading-7 text-neutral-700">
                 Chúng tôi chuẩn bị hồ sơ và đi đúng quy trình chính thức, nhưng không cam kết chắc chắn kết quả thay Meta hay bất kỳ nền tảng nào.
               </p>
             </div>
             <div className="card-luxe rounded-2xl border border-neutral-200 p-6">
               <Banknote className="icon-glow mb-4 h-11 w-11 rounded-xl bg-primary-900 p-2.5 text-gold-300" aria-hidden="true" />
               <h2 className="mb-2 text-lg font-bold text-primary-900">Giá báo riêng sau đánh giá</h2>
-              <p className="text-sm leading-7 text-neutral-600">
+              <p className="text-base leading-7 text-neutral-700">
                 Mỗi trường hợp khác nhau về tình trạng, bằng chứng và khối lượng hồ sơ. Giá được báo riêng qua tin nhắn sau khi đánh giá, không báo một giá chung.
               </p>
             </div>
@@ -212,13 +212,13 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
                 } ${index % 2 === 1 ? 'bg-neutral-50' : 'bg-white'}`}
               >
                 <h3 className="text-base font-bold leading-7 text-primary-900">{situation.caseName}</h3>
-                <p className="text-sm leading-7 text-neutral-600">
+                <p className="text-base leading-7 text-neutral-700">
                   <span className="mb-1 block text-xs font-bold uppercase tracking-wide text-gold-600 md:hidden">
                     Dấu hiệu nhận biết
                   </span>
                   {situation.signs}
                 </p>
-                <p className="text-sm leading-7 text-neutral-600">
+                <p className="text-base leading-7 text-neutral-700">
                   <span className="mb-1 block text-xs font-bold uppercase tracking-wide text-gold-600 md:hidden">
                     Hướng xử lý
                   </span>

@@ -9,7 +9,7 @@ export default function BlogTags({ tags, label = 'Thẻ bài viết' }: { tags: 
         <Link
           key={tag}
           href={`/blog?tag=${encodeURIComponent(tag)}`}
-          className="inline-flex min-h-[44px] items-center rounded-full border border-gold-500/50 bg-amber-50 px-3.5 py-2 text-xs font-bold text-primary-900 transition hover:border-gold-500 hover:bg-gold-500 hover:text-primary-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500"
+          className="inline-flex min-h-[44px] items-center rounded-full border border-gold-500/50 bg-amber-50 px-3.5 py-2 text-sm font-bold text-primary-900 transition hover:border-gold-500 hover:bg-gold-500 hover:text-primary-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500"
         >
           #{tag}
         </Link>

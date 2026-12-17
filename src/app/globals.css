@@ -214,3 +214,25 @@ textarea:disabled {
  .hero-sparkles,.hero-aurora,.hero-badge .dot-live,.btn-gold-shine,.btn-zalo-glow::after,.hero-frame,.stat-luxe::before,.case-card::before,.stat-num,.heading-luxe::after{animation:none!important}
  .stat-luxe,.case-card,.card-luxe,.case-card img,.icon-glow{transition:none!important}
 }
+
+/* Subpage sync — navy/gold, mobile first */
+.page-hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 88% -12%,rgba(231,207,154,.38),transparent 58%),radial-gradient(760px 480px at -12% 112%,rgba(79,111,180,.45),transparent 62%),linear-gradient(145deg,#050f20,#0a1a33 48%,#16305a)}
+.page-hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(to bottom,black,transparent 85%);pointer-events:none}
+.page-hero>*{position:relative}
+.sub-card{border:1px solid #dde4ec;border-radius:1.5rem;background:linear-gradient(160deg,#fff,rgba(248,250,252,.94));box-shadow:0 18px 44px rgba(10,26,51,.08);transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease}
+a.sub-card:hover,.sub-card-hover:hover{transform:translateY(-4px);border-color:rgba(197,160,89,.75);box-shadow:0 24px 52px rgba(10,26,51,.14)}
+.legal-prose{overflow-wrap:anywhere}
+.legal-prose h2,.legal-prose h3{color:#12294a;scroll-margin-top:110px}
+.legal-prose p,.legal-prose li{color:#3f4a57;line-height:1.85}
+.legal-prose ul{list-style:disc;padding-left:1.4rem}
+.faq-item summary{list-style:none}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item .faq-chevron{transition:transform .25s ease}
+.faq-item[open] .faq-chevron{transform:rotate(180deg)}
+.faq-item[open]{border-color:rgba(197,160,89,.8);box-shadow:0 18px 42px rgba(10,26,51,.10)}
+.article-body{overflow-wrap:anywhere}
+.article-body h2{scroll-margin-top:110px}
+main table{display:block;max-width:100%;overflow-x:auto}
+main input,main select,main textarea{font-size:16px}
+@media(max-width:640px){main h1{font-size:2rem;line-height:1.16}main h2{font-size:1.55rem}}
+@media(prefers-reduced-motion:reduce){.sub-card,.faq-item .faq-chevron{transition:none}}

@@ -3,10 +3,10 @@ import QuickContactCta from '@/components/QuickContactCta';
 
 export default function TermsPage() {
   return (
-    <div className="max-w-4xl mx-auto px-6 py-20 text-neutral-800">
-      <h1 className="text-3xl font-bold mb-8">Điều khoản hợp tác</h1>
+    <div className="bg-neutral-50 pb-16 pt-24 sm:pb-20"><div className="mx-auto max-w-4xl px-4 sm:px-6">
+      <header className="page-hero mb-8 rounded-3xl px-6 py-10 text-white sm:px-10"><p className="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-gold-300">Crisis Shield</p><h1 className="hero-title text-4xl font-bold leading-tight">Điều khoản hợp tác</h1></header>
       
-      <div className="prose prose-neutral max-w-none space-y-8">
+      <div className="legal-prose sub-card space-y-8 p-6 sm:p-10">
         <p className="lead text-lg mb-8">Crisis Shield hướng tới sự minh bạch và chuyên nghiệp. Dưới đây là các nguyên tắc hợp tác giúp chúng ta làm việc hiệu quả và tin tưởng lẫn nhau.</p>
 
         <h3>1. Về dịch vụ của chúng tôi</h3>
@@ -34,6 +34,7 @@ export default function TermsPage() {
         <p><strong>Hotline:</strong> 0877 852 153 - <strong>Email:</strong> contact@crisisshield.biz.vn</p>
       </div>
 
-    </div>
+      <div className="mt-10"><QuickContactCta /></div>
+    </div></div>
   );
 }
