@@ -157,6 +157,7 @@ export default function Footer() {
               height="100%"
               style={{ border: 0 }}
               allowFullScreen
+              title="Bản đồ khu vực Crisis Shield"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             ></iframe>

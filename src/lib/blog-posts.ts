@@ -134,7 +134,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'mat-quyen-quan-tri-fanpage-bm'],
+    related: ['facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'mat-quyen-quan-tri-fanpage-bm'],
   },
   {
     slug: 'mat-quyen-quan-tri-fanpage-bm',
@@ -200,7 +200,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    related: ['fanpage-bi-doi-ten-khi-bi-chiem-quyen', 'xac-minh-doanh-nghiep-bm-that-bai', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
   },
   {
     slug: 'bi-boc-phot-xuyen-tac-giu-bang-chung',
@@ -678,7 +678,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'mat-quyen-quan-tri-fanpage-bm'],
+    related: ['facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'mat-quyen-quan-tri-fanpage-bm'],
     serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack' },
   },
   {
@@ -813,7 +813,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['mat-quyen-quan-tri-fanpage-bm', 'facebook-bi-hack-doi-email-so-dien-thoai'],
+    related: ['fanpage-bi-doi-ten-khi-bi-chiem-quyen', 'mat-quyen-quan-tri-fanpage-bm', 'facebook-bi-hack-doi-email-so-dien-thoai'],
     serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ lấy lại quyền quản trị Fanpage' },
   },
   {
@@ -880,7 +880,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['mat-quyen-quan-tri-fanpage-bm', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    related: ['xac-minh-doanh-nghiep-bm-that-bai', 'tai-khoan-quang-cao-bi-khoa-do-thanh-toan', 'mat-quyen-quan-tri-fanpage-bm'],
     serviceLink: { href: '/services/mat-quyen-bm-tai-khoan-quang-cao', label: 'Xem dịch vụ hỗ trợ BM, tài khoản quảng cáo' },
   },
   {
@@ -1271,6 +1271,347 @@ export const blogPosts: BlogPost[] = [
     ],
     related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'facebook-bi-hack-mat-ca-email-so-dien-thoai'],
     serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa' },
+  },
+
+  {
+    slug: 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to',
+    title: 'Facebook bị hack, kẻ gian bật xác thực hai yếu tố: còn lấy lại được không?',
+    description: 'Kẻ gian bật xác thực hai yếu tố sau khi hack Facebook khiến việc đăng nhập khó hơn nhưng vẫn còn đường khôi phục qua email cũ, thiết bị quen và xác minh danh tính.',
+    excerpt: 'Xác thực hai yếu tố của kẻ gian không khóa vĩnh viễn tài khoản của bạn. Điểm quyết định là bạn còn giữ email cũ, thiết bị quen hoặc giấy tờ khớp tài khoản hay không.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/card-account-hacked.png',
+    keywords: ['facebook bị hack bật xác thực hai yếu tố', 'mất mã xác thực facebook', 'lấy lại facebook bị hack 2fa'],
+    tags: ['Bị hack'],
+    intro: [
+      'Trả lời ngay: vẫn còn khả năng lấy lại, nhưng khó hơn trường hợp chỉ bị đổi mật khẩu. Khi kẻ gian đã bật xác thực hai yếu tố bằng số điện thoại hoặc ứng dụng của họ, bạn không nên đoán mã, mua mã hay nhờ người lạ đăng nhập hộ. Đường đúng là dùng thư hoàn tác ở email cũ nếu còn, vào facebook.com/hacked trên thiết bị quen và đi theo quy trình xác minh danh tính mà Meta hiển thị.',
+      'Mỗi lần nhập sai mã hoặc đăng nhập từ thiết bị, mạng lạ đều có thể khiến hệ thống siết kiểm tra thêm. Hãy dừng các lần thử ngẫu nhiên, chụp lại màn hình hiện tại rồi xử lý theo đúng thứ tự.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Kiểm tra email cũ và thiết bị quen trước',
+        bullets: [
+          'Mở hộp thư của email từng gắn với tài khoản, gồm cả thư rác, tìm thông báo đổi email, đổi mật khẩu hoặc thêm phương thức xác thực.',
+          'Chỉ bấm liên kết hoàn tác khi người gửi thuộc tên miền của Facebook hoặc Meta; không chắc thư là thật thì bỏ qua.',
+          'Dùng điện thoại hoặc máy tính từng đăng nhập tài khoản, mạng quen thuộc và tắt VPN nếu đang bật.',
+          'Chụp màn hình yêu cầu mã xác thực, thông báo bảo mật và thời điểm phát hiện bị chiếm quyền.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Vào facebook.com/hacked và chọn đúng tình trạng',
+        paragraphs: [
+          'Trang facebook.com/hacked là điểm bắt đầu chính thức khi tài khoản bị xâm nhập. Nếu hệ thống nhận diện thiết bị quen, quy trình có thể dẫn bạn đặt lại mật khẩu và rà soát đăng nhập. Nếu bị chặn ở bước mã xác thực, hãy tìm lựa chọn cho biết bạn không dùng được phương thức xác thực đang hiển thị, thay vì nhập mã đoán.',
+          'Khi không còn dùng được email và số điện thoại trên tài khoản, facebook.com/login/identify giúp tìm tài khoản và mở các lựa chọn khôi phục khác. Meta có thể yêu cầu email liên lạc do bạn kiểm soát, video selfie hoặc giấy tờ tùy thân khớp thông tin tài khoản.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Chuẩn bị bằng chứng và giấy tờ khớp tài khoản',
+        bullets: [
+          'Giấy tờ tùy thân do cơ quan nhà nước cấp của chính chủ tài khoản, chụp rõ bốn góc, không chỉnh sửa.',
+          'Tên và ngày sinh trên giấy tờ khớp thông tin tài khoản càng nhiều càng tốt.',
+          'Email mới do bạn kiểm soát hoàn toàn để nhận liên lạc trong quá trình xác minh.',
+          'Ảnh chụp thông báo đổi email, đăng nhập lạ, tin nhắn kẻ gian gửi từ tài khoản nếu còn lưu.',
+          'Danh sách Fanpage, BM và tài khoản quảng cáo cần rà soát ngay sau khi lấy lại được quyền truy cập.',
+        ],
+      },
+      {
+        heading: 'Bước 4: Lấy lại xong phải gỡ phương thức xác thực của kẻ gian',
+        bullets: [
+          'Đổi mật khẩu mới và đăng xuất mọi thiết bị lạ.',
+          'Gỡ số điện thoại, ứng dụng xác thực và email không thuộc về bạn.',
+          'Bật xác thực hai yếu tố bằng phương thức của chính bạn, lưu mã khôi phục ở nơi an toàn.',
+          'Rà soát quyền quản trị Fanpage, BM, tài khoản quảng cáo và gỡ người lạ.',
+          'Cảnh báo bạn bè, khách hàng nếu kẻ gian đã dùng tài khoản nhắn tin vay tiền hoặc gửi liên kết lạ.',
+        ],
+        paragraphs: ['Trang dịch vụ khôi phục Facebook bị hack của Crisis Shield trình bày phạm vi đồng hành rà soát từng bước và giới hạn thật của quy trình này.'],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Không còn mã khôi phục thì sao? Vẫn thử quy trình tài khoản bị xâm nhập và xác minh danh tính; kết quả phụ thuộc mức độ khớp thông tin và quyết định của Meta.',
+          'Có nên nhờ người khác đăng nhập hộ không? Không. Đưa mật khẩu hoặc mã xác thực cho người lạ có thể làm mất luôn tài khoản.',
+          'Kẻ gian đổi cả email, số điện thoại và bật xác thực hai yếu tố thì còn cửa không? Cửa hẹp hơn, nhưng email cũ, thiết bị quen và giấy tờ khớp vẫn là các căn cứ để Meta xem xét.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định cuối cùng thuộc về Meta. Không ai ngoài Meta gỡ được phương thức xác thực của kẻ gian bằng một công cụ riêng và không đơn vị nào cam kết chắc chắn lấy lại được mọi tài khoản. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ được báo riêng qua tin nhắn sau khi đánh giá những gì bạn còn giữ được.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'facebook-bi-hack-mat-ca-email-so-dien-thoai', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack' },
+  },
+  {
+    slug: 'facebook-bi-hack-nhan-tin-vay-tien-ban-be',
+    title: 'Facebook bị hack nhắn tin vay tiền bạn bè: làm gì để chặn thiệt hại ngay?',
+    description: 'Tài khoản Facebook bị hack dùng để nhắn tin vay tiền cần cảnh báo người quen, giữ bằng chứng, khôi phục tài khoản qua kênh chính thức và xử lý trường hợp đã có người chuyển tiền.',
+    excerpt: 'Việc đầu tiên không chỉ là lấy lại tài khoản, mà là cảnh báo bạn bè và khách hàng dừng chuyển tiền, đồng thời giữ lại bằng chứng tin nhắn của kẻ gian.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/card-account-hacked.png',
+    keywords: ['facebook bị hack nhắn tin vay tiền', 'facebook bị hack lừa bạn bè', 'tài khoản facebook bị hack vay tiền'],
+    tags: ['Bị hack', 'Lừa đảo mở khóa'],
+    intro: [
+      'Trả lời ngay: hãy cảnh báo người quen bằng một kênh khác ngay lập tức, đồng thời bắt đầu khôi phục tài khoản qua facebook.com/hacked. Kẻ gian thường nhắn cho nhiều người trong thời gian ngắn, giả giọng chủ tài khoản, đưa lý do gấp và yêu cầu chuyển vào tài khoản ngân hàng lạ. Chỉ cần một người chuyển tiền là thiệt hại đã xảy ra.',
+      'Đừng dành toàn bộ thời gian tranh cãi với kẻ gian trong Messenger. Ưu tiên cắt đường tiền, cố định bằng chứng rồi mới xử lý quyền truy cập và các tài sản liên quan.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Cảnh báo bạn bè, khách hàng bằng kênh ngoài Facebook',
+        bullets: [
+          'Gọi điện, nhắn Zalo hoặc dùng tài khoản dự phòng có dấu hiệu nhận diện rõ để thông báo tài khoản đang bị chiếm.',
+          'Nói rõ không vay tiền, không nhờ chuyển khoản, không gửi liên kết hay mã xác thực qua tài khoản đó.',
+          'Nhờ người đã nhận tin nhắn chụp lại toàn bộ cuộc trò chuyện, số tài khoản nhận tiền và thời gian nhắn.',
+          'Với Fanpage doanh nghiệp, đăng cảnh báo trên kênh chính thức còn kiểm soát được và ghim ở vị trí dễ thấy.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Giữ bằng chứng trước khi tin nhắn bị xóa',
+        bullets: [
+          'Ảnh chụp hoặc quay màn hình tin nhắn vay tiền, tên tài khoản, đường dẫn hồ sơ và thời điểm gửi.',
+          'Số tài khoản ngân hàng, tên người nhận, mã giao dịch và biên lai nếu đã có người chuyển tiền.',
+          'Thông báo đổi email, đổi mật khẩu, đăng nhập lạ và các email bảo mật của Meta.',
+          'Danh sách người đã nhận tin nhắn để chủ động cảnh báo và đối chiếu thiệt hại.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Khôi phục tài khoản qua kênh chính thức',
+        paragraphs: [
+          'Vào facebook.com/hacked trên thiết bị quen, mạng quen thuộc. Kiểm tra email cũ để tìm thư hoàn tác nếu email tài khoản bị đổi. Nếu không còn dùng được email và số điện thoại trên tài khoản, đi qua facebook.com/login/identify và hoàn tất xác minh danh tính theo hướng dẫn của Meta.',
+          'Lấy lại được tài khoản thì đổi mật khẩu, đăng xuất thiết bị lạ, gỡ email, số điện thoại và phương thức xác thực của kẻ gian, bật xác thực hai yếu tố của chính bạn. Sau đó rà soát Fanpage, BM và tài khoản quảng cáo vì kẻ gian có thể đã thêm người lạ vào tài sản doanh nghiệp.',
+        ],
+      },
+      {
+        heading: 'Nếu đã có người chuyển tiền',
+        bullets: [
+          'Liên hệ ngay ngân hàng của người chuyển để hỏi khả năng tra soát hoặc hỗ trợ chặn giao dịch theo quy định của ngân hàng.',
+          'Giữ biên lai, sao kê, tin nhắn và thông tin tài khoản nhận tiền; không xóa cuộc trò chuyện.',
+          'Cân nhắc trình báo cơ quan chức năng khi có thiệt hại và dấu hiệu lừa đảo chiếm đoạt tài sản.',
+          'Báo cáo tài khoản hoặc nội dung lừa đảo với Meta qua chức năng báo cáo chính thức.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Có nên nhắn lại chửi hoặc dọa kẻ gian không? Không cần thiết và có thể khiến họ xóa bằng chứng hoặc tăng tốc nhắn tin lừa người khác.',
+          'Lấy lại tài khoản rồi có xóa tin nhắn vay tiền không? Chỉ xóa sau khi đã lưu bằng chứng cần thiết và cảnh báo những người liên quan.',
+          'Người quen đã chuyển tiền thì Facebook có hoàn tiền không? Việc xử lý tiền đi qua ngân hàng và cơ quan chức năng; báo cáo với Meta không thay thế các bước đó.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Khôi phục tài khoản phụ thuộc vào email cũ, thiết bị quen, giấy tờ khớp tài khoản và quyết định của Meta. Tiền đã chuyển cho kẻ lừa đảo thường khó thu hồi, vì vậy cảnh báo sớm quan trọng không kém việc lấy lại tài khoản. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ được báo riêng qua tin nhắn sau khi đánh giá tình trạng tài khoản.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack' },
+  },
+  {
+    slug: 'fanpage-bi-doi-ten-khi-bi-chiem-quyen',
+    title: 'Fanpage bị đổi tên khi bị chiếm quyền: cách giành lại tên và quyền quản trị',
+    description: 'Fanpage bị đổi tên, logo hoặc thông tin sau khi bị chiếm quyền cần cố định bằng chứng, khôi phục tài khoản quản trị, tranh chấp quyền và yêu cầu Meta xem xét tên Trang.',
+    excerpt: 'Đổi tên Fanpage thường là dấu hiệu kẻ gian đã có toàn quyền. Muốn giành lại tên, trước hết phải xác định ai đang giữ quyền và Trang thuộc BM nào.',
+    category: 'Fanpage & BM',
+    readTime: '8 phút',
+    image: '/card-crisis.png',
+    keywords: ['fanpage bị đổi tên', 'fanpage bị chiếm quyền đổi tên', 'lấy lại tên fanpage'],
+    tags: ['Fanpage', 'Giả mạo thương hiệu'],
+    intro: [
+      'Trả lời ngay: nếu Fanpage bị đổi tên, ảnh đại diện hoặc thông tin liên hệ mà đội ngũ không thực hiện, hãy coi đây là sự cố chiếm quyền cho tới khi chứng minh được ngược lại. Việc đầu tiên là cố định bằng chứng và kiểm tra ai còn giữ toàn quyền, Trang thuộc BM nào, tài khoản cá nhân quản trị có bị hack hay không. Đổi lại tên chỉ là bước sau; giành lại quyền kiểm soát mới là gốc.',
+      'Nếu trong doanh nghiệp còn người giữ toàn quyền, người đó có thể gỡ người lạ và gửi yêu cầu đổi tên theo quy trình của Meta. Nếu không còn ai giữ toàn quyền, hồ sơ tranh chấp quyền quản trị và bằng chứng sở hữu thương hiệu sẽ quyết định phần lớn kết quả.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Cố định bằng chứng và cảnh báo khách hàng',
+        bullets: [
+          'Chụp tên cũ, tên mới, ảnh đại diện, thông tin liên hệ, đường dẫn Trang và thời điểm phát hiện thay đổi.',
+          'Lưu bài đăng, tin nhắn hoặc quảng cáo lạ xuất hiện sau khi Trang bị đổi tên.',
+          'Cảnh báo khách hàng trên website và kênh chính thức còn kiểm soát được nếu Trang đang bị dùng để bán hàng, nhận tiền hoặc gửi liên kết lạ.',
+          'Không xóa bài, tin nhắn hay thay đổi thêm thông tin trước khi đã lưu bằng chứng cần thiết.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Xác định đường chiếm quyền',
+        bullets: [
+          'Tài khoản cá nhân giữ toàn quyền có bị đổi email, mật khẩu hoặc đăng nhập lạ không?',
+          'Nhân viên cũ, agency hoặc người lạ nào đang giữ toàn quyền trên Trang?',
+          'Trang thuộc BM của doanh nghiệp hay BM lạ; doanh nghiệp còn quyền trong BM đó không?',
+          'Có thông báo Meta hạn chế Trang hay đây thuần túy là thay đổi do người giữ quyền thực hiện?',
+        ],
+        paragraphs: ['Nếu tài khoản cá nhân bị hack, khôi phục tài khoản đó trước qua facebook.com/hacked. Nếu người giữ quyền là nhân viên cũ hoặc agency không bàn giao, đi theo yêu cầu bàn giao bằng văn bản rồi tranh chấp quyền. Nếu Trang bị Meta hạn chế, đường xử lý là yêu cầu xem xét lại theo thông báo của nền tảng.'],
+      },
+      {
+        heading: 'Bước 3: Giành lại quyền rồi mới xử lý tên Trang',
+        paragraphs: [
+          'Khi còn người giữ toàn quyền trong doanh nghiệp, hãy gỡ người lạ, rà soát mọi quyền truy cập và kiểm tra BM liên quan trước khi đổi lại tên, logo, thông tin liên hệ. Tên Trang mới phải phản ánh đúng doanh nghiệp hoặc thương hiệu và tuân thủ chính sách đặt tên của Meta; hệ thống có thể yêu cầu xem xét trước khi phê duyệt.',
+          'Khi không còn ai giữ toàn quyền, Meta có quy trình tranh chấp quyền quản trị Trang qua Trung tâm hỗ trợ doanh nghiệp. Hồ sơ thường gồm giấy tờ tùy thân của người yêu cầu, tài liệu chứng minh doanh nghiệp sở hữu thương hiệu hoặc Trang và thư xác nhận của người đại diện. Sau khi quyền được khôi phục, mới tiếp tục yêu cầu đổi tên về tên đúng.',
+        ],
+      },
+      {
+        heading: 'Bằng chứng nên chuẩn bị sẵn',
+        bullets: [
+          'Giấy đăng ký doanh nghiệp, giấy chứng nhận nhãn hiệu, tài liệu thương hiệu nếu có.',
+          'Ảnh chụp Trang với tên cũ, hóa đơn quảng cáo, hợp đồng và tài liệu vận hành Trang.',
+          'Hợp đồng lao động, hợp đồng agency và văn bản yêu cầu bàn giao nếu người giữ quyền không hợp tác.',
+          'Đường dẫn Trang, mã BM, danh sách người từng có quyền và thời điểm phát hiện đổi tên.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Chỉ cần đổi lại tên là xong không? Không. Nếu người lạ vẫn giữ toàn quyền, họ có thể đổi tên lần nữa hoặc chiếm luôn tài sản liên quan.',
+          'Tên cũ bị Trang khác lấy mất thì sao? Kết quả phụ thuộc chính sách tên Trang, quyền sở hữu thương hiệu và quyết định của Meta; không ai cam kết chắc chắn lấy lại đúng tên cũ.',
+          'Có nên lập Fanpage mới ngay không? Có thể lập kênh dự phòng để cảnh báo khách hàng, nhưng không bỏ mặc Trang bị chiếm nếu nó còn đang nhận tiền hoặc nhắn tin cho khách.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Meta quyết định tranh chấp quyền và phê duyệt tên Trang dựa trên hồ sơ sở hữu, chính sách nền tảng và lịch sử tài sản. Không đơn vị nào cam kết chắc chắn giành lại được quyền hoặc đúng tên cũ trong mọi trường hợp. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ được báo riêng qua tin nhắn sau khi đánh giá hiện trạng quyền.',
+        ],
+      },
+    ],
+    related: ['mat-quyen-quan-tri-fanpage-bm', 'nhan-vien-cu-agency-giu-quyen-fanpage-khong-ban-giao', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ lấy lại quyền quản trị Fanpage' },
+  },
+  {
+    slug: 'xac-minh-doanh-nghiep-bm-that-bai',
+    title: 'Xác minh doanh nghiệp BM thất bại: kiểm tra giấy tờ và thông tin nào trước khi gửi lại?',
+    description: 'Xác minh doanh nghiệp trong BM thất bại thường do thông tin không khớp, tài liệu mờ hoặc website, email tên miền chưa chứng minh được. Cách rà soát trước khi gửi lại qua kênh chính thức.',
+    excerpt: 'Gửi lại y nguyên hồ sơ xác minh doanh nghiệp đã thất bại thường nhận cùng một kết quả. Cần rà soát tính khớp nhau của tên, địa chỉ, website, email và tài liệu.',
+    category: 'Fanpage & BM',
+    readTime: '8 phút',
+    image: '/card-ads-issue.png',
+    keywords: ['xác minh doanh nghiệp bm thất bại', 'xác minh business manager facebook', 'meta business verification bị từ chối'],
+    tags: ['BM', 'Tài khoản quảng cáo'],
+    intro: [
+      'Trả lời ngay: trước khi gửi lại xác minh doanh nghiệp, hãy rà soát toàn bộ thông tin trong BM và tài liệu nộp lên có khớp nhau hay không. Tên pháp lý, địa chỉ, số điện thoại, website và email tên miền phải kể cùng một câu chuyện về cùng một doanh nghiệp. Tài liệu mờ, cắt góc, hết hiệu lực hoặc không chứng minh được mối liên hệ với doanh nghiệp là những điểm yếu thường gặp.',
+      'Xác minh doanh nghiệp không phải thủ tục mua quyền chạy quảng cáo và không bảo đảm mọi hạn chế đều được gỡ. Nó giúp Meta xác nhận doanh nghiệp đứng sau BM; kết quả cuối cùng vẫn phụ thuộc hồ sơ và chính sách nền tảng.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Đọc đúng lý do và trạng thái trong BM',
+        bullets: [
+          'Mở phần cài đặt doanh nghiệp và trung tâm bảo mật để xem trạng thái xác minh, lý do chưa đạt nếu Meta hiển thị.',
+          'Chụp lại thông báo, thời điểm gửi và danh sách tài liệu đã nộp.',
+          'Kiểm tra người gửi yêu cầu có đủ quyền quản trị BM không và BM có đang bị hạn chế ở cấp khác không.',
+          'Không gửi chồng nhiều yêu cầu giống nhau trong lúc yêu cầu trước còn đang chờ xem xét.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Rà soát tính khớp nhau của thông tin',
+        bullets: [
+          'Tên doanh nghiệp trong BM khớp tên pháp lý trên giấy đăng ký doanh nghiệp, kể cả dấu và loại hình nếu hệ thống yêu cầu.',
+          'Địa chỉ, số điện thoại và website trong BM khớp tài liệu chứng minh và thông tin công khai của doanh nghiệp.',
+          'Email xác minh thuộc tên miền doanh nghiệp và nhận thư được; tránh email cá nhân khi quy trình yêu cầu email công việc.',
+          'Website hoạt động, có thông tin doanh nghiệp rõ ràng và không chuyển hướng sang tên miền không liên quan.',
+          'Tài liệu nộp rõ nét, đủ góc, không chỉnh sửa và còn hiệu lực.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Chuẩn bị bộ tài liệu nhất quán',
+        bullets: [
+          'Giấy đăng ký doanh nghiệp hoặc tài liệu thành lập tương đương theo yêu cầu hiển thị của Meta.',
+          'Tài liệu chứng minh địa chỉ hoặc số điện thoại doanh nghiệp nếu quy trình yêu cầu, ví dụ hóa đơn dịch vụ, sao kê hoặc giấy tờ chính thức có thông tin khớp.',
+          'Giấy tờ tùy thân của người quản trị khi Meta yêu cầu xác minh cá nhân đi kèm.',
+          'Bằng chứng kiểm soát tên miền, website hoặc email doanh nghiệp theo đúng phương thức Meta đưa ra.',
+        ],
+        paragraphs: ['Chỉ nộp tài liệu thật của chính doanh nghiệp qua giao diện chính thức của Meta. Không mua giấy tờ, không sửa ảnh tài liệu và không gửi giấy tờ doanh nghiệp cho người lạ qua tin nhắn.'],
+      },
+      {
+        heading: 'Bước 4: Gửi lại sau khi đã sửa điểm yếu cụ thể',
+        paragraphs: [
+          'Ghi lại bạn đã sửa gì so với lần thất bại: tên pháp lý, địa chỉ, website, email tên miền hay tài liệu rõ nét hơn. Gửi lại trong đúng BM cần xác minh, bằng tài khoản quản trị của doanh nghiệp. Trong lúc chờ, giữ nguyên thông tin cốt lõi và theo dõi thông báo trong BM, email quản trị.',
+          'Trang dịch vụ mất quyền BM, tài khoản quảng cáo của Crisis Shield trình bày phạm vi hỗ trợ rà soát trạng thái BM, hồ sơ xác minh và giới hạn thật của quy trình này.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Doanh nghiệp chưa có website hoặc email tên miền thì sao? Cần chuẩn bị hạ tầng thông tin thật trước; dùng website, email của đơn vị khác làm hồ sơ yếu đi rõ rệt.',
+          'Xác minh doanh nghiệp xong có hết hạn chế quảng cáo không? Không bảo đảm. Hạn chế do chính sách quảng cáo vẫn phải khắc phục nguyên nhân và yêu cầu xem xét lại riêng.',
+          'Có nên tạo BM mới để xác minh lại không? Tạo tài sản mới nhằm né hạn chế hoặc lịch sử xấu có thể bị coi là lách hệ thống; hãy xử lý đúng BM và nguyên nhân thật.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Meta quyết định kết quả xác minh dựa trên tài liệu và thông tin doanh nghiệp cung cấp; không đơn vị nào cam kết chắc chắn đạt xác minh hoặc gỡ mọi hạn chế sau xác minh. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ rà soát hồ sơ được báo riêng qua tin nhắn sau khi đánh giá trạng thái BM.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-quang-cao-bi-han-che-bm-bi-khoa', 'mat-quyen-quan-tri-fanpage-bm', 'nhan-vien-cu-agency-giu-quyen-fanpage-khong-ban-giao'],
+    serviceLink: { href: '/services/mat-quyen-bm-tai-khoan-quang-cao', label: 'Xem dịch vụ hỗ trợ BM, tài khoản quảng cáo' },
+  },
+  {
+    slug: 'tai-khoan-quang-cao-bi-khoa-do-thanh-toan',
+    title: 'Tài khoản quảng cáo bị khóa do thanh toán, nợ tiền: xử lý thế nào cho đúng?',
+    description: 'Tài khoản quảng cáo Facebook bị khóa do thanh toán thất bại, nợ tiền hoặc phương thức thanh toán bị gắn cờ cần kiểm tra số dư, xác minh thanh toán và khiếu nại qua kênh chính thức.',
+    excerpt: 'Khóa do thanh toán khác khóa do vi phạm chính sách quảng cáo. Cần xác định khoản nợ, phương thức thanh toán và trạng thái xác minh trước khi nạp tiền hoặc gửi khiếu nại.',
+    category: 'Fanpage & BM',
+    readTime: '8 phút',
+    image: '/card-ads-issue.png',
+    keywords: ['tài khoản quảng cáo bị khóa do thanh toán', 'facebook ads nợ tiền bị khóa', 'thanh toán quảng cáo facebook thất bại'],
+    tags: ['Tài khoản quảng cáo', 'BM'],
+    intro: [
+      'Trả lời ngay: hãy kiểm tra trạng thái thanh toán trong Trình quản lý quảng cáo và mục thanh toán của BM trước khi làm bất cứ việc gì khác. Tài khoản có thể bị dừng vì thanh toán thất bại, còn số dư nợ, phương thức thanh toán bị ngân hàng từ chối hoặc Meta yêu cầu xác minh hoạt động thanh toán bất thường. Mỗi nguyên nhân có bước xử lý khác nhau; nạp tiền vào một tài khoản đang bị gắn cờ mà chưa hiểu lý do có thể làm tình trạng rối thêm.',
+      'Không mua tài khoản quảng cáo thay thế, không dùng thẻ của người khác không rõ nguồn gốc và không đưa mật khẩu, mã xác thực cho dịch vụ hứa mở khóa thanh toán nhanh.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Xác định đúng nguyên nhân thanh toán',
+        bullets: [
+          'Tài khoản còn số dư nợ chưa thanh toán không, khoản nợ thuộc chiến dịch và thời điểm nào?',
+          'Phương thức thanh toán bị hết hạn, thiếu số dư, ngân hàng chặn giao dịch quốc tế hay bị Meta gắn cờ?',
+          'Có yêu cầu xác minh danh tính, xác minh doanh nghiệp hoặc xác nhận hoạt động thanh toán không?',
+          'Hạn chế nằm ở tài khoản quảng cáo, BM hay tài khoản cá nhân của người quản trị?',
+          'Có giao dịch lạ cho thấy tài khoản cá nhân hoặc BM bị chiếm quyền không?',
+        ],
+      },
+      {
+        heading: 'Bước 2: Xử lý khoản nợ và phương thức thanh toán hợp lệ',
+        paragraphs: [
+          'Nếu khoản nợ là thật và thuộc hoạt động quảng cáo của doanh nghiệp, thanh toán bằng phương thức hợp lệ của chính doanh nghiệp hoặc người được ủy quyền, sau khi đã đối chiếu số tiền và lịch sử giao dịch. Kiểm tra thẻ còn hiệu lực, đủ hạn mức, được phép thanh toán quốc tế và thông tin thanh toán khớp chủ thẻ.',
+          'Nếu thấy giao dịch lạ, đừng vội thanh toán để mở khóa. Hãy bảo vệ tài khoản cá nhân, rà soát quyền BM, gỡ người lạ và báo cáo hoạt động không nhận diện được qua kênh chính thức của Meta, đồng thời liên hệ ngân hàng phát hành thẻ để hỏi biện pháp bảo vệ.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Xác minh và yêu cầu xem xét lại',
+        paragraphs: [
+          'Hoàn tất xác minh danh tính hoặc doanh nghiệp nếu Meta yêu cầu, bằng giấy tờ thật và thông tin khớp BM. Khi đã thanh toán khoản nợ thật hoặc khắc phục nguyên nhân, gửi yêu cầu xem xét lại tại đúng tài sản đang bị hạn chế trong mục chất lượng tài khoản hoặc phần thanh toán theo hướng dẫn hiển thị.',
+          'Nếu có ô trình bày, viết ngắn gọn: nguyên nhân bạn đã kiểm tra, khoản nợ đã xử lý ra sao, phương thức thanh toán hiện tại thuộc về ai và biện pháp phòng ngừa giao dịch lạ. Đính kèm bằng chứng thanh toán nếu hệ thống cho phép.',
+        ],
+      },
+      {
+        heading: 'Bằng chứng nên chuẩn bị sẵn',
+        bullets: [
+          'Ảnh chụp thông báo khóa, trạng thái thanh toán và số dư nợ.',
+          'Lịch sử giao dịch quảng cáo, hóa đơn và biên lai thanh toán liên quan.',
+          'Thông tin doanh nghiệp, giấy đăng ký doanh nghiệp và tài liệu xác minh nếu Meta yêu cầu.',
+          'Danh sách người có quyền trong BM, tài khoản quảng cáo và thời điểm phát hiện giao dịch lạ nếu có.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Thanh toán hết nợ là tài khoản mở lại ngay không? Không bảo đảm. Meta còn xem xét lịch sử thanh toán, xác minh và các hạn chế chính sách khác nếu có.',
+          'Đổi thẻ mới có hết khóa không? Chỉ khi nguyên nhân thật là thẻ cũ hết hạn hoặc bị ngân hàng từ chối và khoản nợ đã được xử lý đúng quy trình.',
+          'Có nên tạo tài khoản quảng cáo mới để chạy tiếp không? Tạo tài sản mới nhằm né nợ hoặc hạn chế có thể bị coi là lách hệ thống và ảnh hưởng BM, Fanpage liên quan.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Meta quyết định việc mở lại tài khoản dựa trên lịch sử thanh toán, kết quả xác minh và chính sách nền tảng; khoản nợ thật vẫn phải được xử lý theo điều khoản thanh toán. Không đơn vị nào cam kết chắc chắn mở được tài khoản bị khóa thanh toán hoặc xóa khoản nợ thay doanh nghiệp. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ rà soát trạng thái được báo riêng qua tin nhắn sau khi đánh giá nguyên nhân cụ thể.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-quang-cao-bi-han-che-bm-bi-khoa', 'xac-minh-doanh-nghiep-bm-that-bai', 'mat-quyen-quan-tri-fanpage-bm'],
+    serviceLink: { href: '/services/mat-quyen-bm-tai-khoan-quang-cao', label: 'Xem dịch vụ hỗ trợ BM, tài khoản quảng cáo' },
   },
 
 ];

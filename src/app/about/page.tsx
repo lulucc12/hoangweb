@@ -48,6 +48,10 @@ export default function AboutPage() {
               <img
                 src="/hoangnguyen_n.jpg"
                 alt="Hoàng Nguyễn"
+                width={112}
+                height={112}
+                loading="lazy"
+                decoding="async"
                 className="w-28 h-28 rounded-full object-cover shadow-lg border-4 border-white"
               />
               <div>
