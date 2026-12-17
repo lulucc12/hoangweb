@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="THƯƠNG HIỆU">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07182f"/><stop offset=".58" stop-color="#0a2748"/><stop offset="1" stop-color="#123a63"/></linearGradient><pattern id="p" width="52" height="52" patternUnits="userSpaceOnUse"><path d="M52 0H0V52" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="855" cy="156" r="288" fill="#ffe9b8" opacity=".13"/><circle cx="204" cy="464" r="138" fill="#ffffff" opacity=".06"/>
+<path d="M0 564 C300 535, 620 538, 1200 578 L1200 675 L0 675Z" fill="#04101f" opacity=".42"/>
+<g transform="rotate(-5 754 267)"><circle cx="754" cy="267" r="178" fill="#ffffff" opacity=".07"/><circle cx="754" cy="267" r="178" fill="none" stroke="#ffe9b8" stroke-opacity=".55" stroke-width="3"/><path d="M754 155l92 34v58c0 62-38 104-92 128-54-24-92-66-92-128v-58z" fill="none" stroke="#ffe9b8" stroke-width="14" stroke-linejoin="round"/><path d="M712 269l30 30 58-66" fill="none" stroke="#ffe9b8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="72" y="112" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#ffe9b8">CRISIS SHIELD</text>
+<text x="72" y="300" font-family="Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff">THƯƠNG HIỆU</text>
+<rect x="74" y="338" width="234" height="8" rx="4" fill="#ffe9b8"/>
+<text x="72" y="410" font-family="Arial, sans-serif" font-size="27" fill="#dbeafe">Bảo mật · Khôi phục · Danh tiếng</text>
+<text x="72" y="610" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" opacity=".72">28 / 32</text>
+</svg>

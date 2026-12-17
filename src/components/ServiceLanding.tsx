@@ -18,7 +18,7 @@ import BlogTags from '@/components/BlogTags';
 import CitationAssets180 from '@/components/CitationAssets180';
 import Disclaimer from '@/components/Disclaimer';
 import { ContactActionLink } from '@/components/ContactActionLink';
-import { getBlogPost } from '@/lib/blog-posts';
+import { formatPublishedAt, getBlogPost } from '@/lib/blog-posts';
 import { servicePages, type ServicePage } from '@/lib/service-pages';
 import { siteName, siteUrl } from '@/lib/seo';
 
@@ -333,16 +333,20 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
           </h2>
           <div className="grid gap-5 md:grid-cols-2">
             {page.blogLinks.map((blog) => {
-              const tags = getBlogPost(blog.slug)?.tags ?? [];
+              const relatedPost = getBlogPost(blog.slug);
+              const tags = relatedPost?.tags ?? [];
               return (
                 <article
                   key={blog.slug}
-                  className="card-luxe group rounded-2xl border border-neutral-200 p-6 transition hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl"
+                  className="card-luxe group overflow-hidden rounded-2xl border border-neutral-200 transition hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl"
                 >
+                  {relatedPost && (<Link href={`/blog/${blog.slug}`} aria-label={`Đọc bài: ${blog.title}`} className="block"><img src={relatedPost.image} alt="" width={800} height={450} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" /></Link>)}
+                  <div className="p-6">
                   <h3 className="mb-2 text-lg font-bold leading-7 text-primary-900 group-hover:text-primary-700">
                     <Link href={`/blog/${blog.slug}`} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">{blog.title}</Link>
                   </h3>
-                  <p className="mb-5 text-sm leading-7 text-neutral-600">{blog.note}</p>
+                  <p className="mb-3 text-sm leading-7 text-neutral-600">{blog.note}</p>
+                  {relatedPost && <p className="mb-5 text-sm font-medium text-neutral-600"><time dateTime={relatedPost.publishedAt}>{formatPublishedAt(relatedPost.publishedAt)}</time> · {relatedPost.readTime} đọc</p>}
                   <div className="mb-5">
                     <BlogTags tags={tags} label={`Thẻ của bài ${blog.title}`} />
                   </div>
@@ -350,6 +354,7 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
                     Đọc bài hướng dẫn
                     <ArrowRight className="h-4 w-4" aria-hidden="true" />
                   </Link>
+                  </div>
                 </article>
               );
             })}

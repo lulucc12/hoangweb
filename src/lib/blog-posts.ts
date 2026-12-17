@@ -12,8 +12,8 @@ export type BlogPost = {
   category: string;
   /** 'tin-tuc' = bài tin/phân tích mới, hiện tại /tin-tuc. Bỏ trống = bài hướng dẫn. */
   kind?: 'tin-tuc' | 'huong-dan';
-  /** Ngày đăng bài tin, dạng YYYY-MM-DD. */
-  publishedAt?: string;
+  /** Ngày giờ đăng thật, ISO 8601 kèm múi giờ Việt Nam. Bài cũ chỉ có ngày thì giờ để 00:00 và giao diện chỉ hiện ngày. */
+  publishedAt: string;
   /** Tên nguồn chính thức của bài tin, nếu có. */
   sourceLabel?: string;
   sourceUrl?: string;
@@ -33,12 +33,13 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
   {
     slug: 'facebook-dinh-chi-180-ngay-khang-nghi',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Facebook bị đình chỉ 180 ngày: còn kịp kháng nghị không, giấy tờ cần khớp gì?',
     description: 'Facebook bị đình chỉ 180 ngày vẫn còn cửa kháng nghị nếu chưa quá hạn trên màn hình. Cách chuẩn bị giấy tờ khớp tên, ngày sinh và gửi đúng một lần qua kênh chính thức.',
     excerpt: 'Còn trong hạn đếm ngược trên màn hình là còn cửa kháng nghị. Điều quyết định là giấy tờ khớp thông tin tài khoản và gửi đúng quy trình ngay từ lần đầu.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/facebook-dinh-chi-180-ngay-khang-nghi.svg',
     keywords: ['facebook bị đình chỉ 180 ngày', 'kháng nghị facebook 180 ngày', 'facebook bị vô hiệu hóa'],
     tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa', 'Giấy tờ khớp'],
     intro: [
@@ -88,12 +89,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'facebook-bi-hack-doi-email-so-dien-thoai',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Facebook bị hack đổi email, số điện thoại: làm ngay trong giờ đầu tiên',
     description: 'Facebook bị hack và bị đổi email, số điện thoại vẫn có đường lấy lại qua email cũ và facebook.com/hacked. Các bước làm ngay trong giờ đầu và cách khóa chặt tài khoản sau khi lấy lại.',
     excerpt: 'Kẻ gian đổi email, số điện thoại chưa phải là hết đường. Email cũ của bạn thường nhận được thư hoàn tác, và trang khôi phục chính thức của Meta xử lý đúng tình huống này.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-account-hacked.png',
+    image: '/article-images/facebook-bi-hack-doi-email-so-dien-thoai.svg',
     keywords: ['facebook bị hack', 'facebook bị hack đổi email', 'lấy lại facebook bị hack'],
     tags: ['Bị hack'],
     intro: [
@@ -145,12 +147,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'mat-quyen-quan-tri-fanpage-bm',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Mất quyền quản trị Fanpage, BM bị chuyển: phân biệt mất quyền, bị hack, bị Meta hạn chế',
     description: 'Mất quyền quản trị Fanpage hoặc Business Manager có ba nguyên nhân khác nhau và ba đường xử lý khác nhau. Cách kiểm tra hiện trạng, chuẩn bị hồ sơ sở hữu và gửi tranh chấp quyền qua kênh chính thức của Meta.',
     excerpt: 'Mất quyền Fanpage, bị hack chiếm BM và bị Meta hạn chế tài sản trông giống nhau nhưng xử lý hoàn toàn khác nhau. Xác định đúng loại sự cố trước khi gửi bất kỳ yêu cầu nào.',
     category: 'Fanpage & BM',
     readTime: '8 phút',
-    image: '/card-crisis.png',
+    image: '/article-images/mat-quyen-quan-tri-fanpage-bm.svg',
     keywords: ['mất quyền quản trị fanpage', 'lấy lại fanpage', 'mất quyền bm facebook'],
     tags: ['Fanpage', 'BM'],
     intro: [
@@ -211,12 +214,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'bi-boc-phot-xuyen-tac-giu-bang-chung',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Bị bóc phốt, xuyên tạc trên Facebook: giữ bằng chứng, lập vi bằng và khiếu nại thế nào?',
     description: 'Bị bóc phốt, xuyên tạc trên Facebook cần giữ bằng chứng trước khi phản ứng, báo cáo nền tảng, gửi yêu cầu gỡ bỏ và cân nhắc hướng pháp lý. Quy trình từng bước và lỗi cần tránh.',
     excerpt: 'Việc đầu tiên khi bị bóc phốt không phải là đăng bài đáp trả, mà là giữ bằng chứng. Bài đăng có thể bị xóa bất cứ lúc nào, và mọi con đường xử lý đều cần chứng cứ.',
     category: 'Bảo vệ danh tiếng',
     readTime: '8 phút',
-    image: '/card-reputation.png',
+    image: '/article-images/bi-boc-phot-xuyen-tac-giu-bang-chung.svg',
     keywords: ['bị bóc phốt', 'gỡ bài bóc phốt', 'bị xuyên tạc trên facebook', 'bị bôi nhọ trên mạng xã hội'],
     tags: ['Bóc phốt'],
     intro: [
@@ -270,12 +274,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'khoa-facebook-282-956-la-gi',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Khóa Facebook 282, 956 là gì? Khác vô hiệu hóa vĩnh viễn thế nào?',
     description: 'Khóa 956 là khóa bảo mật tạm thời, 282 là đình chỉ 180 ngày chờ kháng nghị, vô hiệu hóa vĩnh viễn là trạng thái cuối. Cách nhận biết từng dạng và hướng xử lý đúng kênh chính thức.',
     excerpt: '282 và 956 là cách cộng đồng gọi tắt theo số đuôi đường dẫn kiểm tra của Meta. Nhận biết đúng dạng khóa giúp bạn không đi nhầm hướng xử lý.',
     category: 'Khôi phục tài khoản',
     readTime: '6 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/khoa-facebook-282-956-la-gi.svg',
     keywords: ['khóa facebook 282', 'khóa facebook 956', 'checkpoint 282', 'két sắt tím 956'],
     tags: ['Khóa 282', 'Khóa 956', 'Đình chỉ 180 ngày', 'Vô hiệu hóa'],
     intro: [
@@ -325,12 +330,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'go-review-xau-danh-gia-ao',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Gỡ review xấu, đánh giá ảo cho doanh nghiệp: báo cáo đúng chính sách Google và Facebook',
     description: 'Doanh nghiệp không tự xóa được review xấu, nhưng có thể yêu cầu Google và Facebook gỡ đánh giá vi phạm chính sách như spam, giả mạo, xung đột lợi ích. Cách lưu bằng chứng, báo cáo và phản hồi giữ uy tín.',
     excerpt: 'Review 1 sao thật vì dịch vụ chưa tốt thì phải khắc phục và phản hồi. Review ảo, spam, đối thủ phá hoại thì báo cáo gỡ theo chính sách nền tảng, kèm bằng chứng.',
     category: 'Bảo vệ danh tiếng',
     readTime: '7 phút',
-    image: '/card-reputation.png',
+    image: '/article-images/go-review-xau-danh-gia-ao.svg',
     keywords: ['gỡ review xấu', 'đánh giá ảo google maps', 'review 1 sao ảo', 'gỡ đánh giá xấu facebook'],
     tags: ['Review xấu'],
     intro: [
@@ -380,12 +386,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Tài khoản giả mạo thương hiệu trên Facebook, TikTok: hồ sơ khiếu nại cần gì?',
     description: 'Tài khoản giả mạo thương hiệu trên Facebook, TikTok cần báo cáo mạo danh kèm bằng chứng sở hữu. Cách thu thập chứng cứ, chọn đúng loại khiếu nại và giấy tờ doanh nghiệp cần chuẩn bị.',
     excerpt: 'Báo cáo mạo danh xử lý tài khoản giả; khiếu nại nhãn hiệu và bản quyền xử lý logo, nội dung bị sao chép. Nhiều trường hợp cần gửi cả hai, kèm bằng chứng đã cố định trước.',
     category: 'Bảo vệ thương hiệu',
     readTime: '7 phút',
-    image: '/card-crisis.png',
+    image: '/article-images/tai-khoan-gia-mao-thuong-hieu-facebook-tiktok.svg',
     keywords: ['tài khoản giả mạo thương hiệu', 'giả mạo fanpage', 'khiếu nại mạo danh tiktok', 'báo cáo tài khoản giả mạo facebook'],
     tags: ['Giả mạo thương hiệu'],
     intro: [
@@ -440,12 +447,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'khung-hoang-truyen-thong-24-gio-dau',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Khủng hoảng truyền thông doanh nghiệp: 24 giờ đầu làm gì, không làm gì?',
     description: '24 giờ đầu khủng hoảng truyền thông quyết định sự việc lắng xuống hay lan rộng. Quy trình xác minh sự thật, lập nhóm xử lý, thống nhất thông điệp, phản hồi đúng kênh và những điều tuyệt đối tránh.',
     excerpt: 'Im lặng quá lâu, phát ngôn khi chưa xác minh và mỗi người nói một kiểu là ba lỗi làm khủng hoảng lan rộng. Quy trình 24 giờ đầu gói trong năm việc không được bỏ.',
     category: 'Khủng hoảng truyền thông',
     readTime: '8 phút',
-    image: '/card-crisis.png',
+    image: '/article-images/khung-hoang-truyen-thong-24-gio-dau.svg',
     keywords: ['khủng hoảng truyền thông', 'xử lý khủng hoảng truyền thông', 'khủng hoảng truyền thông doanh nghiệp'],
     tags: ['Khủng hoảng truyền thông'],
     intro: [
@@ -497,12 +505,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     title: 'Giấy tờ không khớp tên, ngày sinh khi kháng nghị Facebook bị vô hiệu hóa: xử lý thế nào?',
     description: 'Giấy tờ lệch tên hoặc ngày sinh so với tài khoản Facebook bị vô hiệu hóa vẫn có cách chuẩn bị hồ sơ kháng nghị đúng kênh chính thức, và những việc tuyệt đối không làm để tránh mất cơ hội.',
     excerpt: 'Lệch dấu, lệch thứ tự tên khác hẳn tài khoản mang tên người khác hoặc ngày sinh khai sai. Phân biệt đúng mức lệch trước khi gửi kháng nghị quyết định cơ hội còn lại.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook.svg',
     keywords: ['giấy tờ không khớp facebook', 'kháng nghị facebook lệch ngày sinh', 'facebook bị vô hiệu hóa giấy tờ không khớp tên'],
     tags: ['Giấy tờ khớp', 'Vô hiệu hóa', 'Đình chỉ 180 ngày'],
     intro: [
@@ -561,12 +570,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'khang-nghi-facebook-bi-tu-choi-con-duong-nao',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     title: 'Kháng nghị Facebook bị từ chối: còn đường nào không, khi nào nên dừng?',
     description: 'Kháng nghị Facebook bị từ chối chưa chắc đã hết đường nếu màn hình còn lựa chọn xem xét lại. Cách đọc đúng thông báo, tránh biểu mẫu cũ và biết khi nào nên dừng để bảo vệ tài sản còn lại.',
     excerpt: 'Điểm quyết định không nằm ở lời hứa của dịch vụ nào, mà ở thông báo trên màn hình của bạn: còn nút xem xét lại hay đã là quyết định cuối cùng của Meta.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/khang-nghi-facebook-bi-tu-choi-con-duong-nao.svg',
     keywords: ['kháng nghị facebook bị từ chối', 'facebook vô hiệu hóa vĩnh viễn còn kháng nghị được không', 'kháng nghị facebook không thành công'],
     tags: ['Kháng nghị bị từ chối', 'Đình chỉ 180 ngày', 'Vô hiệu hóa'],
     intro: [
@@ -623,12 +633,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'facebook-bi-hack-mat-ca-email-so-dien-thoai',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     title: 'Facebook bị hack mất cả email lẫn số điện thoại: còn lấy lại được không?',
     description: 'Facebook bị hack và bị đổi cả email lẫn số điện thoại vẫn còn đường khôi phục qua thư hoàn tác ở email cũ, trang facebook.com/hacked và xác minh danh tính. Các bước làm đúng thứ tự.',
     excerpt: 'Mất cả email lẫn số điện thoại trên tài khoản chưa phải dấu chấm hết. Email cũ, thiết bị quen và giấy tờ khớp tài khoản là ba chìa khóa còn lại.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-account-hacked.png',
+    image: '/article-images/facebook-bi-hack-mat-ca-email-so-dien-thoai.svg',
     keywords: ['facebook bị hack mất email số điện thoại', 'lấy lại facebook không còn email', 'facebook bị hack đổi hết thông tin'],
     tags: ['Bị hack'],
     intro: [
@@ -690,12 +701,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     title: 'Dấu hiệu lừa đảo dịch vụ lấy lại tài khoản Facebook: đòi mật khẩu, mã xác thực, cọc trước',
     description: 'Nhận diện dịch vụ lấy lại tài khoản Facebook lừa đảo qua các dấu hiệu đòi mật khẩu, mã xác thực, đặt cọc trước và cam kết chắc chắn. Cách dừng lại an toàn nếu đã lỡ đưa thông tin.',
     excerpt: 'Meta không bao giờ hỏi mật khẩu hay mã xác thực của bạn qua tin nhắn. Bất kỳ dịch vụ nào đòi hai thứ đó đều là dấu hiệu phải dừng ngay.',
     category: 'Khôi phục tài khoản',
     readTime: '6 phút',
-    image: '/card-account-hacked.png',
+    image: '/article-images/dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook.svg',
     keywords: ['lừa đảo lấy lại tài khoản facebook', 'dịch vụ mở khóa facebook lừa đảo', 'đòi mã xác thực facebook'],
     tags: ['Bị hack', 'Lừa đảo mở khóa'],
     intro: [
@@ -755,12 +767,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'nhan-vien-cu-agency-giu-quyen-fanpage-khong-ban-giao',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     title: 'Nhân viên cũ, agency giữ quyền Fanpage không bàn giao: cách đòi lại đúng quy trình',
     description: 'Nhân viên cũ hoặc agency giữ toàn quyền Fanpage không bàn giao cần xử lý theo thứ tự: yêu cầu bằng văn bản, chuẩn bị hồ sơ sở hữu và tranh chấp quyền qua kênh chính thức của Meta.',
     excerpt: 'Đòi lại Fanpage từ nhân viên cũ hay agency là bài toán bằng chứng sở hữu, không phải bài toán kỹ thuật. Văn bản yêu cầu bàn giao và hồ sơ doanh nghiệp quyết định kết quả.',
     category: 'Fanpage & BM',
     readTime: '8 phút',
-    image: '/card-crisis.png',
+    image: '/article-images/nhan-vien-cu-agency-giu-quyen-fanpage-khong-ban-giao.svg',
     keywords: ['nhân viên cũ giữ fanpage', 'agency không bàn giao fanpage', 'đòi lại quyền quản trị fanpage'],
     tags: ['Fanpage'],
     intro: [
@@ -825,12 +838,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'tai-khoan-quang-cao-bi-han-che-bm-bi-khoa',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     title: 'Tài khoản quảng cáo bị hạn chế, BM bị khóa: phân biệt và hướng khiếu nại',
     description: 'Tài khoản quảng cáo bị hạn chế, BM bị khóa và mất quyền BM là ba trạng thái khác nhau. Cách kiểm tra trong chất lượng tài khoản, chuẩn bị hồ sơ và gửi yêu cầu xem xét lại đúng kênh.',
     excerpt: 'Hạn chế ở cấp tài khoản quảng cáo chỉ ảnh hưởng một tài khoản; hạn chế ở cấp BM ảnh hưởng nhiều tài sản cùng lúc. Xác định đúng cấp bị hạn chế trước khi khiếu nại.',
     category: 'Fanpage & BM',
     readTime: '8 phút',
-    image: '/card-ads-issue.png',
+    image: '/article-images/tai-khoan-quang-cao-bi-han-che-bm-bi-khoa.svg',
     keywords: ['tài khoản quảng cáo bị hạn chế', 'bm bị khóa', 'khiếu nại tài khoản quảng cáo facebook', 'business manager bị hạn chế'],
     tags: ['BM', 'Tài khoản quảng cáo'],
     intro: [
@@ -892,12 +906,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'lap-vi-bang-noi-dung-boc-phot-facebook',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     title: 'Lập vi bằng nội dung bóc phốt trên Facebook: khi nào cần, chuẩn bị gì?',
     description: 'Lập vi bằng ghi nhận nội dung bóc phốt trên Facebook tại thời điểm lập, dùng làm nguồn chứng cứ khi khiếu nại hoặc xử lý pháp lý. Khi nào nên lập, chuẩn bị gì và giới hạn thật của vi bằng.',
     excerpt: 'Vi bằng ghi nhận nội dung đang hiển thị tại thời điểm lập, không kết luận nội dung đó đúng hay sai. Giá trị của nó nằm ở việc cố định chứng cứ trước khi bài đăng bị xóa.',
     category: 'Bảo vệ danh tiếng',
     readTime: '7 phút',
-    image: '/card-reputation.png',
+    image: '/article-images/lap-vi-bang-noi-dung-boc-phot-facebook.svg',
     keywords: ['lập vi bằng facebook', 'vi bằng bóc phốt', 'vi bằng nội dung mạng xã hội'],
     tags: ['Bóc phốt', 'Vi bằng'],
     intro: [
@@ -954,12 +969,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'bao-cao-noi-dung-sai-su-that-tren-facebook',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     title: 'Báo cáo nội dung sai sự thật trên Facebook: chọn đúng mục báo cáo để không bị từ chối',
     description: 'Báo cáo nội dung sai sự thật trên Facebook dễ bị từ chối nếu chọn sai mục. Cách phân loại mạo danh, quấy rối, lộ thông tin cá nhân, thông tin sai lệch và chuẩn bị bằng chứng kèm theo.',
     excerpt: 'Facebook xét báo cáo theo chính sách của mục bạn chọn. Nội dung bôi nhọ mà báo cáo như spam thì gần như chắc chắn bị từ chối.',
     category: 'Bảo vệ danh tiếng',
     readTime: '7 phút',
-    image: '/card-content-removed.png',
+    image: '/article-images/bao-cao-noi-dung-sai-su-that-tren-facebook.svg',
     keywords: ['báo cáo nội dung sai sự thật facebook', 'báo cáo bài viết facebook bị từ chối', 'report bài bôi nhọ facebook'],
     tags: ['Bóc phốt'],
     intro: [
@@ -1018,12 +1034,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao',
+    publishedAt: '2026-12-18T03:38:00+07:00',
     title: 'Đếm ngược 180 ngày Facebook tính từ khi nào? Hết hạn thì sao?',
     description: 'Hạn 180 ngày kháng nghị Facebook tính từ thời điểm Meta đình chỉ tài khoản, không phải từ ngày bạn phát hiện. Cách đọc số ngày còn lại trên màn hình và việc cần làm khi sắp hết hạn.',
     excerpt: 'Hạn đếm ngược chạy từ lúc Meta đình chỉ, kể cả khi bạn chưa đăng nhập để biết. Số ngày còn lại trên màn hình thông báo mới là mốc quyết định.',
     category: 'Khôi phục tài khoản',
     readTime: '6 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao.svg',
     keywords: ['đếm ngược 180 ngày facebook', 'facebook đình chỉ 180 ngày hết hạn', 'hạn kháng nghị facebook'],
     tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa'],
     intro: [
@@ -1082,12 +1099,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'khang-nghi-facebook-dang-cho-xet-duyet-bao-lau',
+    publishedAt: '2026-12-18T03:38:00+07:00',
     title: 'Kháng nghị Facebook đang chờ xét duyệt bao lâu? Có nên gửi lại không?',
     description: 'Kháng nghị Facebook đình chỉ 180 ngày đang chờ xét duyệt thì không nên gửi chồng hồ sơ. Cách theo dõi trạng thái, bổ sung khi Meta yêu cầu và dấu hiệu cần chờ tiếp.',
     excerpt: 'Đã gửi kháng nghị thành công thì việc đúng là chờ và theo dõi, không gửi lại nhiều lần. Meta không công bố mốc thời gian xét duyệt cố định cho mọi trường hợp.',
     category: 'Khôi phục tài khoản',
     readTime: '6 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/khang-nghi-facebook-dang-cho-xet-duyet-bao-lau.svg',
     keywords: ['kháng nghị facebook đang xét duyệt', 'kháng nghị facebook bao lâu có kết quả', 'facebook đang xem xét kháng nghị'],
     tags: ['Đình chỉ 180 ngày', 'Kháng nghị bị từ chối'],
     intro: [
@@ -1147,12 +1165,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook',
+    publishedAt: '2026-12-18T03:38:00+07:00',
     title: 'Ảnh giấy tờ mờ, cắt góc, video selfie không được chấp nhận khi kháng nghị Facebook: chụp lại thế nào cho đúng?',
     description: 'Ảnh giấy tờ mờ, lóa, cắt góc và video selfie không rõ mặt là lý do kháng nghị Facebook đình chỉ 180 ngày bị trả hồ sơ. Cách chụp lại đúng chuẩn ngay lần đầu.',
     excerpt: 'Hệ thống không đọc được giấy tờ thì hồ sơ đúng người vẫn bị trả. Chuẩn bị ảnh rõ bốn góc và video selfie đủ sáng trước khi bấm gửi.',
     category: 'Khôi phục tài khoản',
     readTime: '6 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook.svg',
     keywords: ['ảnh giấy tờ facebook bị từ chối', 'video selfie facebook không được chấp nhận', 'chụp giấy tờ kháng nghị facebook'],
     tags: ['Giấy tờ khớp', 'Đình chỉ 180 ngày'],
     intro: [
@@ -1215,12 +1234,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'mat-so-dien-thoai-email-khi-facebook-dinh-chi-180-ngay',
+    publishedAt: '2026-12-18T03:38:00+07:00',
     title: 'Mất số điện thoại, không vào được email khi Facebook bị đình chỉ 180 ngày: kháng nghị thế nào?',
     description: 'Facebook bị đình chỉ 180 ngày mà mất số điện thoại hoặc không vào được email liên kết vẫn còn đường kháng nghị qua màn hình đăng nhập và xác minh danh tính. Thứ tự xử lý đúng.',
     excerpt: 'Mất quyền vào số điện thoại hay email liên kết làm kháng nghị khó hơn, nhưng nút kháng nghị trên màn hình đăng nhập và xác minh giấy tờ vẫn là đường chính thức.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/mat-so-dien-thoai-email-khi-facebook-dinh-chi-180-ngay.svg',
     keywords: ['mất số điện thoại facebook bị đình chỉ', 'không vào được email facebook kháng nghị', 'facebook đình chỉ 180 ngày mất sim'],
     tags: ['Đình chỉ 180 ngày', 'Giấy tờ khớp'],
     intro: [
@@ -1282,12 +1302,13 @@ export const blogPosts: BlogPost[] = [
 
   {
     slug: 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to',
+    publishedAt: '2026-12-18T04:15:00+07:00',
     title: 'Facebook bị hack, kẻ gian bật xác thực hai yếu tố: còn lấy lại được không?',
     description: 'Kẻ gian bật xác thực hai yếu tố sau khi hack Facebook khiến việc đăng nhập khó hơn nhưng vẫn còn đường khôi phục qua email cũ, thiết bị quen và xác minh danh tính.',
     excerpt: 'Xác thực hai yếu tố của kẻ gian không khóa vĩnh viễn tài khoản của bạn. Điểm quyết định là bạn còn giữ email cũ, thiết bị quen hoặc giấy tờ khớp tài khoản hay không.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-account-hacked.png',
+    image: '/article-images/facebook-bi-hack-bat-xac-thuc-hai-yeu-to.svg',
     keywords: ['facebook bị hack bật xác thực hai yếu tố', 'mất mã xác thực facebook', 'lấy lại facebook bị hack 2fa'],
     tags: ['Bị hack'],
     intro: [
@@ -1352,12 +1373,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'facebook-bi-hack-nhan-tin-vay-tien-ban-be',
+    publishedAt: '2026-12-18T04:15:00+07:00',
     title: 'Facebook bị hack nhắn tin vay tiền bạn bè: làm gì để chặn thiệt hại ngay?',
     description: 'Tài khoản Facebook bị hack dùng để nhắn tin vay tiền cần cảnh báo người quen, giữ bằng chứng, khôi phục tài khoản qua kênh chính thức và xử lý trường hợp đã có người chuyển tiền.',
     excerpt: 'Việc đầu tiên không chỉ là lấy lại tài khoản, mà là cảnh báo bạn bè và khách hàng dừng chuyển tiền, đồng thời giữ lại bằng chứng tin nhắn của kẻ gian.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-account-hacked.png',
+    image: '/article-images/facebook-bi-hack-nhan-tin-vay-tien-ban-be.svg',
     keywords: ['facebook bị hack nhắn tin vay tiền', 'facebook bị hack lừa bạn bè', 'tài khoản facebook bị hack vay tiền'],
     tags: ['Bị hack', 'Lừa đảo mở khóa'],
     intro: [
@@ -1419,12 +1441,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'fanpage-bi-doi-ten-khi-bi-chiem-quyen',
+    publishedAt: '2026-12-18T04:15:00+07:00',
     title: 'Fanpage bị đổi tên khi bị chiếm quyền: cách giành lại tên và quyền quản trị',
     description: 'Fanpage bị đổi tên, logo hoặc thông tin sau khi bị chiếm quyền cần cố định bằng chứng, khôi phục tài khoản quản trị, tranh chấp quyền và yêu cầu Meta xem xét tên Trang.',
     excerpt: 'Đổi tên Fanpage thường là dấu hiệu kẻ gian đã có toàn quyền. Muốn giành lại tên, trước hết phải xác định ai đang giữ quyền và Trang thuộc BM nào.',
     category: 'Fanpage & BM',
     readTime: '8 phút',
-    image: '/card-crisis.png',
+    image: '/article-images/fanpage-bi-doi-ten-khi-bi-chiem-quyen.svg',
     keywords: ['fanpage bị đổi tên', 'fanpage bị chiếm quyền đổi tên', 'lấy lại tên fanpage'],
     tags: ['Fanpage', 'Giả mạo thương hiệu'],
     intro: [
@@ -1487,12 +1510,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'xac-minh-doanh-nghiep-bm-that-bai',
+    publishedAt: '2026-12-18T04:15:00+07:00',
     title: 'Xác minh doanh nghiệp BM thất bại: kiểm tra giấy tờ và thông tin nào trước khi gửi lại?',
     description: 'Xác minh doanh nghiệp trong BM thất bại thường do thông tin không khớp, tài liệu mờ hoặc website, email tên miền chưa chứng minh được. Cách rà soát trước khi gửi lại qua kênh chính thức.',
     excerpt: 'Gửi lại y nguyên hồ sơ xác minh doanh nghiệp đã thất bại thường nhận cùng một kết quả. Cần rà soát tính khớp nhau của tên, địa chỉ, website, email và tài liệu.',
     category: 'Fanpage & BM',
     readTime: '8 phút',
-    image: '/card-ads-issue.png',
+    image: '/article-images/xac-minh-doanh-nghiep-bm-that-bai.svg',
     keywords: ['xác minh doanh nghiệp bm thất bại', 'xác minh business manager facebook', 'meta business verification bị từ chối'],
     tags: ['BM', 'Tài khoản quảng cáo'],
     intro: [
@@ -1556,12 +1580,13 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: 'tai-khoan-quang-cao-bi-khoa-do-thanh-toan',
+    publishedAt: '2026-12-18T04:15:00+07:00',
     title: 'Tài khoản quảng cáo bị khóa do thanh toán, nợ tiền: xử lý thế nào cho đúng?',
     description: 'Tài khoản quảng cáo Facebook bị khóa do thanh toán thất bại, nợ tiền hoặc phương thức thanh toán bị gắn cờ cần kiểm tra số dư, xác minh thanh toán và khiếu nại qua kênh chính thức.',
     excerpt: 'Khóa do thanh toán khác khóa do vi phạm chính sách quảng cáo. Cần xác định khoản nợ, phương thức thanh toán và trạng thái xác minh trước khi nạp tiền hoặc gửi khiếu nại.',
     category: 'Fanpage & BM',
     readTime: '8 phút',
-    image: '/card-ads-issue.png',
+    image: '/article-images/tai-khoan-quang-cao-bi-khoa-do-thanh-toan.svg',
     keywords: ['tài khoản quảng cáo bị khóa do thanh toán', 'facebook ads nợ tiền bị khóa', 'thanh toán quảng cáo facebook thất bại'],
     tags: ['Tài khoản quảng cáo', 'BM'],
     intro: [
@@ -1626,12 +1651,13 @@ export const blogPosts: BlogPost[] = [
 export const legacyPosts: BlogPost[] = [
   {
     slug: 'khoi-phuc-tai-khoan-facebook-bi-khoa',
+    publishedAt: '2026-07-20T00:00:00+07:00',
     title: 'Facebook bị vô hiệu hóa, đình chỉ 180 ngày: cách kháng nghị đúng kênh',
     description: 'Hướng dẫn xử lý tài khoản Facebook bị khóa, bị hack hoặc mất quyền truy cập bằng quy trình chuẩn và bằng chứng hợp lệ.',
     excerpt: 'Hướng dẫn bước cốt lõi để khôi phục tài khoản Facebook khi bị khóa, bị chiếm quyền hoặc mất quyền truy cập.',
     category: 'Khôi phục tài khoản',
     readTime: '7 phút',
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/khoi-phuc-tai-khoan-facebook-bi-khoa.svg',
     keywords: ['facebook bị vô hiệu hóa', 'khôi phục tài khoản facebook'],
     tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa'],
     intro: ['Tài khoản Facebook bị khóa đột ngột, bị hack hoặc mất quyền truy cập khiến bạn không thể đăng nhập và liên lạc với khách hàng. Bài này tóm tắt quy trình cốt lõi; trường hợp đình chỉ 180 ngày, hãy đọc bài chuyên sâu về kháng nghị trong hạn.'],
@@ -1643,12 +1669,13 @@ export const legacyPosts: BlogPost[] = [
   },
   {
     slug: 'xu-ly-thong-tin-tieu-cuc-fb',
+    publishedAt: '2024-03-15T00:00:00+07:00',
     title: 'Xử lý đánh giá ảo và thông tin sai lệch trên Fanpage doanh nghiệp',
     description: 'Cách phân loại đánh giá ảo, thông tin sai lệch trên Fanpage và chuẩn bị hồ sơ khiếu nại theo chính sách nền tảng.',
     excerpt: 'Phân loại đánh giá ảo, lưu bằng chứng và khiếu nại đúng chính sách để bảo vệ uy tín doanh nghiệp trên Facebook.',
     category: 'Bảo vệ danh tiếng',
     readTime: '5 phút',
-    image: '/card-reputation.png',
+    image: '/article-images/xu-ly-thong-tin-tieu-cuc-fb.svg',
     keywords: ['đánh giá ảo fanpage', 'thông tin sai lệch facebook'],
     tags: ['Review xấu', 'Fanpage'],
     intro: ['Đánh giá ảo và thông tin sai lệch trên Fanpage ảnh hưởng trực tiếp tới quyết định của khách hàng mới. Việc đầu tiên là phân loại đúng đâu là phản ánh thật, đâu là nội dung vi phạm chính sách nền tảng.'],
@@ -1660,12 +1687,13 @@ export const legacyPosts: BlogPost[] = [
   },
   {
     slug: 'bao-ve-thuong-hieu-tiktok',
+    publishedAt: '2024-03-12T00:00:00+07:00',
     title: 'Bảo vệ thương hiệu bị giả mạo trên TikTok',
     description: 'Quy trình khiếu nại tài khoản giả mạo trên TikTok để bảo vệ thương hiệu cá nhân và doanh nghiệp.',
     excerpt: 'Quy trình khiếu nại và xử lý tài khoản giả mạo nhằm điều hướng khách hàng trái phép trên TikTok.',
     category: 'Bảo vệ thương hiệu',
     readTime: '8 phút',
-    image: '/card-crisis.png',
+    image: '/article-images/bao-ve-thuong-hieu-tiktok.svg',
     keywords: ['giả mạo tiktok', 'bảo vệ thương hiệu tiktok'],
     tags: ['Giả mạo thương hiệu'],
     intro: ['Thương hiệu bị sao chép video, lập tài khoản giả mạo để điều hướng khách hàng là rủi ro ngày càng phổ biến trên TikTok. Cần cố định bằng chứng trước khi báo cáo.'],
@@ -1677,12 +1705,13 @@ export const legacyPosts: BlogPost[] = [
   },
   {
     slug: 'xu-ly-tin-don-google',
+    publishedAt: '2024-03-10T00:00:00+07:00',
     title: 'Xử lý tin đồn thất thiệt trên kết quả tìm kiếm Google',
     description: 'Cách tiếp cận khi xử lý tin đồn sai sự thật và yêu cầu gỡ bỏ nội dung tiêu cực trên Google.',
     excerpt: 'Các bước xác minh căn cứ để yêu cầu gỡ bỏ bài viết sai sự thật ảnh hưởng uy tín trên Google.',
     category: 'Bảo vệ danh tiếng',
     readTime: '10 phút',
-    image: '/card-reputation.png',
+    image: '/article-images/xu-ly-tin-don-google.svg',
     keywords: ['tin đồn thất thiệt google', 'gỡ bài sai sự thật google'],
     tags: ['Bóc phốt', 'Khủng hoảng truyền thông'],
     intro: ['Bài viết sai sự thật hiển thị ngay trên kết quả tìm kiếm Google gây thiệt hại uy tín kéo dài. Cần đánh giá tính pháp lý và chứng cứ trước khi gửi yêu cầu gỡ bỏ.'],
@@ -1694,12 +1723,13 @@ export const legacyPosts: BlogPost[] = [
   },
   {
     slug: 'luat-an-ninh-mang',
+    publishedAt: '2024-03-08T00:00:00+07:00',
     title: 'Luật An ninh mạng và khiếu nại nội dung tiêu cực',
     description: 'Hiểu rõ căn cứ pháp lý về an ninh mạng và cách khiếu nại nội dung tiêu cực trên môi trường số.',
     excerpt: 'Căn cứ pháp lý tại Việt Nam giúp cá nhân, tổ chức bảo vệ danh dự trên không gian mạng.',
     category: 'Pháp luật',
     readTime: '6 phút',
-    image: '/card-reputation.png',
+    image: '/article-images/luat-an-ninh-mang.svg',
     keywords: ['luật an ninh mạng', 'khiếu nại nội dung tiêu cực'],
     tags: ['Bóc phốt'],
     intro: ['Bài viết cung cấp căn cứ pháp lý cơ bản tại Việt Nam giúp cá nhân và tổ chức hiểu quyền của mình khi bị công kích trên không gian mạng.'],
@@ -1711,12 +1741,13 @@ export const legacyPosts: BlogPost[] = [
   },
   {
     slug: 'social-monitoring',
+    publishedAt: '2024-03-05T00:00:00+07:00',
     title: 'Giám sát truyền thông: phát hiện sớm để xử lý khủng hoảng trước khi lan rộng',
     description: 'Tại sao giám sát truyền thông là chìa khóa để phòng ngừa và xử lý khủng hoảng sớm.',
     excerpt: 'Phát hiện sớm là chìa khóa xử lý khủng hoảng truyền thông trước khi lan rộng.',
     category: 'Kiến thức',
     readTime: '7 phút',
-    image: '/card-crisis.png',
+    image: '/article-images/social-monitoring.svg',
     keywords: ['giám sát truyền thông', 'social monitoring'],
     tags: ['Khủng hoảng truyền thông'],
     intro: ['Phát hiện sớm là chìa khóa của xử lý khủng hoảng. Theo dõi nhắc tên thương hiệu giúp doanh nghiệp nắm dấu hiệu rủi ro từ khi còn nhỏ.'],
@@ -1728,12 +1759,13 @@ export const legacyPosts: BlogPost[] = [
   },
   {
     slug: 'bao-ve-uy-tin-ca-nhan',
+    publishedAt: '2024-03-01T00:00:00+07:00',
     title: 'Phòng ngừa khủng hoảng uy tín cá nhân trên môi trường số',
     description: 'Các bước phòng ngừa khủng hoảng uy tín cá nhân và bảo vệ danh tiếng trên mạng xã hội.',
     excerpt: 'Xây dựng lá chắn phòng thủ cho danh tiếng cá nhân trước các cuộc tấn công có chủ đích.',
     category: 'Thương hiệu',
     readTime: '9 phút',
-    image: '/card-reputation.png',
+    image: '/article-images/bao-ve-uy-tin-ca-nhan.svg',
     keywords: ['bảo vệ uy tín cá nhân', 'khủng hoảng uy tín'],
     tags: ['Khủng hoảng truyền thông', 'Giả mạo thương hiệu'],
     intro: ['Uy tín cá nhân trên môi trường số cần được bảo vệ trước khi sự cố xảy ra, không chỉ xử lý khi bài bóc phốt đã lan rộng.'],
@@ -1749,4 +1781,24 @@ export const allBlogPosts: BlogPost[] = [...blogPosts, ...legacyPosts];
 
 export function getBlogPost(slug: string): BlogPost | undefined {
   return allBlogPosts.find((post) => post.slug === slug);
+}
+
+
+/** Hiển thị ngày giờ đăng theo giờ Việt Nam. Bài cũ chỉ khai ngày (00:00) thì không bịa giờ. */
+export function formatPublishedAt(publishedAt: string): string {
+  const date = new Date(publishedAt);
+  const day = new Intl.DateTimeFormat('vi-VN', {
+    timeZone: 'Asia/Ho_Chi_Minh',
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric',
+  }).format(date);
+  if (publishedAt.includes('T00:00:00')) return `Đăng ${day}`;
+  const time = new Intl.DateTimeFormat('vi-VN', {
+    timeZone: 'Asia/Ho_Chi_Minh',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).format(date);
+  return `Đăng ${time} · ${day} (giờ Việt Nam)`;
 }

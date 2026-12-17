@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="GIÁM SÁT">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#07182f"/><stop offset=".58" stop-color="#0a2748"/><stop offset="1" stop-color="#123a63"/></linearGradient><pattern id="p" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#ffffff" stroke-opacity=".055"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1020" cy="80" r="176" fill="#e7cf9a" opacity=".13"/><circle cx="288" cy="506" r="90" fill="#ffffff" opacity=".06"/>
+<path d="M0 520 C300 500, 620 610, 1200 506 L1200 675 L0 675Z" fill="#04101f" opacity=".42"/>
+<g transform="rotate(3 725 270)"><circle cx="725" cy="270" r="178" fill="#ffffff" opacity=".07"/><circle cx="725" cy="270" r="178" fill="none" stroke="#e7cf9a" stroke-opacity=".55" stroke-width="3"/><circle cx="725" cy="270" r="102" fill="none" stroke="#e7cf9a" stroke-width="10" opacity=".55"/><circle cx="725" cy="270" r="62" fill="none" stroke="#e7cf9a" stroke-width="10" opacity=".75"/><circle cx="725" cy="270" r="12" fill="#e7cf9a"/><path d="M725 270L801 198" stroke="#e7cf9a" stroke-width="14" stroke-linecap="round"/><circle cx="773" cy="304" r="13" fill="#e7cf9a"/></g>
+<text x="72" y="112" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#e7cf9a">CRISIS SHIELD</text>
+<text x="72" y="300" font-family="Arial, sans-serif" font-size="64" font-weight="800" fill="#ffffff">GIÁM SÁT</text>
+<rect x="74" y="338" width="150" height="8" rx="4" fill="#e7cf9a"/>
+<text x="72" y="410" font-family="Arial, sans-serif" font-size="27" fill="#dbeafe">Bảo mật · Khôi phục · Danh tiếng</text>
+<text x="72" y="610" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" opacity=".72">31 / 32</text>
+</svg>

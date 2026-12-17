@@ -3,7 +3,7 @@ import Link from 'next/link';
 import BlogTags from '@/components/BlogTags';
 import QuickContactCta from '@/components/QuickContactCta';
 import { getNewsPosts, newsGroups, newsKindLabel } from '@/lib/news';
-import type { BlogPost } from '@/lib/blog-posts';
+import { formatPublishedAt, type BlogPost } from '@/lib/blog-posts';
 
 function groupPosts(posts: BlogPost[]) {
   // Gán bài theo nhóm cụ thể trước để Lừa đảo/Giả mạo không bị nhóm rộng nuốt mất,
@@ -161,7 +161,7 @@ export default async function NewsPage({
                       <BlogTags tags={post.tags} label={`Thẻ của bài ${post.title}`} />
                     </div>
                     <p className="mb-4 text-sm font-medium text-neutral-600">
-                      {post.publishedAt ? `${post.publishedAt} · ` : ''}
+                      <time dateTime={post.publishedAt}>{formatPublishedAt(post.publishedAt)}</time> · 
                       {post.readTime} đọc
                       {post.sourceLabel ? ` · Nguồn: ${post.sourceLabel}` : ''}
                     </p>

@@ -14,6 +14,7 @@ import {
 import ConsultationRequestForm from '@/components/ConsultationRequestForm';
 import QuickContactCta from '@/components/QuickContactCta';
 import Link from 'next/link';
+import { formatPublishedAt } from '@/lib/blog-posts';
 
 const caseCards = [
   {
@@ -43,7 +44,7 @@ const caseCards = [
   {
     title: 'Fanpage / Ads gặp sự cố',
     subtitle: 'Tư vấn xử lý khi quảng cáo, fanpage hoặc tài khoản quảng cáo bị hạn chế.',
-    image: '/card-ads-issue.png',
+    image: '/article-images/khung-hoang-truyen-thong-24-gio-dau.svg',
     href: '/services/mat-quyen-bm-tai-khoan-quang-cao',
   },
   {
@@ -59,43 +60,49 @@ const featuredArticles = [
     title: 'Facebook bị đình chỉ 180 ngày: còn kịp kháng nghị không, giấy tờ cần khớp gì?',
     excerpt: 'Còn trong hạn đếm ngược trên màn hình là còn cửa kháng nghị. Điều quyết định là giấy tờ khớp thông tin tài khoản và gửi đúng quy trình ngay từ lần đầu.',
     href: '/blog/facebook-dinh-chi-180-ngay-khang-nghi',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa', 'Giấy tờ khớp'],
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/facebook-dinh-chi-180-ngay-khang-nghi.svg',
   },
   {
     title: 'Giấy tờ không khớp tên, ngày sinh khi kháng nghị Facebook bị vô hiệu hóa: xử lý thế nào?',
     excerpt: 'Lệch dấu, lệch thứ tự tên khác hẳn tài khoản mang tên người khác hoặc ngày sinh khai sai. Phân biệt đúng mức lệch trước khi gửi kháng nghị quyết định cơ hội còn lại.',
     href: '/blog/giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook',
+    publishedAt: '2026-12-18T02:43:00+07:00',
     tags: ['Giấy tờ khớp', 'Vô hiệu hóa', 'Đình chỉ 180 ngày'],
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook.svg',
   },
   {
     title: 'Khóa Facebook 282, 956 là gì? Khác vô hiệu hóa vĩnh viễn thế nào?',
     excerpt: '282 và 956 là cách cộng đồng gọi tắt theo số đuôi đường dẫn kiểm tra của Meta. Nhận biết đúng dạng khóa giúp bạn không đi nhầm hướng xử lý.',
     href: '/blog/khoa-facebook-282-956-la-gi',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     tags: ['Khóa 282', 'Khóa 956', 'Đình chỉ 180 ngày', 'Vô hiệu hóa'],
-    image: '/card-facebook-disabled.png',
+    image: '/article-images/khoa-facebook-282-956-la-gi.svg',
   },
   {
     title: 'Facebook bị hack đổi email, số điện thoại: làm ngay trong giờ đầu tiên',
     excerpt: 'Kẻ gian đổi email, số điện thoại chưa phải là hết đường. Email cũ của bạn thường nhận được thư hoàn tác, và trang khôi phục chính thức của Meta xử lý đúng tình huống này.',
     href: '/blog/facebook-bi-hack-doi-email-so-dien-thoai',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     tags: ['Bị hack'],
-    image: '/card-account-hacked.png',
+    image: '/article-images/facebook-bi-hack-doi-email-so-dien-thoai.svg',
   },
   {
     title: 'Mất quyền quản trị Fanpage, BM bị chuyển: phân biệt mất quyền, bị hack, bị Meta hạn chế',
     excerpt: 'Mất quyền Fanpage, bị hack chiếm BM và bị Meta hạn chế tài sản trông giống nhau nhưng xử lý hoàn toàn khác nhau. Xác định đúng loại sự cố trước khi gửi bất kỳ yêu cầu nào.',
     href: '/blog/mat-quyen-quan-tri-fanpage-bm',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     tags: ['Fanpage', 'BM'],
-    image: '/card-crisis.png',
+    image: '/article-images/mat-quyen-quan-tri-fanpage-bm.svg',
   },
   {
     title: 'Bị bóc phốt, xuyên tạc trên Facebook: giữ bằng chứng, lập vi bằng và khiếu nại thế nào?',
     excerpt: 'Việc đầu tiên khi bị bóc phốt không phải là đăng bài đáp trả, mà là giữ bằng chứng. Bài đăng có thể bị xóa bất cứ lúc nào, và mọi con đường xử lý đều cần chứng cứ.',
     href: '/blog/bi-boc-phot-xuyen-tac-giu-bang-chung',
+    publishedAt: '2026-12-18T02:06:00+07:00',
     tags: ['Bóc phốt'],
-    image: '/card-reputation.png',
+    image: '/article-images/bi-boc-phot-xuyen-tac-giu-bang-chung.svg',
   },
 ];
 
@@ -172,6 +179,7 @@ export default function HomePage() {
                   <Link href={article.href} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">{article.title}</Link>
                 </h3>
                 <p className="text-[15px] leading-7 text-slate-600">{article.excerpt}</p>
+                <p className="mt-3 text-sm font-medium text-slate-600"><time dateTime={article.publishedAt}>{formatPublishedAt(article.publishedAt)}</time></p>
                 <Link href={article.href} className="mt-4 inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-gold-500 px-4 py-3 text-[15px] font-bold text-primary-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">Đọc bài hướng dẫn <span aria-hidden>→</span></Link>
               </div>
             </article>

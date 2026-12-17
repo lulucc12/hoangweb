@@ -2,7 +2,7 @@ import { ChevronRight } from 'lucide-react';
 import Link from 'next/link';
 import BlogTags from '@/components/BlogTags';
 import QuickContactCta from '@/components/QuickContactCta';
-import { allBlogPosts, type BlogPost } from '@/lib/blog-posts';
+import { allBlogPosts, formatPublishedAt, type BlogPost } from '@/lib/blog-posts';
 
 const groups: { id: string; label: string; description: string; match: (post: BlogPost) => boolean }[] = [
   {
@@ -138,7 +138,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
                     <div className="mb-5">
                       <BlogTags tags={post.tags} label={`Thẻ của bài ${post.title}`} />
                     </div>
-                    <p className="mb-4 text-sm font-medium text-neutral-600">{post.readTime} đọc</p>
+                    <p className="mb-4 text-sm font-medium text-neutral-600"><time dateTime={post.publishedAt}>{formatPublishedAt(post.publishedAt)}</time> · {post.readTime} đọc</p>
                     <Link href={`/blog/${post.slug}`} className="inline-flex min-h-[48px] w-max items-center gap-1 rounded-xl bg-gold-500 px-4 py-3 text-sm font-bold text-primary-950 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">
                       Đọc bài hướng dẫn <ChevronRight className="h-4 w-4" aria-hidden="true" />
                     </Link>

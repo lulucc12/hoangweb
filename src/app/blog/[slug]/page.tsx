@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import BlogTags from '@/components/BlogTags';
 import { createMetadata } from '@/lib/seo';
-import { allBlogPosts, getBlogPost } from '@/lib/blog-posts';
+import { allBlogPosts, formatPublishedAt, getBlogPost } from '@/lib/blog-posts';
 
 export function generateStaticParams() {
   return allBlogPosts.map((post) => ({ slug: post.slug }));
@@ -30,6 +30,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       name: 'Crisis Shield',
       logo: { '@type': 'ImageObject', url: 'https://www.crisisshield.biz.vn/brand-logo.png' },
     },
+    datePublished: post.publishedAt,
     keywords: post.tags.join(', '),
     mainEntityOfPage: `https://www.crisisshield.biz.vn/blog/${slug}`,
   };
@@ -54,7 +55,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       </nav>
       <span className="inline-flex min-h-[36px] items-center rounded-full border border-gold-500/50 bg-gold-300/20 px-4 py-1.5 text-sm font-bold text-primary-900">{post.category}</span>
       <h1 className="heading-luxe my-6 text-4xl font-bold leading-tight text-primary-900">{post.title}</h1>
-      <p className="mb-5 text-base font-medium text-neutral-700">{post.readTime} đọc · Crisis Shield</p>
+      <p className="mb-5 text-base font-medium text-neutral-700"><time dateTime={post.publishedAt}>{formatPublishedAt(post.publishedAt)}</time> · {post.readTime} đọc · Crisis Shield</p>
       <div className="mb-8">
         <BlogTags tags={post.tags} />
       </div>
@@ -139,7 +140,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 <h3 className="text-lg font-semibold text-primary-900 leading-snug mt-4 mb-3">
                   <Link href={`/blog/${relatedPost.slug}`} className="hover:text-primary-800">{relatedPost.title}</Link>
                 </h3>
-                <p className="text-sm text-neutral-600 leading-relaxed mb-5">{relatedPost.excerpt}</p>
+                <p className="text-sm text-neutral-600 leading-relaxed mb-3">{relatedPost.excerpt}</p>
+                <p className="mb-5 text-sm font-medium text-neutral-600"><time dateTime={relatedPost.publishedAt}>{formatPublishedAt(relatedPost.publishedAt)}</time> · {relatedPost.readTime} đọc</p>
                 <BlogTags tags={relatedPost.tags} label={`Thẻ của bài ${relatedPost.title}`} />
                 <Link href={`/blog/${relatedPost.slug}`} className="mt-5 inline-flex min-h-[48px] items-center font-bold text-gold-600">Đọc bài hướng dẫn →</Link>
                 </div>
