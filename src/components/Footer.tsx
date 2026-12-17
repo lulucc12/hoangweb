@@ -116,6 +116,7 @@ export default function Footer() {
                 { label: 'Quy trình xử lý', href: '/process' },
                 { label: 'Về chúng tôi', href: '/about' },
                 { label: 'Bài viết / Hướng dẫn', href: '/blog' },
+                { label: 'Tin tức bảo mật mạng xã hội', href: '/tin-tuc' },
                 { label: 'FAQ', href: '/faq' },
                 { label: 'Liên hệ', href: '/contact' },
                 { label: 'Chính sách bảo mật', href: '/privacy' },

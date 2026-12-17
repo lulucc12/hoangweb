@@ -10,6 +10,13 @@ export type BlogPost = {
   description: string;
   excerpt: string;
   category: string;
+  /** 'tin-tuc' = bài tin/phân tích mới, hiện tại /tin-tuc. Bỏ trống = bài hướng dẫn. */
+  kind?: 'tin-tuc' | 'huong-dan';
+  /** Ngày đăng bài tin, dạng YYYY-MM-DD. */
+  publishedAt?: string;
+  /** Tên nguồn chính thức của bài tin, nếu có. */
+  sourceLabel?: string;
+  sourceUrl?: string;
   readTime: string;
   image: string;
   keywords: string[];

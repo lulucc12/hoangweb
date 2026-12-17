@@ -61,6 +61,13 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
         <p className="mx-auto max-w-2xl text-primary-200">
           Chọn đúng cụm tình huống bên dưới rồi bấm vào thẻ bài để đọc hướng dẫn chi tiết: đình chỉ 180 ngày, bị hack, mất quyền Fanpage/BM, bị bóc phốt.
         </p>
+        <p className="mx-auto mt-4 max-w-2xl text-sm text-primary-200">
+          Tin mới và phân tích bảo mật mạng xã hội nằm tại{' '}
+          <Link href="/tin-tuc" className="font-bold text-gold-300 underline-offset-4 hover:underline">
+            trang Tin tức
+          </Link>
+          .
+        </p>
         <nav aria-label="Nhóm bài viết" className="mx-auto mt-8 flex max-w-3xl flex-wrap justify-center gap-3">
           {grouped.map((group) => (
             <a

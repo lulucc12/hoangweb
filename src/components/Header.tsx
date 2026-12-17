@@ -19,6 +19,7 @@ export default function Header() {
     { id: 'services', label: 'Dịch vụ', href: '/services' },
     { id: 'faq', label: 'FAQ', href: '/faq' },
     { id: 'blog', label: 'Bài viết', href: '/blog' },
+    { id: 'tin-tuc', label: 'Tin tức', href: '/tin-tuc' },
     { id: 'contact', label: 'Liên hệ', href: '/contact' },
   ];
 

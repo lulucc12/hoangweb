@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${baseUrl}/about`, priority: 0.7 },
     { url: `${baseUrl}/contact`, priority: 0.7 },
     { url: `${baseUrl}/blog`, priority: 0.7 },
+    { url: `${baseUrl}/tin-tuc`, priority: 0.8 },
     ...allBlogPosts.map((post) => ({
       url: `${baseUrl}/blog/${post.slug}`,
       priority: 0.6,
