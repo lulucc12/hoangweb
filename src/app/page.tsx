@@ -19,30 +19,81 @@ const caseCards = [
     title: 'Tài khoản Facebook bị vô hiệu hóa, bị đình chỉ 180 ngày',
     subtitle: 'Khôi phục tài khoản bị vô hiệu hóa do lỗi hệ thống hoặc báo cáo sai.',
     image: '/card-facebook-disabled.png',
+    href: '/services/mo-khoa-facebook-vo-hieu-hoa',
   },
   {
     title: 'Tài khoản bị hack / chiếm quyền',
     subtitle: 'Giải pháp nhanh cho tài khoản bị truy cập trái phép.',
     image: '/card-account-hacked.png',
+    href: '/services/khoi-phuc-facebook-bi-hack',
   },
   {
     title: 'Nội dung bị gỡ nhầm',
     subtitle: 'Hỗ trợ khiếu nại với nền tảng để phục hồi bài viết và uy tín.',
     image: '/card-content-removed.png',
+    href: '/services/defamation',
   },
   {
     title: 'Khủng hoảng truyền thông',
     subtitle: 'Ứng phó khi thông tin xấu lan truyền trên mạng xã hội.',
     image: '/card-crisis.png',
+    href: '/blog/khung-hoang-truyen-thong-24-gio-dau',
   },
   {
     title: 'Fanpage / Ads gặp sự cố',
     subtitle: 'Tư vấn xử lý khi quảng cáo, fanpage hoặc tài khoản quảng cáo bị hạn chế.',
     image: '/card-ads-issue.png',
+    href: '/services/mat-quyen-bm-tai-khoan-quang-cao',
   },
   {
     title: 'Danh tiếng cá nhân & thương hiệu',
     subtitle: 'Kiểm soát vi phạm, bóc phốt và sai lệch thông tin.',
+    image: '/card-reputation.png',
+    href: '/services/defamation',
+  },
+];
+
+const featuredArticles = [
+  {
+    title: 'Facebook bị đình chỉ 180 ngày: còn kịp kháng nghị không, giấy tờ cần khớp gì?',
+    excerpt: 'Còn trong hạn đếm ngược trên màn hình là còn cửa kháng nghị. Điều quyết định là giấy tờ khớp thông tin tài khoản và gửi đúng quy trình ngay từ lần đầu.',
+    href: '/blog/facebook-dinh-chi-180-ngay-khang-nghi',
+    tag: 'Đình chỉ 180 ngày',
+    image: '/card-facebook-disabled.png',
+  },
+  {
+    title: 'Giấy tờ không khớp tên, ngày sinh khi kháng nghị Facebook bị vô hiệu hóa: xử lý thế nào?',
+    excerpt: 'Lệch dấu, lệch thứ tự tên khác hẳn tài khoản mang tên người khác hoặc ngày sinh khai sai. Phân biệt đúng mức lệch trước khi gửi kháng nghị quyết định cơ hội còn lại.',
+    href: '/blog/giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook',
+    tag: 'Đình chỉ 180 ngày',
+    image: '/card-facebook-disabled.png',
+  },
+  {
+    title: 'Khóa Facebook 282, 956 là gì? Khác vô hiệu hóa vĩnh viễn thế nào?',
+    excerpt: '282 và 956 là cách cộng đồng gọi tắt theo số đuôi đường dẫn kiểm tra của Meta. Nhận biết đúng dạng khóa giúp bạn không đi nhầm hướng xử lý.',
+    href: '/blog/khoa-facebook-282-956-la-gi',
+    tag: 'Khóa 282 / 956',
+    image: '/card-facebook-disabled.png',
+  },
+  {
+    title: 'Facebook bị hack đổi email, số điện thoại: làm ngay trong giờ đầu tiên',
+    excerpt: 'Kẻ gian đổi email, số điện thoại chưa phải là hết đường. Email cũ của bạn thường nhận được thư hoàn tác, và trang khôi phục chính thức của Meta xử lý đúng tình huống này.',
+    href: '/blog/facebook-bi-hack-doi-email-so-dien-thoai',
+    tag: 'Bị hack',
+    image: '/card-account-hacked.png',
+  },
+  {
+    title: 'Mất quyền quản trị Fanpage, BM bị chuyển: phân biệt mất quyền, bị hack, bị Meta hạn chế',
+    excerpt: 'Mất quyền Fanpage, bị hack chiếm BM và bị Meta hạn chế tài sản trông giống nhau nhưng xử lý hoàn toàn khác nhau. Xác định đúng loại sự cố trước khi gửi bất kỳ yêu cầu nào.',
+    href: '/blog/mat-quyen-quan-tri-fanpage-bm',
+    tag: 'Fanpage & BM',
+    image: '/card-crisis.png',
+  },
+  {
+    title: 'Bị bóc phốt, xuyên tạc trên Facebook: giữ bằng chứng, lập vi bằng và khiếu nại thế nào?',
+    excerpt: 'Việc đầu tiên khi bị bóc phốt không phải là đăng bài đáp trả, mà là giữ bằng chứng. Bài đăng có thể bị xóa bất cứ lúc nào, và mọi con đường xử lý đều cần chứng cứ.',
+    href: '/blog/bi-boc-phot-xuyen-tac-giu-bang-chung',
+    tag: 'Bóc phốt / danh tiếng',
     image: '/card-reputation.png',
   },
 ];
@@ -77,7 +128,7 @@ export default function HomePage() {
         </div>
         <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {caseCards.map((card) => (
-            <div key={card.title} className="case-card reveal rounded-3xl border border-slate-200 bg-white p-5 shadow-sm overflow-hidden transition duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-gold-500/60">
+            <Link key={card.title} href={card.href} aria-label={`Xem chi tiết: ${card.title}`} className="case-card reveal block rounded-3xl border border-slate-200 bg-white p-5 shadow-sm overflow-hidden transition duration-300 hover:-translate-y-1.5 hover:shadow-xl hover:border-gold-500/60 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">
               <div className="mb-3 overflow-hidden rounded-3xl bg-white shadow-sm">
                 <img
                   src={card.image}
@@ -91,11 +142,35 @@ export default function HomePage() {
               </div>
               <h3 className="text-[17px] font-bold leading-7 text-slate-900 mb-1.5">{card.title}</h3>
               <p className="text-[15px] leading-7 text-slate-600">{card.subtitle}</p>
-              <Link href="/contact" className="mt-4 inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-primary-950 px-4 py-3 text-[15px] font-bold text-white transition hover:bg-primary-800">Tôi đang gặp tình huống này <span aria-hidden>→</span></Link>
-            </div>
+              <span className="mt-4 inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-primary-950 px-4 py-3 text-[15px] font-bold text-white">Tôi đang gặp tình huống này <span aria-hidden>→</span></span>
+            </Link>
           ))}
         </div>
       </div>
+
+      <section className="mx-auto mt-16 max-w-7xl px-4 sm:px-6 lg:px-8" aria-labelledby="bai-viet-noi-bat">
+        <div className="reveal flex flex-wrap items-end justify-between gap-4">
+          <div className="max-w-3xl">
+            <p className="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-gold-600">Bài viết / Hướng dẫn</p>
+            <h2 id="bai-viet-noi-bat" className="heading-luxe mb-3 text-2xl font-bold text-slate-900 md:text-3xl">Đọc hướng dẫn theo đúng tình huống của bạn</h2>
+            <p className="text-base leading-8 text-slate-600">Bấm vào từng thẻ để mở bài chi tiết. Ưu tiên các bài về khóa, đình chỉ 180 ngày mà khách đang gặp nhiều nhất.</p>
+          </div>
+          <Link href="/blog" className="inline-flex min-h-[52px] items-center gap-2 rounded-xl border-2 border-primary-950 px-5 py-3 text-[15px] font-bold text-primary-950 transition hover:bg-primary-950 hover:text-white">Xem tất cả bài viết <span aria-hidden>→</span></Link>
+        </div>
+        <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {featuredArticles.map((article) => (
+            <Link key={article.href} href={article.href} aria-label={`Đọc bài: ${article.title}`} className="case-card reveal group block overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:border-gold-500/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">
+              <img src={article.image} alt="" className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
+              <div className="p-5">
+                <span className="mb-3 inline-block rounded-full bg-primary-50 px-3 py-1 text-xs font-bold text-primary-800">{article.tag}</span>
+                <h3 className="mb-2 text-[17px] font-bold leading-7 text-slate-900 group-hover:text-primary-800">{article.title}</h3>
+                <p className="text-[15px] leading-7 text-slate-600">{article.excerpt}</p>
+                <span className="mt-4 inline-flex min-h-[48px] items-center gap-2 rounded-xl bg-gold-500 px-4 py-3 text-[15px] font-bold text-primary-950">Đọc bài hướng dẫn <span aria-hidden>→</span></span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
       <ServiceFocusSection />
       <ContractInvoiceSection />
       <TrustSection />

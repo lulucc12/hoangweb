@@ -10,7 +10,7 @@ export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [showEmergency, setShowEmergency] = useState(false);
   const pathname = usePathname();
-  const currentPage = pathname === '/' ? 'home' : pathname.slice(1);
+  const currentPage = pathname === '/' ? 'home' : pathname.split('/')[1];
 
   const navItems = [
     { id: 'home', label: 'Trang chủ', href: '/' },
@@ -18,7 +18,7 @@ export default function Header() {
     { id: 'process', label: 'Quy trình', href: '/process' },
     { id: 'services', label: 'Dịch vụ', href: '/services' },
     { id: 'faq', label: 'FAQ', href: '/faq' },
-    { id: 'blog', label: 'Case Study', href: '/blog' },
+    { id: 'blog', label: 'Bài viết', href: '/blog' },
     { id: 'contact', label: 'Liên hệ', href: '/contact' },
   ];
 

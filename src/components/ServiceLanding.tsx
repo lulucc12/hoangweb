@@ -327,19 +327,20 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
         <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <h2 className="heading-luxe mb-8 flex items-center gap-3 text-3xl font-bold text-primary-900">
             <BookOpen className="h-7 w-7 shrink-0 text-gold-600" aria-hidden="true" />
-            Đọc thêm để tự đánh giá trước
+            Bài viết liên quan — bấm thẻ để đọc chi tiết
           </h2>
           <div className="grid gap-5 md:grid-cols-2">
             {page.blogLinks.map((blog) => (
               <Link
                 key={blog.slug}
                 href={`/blog/${blog.slug}`}
-                className="card-luxe group rounded-2xl border border-neutral-200 p-6"
+                className="card-luxe group block rounded-2xl border border-neutral-200 p-6 transition hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500"
+                aria-label={`Đọc bài: ${blog.title}`}
               >
                 <h3 className="mb-2 text-lg font-bold leading-7 text-primary-900 group-hover:text-primary-700">{blog.title}</h3>
                 <p className="mb-4 text-sm leading-7 text-neutral-600">{blog.note}</p>
                 <span className="inline-flex items-center gap-1.5 text-sm font-bold text-gold-600">
-                  Đọc bài viết
+                  Đọc bài hướng dẫn
                   <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </span>
               </Link>
@@ -347,6 +348,12 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
           </div>
         </div>
       </section>
+
+      <div className="mx-auto max-w-5xl px-4 pb-12 sm:px-6 lg:px-8">
+        <Link href="/blog" className="inline-flex min-h-[52px] items-center gap-2 rounded-xl border-2 border-primary-950 px-5 py-3 text-[15px] font-bold text-primary-950 transition hover:bg-primary-950 hover:text-white">
+          Xem tất cả bài viết / hướng dẫn <ArrowRight className="h-4 w-4" aria-hidden="true" />
+        </Link>
+      </div>
 
       {/* Dịch vụ liên quan + liên kết nội bộ */}
       <section className="bg-white py-12 md:py-16">
