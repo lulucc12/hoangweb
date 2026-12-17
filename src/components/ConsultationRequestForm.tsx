@@ -3,6 +3,7 @@
 import { useState, FormEvent } from 'react';
 import { MessageCircle, Zap, Loader2, Shield } from 'lucide-react';
 import { logActivity } from '@/lib/activity';
+import { trackEvent } from '@/lib/analytics';
 
 interface ConsultationRequestFormProps {
   source?: string;
@@ -44,11 +45,15 @@ export default function ConsultationRequestForm({ source = 'Trang Chủ', classN
     openZalo(zaloMessage);
 
     try {
-      await fetch('/api/contact', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload),
       });
+      if (response.ok) {
+        // Chỉ ghi loại form, không gửi dữ liệu khách lên Analytics.
+        trackEvent('generate_lead', { form_type: 'consultation' });
+      }
     } catch {
       // If webhook fails, still open Zalo so user can contact directly.
     }

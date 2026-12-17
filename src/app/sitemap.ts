@@ -1,12 +1,16 @@
 import { MetadataRoute } from 'next';
 import { allBlogPosts } from '@/lib/blog-posts';
+import { servicePages } from '@/lib/service-pages';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.crisisshield.biz.vn';
   return [
     { url: baseUrl, priority: 1 },
     { url: `${baseUrl}/services`, priority: 0.9 },
-    { url: `${baseUrl}/services/defamation`, priority: 0.9 },
+    ...servicePages.map((page) => ({
+      url: `${baseUrl}${page.path}`,
+      priority: 0.9,
+    })),
     { url: `${baseUrl}/process`, priority: 0.8 },
     { url: `${baseUrl}/faq`, priority: 0.8 },
     { url: `${baseUrl}/about`, priority: 0.7 },

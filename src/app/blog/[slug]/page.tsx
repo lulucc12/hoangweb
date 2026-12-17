@@ -77,6 +77,18 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         ))}
       </div>
 
+      {post.serviceLink && (
+        <section className="mt-14 rounded-2xl border border-primary-200 bg-primary-50 p-8">
+          <h2 className="text-2xl font-bold text-primary-900 mb-3">Dịch vụ liên quan</h2>
+          <p className="text-neutral-700 leading-relaxed mb-6">
+            Nếu tình huống của bạn phức tạp hơn các bước tự xử lý trong bài, xem trang dịch vụ tương ứng để biết phạm vi hỗ trợ, quy trình và giới hạn thật trước khi quyết định.
+          </p>
+          <Link href={post.serviceLink.href} className="inline-block rounded-xl bg-primary-900 px-5 py-3 font-semibold text-white">
+            {post.serviceLink.label}
+          </Link>
+        </section>
+      )}
+
       <aside className="mt-14 rounded-2xl bg-primary-900 p-8 text-white">
         <h2 className="text-2xl font-bold mb-3">Bạn đang gặp đúng tình huống này?</h2>
         <p className="text-primary-100 leading-relaxed mb-6">

@@ -1,12 +1,5 @@
-import type { Metadata } from "next";
-import { createMetadata } from "@/lib/seo";
-
-export const metadata: Metadata = createMetadata({
-  title: "Khiếu nại bóc phốt, tin đồn sai sự thật trên mạng xã hội",
-  description: "Hỗ trợ đánh giá bằng chứng, soạn hồ sơ khiếu nại nội dung bóc phốt, xuyên tạc, tin đồn sai sự thật và bảo vệ danh tiếng cá nhân, doanh nghiệp.",
-  path: "/services/defamation",
-});
-
+// Metadata của trang này khai báo trong page.tsx qua createMetadata
+// (dữ liệu tại src/lib/service-pages.ts), giữ nguyên URL /services/defamation.
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <>{children}</>;
 }

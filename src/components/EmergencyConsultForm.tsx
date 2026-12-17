@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, FormEvent } from 'react';
 import { Phone, MessageCircle, Zap, X, Loader2, Shield } from 'lucide-react';
 import { logActivity } from '@/lib/activity';
+import { trackEvent } from '@/lib/analytics';
 import { ContactActionLink } from '@/components/ContactActionLink';
 
 export default function EmergencyConsultForm() {
@@ -47,7 +48,7 @@ export default function EmergencyConsultForm() {
 
     try {
       // Gửi webhook Telegram ngầm
-      await fetch('/api/contact', {
+      const response = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
@@ -58,6 +59,10 @@ export default function EmergencyConsultForm() {
           source: 'Emergency Form - Trang chủ',
         }),
       });
+      if (response.ok) {
+        // Chỉ ghi loại form, không gửi dữ liệu khách lên Analytics.
+        trackEvent('generate_lead', { form_type: 'emergency' });
+      }
     } catch {
       // Ignore webhook errors, continue to open Zalo
     }

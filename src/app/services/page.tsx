@@ -1,10 +1,11 @@
 'use client';
 
 import Link from 'next/link';
-import { Phone, MessageCircle, Check, Shield, FileText, Gavel, Target, Clock, AlertCircle } from 'lucide-react';
+import { Phone, MessageCircle, Check, Shield, FileText, Gavel, Target, Clock, AlertCircle, ArrowRight } from 'lucide-react';
 import Disclaimer from '@/components/Disclaimer';
 import QuickContactCta from '@/components/QuickContactCta';
 import { ContactActionLink } from '@/components/ContactActionLink';
+import { servicePages } from '@/lib/service-pages';
 
 export default function ServicesPage() {
   const platformProcedures = [
@@ -134,22 +135,35 @@ export default function ServicesPage() {
 
       <section className="py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="rounded-[2rem] border border-primary-100 bg-primary-50 p-8 md:p-10 shadow-subtle flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-            <div>
-              <div className="inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-sm font-semibold text-primary-800 mb-4">
-                <AlertCircle className="w-4 h-4" />
-                Chuyên mục hỗ trợ đặc thù
-              </div>
-              <h2 className="text-2xl md:text-3xl font-bold text-primary-900 mb-3">
-                Hỗ trợ khiếu nại xử lý bài viết bóc phốt và tin đồn thất thiệt
-              </h2>
-              <p className="text-neutral-600 max-w-2xl">
-                Nếu nội dung sai sự thật, tin đồn xuyên tạc hoặc bài viết bóc phốt đang gây ảnh hưởng, hãy xem trang chuyên biệt để biết cách tiếp cận phù hợp.
-              </p>
+          <div className="mb-10 max-w-3xl">
+            <div className="inline-flex items-center gap-2 rounded-full bg-primary-100 px-3 py-1 text-sm font-semibold text-primary-800 mb-4">
+              <AlertCircle className="w-4 h-4" />
+              Chọn đúng tình huống của bạn
             </div>
-            <Link href="/services/defamation" className="inline-flex items-center justify-center rounded-xl bg-primary-800 px-5 py-3 font-semibold text-white hover:bg-primary-900">
-              Xem trang chuyên sâu
-            </Link>
+            <h2 className="text-2xl md:text-3xl font-bold text-primary-900 mb-3">
+              Năm tình huống thường gặp, mỗi tình huống một hướng xử lý riêng
+            </h2>
+            <p className="text-neutral-600">
+              Mở khóa tài khoản bị vô hiệu hóa, khôi phục Facebook bị hack, mất quyền Fanpage, mất quyền BM/tài khoản quảng cáo hay gỡ bài bóc phốt bôi nhọ — xem trang chuyên biệt để biết giấy tờ cần chuẩn bị và lỗi cần tránh trước khi gửi hồ sơ.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {servicePages.map((service) => (
+              <Link
+                key={service.slug}
+                href={service.path}
+                className="card-luxe group rounded-2xl border border-neutral-200 p-6 md:p-7"
+              >
+                <h3 className="text-lg font-bold leading-7 text-primary-900 mb-2 group-hover:text-primary-700">
+                  {service.cardTitle}
+                </h3>
+                <p className="text-sm leading-7 text-neutral-600 mb-4">{service.cardDescription}</p>
+                <span className="inline-flex items-center gap-1.5 text-sm font-bold text-gold-600">
+                  Xem hướng xử lý
+                  <ArrowRight className="w-4 h-4" />
+                </span>
+              </Link>
+            ))}
           </div>
         </div>
       </section>

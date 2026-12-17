@@ -16,6 +16,10 @@ export type BlogPost = {
   intro: string[];
   sections: BlogSection[];
   related: string[];
+  serviceLink?: {
+    href: string;
+    label: string;
+  };
 };
 
 export const blogPosts: BlogPost[] = [
@@ -474,6 +478,519 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     related: ['bi-boc-phot-xuyen-tac-giu-bang-chung', 'go-review-xau-danh-gia-ao'],
+  },
+  {
+    slug: 'giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook',
+    title: 'Giấy tờ không khớp tên, ngày sinh khi kháng nghị Facebook bị vô hiệu hóa: xử lý thế nào?',
+    description: 'Giấy tờ lệch tên hoặc ngày sinh so với tài khoản Facebook bị vô hiệu hóa vẫn có cách chuẩn bị hồ sơ kháng nghị đúng kênh chính thức, và những việc tuyệt đối không làm để tránh mất cơ hội.',
+    excerpt: 'Lệch dấu, lệch thứ tự tên khác hẳn tài khoản mang tên người khác hoặc ngày sinh khai sai. Phân biệt đúng mức lệch trước khi gửi kháng nghị quyết định cơ hội còn lại.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/card-facebook-disabled.png',
+    keywords: ['giấy tờ không khớp facebook', 'kháng nghị facebook lệch ngày sinh', 'facebook bị vô hiệu hóa giấy tờ không khớp tên'],
+    intro: [
+      'Trả lời ngay: giấy tờ không khớp không tự động nghĩa là hết cơ hội, nhưng mức độ lệch quyết định rất nhiều. Lệch dấu tiếng Việt, lệch thứ tự họ tên hoặc tên thường gọi gần với tên thật thường dễ giải trình hơn nhiều so với tài khoản mang tên hoàn toàn khác, biệt danh không liên quan, hoặc ngày sinh khai sai hẳn so với giấy tờ.',
+      'Điều không được làm là sửa ảnh giấy tờ, mượn giấy tờ của người khác hay tạo giấy tờ giả để cho khớp. Việc đó biến một hồ sơ yếu thành hồ sơ không trung thực và có thể làm mất luôn cơ hội xem xét lại. Cách đúng là nộp giấy tờ thật của chính chủ tài khoản, kèm giải trình ngắn gọn nếu màn hình kháng nghị có ô trình bày.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Đối chiếu chính xác điểm lệch trước khi gửi',
+        bullets: [
+          'Tên hiển thị trên tài khoản so với họ tên trên giấy tờ: lệch dấu, lệch thứ tự, thiếu tên đệm hay khác hẳn?',
+          'Ngày sinh trên tài khoản so với giấy tờ: lệch ngày tháng, lệch năm hay sai hoàn toàn?',
+          'Tài khoản từng đổi tên hợp pháp, đổi tên sau kết hôn hoặc dùng tên thường gọi trong thời gian dài không?',
+          'Màn hình kháng nghị đang yêu cầu gì: video selfie, tải giấy tờ, hay cả hai, và còn bao nhiêu thời gian để gửi?',
+        ],
+        paragraphs: ['Chụp lại màn hình thông báo đình chỉ hoặc vô hiệu hóa, gồm lý do và hạn kháng nghị nếu có. Đây là căn cứ để chọn đúng cách chuẩn bị thay vì gửi thử nhiều lần.'],
+      },
+      {
+        heading: 'Bước 2: Chuẩn bị giấy tờ thật khớp nhất có thể',
+        bullets: [
+          'Một giấy tờ tùy thân do cơ quan nhà nước cấp của chính chủ tài khoản, còn hiệu lực, chụp rõ bốn góc trên nền phẳng, đủ sáng, không lóa, không cắt mất thông tin.',
+          'Nếu đã đổi tên hợp pháp, chuẩn bị thêm giấy tờ thể hiện việc đổi tên để chứng minh tên cũ và tên mới là cùng một người, phòng khi được yêu cầu bổ sung.',
+          'Nếu được yêu cầu quay video selfie, để khuôn mặt rõ trong khung hình, không đeo khẩu trang hay kính râm, làm đúng hướng dẫn xoay đầu trên màn hình.',
+          'Không nộp ảnh chụp lại màn hình, ảnh đã qua chỉnh sửa hay giấy tờ của người thân. Giấy tờ chỉ nộp trực tiếp trong quy trình của Meta, không gửi cho người lạ qua tin nhắn.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Gửi kháng nghị qua kênh chính thức, giải trình ngắn và thật',
+        paragraphs: [
+          'Đường chính thức là nút kháng nghị hiện ngay trên màn hình đăng nhập hoặc mục chất lượng tài khoản nếu bạn còn vào được. Dùng thiết bị và mạng quen thuộc, hoàn tất mọi bước xác minh trong một lần ngồi, không bỏ dở giữa chừng.',
+          'Nếu có ô trình bày, viết ngắn gọn đúng sự thật: tài khoản thuộc về bạn, điểm lệch nằm ở đâu và vì sao, ví dụ tên trên tài khoản là tên thường gọi hoặc ngày sinh từng nhập sai, đồng thời đề nghị xem xét lại. Không viết dài dòng, không kể câu chuyện mâu thuẫn với giấy tờ đã nộp. Gửi xong chụp lại màn hình xác nhận và theo dõi email liên kết, kể cả mục thư rác.',
+          'Nếu hồ sơ lệch thông tin khiến bạn không chắc nên gửi thế nào cho đúng ngay lần đầu, trang dịch vụ mở khóa Facebook bị vô hiệu hóa của Crisis Shield trình bày phạm vi hỗ trợ rà soát hồ sơ trước khi gửi và giới hạn thật của việc này.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm mất cơ hội',
+        bullets: [
+          'Chỉnh sửa ảnh giấy tờ hoặc dùng giấy tờ của người khác để cho khớp tên, ngày sinh.',
+          'Gửi nhiều hồ sơ với thông tin giải trình mâu thuẫn nhau trong lúc hồ sơ trước chưa có kết quả.',
+          'Đăng nhập từ thiết bị lạ, mạng lạ hoặc bật VPN khi gửi kháng nghị.',
+          'Ảnh giấy tờ mờ, lóa, cắt mất góc khiến hệ thống không đọc được thông tin.',
+          'Nhờ người lạ đăng nhập hộ và đưa mật khẩu, mã xác thực cho họ.',
+          'Chờ tới sát hạn kháng nghị mới bắt đầu chuẩn bị giấy tờ.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định cuối cùng thuộc về Meta. Tài khoản mang tên khác hẳn giấy tờ hoặc ngày sinh sai hoàn toàn có cơ hội thấp hơn rõ rệt, và không đơn vị nào cam kết chắc chắn mở được, cũng không ai sửa được thông tin trên hệ thống của Meta thay bạn. Việc làm được là nộp hồ sơ thật, khớp nhất có thể, giải trình trung thực và đúng kênh chính thức ngay từ lần đầu.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí hỗ trợ rà soát hồ sơ, nếu bạn cần, được báo riêng qua tin nhắn sau khi đánh giá mức lệch thông tin và trạng thái tài khoản.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khoa-facebook-282-956-la-gi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa' },
+  },
+  {
+    slug: 'khang-nghi-facebook-bi-tu-choi-con-duong-nao',
+    title: 'Kháng nghị Facebook bị từ chối: còn đường nào không, khi nào nên dừng?',
+    description: 'Kháng nghị Facebook bị từ chối chưa chắc đã hết đường nếu màn hình còn lựa chọn xem xét lại. Cách đọc đúng thông báo, tránh biểu mẫu cũ và biết khi nào nên dừng để bảo vệ tài sản còn lại.',
+    excerpt: 'Điểm quyết định không nằm ở lời hứa của dịch vụ nào, mà ở thông báo trên màn hình của bạn: còn nút xem xét lại hay đã là quyết định cuối cùng của Meta.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/card-facebook-disabled.png',
+    keywords: ['kháng nghị facebook bị từ chối', 'facebook vô hiệu hóa vĩnh viễn còn kháng nghị được không', 'kháng nghị facebook không thành công'],
+    intro: [
+      'Trả lời ngay: còn đường hay không phụ thuộc vào thông báo Meta gửi cho chính tài khoản của bạn. Nếu màn hình đăng nhập hoặc mục chất lượng tài khoản còn hiện lựa chọn yêu cầu xem xét lại, bổ sung thông tin hay kháng nghị thêm, bạn vẫn còn một lượt chính thức và cần chuẩn bị kỹ hơn lần trước. Nếu thông báo ghi rõ tài khoản đã bị vô hiệu hóa vĩnh viễn và không thể yêu cầu xem xét lại, thì không còn kênh chính thức nào để gửi tiếp.',
+      'Phân biệt hai trạng thái này trước khi làm bất cứ việc gì khác. Rất nhiều người mất tiền cho những lời hứa mở khóa sau quyết định cuối, trong khi việc cần làm lúc đó là bảo vệ Fanpage, BM và dữ liệu khách hàng còn lại.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Đọc kỹ thông báo từ chối và chụp lại toàn bộ',
+        bullets: [
+          'Đăng nhập trên thiết bị quen, mạng quen và chụp toàn bộ màn hình thông báo, gồm lý do và các nút lựa chọn còn hiển thị.',
+          'Kiểm tra email liên kết, kể cả mục thư rác, để xem Meta có gửi thư giải thích lý do hoặc hướng dẫn bổ sung không.',
+          'Nếu còn vào được phần nào của tài khoản, kiểm tra mục chất lượng tài khoản để xem trạng thái và lựa chọn xem xét lại còn mở không.',
+          'Ghi lại bạn đã gửi gì ở lần kháng nghị trước: giấy tờ nào, thông tin có khớp tài khoản không, video selfie có hoàn tất không.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Nếu còn lượt xem xét lại, sửa đúng điểm yếu của lần trước',
+        paragraphs: [
+          'Lượt xem xét lại còn mở là cơ hội chính thức cuối cùng cần dùng cẩn thận. Rà soát lại nguyên nhân có thể khiến lần trước bị từ chối: giấy tờ lệch tên hoặc ngày sinh, ảnh mờ cắt góc, video selfie không rõ mặt, giải trình mâu thuẫn, hoặc gửi từ thiết bị và mạng lạ.',
+          'Chuẩn bị lại giấy tờ thật của chính chủ tài khoản, chụp rõ bốn góc; quay video selfie đủ sáng, rõ mặt theo đúng hướng dẫn; nếu có ô trình bày, viết ngắn gọn, đúng sự thật và nhất quán với giấy tờ. Gửi một lần qua đúng nút trên màn hình hoặc mục chất lượng tài khoản, rồi chờ kết quả thay vì gửi chồng nhiều hồ sơ.',
+          'Trang dịch vụ mở khóa Facebook bị vô hiệu hóa của Crisis Shield trình bày cách đội ngũ rà soát hồ sơ trước khi gửi và những giới hạn thật cần biết trước khi quyết định.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Nếu đã là quyết định cuối, chuyển sang bảo vệ tài sản còn lại',
+        bullets: [
+          'Kiểm tra Fanpage, BM và tài khoản quảng cáo: còn người quản trị hợp lệ nào khác giữ toàn quyền không, nếu có hãy rà soát và củng cố quyền ngay.',
+          'Sao lưu dữ liệu khách hàng, nội dung và tài liệu vận hành còn truy cập được qua các kênh hợp lệ khác.',
+          'Thông báo cho khách hàng, đối tác về kênh liên hệ chính thức còn hoạt động để tránh kẻ gian mạo danh tài khoản đã mất.',
+          'Không tạo tài khoản giả danh tính hoặc dùng danh tính người khác để né quyết định của Meta; việc này có thể khiến tài sản liên quan bị xử lý tiếp.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm mất cơ hội hoặc mất thêm tiền',
+        bullets: [
+          'Tin lời hứa mở được tài khoản đã bị vô hiệu hóa vĩnh viễn nhờ quan hệ nội bộ hoặc công cụ riêng.',
+          'Gửi hồ sơ vào các liên kết biểu mẫu cũ đã đóng, hoặc trang giả mạo thu thập giấy tờ và mật khẩu.',
+          'Đưa mật khẩu, mã xác thực hoặc ảnh giấy tờ tùy thân cho người lạ qua tin nhắn.',
+          'Gửi lại y nguyên hồ sơ đã bị từ chối mà không sửa điểm yếu nào.',
+          'Bỏ mặc Fanpage và BM không còn người giữ toàn quyền trong lúc mải tìm cách mở tài khoản cá nhân.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và khi nào nên dừng',
+        paragraphs: [
+          'Quyết định cuối cùng thuộc về Meta. Khi thông báo đã ghi rõ không thể yêu cầu xem xét lại và không còn nút kháng nghị nào trên màn hình, đó là lúc nên dừng việc gửi hồ sơ và dừng trả tiền cho bất kỳ lời hứa mở khóa nào. Không đơn vị nào cam kết chắc chắn đảo ngược được quyết định cuối của nền tảng.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu bạn chưa chắc tài khoản của mình còn lượt xem xét lại hay không, chi phí hỗ trợ đánh giá trạng thái và rà soát hồ sơ được báo riêng qua tin nhắn sau khi xem màn hình thông báo của bạn.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khoa-facebook-282-956-la-gi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa' },
+  },
+  {
+    slug: 'facebook-bi-hack-mat-ca-email-so-dien-thoai',
+    title: 'Facebook bị hack mất cả email lẫn số điện thoại: còn lấy lại được không?',
+    description: 'Facebook bị hack và bị đổi cả email lẫn số điện thoại vẫn còn đường khôi phục qua thư hoàn tác ở email cũ, trang facebook.com/hacked và xác minh danh tính. Các bước làm đúng thứ tự.',
+    excerpt: 'Mất cả email lẫn số điện thoại trên tài khoản chưa phải dấu chấm hết. Email cũ, thiết bị quen và giấy tờ khớp tài khoản là ba chìa khóa còn lại.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/card-account-hacked.png',
+    keywords: ['facebook bị hack mất email số điện thoại', 'lấy lại facebook không còn email', 'facebook bị hack đổi hết thông tin'],
+    intro: [
+      'Trả lời ngay: vẫn còn khả năng lấy lại, kể cả khi kẻ gian đã đổi cả email và số điện thoại trên tài khoản. Ba thứ còn giúp được bạn là hộp thư của email cũ từng gắn với tài khoản, thiết bị bạn vẫn dùng để đăng nhập trước đây, và giấy tờ tùy thân khớp thông tin tài khoản để xác minh danh tính khi hệ thống yêu cầu.',
+      'Khả năng thành công giảm dần theo thời gian kẻ gian kiểm soát tài khoản, nên hãy xử lý ngay và chỉ qua kênh chính thức của Meta, theo đúng thứ tự dưới đây.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Kiểm tra email cũ để tìm thư hoàn tác',
+        paragraphs: ['Khi email của tài khoản bị thay đổi, Facebook gửi thư thông báo tới địa chỉ email cũ kèm liên kết để hoàn tác việc đổi email và bảo vệ tài khoản. Mở hộp thư của email cũ, kiểm tra cả mục thư rác và quảng cáo. Trước khi bấm bất kỳ liên kết nào, kiểm tra kỹ người gửi thuộc tên miền của Facebook hoặc Meta; nếu không chắc thư là thật, đừng bấm và chuyển thẳng sang bước tiếp theo.'],
+      },
+      {
+        heading: 'Bước 2: Vào facebook.com/hacked trên thiết bị quen',
+        paragraphs: [
+          'Dùng điện thoại hoặc máy tính bạn từng đăng nhập Facebook trước đây, mạng quen thuộc, tắt VPN nếu đang bật. Thiết bị quen giúp hệ thống nhận diện bạn tốt hơn trong quy trình khôi phục.',
+          'Nếu không còn nhận được mã qua email hay tin nhắn nào trên tài khoản, vào facebook.com/login/identify để tìm tài khoản, rồi chọn lựa chọn cho biết bạn không dùng được các cách xác minh đang hiển thị. Hệ thống có thể yêu cầu một email mới do chính bạn kiểm soát để liên lạc, kèm xác minh danh tính bằng video selfie hoặc giấy tờ tùy thân khớp thông tin tài khoản.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Chuẩn bị bằng chứng và giấy tờ khớp tài khoản',
+        bullets: [
+          'Giấy tờ tùy thân do cơ quan nhà nước cấp của chính chủ tài khoản, chụp rõ bốn góc, tên và ngày sinh khớp thông tin trên tài khoản càng tốt.',
+          'Email mới do bạn kiểm soát hoàn toàn, chưa từng gắn với tài khoản lạ, để nhận liên lạc trong quá trình xác minh.',
+          'Ảnh chụp màn hình thông báo đổi email, đổi mật khẩu hoặc đăng nhập lạ nếu bạn còn lưu.',
+          'Danh sách Fanpage, BM và tài khoản quảng cáo liên quan để rà soát quyền ngay sau khi lấy lại được tài khoản.',
+        ],
+      },
+      {
+        heading: 'Bước 4: Lấy lại xong phải khóa chặt và rà soát tài sản',
+        bullets: [
+          'Đổi mật khẩu mới, không dùng lại mật khẩu của nơi khác; đăng xuất mọi thiết bị lạ.',
+          'Bật xác thực hai yếu tố bằng phương thức của chính bạn và lưu mã khôi phục ở nơi an toàn.',
+          'Kiểm tra email, số điện thoại liên kết và gỡ mọi thông tin của kẻ gian.',
+          'Rà soát quyền quản trị Fanpage, BM, tài khoản quảng cáo và gỡ người lạ khỏi mọi tài sản.',
+          'Báo cho bạn bè, khách hàng biết tài khoản từng bị chiếm để họ cảnh giác với tin nhắn vay tiền hoặc gửi liên kết lạ.',
+        ],
+        paragraphs: ['Nếu bạn cần người đồng hành rà soát từng bước trong lúc tài khoản đang bị chiếm, trang dịch vụ khôi phục Facebook bị hack của Crisis Shield trình bày phạm vi hỗ trợ và giới hạn thật của quy trình này.'],
+      },
+      {
+        heading: 'Lỗi thường gặp làm mất cơ hội',
+        bullets: [
+          'Đưa mã xác thực cho người tự xưng là hỗ trợ Facebook hoặc dịch vụ lấy lại tài khoản.',
+          'Bấm liên kết trong thư giả mạo rồi nhập mật khẩu, khiến kẻ gian chiếm thêm email của bạn.',
+          'Chờ nhiều ngày mới xử lý, để kẻ gian đổi hết thông tin và bật xác thực hai yếu tố của họ.',
+          'Chỉ đổi mật khẩu sau khi lấy lại mà không đăng xuất thiết bị lạ, không rà soát quyền Fanpage và BM.',
+          'Dùng giấy tờ của người khác hoặc giấy tờ đã chỉnh sửa khi hệ thống yêu cầu xác minh danh tính.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Khôi phục thành công phụ thuộc vào việc bạn còn giữ được email cũ, thiết bị quen hay giấy tờ khớp tài khoản hay không, và quyết định cuối cùng thuộc về Meta. Không ai ngoài Meta mở được tài khoản của bạn bằng một nút bấm riêng; ai cam kết chắc chắn lấy lại được trong mọi trường hợp đều đáng ngờ.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí hỗ trợ đồng hành khôi phục được báo riêng qua tin nhắn sau khi đánh giá tình trạng tài khoản và những gì bạn còn giữ được.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'mat-quyen-quan-tri-fanpage-bm'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack' },
+  },
+  {
+    slug: 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook',
+    title: 'Dấu hiệu lừa đảo dịch vụ lấy lại tài khoản Facebook: đòi mật khẩu, mã xác thực, cọc trước',
+    description: 'Nhận diện dịch vụ lấy lại tài khoản Facebook lừa đảo qua các dấu hiệu đòi mật khẩu, mã xác thực, đặt cọc trước và cam kết chắc chắn. Cách dừng lại an toàn nếu đã lỡ đưa thông tin.',
+    excerpt: 'Meta không bao giờ hỏi mật khẩu hay mã xác thực của bạn qua tin nhắn. Bất kỳ dịch vụ nào đòi hai thứ đó đều là dấu hiệu phải dừng ngay.',
+    category: 'Khôi phục tài khoản',
+    readTime: '6 phút',
+    image: '/card-account-hacked.png',
+    keywords: ['lừa đảo lấy lại tài khoản facebook', 'dịch vụ mở khóa facebook lừa đảo', 'đòi mã xác thực facebook'],
+    intro: [
+      'Trả lời ngay: ba dấu hiệu phải dừng ngay là đòi mật khẩu, đòi mã xác thực gửi về điện thoại hoặc email của bạn, và đòi đặt cọc trước kèm cam kết chắc chắn lấy lại được. Không quy trình chính thức nào của Meta cần bạn đưa mật khẩu hay mã xác thực cho một người thứ ba; ai có hai thứ đó là có thể chiếm luôn tài khoản của bạn.',
+      'Khi tài khoản bị khóa hoặc bị hack, tâm lý hoảng loạn khiến nhiều người mất thêm tiền và mất luôn quyền kiểm soát tài khoản vào tay kẻ lừa đảo. Bài này giúp bạn nhận diện sớm và biết cách xử lý nếu đã lỡ đưa thông tin.',
+    ],
+    sections: [
+      {
+        heading: 'Các dấu hiệu lừa đảo thường gặp',
+        bullets: [
+          'Đòi mật khẩu hiện tại, mật khẩu cũ hoặc mã xác thực hai yếu tố để đăng nhập hộ.',
+          'Đòi đặt cọc trước một phần hoặc toàn bộ phí, chỉ nhận chuyển khoản vào tài khoản cá nhân, hối thúc chuyển ngay.',
+          'Cam kết chắc chắn mở được mọi dạng khóa, kể cả vô hiệu hóa vĩnh viễn, trong thời gian rất ngắn.',
+          'Tự xưng có quan hệ nội bộ Meta, có công cụ riêng hoặc kênh ưu tiên không công khai.',
+          'Gửi liên kết đăng nhập, biểu mẫu lạ yêu cầu nhập mật khẩu, mã xác thực hoặc tải giấy tờ tùy thân lên trang không thuộc tên miền của Meta.',
+          'Ép bạn giữ bí mật, không cho hỏi thêm, hoặc dọa tài khoản sẽ mất vĩnh viễn nếu không trả tiền ngay.',
+          'Trang cá nhân mới lập, không thông tin liên hệ rõ ràng, dùng ảnh chụp tin nhắn và đánh giá không kiểm chứng được để tạo niềm tin.',
+        ],
+      },
+      {
+        heading: 'Dịch vụ nghiêm túc sẽ làm việc thế nào',
+        paragraphs: [
+          'Một đơn vị nghiêm túc sẽ hỏi về trạng thái tài khoản và màn hình thông báo để đánh giá trước, giải thích quy trình đi qua kênh chính thức của Meta, nói rõ giới hạn thật rằng quyết định cuối cùng thuộc về nền tảng và không cam kết chắc chắn kết quả. Họ không cần mật khẩu hay mã xác thực của bạn; mọi bước xác minh danh tính đều do chính bạn thực hiện trên thiết bị của bạn.',
+          'Chi phí, nếu có, cần được báo rõ ràng trước khi bắt đầu và gắn với phạm vi công việc cụ thể như rà soát hồ sơ, chuẩn bị giấy tờ, đồng hành từng bước. Trang dịch vụ khôi phục Facebook bị hack của Crisis Shield trình bày phạm vi hỗ trợ theo đúng nguyên tắc này.',
+        ],
+      },
+      {
+        heading: 'Nếu đã lỡ đưa mật khẩu hoặc mã xác thực, làm ngay',
+        bullets: [
+          'Đổi mật khẩu Facebook ngay trên thiết bị của bạn nếu còn đăng nhập được, đồng thời đổi mật khẩu email liên kết nếu dùng chung mật khẩu.',
+          'Đăng xuất mọi thiết bị lạ trong mục nơi bạn đã đăng nhập và bật xác thực hai yếu tố của chính bạn.',
+          'Kiểm tra email, số điện thoại liên kết và quyền quản trị Fanpage, BM; gỡ thông tin và người lạ.',
+          'Lưu lại toàn bộ tin nhắn, số tài khoản nhận tiền và biên lai chuyển khoản làm bằng chứng.',
+          'Nếu đã chuyển tiền, liên hệ ngân hàng của bạn để hỏi khả năng hỗ trợ tra soát và cân nhắc trình báo cơ quan chức năng khi có dấu hiệu lừa đảo chiếm đoạt.',
+          'Báo cáo tài khoản, trang của kẻ lừa đảo với nền tảng qua chức năng báo cáo chính thức.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp khiến nạn nhân mất thêm',
+        bullets: [
+          'Tiếp tục chuyển thêm tiền khi kẻ lừa đảo nói cần thêm phí để hoàn tất hoặc để rút lại khoản cọc.',
+          'Đưa tiếp giấy tờ tùy thân, ảnh selfie cầm giấy tờ cho người lạ, tạo rủi ro bị dùng danh tính vào việc khác.',
+          'Xóa hết tin nhắn vì xấu hổ, làm mất bằng chứng khi cần trình báo.',
+          'Nhờ một dịch vụ khác hứa lấy lại tiền đã mất bằng cách tương tự và tiếp tục bị lừa lần hai.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Không ai ngoài Meta quyết định mở lại tài khoản của bạn, và không dịch vụ hợp pháp nào cần mật khẩu hay mã xác thực của bạn để hỗ trợ. Tiền đã chuyển cho kẻ lừa đảo thường rất khó thu hồi; việc làm được là dừng sớm, khóa chặt tài khoản, giữ bằng chứng và trình báo đúng nơi.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí hỗ trợ đánh giá tình trạng tài khoản và đồng hành qua kênh chính thức được báo riêng qua tin nhắn sau khi đánh giá, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack' },
+  },
+  {
+    slug: 'nhan-vien-cu-agency-giu-quyen-fanpage-khong-ban-giao',
+    title: 'Nhân viên cũ, agency giữ quyền Fanpage không bàn giao: cách đòi lại đúng quy trình',
+    description: 'Nhân viên cũ hoặc agency giữ toàn quyền Fanpage không bàn giao cần xử lý theo thứ tự: yêu cầu bằng văn bản, chuẩn bị hồ sơ sở hữu và tranh chấp quyền qua kênh chính thức của Meta.',
+    excerpt: 'Đòi lại Fanpage từ nhân viên cũ hay agency là bài toán bằng chứng sở hữu, không phải bài toán kỹ thuật. Văn bản yêu cầu bàn giao và hồ sơ doanh nghiệp quyết định kết quả.',
+    category: 'Fanpage & BM',
+    readTime: '8 phút',
+    image: '/card-crisis.png',
+    keywords: ['nhân viên cũ giữ fanpage', 'agency không bàn giao fanpage', 'đòi lại quyền quản trị fanpage'],
+    intro: [
+      'Trả lời ngay: hãy đi theo ba nấc. Đầu tiên, gửi yêu cầu bàn giao bằng văn bản tới người đang giữ toàn quyền, nêu rõ thời hạn. Nếu họ không hợp tác và trong công ty không còn ai giữ toàn quyền, chuẩn bị hồ sơ chứng minh doanh nghiệp sở hữu Trang rồi gửi tranh chấp quyền quản trị qua kênh chính thức của Meta. Song song, rà soát hợp đồng lao động hoặc hợp đồng agency để biết quyền sở hữu tài sản số đã được thỏa thuận thế nào.',
+      'Không hack ngược, không mua quyền từ người giữ Trang và không đưa mật khẩu cho dịch vụ hứa lấy lại nhanh. Những cách đó vừa rủi ro vừa làm yếu vị thế của chính doanh nghiệp khi tranh chấp đi xa hơn.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Xác định hiện trạng quyền và người đang giữ toàn quyền',
+        bullets: [
+          'Trang còn hoạt động không, bạn còn giữ quyền nào trên Trang, kể cả quyền một phần?',
+          'Ai đang giữ toàn quyền: nhân viên cũ, agency, hay một tài khoản cá nhân không rõ chủ?',
+          'Trang thuộc về BM nào, và doanh nghiệp còn giữ quyền trong BM đó không?',
+          'Có dấu hiệu tài khoản cá nhân của người giữ quyền bị hack không, hay đây thuần túy là không chịu bàn giao?',
+        ],
+        paragraphs: ['Chụp lại toàn bộ hiện trạng quyền truy cập, danh sách người có quyền và thời điểm chụp. Nếu sự cố thật ra là tài khoản bị hack hoặc tài sản bị Meta hạn chế, đường xử lý khác hẳn tranh chấp bàn giao.'],
+      },
+      {
+        heading: 'Bước 2: Gửi yêu cầu bàn giao bằng văn bản',
+        paragraphs: [
+          'Gửi văn bản chính thức qua email và kênh liên lạc còn dùng được: nêu rõ Trang là tài sản của doanh nghiệp, yêu cầu cấp toàn quyền cho tài khoản do doanh nghiệp chỉ định và gỡ quyền của người không còn liên quan, kèm thời hạn cụ thể. Giữ giọng điệu bình tĩnh, đúng trọng tâm và lưu lại bằng chứng đã gửi, đã nhận.',
+          'Nhiều vụ việc kết thúc ở bước này khi yêu cầu rõ ràng và có căn cứ hợp đồng. Nếu người giữ quyền đòi tiền chuộc quyền hoặc đe dọa xóa Trang, lưu toàn bộ tin nhắn làm bằng chứng và cân nhắc tư vấn pháp lý trước khi trả lời tiếp.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Chuẩn bị hồ sơ sở hữu và tranh chấp quyền qua Meta',
+        paragraphs: [
+          'Meta có quy trình tranh chấp quyền quản trị Trang gửi qua Trung tâm hỗ trợ doanh nghiệp, áp dụng cho các trường hợp như người giữ quyền là nhân viên hoặc nhà thầu cũ không còn quyền sở hữu và không còn ai trong doanh nghiệp giữ toàn quyền. Hồ sơ thường gồm giấy tờ tùy thân của người yêu cầu, tài liệu chứng minh doanh nghiệp sở hữu thương hiệu hoặc Trang, và thư xác nhận có chữ ký của người đại diện; tên người ký phải khớp giấy tờ tùy thân, tài liệu nộp ở dạng không chỉnh sửa được như PDF hoặc ảnh chụp rõ nét.',
+          'Trang dịch vụ mất quyền quản trị Fanpage của Crisis Shield trình bày phạm vi hỗ trợ rà soát hiện trạng, chuẩn bị hồ sơ tranh chấp và giới hạn thật của quy trình này.',
+        ],
+      },
+      {
+        heading: 'Bằng chứng nên chuẩn bị sẵn',
+        bullets: [
+          'Giấy đăng ký doanh nghiệp, giấy chứng nhận nhãn hiệu nếu có.',
+          'Hợp đồng lao động, quyết định nghỉ việc, hợp đồng và biên bản nghiệm thu với agency, điều khoản về tài sản số và bàn giao.',
+          'Hóa đơn, chứng từ quảng cáo, tài liệu cho thấy doanh nghiệp vận hành và chi trả cho Trang.',
+          'Email, tin nhắn yêu cầu bàn giao và phản hồi của người giữ quyền.',
+          'Đường dẫn Trang, mã BM liên quan và ảnh chụp hiện trạng quyền truy cập.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm mất cơ hội',
+        bullets: [
+          'Chỉ nhắn tin miệng, không có văn bản yêu cầu bàn giao để làm căn cứ về sau.',
+          'Hồ sơ tranh chấp thiếu thư xác nhận, tên người ký không khớp giấy tờ, tài liệu mờ hoặc bị chỉnh sửa.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa lấy lại Fanpage nhanh hoặc trả tiền chuộc quyền mà không có thỏa thuận văn bản.',
+          'Sau khi lấy lại được quyền mà không gỡ người cũ, không rà soát toàn bộ quyền truy cập và BM liên quan.',
+          'Tiếp tục để một cá nhân duy nhất giữ toàn quyền mọi tài sản, không có người dự phòng của doanh nghiệp.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Meta không công bố thời gian xử lý tranh chấp quyền và kết quả phụ thuộc vào hồ sơ chứng minh sở hữu; quyết định cuối cùng thuộc về Meta. Nếu hợp đồng với agency quy định Trang hoặc BM thuộc sở hữu của agency, tranh chấp trên nền tảng sẽ khó hơn nhiều và cần hướng xử lý pháp lý riêng. Không đơn vị nào cam kết chắc chắn lấy lại được trong mọi trường hợp.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí hỗ trợ rà soát hiện trạng và chuẩn bị hồ sơ được báo riêng qua tin nhắn sau khi đánh giá từng trường hợp cụ thể.',
+        ],
+      },
+    ],
+    related: ['mat-quyen-quan-tri-fanpage-bm', 'facebook-bi-hack-doi-email-so-dien-thoai'],
+    serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ lấy lại quyền quản trị Fanpage' },
+  },
+  {
+    slug: 'tai-khoan-quang-cao-bi-han-che-bm-bi-khoa',
+    title: 'Tài khoản quảng cáo bị hạn chế, BM bị khóa: phân biệt và hướng khiếu nại',
+    description: 'Tài khoản quảng cáo bị hạn chế, BM bị khóa và mất quyền BM là ba trạng thái khác nhau. Cách kiểm tra trong chất lượng tài khoản, chuẩn bị hồ sơ và gửi yêu cầu xem xét lại đúng kênh.',
+    excerpt: 'Hạn chế ở cấp tài khoản quảng cáo chỉ ảnh hưởng một tài khoản; hạn chế ở cấp BM ảnh hưởng nhiều tài sản cùng lúc. Xác định đúng cấp bị hạn chế trước khi khiếu nại.',
+    category: 'Fanpage & BM',
+    readTime: '8 phút',
+    image: '/card-ads-issue.png',
+    keywords: ['tài khoản quảng cáo bị hạn chế', 'bm bị khóa', 'khiếu nại tài khoản quảng cáo facebook', 'business manager bị hạn chế'],
+    intro: [
+      'Trả lời ngay: hãy xác định hạn chế đang nằm ở cấp nào. Tài khoản quảng cáo bị hạn chế thường do quảng cáo hoặc trang đích vi phạm chính sách quảng cáo và chỉ ảnh hưởng tài khoản đó. BM, nay gọi là danh mục doanh nghiệp, bị hạn chế sẽ ảnh hưởng nhiều tài sản trong đó cùng lúc. Còn mất quyền truy cập BM vì bị gỡ quyền hoặc bị hack lại là chuyện khác hẳn và đi đường tranh chấp quyền, không phải khiếu nại hạn chế.',
+      'Gửi khiếu nại đúng cấp, kèm bằng chứng đã khắc phục nguyên nhân, là cách duy nhất qua kênh chính thức. Tạo tài khoản quảng cáo hoặc BM mới để né hạn chế có thể bị coi là hành vi lách hệ thống và khiến tình trạng nặng hơn.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Kiểm tra trạng thái trong chất lượng tài khoản',
+        bullets: [
+          'Mở mục chất lượng tài khoản của Meta và xem tài sản nào đang bị hạn chế: tài khoản quảng cáo, BM, Fanpage hay tài khoản cá nhân.',
+          'Đọc lý do hạn chế và chính sách được viện dẫn; chụp lại toàn bộ thông báo kèm thời điểm.',
+          'Kiểm tra còn nút yêu cầu xem xét lại hay không và có yêu cầu xác minh danh tính, xác minh doanh nghiệp kèm theo không.',
+          'Rà soát quảng cáo, trang đích và nội dung gần nhất để tìm điểm có thể đã vi phạm chính sách.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Khắc phục nguyên nhân trước khi yêu cầu xem xét lại',
+        paragraphs: [
+          'Nếu quảng cáo hoặc trang đích có nội dung gây hiểu nhầm, cam kết quá mức, thiếu thông tin doanh nghiệp hoặc không khớp với sản phẩm thật, hãy sửa hoặc gỡ phần vi phạm trước. Yêu cầu xem xét lại trong khi nguyên nhân vẫn còn nguyên thường chỉ nhận lại cùng một kết quả.',
+          'Nếu hạn chế liên quan tới xác minh, chuẩn bị giấy tờ tùy thân của người quản trị và tài liệu doanh nghiệp khớp thông tin trong BM: giấy đăng ký doanh nghiệp, thông tin liên hệ và website chính thức. Mọi tài liệu phải thật, rõ nét và nhất quán với nhau.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Gửi yêu cầu xem xét lại qua kênh chính thức',
+        paragraphs: [
+          'Gửi yêu cầu ngay trong mục chất lượng tài khoản, tại đúng tài sản đang bị hạn chế. Nếu có ô trình bày, viết ngắn gọn: bạn đã kiểm tra nguyên nhân nào, đã khắc phục cụ thể ra sao và đề nghị xem xét lại. Đính kèm bằng chứng khắc phục nếu hệ thống cho phép, ví dụ trang đích đã sửa hoặc tài liệu doanh nghiệp.',
+          'Trong lúc chờ, không gửi chồng nhiều yêu cầu trùng lặp và không tạo tài sản mới để chạy quảng cáo thay thế nhằm né hạn chế. Trang dịch vụ mất quyền BM, tài khoản quảng cáo của Crisis Shield trình bày phạm vi hỗ trợ rà soát trạng thái, chuẩn bị hồ sơ khiếu nại và giới hạn thật của quy trình này.',
+        ],
+      },
+      {
+        heading: 'Phân biệt nhanh ba trạng thái hay bị nhầm',
+        bullets: [
+          'Tài khoản quảng cáo bị hạn chế: không chạy được quảng cáo từ tài khoản đó, nhưng BM và Fanpage có thể vẫn bình thường; khiếu nại ở cấp tài khoản quảng cáo.',
+          'BM bị hạn chế: nhiều tài sản trong BM bị ảnh hưởng cùng lúc, thường cần xác minh doanh nghiệp và xem xét lại ở cấp BM.',
+          'Mất quyền BM: bạn không còn thấy hoặc không vào được BM vì bị gỡ quyền, nhân viên cũ giữ quyền hoặc bị hack; đây là tranh chấp quyền quản trị, không phải khiếu nại hạn chế.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm mất cơ hội',
+        bullets: [
+          'Tạo BM, tài khoản quảng cáo mới để né hạn chế, khiến hệ thống đánh dấu hành vi lách và hạn chế lan sang tài sản khác.',
+          'Yêu cầu xem xét lại khi chưa sửa quảng cáo, trang đích vi phạm.',
+          'Giấy tờ doanh nghiệp không khớp tên, địa chỉ, website khai trong BM.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa mở hạn chế quảng cáo nhanh hoặc bán tài khoản quảng cáo thay thế.',
+          'Để một tài khoản cá nhân duy nhất giữ toàn quyền BM, tài khoản đó bị khóa là mất luôn đường khiếu nại.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định gỡ hạn chế thuộc về Meta theo chính sách quảng cáo và kết quả xác minh; vi phạm lặp lại hoặc nghiêm trọng có thể dẫn tới hạn chế vĩnh viễn tài sản liên quan. Không đơn vị nào cam kết chắc chắn mở được mọi hạn chế và không có kênh trả phí để xử lý nhanh hơn.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí hỗ trợ rà soát trạng thái và chuẩn bị hồ sơ khiếu nại được báo riêng qua tin nhắn sau khi đánh giá cấp độ hạn chế cụ thể.',
+        ],
+      },
+    ],
+    related: ['mat-quyen-quan-tri-fanpage-bm', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    serviceLink: { href: '/services/mat-quyen-bm-tai-khoan-quang-cao', label: 'Xem dịch vụ hỗ trợ BM, tài khoản quảng cáo' },
+  },
+  {
+    slug: 'lap-vi-bang-noi-dung-boc-phot-facebook',
+    title: 'Lập vi bằng nội dung bóc phốt trên Facebook: khi nào cần, chuẩn bị gì?',
+    description: 'Lập vi bằng ghi nhận nội dung bóc phốt trên Facebook tại thời điểm lập, dùng làm nguồn chứng cứ khi khiếu nại hoặc xử lý pháp lý. Khi nào nên lập, chuẩn bị gì và giới hạn thật của vi bằng.',
+    excerpt: 'Vi bằng ghi nhận nội dung đang hiển thị tại thời điểm lập, không kết luận nội dung đó đúng hay sai. Giá trị của nó nằm ở việc cố định chứng cứ trước khi bài đăng bị xóa.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/card-reputation.png',
+    keywords: ['lập vi bằng facebook', 'vi bằng bóc phốt', 'vi bằng nội dung mạng xã hội'],
+    intro: [
+      'Trả lời ngay: nên cân nhắc lập vi bằng khi nội dung bóc phốt sai sự thật đang lan truyền, gây thiệt hại thật cho cá nhân hoặc doanh nghiệp, và có khả năng bạn sẽ khiếu nại nền tảng, yêu cầu gỡ bỏ, cải chính hoặc xử lý theo hướng pháp lý. Vi bằng do thừa phát lại lập, ghi nhận nội dung, hình ảnh, đường dẫn đang hiển thị tại thời điểm lập; đây là nguồn chứng cứ để cơ quan có thẩm quyền xem xét, chắc chắn hơn ảnh chụp màn hình tự làm.',
+      'Điều vi bằng không làm được là kết luận nội dung bóc phốt đúng hay sai, hay buộc nền tảng gỡ bài. Nó cố định chứng cứ; phần xử lý tiếp theo vẫn đi qua báo cáo nền tảng, yêu cầu gỡ bỏ bằng văn bản hoặc hướng pháp lý phù hợp.',
+    ],
+    sections: [
+      {
+        heading: 'Khi nào nên lập vi bằng, khi nào chưa cần',
+        bullets: [
+          'Nên cân nhắc: bài đăng sai sự thật lan nhanh, nhiều lượt chia sẻ, ảnh hưởng doanh thu, uy tín hoặc công việc; người đăng đe dọa xóa bài, đổi tên tài khoản; bạn dự định khiếu nại hoặc khởi kiện.',
+          'Nên cân nhắc: nội dung kèm hình ảnh, thông tin cá nhân, tin nhắn bị cắt ghép khiến ngữ cảnh dễ bị thay đổi khi bài bị sửa.',
+          'Chưa nhất thiết: bình luận tiêu cực nhỏ lẻ, phản ánh thật của khách hàng, hoặc nội dung bạn chỉ cần báo cáo nền tảng và phản hồi công khai là đủ.',
+          'Lưu ý thời điểm: vi bằng chỉ ghi nhận được nội dung còn hiển thị lúc lập. Bài đã bị xóa trước đó thì không lập lại được trạng thái cũ.',
+        ],
+      },
+      {
+        heading: 'Chuẩn bị gì trước khi liên hệ văn phòng thừa phát lại',
+        bullets: [
+          'Đường dẫn đầy đủ của bài đăng, bình luận, trang hoặc tài khoản đăng; ghi rõ tên và mã tài khoản nếu thấy được.',
+          'Ảnh chụp, video quay màn hình bạn đã tự lưu kèm thời điểm, để đối chiếu và giúp quá trình ghi nhận không bỏ sót nội dung.',
+          'Giấy tờ tùy thân của người yêu cầu lập vi bằng; với doanh nghiệp, giấy đăng ký doanh nghiệp và giấy tờ của người đại diện.',
+          'Danh sách nội dung cần ghi nhận theo thứ tự: bài gốc, bình luận nổi bật, phần chia sẻ, thông tin hồ sơ người đăng.',
+          'Mục tiêu sử dụng vi bằng: khiếu nại nền tảng, gửi yêu cầu gỡ bỏ, làm việc với cơ quan chức năng hay khởi kiện, để phạm vi ghi nhận khớp nhu cầu.',
+        ],
+      },
+      {
+        heading: 'Quy trình qua kênh chính thức',
+        paragraphs: [
+          'Liên hệ văn phòng thừa phát lại có thẩm quyền tại địa phương để được hướng dẫn thủ tục, phạm vi ghi nhận và chi phí theo quy định của văn phòng đó. Trong buổi lập vi bằng, nội dung trên Facebook được mở và ghi nhận trực tiếp theo đúng trạng thái hiển thị; bạn cần kiểm tra kỹ đường dẫn và nội dung được ghi trước khi ký.',
+          'Sau khi có vi bằng, lưu bản gốc cẩn thận và chỉ cung cấp bản sao khi khiếu nại hoặc làm việc với cơ quan có thẩm quyền. Song song, vẫn báo cáo nội dung vi phạm với nền tảng và gửi yêu cầu gỡ bỏ, cải chính bằng văn bản tới người đăng nếu xác định được. Trang dịch vụ xử lý nội dung bôi nhọ, xuyên tạc của Crisis Shield trình bày phạm vi hỗ trợ đánh giá vụ việc và chuẩn bị hồ sơ khiếu nại đi kèm.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm giảm giá trị chứng cứ',
+        bullets: [
+          'Chờ bài bị xóa hoặc bị sửa mới nghĩ tới việc cố định chứng cứ.',
+          'Chỉ chụp một phần bài đăng, không có đường dẫn, tên tài khoản và thời điểm.',
+          'Nhắn tin yêu cầu gỡ bài trước khi cố định chứng cứ, khiến người đăng xóa bài và mất dấu vết.',
+          'Nghĩ rằng có vi bằng là nền tảng bắt buộc gỡ bài hoặc vụ việc chắc chắn thắng.',
+          'Đưa mật khẩu, mã xác thực cho người hứa gỡ bài bóc phốt nhanh thay vì đi qua kênh chính thức.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Vi bằng là nguồn chứng cứ ghi nhận sự kiện, hành vi tại thời điểm lập; cơ quan có thẩm quyền và tòa án đánh giá giá trị chứng cứ cùng toàn bộ hồ sơ, còn nền tảng quyết định gỡ hay không theo chính sách của họ. Không ai cam kết chắc chắn kết quả khiếu nại hay xử lý pháp lý chỉ dựa trên một vi bằng.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí hỗ trợ đánh giá vụ việc và chuẩn bị hồ sơ khiếu nại được báo riêng qua tin nhắn sau khi xem nội dung cụ thể; chi phí lập vi bằng do văn phòng thừa phát lại thông báo theo quy định của họ.',
+        ],
+      },
+    ],
+    related: ['bi-boc-phot-xuyen-tac-giu-bang-chung', 'luat-an-ninh-mang'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý nội dung bôi nhọ, xuyên tạc' },
+  },
+  {
+    slug: 'bao-cao-noi-dung-sai-su-that-tren-facebook',
+    title: 'Báo cáo nội dung sai sự thật trên Facebook: chọn đúng mục báo cáo để không bị từ chối',
+    description: 'Báo cáo nội dung sai sự thật trên Facebook dễ bị từ chối nếu chọn sai mục. Cách phân loại mạo danh, quấy rối, lộ thông tin cá nhân, thông tin sai lệch và chuẩn bị bằng chứng kèm theo.',
+    excerpt: 'Facebook xét báo cáo theo chính sách của mục bạn chọn. Nội dung bôi nhọ mà báo cáo như spam thì gần như chắc chắn bị từ chối.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/card-content-removed.png',
+    keywords: ['báo cáo nội dung sai sự thật facebook', 'báo cáo bài viết facebook bị từ chối', 'report bài bôi nhọ facebook'],
+    intro: [
+      'Trả lời ngay: báo cáo bị từ chối phần lớn vì chọn sai mục, không phải vì nội dung không sai. Facebook xét từng báo cáo theo chính sách của mục bạn chọn: mạo danh xét khác quấy rối, lộ thông tin cá nhân xét khác thông tin sai lệch. Việc đầu tiên là phân loại đúng bản chất nội dung, cố định bằng chứng, rồi mới bấm báo cáo kèm mô tả ngắn gọn điểm sai sự thật.',
+      'Cũng cần biết giới hạn: không phải nội dung sai sự thật nào cũng bị gỡ qua nút báo cáo. Một số trường hợp cần thêm yêu cầu gỡ bỏ bằng văn bản tới người đăng hoặc hướng pháp lý, nhất là khi nội dung xâm phạm danh dự, uy tín và gây thiệt hại thật.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Cố định bằng chứng trước khi báo cáo',
+        bullets: [
+          'Chụp màn hình toàn bộ bài đăng, bình luận kèm đường dẫn đầy đủ, tên và mã tài khoản người đăng, thời điểm đăng.',
+          'Quay video màn hình khi cuộn qua trang để thấy rõ ngữ cảnh nếu nội dung dài hoặc nhiều bình luận.',
+          'Lưu tài liệu chứng minh điểm sai sự thật: hóa đơn, hợp đồng, thông báo chính thức, hình ảnh gốc chưa bị cắt ghép.',
+          'Với nội dung lan nhanh hoặc thiệt hại lớn, cân nhắc lập vi bằng trước khi người đăng sửa hoặc xóa bài.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Chọn đúng mục báo cáo theo bản chất nội dung',
+        bullets: [
+          'Tài khoản, trang giả mạo bạn hoặc doanh nghiệp: chọn mục mạo danh.',
+          'Nội dung công kích, đe dọa, bôi nhọ nhắm vào một cá nhân cụ thể: chọn mục quấy rối, bắt nạt.',
+          'Đăng số điện thoại, địa chỉ, giấy tờ, hình ảnh riêng tư của người khác: chọn mục vi phạm quyền riêng tư, lộ thông tin cá nhân.',
+          'Tin tức, thông tin sai lệch lan truyền: chọn mục thông tin sai lệch; lưu ý hướng xử lý của nền tảng với mục này có thể là gắn nhãn, giảm phân phối thay vì gỡ bỏ.',
+          'Dùng hình ảnh, video, logo của bạn trái phép: cân nhắc thêm khiếu nại bản quyền hoặc nhãn hiệu qua biểu mẫu sở hữu trí tuệ của Meta.',
+        ],
+        paragraphs: ['Một bài đăng có thể vi phạm nhiều chính sách cùng lúc; hãy báo cáo theo mục khớp nhất với bằng chứng mạnh nhất bạn có, thay vì báo cáo tràn lan mọi mục.'],
+      },
+      {
+        heading: 'Bước 3: Gửi báo cáo và theo dõi qua kênh chính thức',
+        paragraphs: [
+          'Bấm báo cáo ngay trên bài đăng, bình luận hoặc trang liên quan, chọn đúng mục và hoàn tất các câu hỏi hệ thống đưa ra. Nếu có ô mô tả, viết ngắn gọn: nội dung nào sai sự thật, sự thật đúng là gì và bằng chứng bạn có. Lưu lại mã số hoặc ảnh chụp xác nhận báo cáo để theo dõi.',
+          'Nếu báo cáo bị từ chối, đọc kỹ lý do, kiểm tra lại mình đã chọn đúng mục và đủ bằng chứng chưa trước khi gửi lại. Song song, gửi yêu cầu gỡ bỏ, cải chính bằng văn bản tới người đăng và cân nhắc hướng pháp lý khi thiệt hại thật. Trang dịch vụ xử lý nội dung bôi nhọ, xuyên tạc của Crisis Shield trình bày phạm vi hỗ trợ đánh giá và chuẩn bị hồ sơ khiếu nại cho các trường hợp này.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp khiến báo cáo bị từ chối',
+        bullets: [
+          'Báo cáo nội dung bôi nhọ, sai sự thật bằng mục spam hoặc nội dung không liên quan.',
+          'Chỉ khẳng định bài viết sai mà không có tài liệu đối chiếu chứng minh sự thật.',
+          'Thuê báo cáo hàng loạt, dùng tài khoản ảo report tập thể; hành vi này vi phạm chính sách và làm hồ sơ mất uy tín.',
+          'Chưa lưu bằng chứng đã nhắn tin yêu cầu gỡ, để người đăng xóa bài và mất chứng cứ.',
+          'Đăng bài đáp trả bằng lời lẽ xúc phạm, khiến chính tài khoản của bạn bị xử lý.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa gỡ bài nhanh.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định gỡ hay không thuộc về Meta theo chính sách nội dung và bằng chứng kèm theo; nội dung là ý kiến cá nhân, phản ánh thật của khách hàng hoặc tranh chấp dân sự thuần túy thường không bị gỡ chỉ bằng nút báo cáo. Không ai cam kết chắc chắn gỡ được mọi bài viết sai sự thật trong một mốc thời gian cố định.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí hỗ trợ đánh giá nội dung, phân loại đúng mục báo cáo và chuẩn bị hồ sơ khiếu nại được báo riêng qua tin nhắn sau khi xem vụ việc cụ thể.',
+        ],
+      },
+    ],
+    related: ['bi-boc-phot-xuyen-tac-giu-bang-chung', 'xu-ly-thong-tin-tieu-cuc-fb'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý nội dung bôi nhọ, xuyên tạc' },
   },
 ];
 

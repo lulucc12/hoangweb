@@ -7,7 +7,7 @@ import ChatbotPlaceholder from "@/components/ChatbotPlaceholder";
 import StickyBottomBar from "@/components/StickyBottomBar";
 import ZaloPopup from "@/components/ZaloPopup";
 import JsonLd from "@/components/JsonLd";
-import GoogleTag from "@/components/GoogleTag";
+import GoogleTag, { GoogleTagNoScript } from "@/components/GoogleTag";
 import { createMetadata } from "@/lib/seo";
 
 const inter = Inter({
@@ -42,6 +42,7 @@ export default function RootLayout({
         <meta name="theme-color" content="#0f172a" />
       </head>
       <body className="min-h-full flex flex-col bg-neutral-50">
+        <GoogleTagNoScript />
         <Header />
         <main className="flex-1 pt-16 sm:pt-[72px]">{children}</main>
         <Footer />
