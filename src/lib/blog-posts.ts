@@ -77,7 +77,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['khoa-facebook-282-956-la-gi', 'facebook-bi-hack-doi-email-so-dien-thoai'],
+    related: ['dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'khang-nghi-facebook-dang-cho-xet-duyet-bao-lau', 'khoa-facebook-282-956-la-gi'],
   },
   {
     slug: 'facebook-bi-hack-doi-email-so-dien-thoai',
@@ -1009,6 +1009,270 @@ export const blogPosts: BlogPost[] = [
     related: ['bi-boc-phot-xuyen-tac-giu-bang-chung', 'xu-ly-thong-tin-tieu-cuc-fb'],
     serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý nội dung bôi nhọ, xuyên tạc' },
   },
+  {
+    slug: 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao',
+    title: 'Đếm ngược 180 ngày Facebook tính từ khi nào? Hết hạn thì sao?',
+    description: 'Hạn 180 ngày kháng nghị Facebook tính từ thời điểm Meta đình chỉ tài khoản, không phải từ ngày bạn phát hiện. Cách đọc số ngày còn lại trên màn hình và việc cần làm khi sắp hết hạn.',
+    excerpt: 'Hạn đếm ngược chạy từ lúc Meta đình chỉ, kể cả khi bạn chưa đăng nhập để biết. Số ngày còn lại trên màn hình thông báo mới là mốc quyết định.',
+    category: 'Khôi phục tài khoản',
+    readTime: '6 phút',
+    image: '/card-facebook-disabled.png',
+    keywords: ['đếm ngược 180 ngày facebook', 'facebook đình chỉ 180 ngày hết hạn', 'hạn kháng nghị facebook'],
+    tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa'],
+    intro: [
+      'Trả lời ngay: hạn 180 ngày tính từ thời điểm Meta đình chỉ tài khoản và gửi thông báo, không tính từ ngày bạn đăng nhập lại và phát hiện. Nếu bạn bỏ tài khoản nhiều tháng mới mở lên, số ngày còn lại trên màn hình có thể đã ít hơn 180 rất nhiều, thậm chí đã hết hạn.',
+      'Vì vậy đừng tự cộng 180 ngày từ hôm nay. Mốc đúng duy nhất là thông báo trên màn hình đăng nhập của chính tài khoản đó, kèm email Meta gửi về địa chỉ liên kết tại thời điểm đình chỉ.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Đọc đúng số ngày còn lại',
+        bullets: [
+          'Đăng nhập trên thiết bị và mạng quen thuộc, chụp toàn bộ màn hình thông báo: lý do đình chỉ, số ngày còn lại và nút kháng nghị.',
+          'Kiểm tra email liên kết, kể cả mục thư rác, tìm thư thông báo đình chỉ để đối chiếu thời điểm Meta ra quyết định.',
+          'Ghi lại ngày hết hạn theo màn hình và đặt nhắc trước hạn ít nhất vài ngày, không chờ tới ngày cuối.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Còn hạn thì chuẩn bị hồ sơ trước khi bấm kháng nghị',
+        paragraphs: [
+          'Còn trong hạn là còn cửa, nhưng bấm kháng nghị khi giấy tờ chưa sẵn sàng có thể lãng phí lượt xem xét. Chuẩn bị giấy tờ tùy thân thật khớp tên và ngày sinh trên tài khoản, chụp rõ bốn góc; sẵn sàng quay video selfie rõ mặt nếu được yêu cầu.',
+          'Hoàn tất kháng nghị trong một lần ngồi qua đúng nút trên màn hình thông báo. Gửi xong chụp màn hình xác nhận và theo dõi email liên kết.',
+        ],
+      },
+      {
+        heading: 'Sắp hết hạn hoặc vừa hết hạn thì sao?',
+        paragraphs: [
+          'Nếu còn vài ngày, ưu tiên gửi hồ sơ đúng và đủ ngay thay vì tiếp tục tìm cách khác. Nếu màn hình đã ghi quá hạn hoặc tài khoản bị vô hiệu hóa vĩnh viễn và không còn nút xem xét lại, Meta thường không mở thêm kênh kháng nghị cho trường hợp đó; cần chuyển sang bảo vệ Fanpage, BM và dữ liệu khách hàng còn lại.',
+          'Không ai kéo dài được hạn đếm ngược thay bạn, và không có biểu mẫu bí mật nào khôi phục lại hạn đã hết. Ai hứa gia hạn hoặc mở lại sau quyết định cuối đều đáng ngờ.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm mất cơ hội',
+        bullets: [
+          'Tự tính 180 ngày từ ngày phát hiện rồi chủ quan chờ đợi.',
+          'Để sát ngày cuối mới chuẩn bị giấy tờ, gặp trục trặc chụp ảnh hoặc quay video là không kịp sửa.',
+          'Đăng nhập nhiều thiết bị lạ, bật VPN kiểm tra liên tục khiến hệ thống nghi ngờ thêm.',
+          'Đưa mật khẩu, mã xác thực cho người hứa xử lý nhanh trước hạn.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Không nhận được email thông báo thì hạn có chạy không? Vẫn chạy từ thời điểm đình chỉ; màn hình đăng nhập là mốc đối chiếu chính.',
+          'Đã gửi kháng nghị rồi, hạn đếm ngược còn ý nghĩa không? Hồ sơ đã nộp trong hạn sẽ được xem xét; việc của bạn là theo dõi email và bổ sung nếu Meta yêu cầu.',
+          'Còn đúng một ngày có kịp không? Kịp nếu giấy tờ khớp và gửi hoàn tất ngay; đừng bỏ dở giữa chừng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định cuối cùng thuộc về Meta. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ rà soát hồ sơ trước khi gửi được báo riêng qua tin nhắn sau khi xem màn hình thông báo và số ngày còn lại của bạn.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa' },
+  },
+  {
+    slug: 'khang-nghi-facebook-dang-cho-xet-duyet-bao-lau',
+    title: 'Kháng nghị Facebook đang chờ xét duyệt bao lâu? Có nên gửi lại không?',
+    description: 'Kháng nghị Facebook đình chỉ 180 ngày đang chờ xét duyệt thì không nên gửi chồng hồ sơ. Cách theo dõi trạng thái, bổ sung khi Meta yêu cầu và dấu hiệu cần chờ tiếp.',
+    excerpt: 'Đã gửi kháng nghị thành công thì việc đúng là chờ và theo dõi, không gửi lại nhiều lần. Meta không công bố mốc thời gian xét duyệt cố định cho mọi trường hợp.',
+    category: 'Khôi phục tài khoản',
+    readTime: '6 phút',
+    image: '/card-facebook-disabled.png',
+    keywords: ['kháng nghị facebook đang xét duyệt', 'kháng nghị facebook bao lâu có kết quả', 'facebook đang xem xét kháng nghị'],
+    tags: ['Đình chỉ 180 ngày', 'Kháng nghị bị từ chối'],
+    intro: [
+      'Trả lời ngay: Meta không công bố một mốc thời gian cố định cho mọi kháng nghị đình chỉ 180 ngày. Có hồ sơ có kết quả nhanh, có hồ sơ chờ lâu hơn tùy mức độ kiểm tra. Trong lúc trạng thái đang chờ xét duyệt, không nên gửi thêm hồ sơ trùng lặp, vì thông tin mâu thuẫn giữa các lần gửi có thể làm quy trình rối thêm.',
+      'Việc cần làm trong lúc chờ là theo dõi đúng kênh: email liên kết, màn hình đăng nhập và mục chất lượng tài khoản nếu còn vào được, đồng thời chuẩn bị sẵn giấy tờ để bổ sung ngay khi Meta yêu cầu.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Xác nhận hồ sơ đã gửi thành công',
+        bullets: [
+          'Giữ ảnh chụp màn hình xác nhận sau khi gửi và ghi lại ngày giờ đã nộp.',
+          'Kiểm tra email liên kết, kể cả thư rác, để không bỏ lỡ thư yêu cầu bổ sung hoặc thư kết quả.',
+          'Đăng nhập kiểm tra trạng thái trên thiết bị quen với tần suất vừa phải, không đăng nhập dồn dập nhiều thiết bị lạ.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Meta yêu cầu bổ sung thì trả lời đúng một lần, đủ và khớp',
+        paragraphs: [
+          'Nếu Meta yêu cầu thêm giấy tờ, video selfie hoặc thông tin xác minh, bổ sung qua đúng liên kết hoặc nút trong thông báo chính thức. Giấy tờ phải là của chính chủ tài khoản, khớp tên và ngày sinh, chụp rõ bốn góc, không chỉnh sửa.',
+          'Không gửi giấy tờ tùy thân cho người lạ qua tin nhắn để họ nộp hộ. Giấy tờ chỉ nộp trực tiếp trong quy trình của Meta.',
+        ],
+      },
+      {
+        heading: 'Có nên gửi lại kháng nghị khi chờ lâu?',
+        paragraphs: [
+          'Chỉ gửi tiếp khi màn hình hoặc email chính thức cho phép yêu cầu xem xét lại, bổ sung thông tin hay kháng nghị thêm. Nếu trạng thái vẫn đang xét duyệt và không có nút gửi mới, hãy chờ; các liên kết biểu mẫu cũ trôi nổi trên mạng phần lớn đã đóng hoặc không thuộc quy trình của tài khoản bạn.',
+          'Nếu kết quả là từ chối, đọc kỹ thông báo: còn lựa chọn xem xét lại hay đã là quyết định cuối. Hai trạng thái này xử lý hoàn toàn khác nhau.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp trong lúc chờ',
+        bullets: [
+          'Gửi nhiều hồ sơ với giải trình mâu thuẫn nhau.',
+          'Nhờ nhiều dịch vụ cùng lúc đăng nhập và nộp hồ sơ chồng chéo.',
+          'Bỏ lỡ email yêu cầu bổ sung vì không kiểm tra thư rác.',
+          'Tạo tài khoản mới mạo danh tính hoặc dùng danh tính người khác để né đình chỉ, khiến tài sản liên quan bị xử lý tiếp.',
+          'Đưa mã xác thực cho người hứa thúc đẩy xét duyệt nhanh; không ai can thiệp được hàng chờ của Meta.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Chờ lâu có nghĩa là sắp bị từ chối không? Không kết luận được từ thời gian chờ; chỉ thông báo chính thức mới cho biết kết quả.',
+          'Hạn 180 ngày hết trong lúc đang xét duyệt thì sao? Hồ sơ đã nộp trong hạn vẫn được xem xét theo quy trình đã mở; giữ bằng chứng đã gửi đúng hạn.',
+          'Có cách nào hỏi Meta tiến độ không? Chỉ qua các kênh hỗ trợ chính thức hiển thị cho tài khoản của bạn; không có số điện thoại thúc duyệt cho kháng nghị cá nhân.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thời gian và kết quả xét duyệt thuộc về Meta, không đơn vị nào cam kết chắc chắn về mốc ngày hay kết quả. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ đánh giá trạng thái và chuẩn bị bổ sung được báo riêng qua tin nhắn sau khi xem thông báo của bạn.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa' },
+  },
+  {
+    slug: 'anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook',
+    title: 'Ảnh giấy tờ mờ, cắt góc, video selfie không được chấp nhận khi kháng nghị Facebook: chụp lại thế nào cho đúng?',
+    description: 'Ảnh giấy tờ mờ, lóa, cắt góc và video selfie không rõ mặt là lý do kháng nghị Facebook đình chỉ 180 ngày bị trả hồ sơ. Cách chụp lại đúng chuẩn ngay lần đầu.',
+    excerpt: 'Hệ thống không đọc được giấy tờ thì hồ sơ đúng người vẫn bị trả. Chuẩn bị ảnh rõ bốn góc và video selfie đủ sáng trước khi bấm gửi.',
+    category: 'Khôi phục tài khoản',
+    readTime: '6 phút',
+    image: '/card-facebook-disabled.png',
+    keywords: ['ảnh giấy tờ facebook bị từ chối', 'video selfie facebook không được chấp nhận', 'chụp giấy tờ kháng nghị facebook'],
+    tags: ['Giấy tờ khớp', 'Đình chỉ 180 ngày'],
+    intro: [
+      'Trả lời ngay: ảnh giấy tờ phải rõ toàn bộ bốn góc, không lóa, không mờ, không bị cắt mất thông tin và là ảnh chụp trực tiếp giấy tờ thật. Video selfie phải rõ khuôn mặt, đủ sáng, không khẩu trang hay kính râm và làm đúng hướng dẫn xoay đầu trên màn hình. Thiếu một trong các điều này, hồ sơ có thể bị trả lại dù bạn là chủ tài khoản thật.',
+      'Tin tốt là đây là lỗi sửa được nếu màn hình còn cho gửi lại hoặc bổ sung. Chuẩn bị lại cẩn thận một lần thay vì gửi thử nhiều ảnh kém chất lượng.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Chụp giấy tờ đúng chuẩn',
+        bullets: [
+          'Đặt giấy tờ trên nền phẳng, màu tương phản, chụp thẳng từ trên xuống, thấy đủ bốn góc và toàn bộ dòng thông tin.',
+          'Ánh sáng đều, tránh đèn chiếu thẳng gây lóa lên mặt nhựa; lau sạch ống kính trước khi chụp.',
+          'Không chụp lại màn hình, không dùng ảnh đã qua bộ lọc, không che hay sửa bất kỳ thông tin nào trên giấy tờ.',
+          'Giấy tờ còn hiệu lực và thuộc về chính chủ tài khoản, khớp tên và ngày sinh trên tài khoản.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Quay video selfie rõ mặt',
+        bullets: [
+          'Đứng nơi đủ sáng, mặt hướng về nguồn sáng, không ngược sáng.',
+          'Tháo khẩu trang, kính râm, mũ che mặt; để khuôn mặt nằm trọn trong khung hình.',
+          'Xoay đầu chậm theo đúng hướng dẫn trên màn hình, không quay quá nhanh.',
+          'Dùng thiết bị quen và mạng ổn định để video tải lên hoàn tất, không bỏ dở giữa chừng.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Gửi lại qua đúng kênh chính thức',
+        paragraphs: [
+          'Chỉ gửi lại khi màn hình đăng nhập, email chính thức hoặc mục chất lượng tài khoản cho phép bổ sung hay yêu cầu xem xét lại. Hoàn tất mọi bước trong một lần ngồi và chụp lại màn hình xác nhận.',
+          'Không gửi ảnh giấy tờ cho người lạ qua tin nhắn để nhờ nộp hộ; giấy tờ tùy thân chỉ nộp trực tiếp trong quy trình của Meta.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm hồ sơ bị trả tiếp',
+        bullets: [
+          'Ảnh chụp nghiêng, mất góc, chữ mờ hoặc lóa trắng một phần giấy tờ.',
+          'Dùng ảnh giấy tờ cũ chụp từ màn hình điện thoại khác.',
+          'Video selfie ngược sáng, mặt quá xa hoặc che một phần khuôn mặt.',
+          'Gửi lại nhiều lần liên tiếp với ảnh chất lượng kém thay vì chuẩn bị kỹ một lần.',
+          'Chỉnh sửa ảnh giấy tờ để làm rõ chữ; ảnh đã chỉnh sửa có thể bị coi là không trung thực.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Giấy tờ hơi cũ, ảnh trên giấy tờ khác hiện tại có sao không? Miễn giấy tờ còn hiệu lực và thông tin khớp tài khoản; video selfie giúp đối chiếu khuôn mặt hiện tại.',
+          'Không có căn cước, dùng giấy tờ khác được không? Dùng giấy tờ tùy thân do cơ quan nhà nước cấp mà quy trình trên màn hình chấp nhận, ví dụ hộ chiếu hoặc bằng lái xe.',
+          'Bị trả hồ sơ vì ảnh mờ có mất luôn cơ hội không? Nếu còn lựa chọn bổ sung hoặc xem xét lại trong hạn, vẫn còn cơ hội; chuẩn bị lại đúng chuẩn trước khi gửi.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Ảnh đúng chuẩn giúp hồ sơ được đọc và đối chiếu, nhưng quyết định cuối cùng vẫn thuộc về Meta và phụ thuộc cả thông tin tài khoản có khớp giấy tờ hay không. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ rà soát hồ sơ được báo riêng qua tin nhắn sau khi đánh giá trạng thái tài khoản.',
+        ],
+      },
+    ],
+    related: ['giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa' },
+  },
+  {
+    slug: 'mat-so-dien-thoai-email-khi-facebook-dinh-chi-180-ngay',
+    title: 'Mất số điện thoại, không vào được email khi Facebook bị đình chỉ 180 ngày: kháng nghị thế nào?',
+    description: 'Facebook bị đình chỉ 180 ngày mà mất số điện thoại hoặc không vào được email liên kết vẫn còn đường kháng nghị qua màn hình đăng nhập và xác minh danh tính. Thứ tự xử lý đúng.',
+    excerpt: 'Mất quyền vào số điện thoại hay email liên kết làm kháng nghị khó hơn, nhưng nút kháng nghị trên màn hình đăng nhập và xác minh giấy tờ vẫn là đường chính thức.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/card-facebook-disabled.png',
+    keywords: ['mất số điện thoại facebook bị đình chỉ', 'không vào được email facebook kháng nghị', 'facebook đình chỉ 180 ngày mất sim'],
+    tags: ['Đình chỉ 180 ngày', 'Giấy tờ khớp'],
+    intro: [
+      'Trả lời ngay: mất số điện thoại hoặc không vào được email liên kết không tự động đóng cửa kháng nghị. Đường chính thức vẫn là đăng nhập trên thiết bị quen để tới màn hình thông báo đình chỉ, bấm kháng nghị và xác minh danh tính bằng video selfie hoặc giấy tờ tùy thân theo hướng dẫn trên màn hình.',
+      'Điều cần tránh là đổi thông tin liên hệ dồn dập, đăng nhập từ nhiều thiết bị lạ hoặc nhờ người lạ nhận mã hộ. Những việc đó khiến hệ thống nghi ngờ thêm và có thể làm mất cơ hội trong hạn 180 ngày.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Thử khôi phục quyền vào email và số điện thoại trước',
+        bullets: [
+          'Email liên kết: dùng quy trình khôi phục chính thức của nhà cung cấp email, kiểm tra cả thư mục thư rác nếu vào lại được.',
+          'Số điện thoại đã mất: liên hệ nhà mạng hỏi cấp lại SIM chính chủ theo quy định của nhà mạng, nếu số vẫn thuộc về bạn.',
+          'Kiểm tra thiết bị cũ từng đăng nhập Facebook hoặc email; phiên đăng nhập còn hiệu lực có thể giúp nhận thông báo và mã xác minh.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Kháng nghị ngay trên màn hình đình chỉ',
+        paragraphs: [
+          'Dùng thiết bị và mạng quen thuộc, đăng nhập để tới màn hình thông báo, đọc số ngày còn lại và bấm kháng nghị. Hoàn tất các bước xác minh danh tính được yêu cầu: video selfie rõ mặt, giấy tờ tùy thân thật khớp tên và ngày sinh trên tài khoản, chụp rõ bốn góc.',
+          'Nếu quy trình yêu cầu email hoặc số điện thoại mới do bạn kiểm soát để nhận kết quả, nhập thông tin bạn dùng lâu dài và kiểm tra kỹ từng ký tự trước khi gửi. Chụp lại màn hình xác nhận sau khi nộp.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Theo dõi kết quả và bảo vệ tài sản liên quan',
+        bullets: [
+          'Theo dõi email mới đã khai và màn hình đăng nhập để nhận yêu cầu bổ sung hoặc kết quả.',
+          'Kiểm tra Fanpage, BM và tài khoản quảng cáo: còn người quản trị hợp lệ khác giữ toàn quyền không; nếu có, củng cố quyền ngay.',
+          'Cảnh báo khách hàng, đối tác về kênh liên hệ chính thức còn hoạt động để tránh kẻ gian mạo danh trong lúc tài khoản đình chỉ.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm mất cơ hội',
+        bullets: [
+          'Mua SIM số cũ từ người lạ hoặc nhờ người lạ nhận mã xác minh hộ.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa đổi thông tin liên hệ thay bạn.',
+          'Đăng nhập thử trên nhiều thiết bị lạ, bật VPN liên tục trong lúc kháng nghị.',
+          'Khai email mới gõ sai ký tự, khiến kết quả và yêu cầu bổ sung gửi tới địa chỉ không kiểm soát.',
+          'Chờ cấp lại SIM quá lâu mà không bắt đầu kháng nghị, để hạn đếm ngược trôi qua.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Không còn cả email lẫn số điện thoại có kháng nghị được không? Vẫn thử qua màn hình đình chỉ và xác minh danh tính; kết quả phụ thuộc mức độ khớp thông tin và quyết định của Meta.',
+          'Đổi số điện thoại mới có làm tài khoản bị nghi ngờ thêm không? Khai thông tin mới trong đúng quy trình chính thức khác hẳn việc đổi thông tin dồn dập ngoài quy trình.',
+          'Nên chờ cấp lại SIM rồi mới kháng nghị không? Nếu hạn còn dài và cấp lại nhanh thì tốt; nếu hạn sắp hết, ưu tiên nộp hồ sơ trong hạn trước.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định cuối cùng thuộc về Meta; mất cả email, số điện thoại và thiết bị quen khiến việc xác minh khó hơn rõ rệt và không ai cam kết chắc chắn khôi phục được. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ đánh giá và rà soát hồ sơ được báo riêng qua tin nhắn sau khi xem màn hình thông báo của bạn.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'facebook-bi-hack-mat-ca-email-so-dien-thoai'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa' },
+  },
+
 ];
 
 export const legacyPosts: BlogPost[] = [
