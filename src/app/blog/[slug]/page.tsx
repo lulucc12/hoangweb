@@ -56,6 +56,13 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <span className="inline-flex min-h-[36px] items-center rounded-full border border-gold-500/50 bg-gold-300/20 px-4 py-1.5 text-sm font-bold text-primary-900">{post.category}</span>
       <h1 className="heading-luxe my-6 text-4xl font-bold leading-tight text-primary-900">{post.title}</h1>
       <p className="mb-5 text-base font-medium text-neutral-700"><time dateTime={post.publishedAt}>{formatPublishedAt(post.publishedAt)}</time> · {post.readTime} đọc · Crisis Shield</p>
+      {post.sourceLabel && (
+        <p className="mb-5 text-sm font-medium text-neutral-600">
+          Nguồn: {post.sourceUrl ? (
+            <a href={post.sourceUrl} target="_blank" rel="noopener noreferrer" className="font-bold text-primary-800 underline decoration-gold-500 decoration-2 underline-offset-4">{post.sourceLabel}</a>
+          ) : post.sourceLabel}
+        </p>
+      )}
       <div className="mb-8">
         <BlogTags tags={post.tags} />
       </div>

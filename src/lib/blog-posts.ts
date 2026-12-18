@@ -32,6 +32,420 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'meta-cam-ket-khang-nghi-15-ngay-canada-tai-khoan-bi-hack-vo-hieu-hoa',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-18T17:55:00+07:00',
+    sourceLabel: 'Văn phòng Ủy viên Quyền riêng tư Canada (OPC), thông cáo ngày 03/12/2026',
+    sourceUrl: 'https://www.priv.gc.ca/en/opc-news/news-and-announcements/2026/nr-c_261203/',
+    title: 'Meta cam kết trả lời phần lớn kháng nghị trong 15 ngày tại Canada: người dùng Việt Nam hiểu đúng điều gì?',
+    description: 'Ngày 03/12/2026, cơ quan bảo vệ quyền riêng tư Canada công bố cam kết của Meta: dễ tìm đường kháng nghị hơn, giải thích rõ lý do đình chỉ, cho kiểm tra trạng thái hồ sơ và trả lời phần lớn trường hợp trong 15 ngày sau khi đủ thông tin. Cam kết này áp dụng tại Canada, không phải bảo đảm khôi phục cho mọi tài khoản.',
+    excerpt: 'Điểm đáng chú ý không chỉ là mốc 15 ngày: Meta còn cam kết cho người dùng kiểm tra trạng thái kháng nghị và biết rõ hơn vì sao tài khoản bị đình chỉ. Nhưng phạm vi là Canada và đồng hồ chỉ chạy khi hồ sơ đã đủ thông tin Meta yêu cầu.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/meta-cam-ket-khang-nghi-15-ngay-canada-tai-khoan-bi-hack-vo-hieu-hoa.svg',
+    keywords: ['meta kháng nghị 15 ngày', 'kháng nghị facebook bao lâu có kết quả', 'kiểm tra trạng thái kháng nghị facebook', 'tài khoản facebook bị vô hiệu hóa', 'chính sách meta khôi phục tài khoản'],
+    tags: ['Chính sách Meta', 'Đình chỉ 180 ngày', 'Vô hiệu hóa', 'Bị hack'],
+    intro: [
+      'Ngày 03/12/2026, Văn phòng Ủy viên Quyền riêng tư Canada (OPC) thông báo Meta đã ký thư cam kết tuân thủ, hứa cải thiện cách xử lý người dùng tìm cách khôi phục tài khoản bị vô hiệu hóa hoặc bị hack. Đây là thông tin chính thức từ cơ quan quản lý Canada, không phải thông báo áp dụng toàn cầu của Meta.',
+      'Bài này tách rõ điều OPC đã công bố với phần phân tích của Crisis Shield, để bạn không hiểu nhầm mốc 15 ngày thành lời hứa mở khóa cho tài khoản tại Việt Nam — đồng thời rút ra cách chuẩn bị hồ sơ kháng nghị sao cho không tự làm chậm quá trình xét duyệt.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức OPC công bố ngày 03/12/2026',
+        bullets: [
+          'OPC bắt đầu làm việc với Meta từ năm 2025 sau khi nhận hơn 60 khiếu nại của người dùng cho biết họ không liên hệ được hoặc không nhận được phản hồi rõ ràng khi khôi phục tài khoản bị vô hiệu hóa hay bị hack.',
+          'Trong quá trình đó, Meta đã mở cổng yêu cầu quyền riêng tư và một trung tâm khôi phục tài khoản tập trung, gồm cả đường khôi phục cho tài khoản Facebook và Instagram bị hack.',
+          'Tuy vậy, OPC vẫn tiếp tục nhận số lượng lớn khiếu nại — hơn 300 khiếu nại — nên đã mở điều tra theo PIPEDA, luật quyền riêng tư khu vực tư nhân cấp liên bang của Canada, vào mùa xuân năm 2026.',
+          'Meta tự nguyện ký thư cam kết tuân thủ với năm nhóm biện pháp bổ sung: làm cho quy trình kháng nghị tài khoản bị vô hiệu hóa và đường khôi phục tài khoản bị hack tại Canada dễ tìm thấy hơn; xét kháng nghị và thông báo quyết định kịp thời, với phần lớn trường hợp trong 15 ngày kể từ khi người dùng đã cung cấp đầy đủ thông tin cần thiết; cung cấp thêm thông tin về lý do tài khoản bị đình chỉ; triển khai cơ chế để người dùng kiểm tra trạng thái kháng nghị; và báo cáo thường xuyên cho OPC về tiến độ thực hiện.',
+          'Cuộc điều tra vẫn mở cho tới khi Ủy viên Quyền riêng tư Canada hài lòng rằng Meta đã thực hiện đầy đủ các cam kết. Thư cam kết vì vậy không phải văn bản kết luận Meta đã vi phạm, và cũng không phải quyết định khôi phục cho bất kỳ tài khoản cụ thể nào.',
+        ],
+      },
+      {
+        heading: 'Ba giới hạn phải hiểu đúng trước khi kỳ vọng',
+        paragraphs: [
+          'Thứ nhất, phạm vi là Canada. OPC nói rõ cam kết nhằm bảo vệ quyền riêng tư của người dùng Canada và đường kháng nghị, khôi phục được cải thiện tại Canada. Thông cáo không nói mốc 15 ngày hay cơ chế kiểm tra trạng thái sẽ áp dụng cho Việt Nam, và Crisis Shield không có căn cứ để khẳng định điều đó.',
+          'Thứ hai, mốc 15 ngày không chạy từ ngày tài khoản bị khóa. OPC ghi rõ: phần lớn trường hợp được thông báo quyết định trong 15 ngày sau khi người dùng đã cung cấp đầy đủ thông tin cần thiết. Hồ sơ thiếu giấy tờ, thông tin không khớp hoặc gửi sai kênh có thể khiến quá trình kéo dài hơn, và phần lớn không có nghĩa là mọi trường hợp.',
+          'Thứ ba, được trả lời nhanh hơn không đồng nghĩa được mở khóa. Quyết định sau kháng nghị vẫn có thể là giữ nguyên đình chỉ nếu Meta kết luận tài khoản vi phạm điều khoản. Giá trị của cam kết nằm ở tính minh bạch: biết lý do, biết hồ sơ đang ở trạng thái nào và không phải chờ trong im lặng.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao tin này vẫn quan trọng với người dùng Việt Nam?',
+        paragraphs: [
+          'Vụ việc cho thấy áp lực minh bạch đang tăng lên với quy trình kháng nghị của Meta: cơ quan quản lý một nước đã yêu cầu Meta giải thích rõ hơn lý do đình chỉ và cho người dùng theo dõi trạng thái hồ sơ, thay vì chỉ hiển thị thông báo chung chung. Đây là tín hiệu đáng theo dõi, nhưng chỉ nên coi là tín hiệu — chưa phải thay đổi chính sách cho Việt Nam.',
+          'Bài học thực tế áp dụng được ngay nằm ở điều kiện đủ thông tin. Rất nhiều hồ sơ kháng nghị tại Việt Nam chậm hoặc bị từ chối vì giấy tờ mờ, cắt góc, tên và ngày sinh không khớp tài khoản, hoặc gửi nhiều biểu mẫu mâu thuẫn nhau. Chuẩn bị một bộ hồ sơ nhất quán ngay từ lần đầu là cách duy nhất người dùng kiểm soát được để không tự cộng thêm thời gian chờ.',
+          'Cũng cần cảnh giác với người bán dịch vụ mượn tin này để quảng cáo kiểu Meta đã cam kết mở khóa trong 15 ngày. Đó là cách nói sai phạm vi và sai bản chất: cam kết tại Canada nói về thời gian thông báo quyết định cho phần lớn trường hợp đủ hồ sơ, không bảo đảm kết quả và không tạo đường tắt qua trung gian.',
+        ],
+      },
+      {
+        heading: 'Việc nên làm ngay nếu tài khoản của bạn đang bị đình chỉ hoặc bị hack',
+        bullets: [
+          'Đọc nguyên văn thông báo hiện tại khi đăng nhập trên thiết bị quen: còn bao nhiêu ngày trong hạn kháng nghị 180 ngày, Meta yêu cầu giấy tờ, video selfie hay thông tin nào. Hạn 180 ngày là hạn của bạn để kháng nghị, không phải thời gian chờ tài khoản tự mở lại.',
+          'Chuẩn bị hồ sơ đủ ngay từ đầu: giấy tờ thật của chính bạn, ảnh rõ bốn góc, họ tên và ngày sinh đối chiếu được với tài khoản; nếu lệch thông tin, trình bày ngắn gọn và đúng sự thật trong ô giải trình nếu Meta mở.',
+          'Chỉ gửi qua kênh chính thức Meta hiển thị cho tài khoản của bạn và lưu lại thời gian gửi, ảnh chụp thông báo cùng mọi thư trả lời của Meta để đối chiếu trạng thái về sau.',
+          'Nếu tài khoản bị hack và đã bị đổi email, số điện thoại, ưu tiên đường khôi phục tài khoản bị hack của Meta từ thiết bị và mạng quen thuộc; đồng thời bảo vệ email liên kết, đổi mật khẩu email và bật xác thực hai lớp cho email trước.',
+          'Không đưa mật khẩu, mã xác thực hay ảnh giấy tờ qua tin nhắn cho người lạ hứa xử lý nhanh theo mốc 15 ngày. Meta không ủy quyền cho cá nhân nào nhận hồ sơ thay qua tin nhắn cá nhân.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định cuối cùng về tài khoản vẫn thuộc về Meta theo điều khoản và tiêu chuẩn cộng đồng của hãng. Cam kết tại Canada không kéo dài hạn kháng nghị 180 ngày, không bảo đảm khôi phục và chưa được công bố áp dụng cho người dùng Việt Nam. Nếu Meta triển khai cơ chế kiểm tra trạng thái kháng nghị rộng hơn, Crisis Shield sẽ cập nhật khi có thông báo chính thức.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu tài khoản của bạn đang bị đình chỉ 180 ngày, bị vô hiệu hóa hoặc bị hack đổi thông tin liên kết, chi phí đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem thông báo hiện tại và lịch sử kháng nghị, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khang-nghi-facebook-dang-cho-xet-duyet-bao-lau', 'facebook-bi-hack-doi-email-so-dien-thoai'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'ung-dung-meta-ads-manager-gia-mao-app-store-danh-cap-phien-dang-nhap',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-18T12:55:00+07:00',
+    sourceLabel: 'Fox News ngày 14/12/2026 (Apple và Meta phản hồi) và nghiên cứu của Hussein Saleh công bố 01/12/2026, cập nhật 15–17/12/2026',
+    sourceUrl: 'https://foxnews.com/tech/apple-removes-19-fake-apps-targeting-facebook-accounts',
+    title: 'Apple gỡ 19 ứng dụng Meta Ads Manager giả mạo: vì sao bật xác thực hai yếu tố vẫn có thể mất tài khoản quảng cáo?',
+    description: 'Apple xác nhận đã gỡ 19 ứng dụng giả mạo Meta Ads Manager trên App Store, trong đó 9 ứng dụng đổi hành vi sau khi được duyệt. Cách kiểm tra nhà phát hành thật và xử lý nếu đã đăng nhập Facebook qua ứng dụng lạ.',
+    excerpt: 'Điểm nguy hiểm không nằm ở trang đăng nhập giả: theo nghiên cứu, ứng dụng giả mở trang đăng nhập Facebook thật trong trình duyệt của chính nó rồi giữ lại phiên đã đăng nhập. Xóa ứng dụng thôi chưa đủ nếu bạn đã đăng nhập qua đó.',
+    category: 'Tin tức bảo mật',
+    readTime: '7 phút',
+    image: '/article-images/ung-dung-meta-ads-manager-gia-mao-app-store-danh-cap-phien-dang-nhap.svg',
+    keywords: ['ứng dụng meta ads manager giả mạo', 'app store giả mạo facebook', 'đánh cắp phiên đăng nhập facebook', 'bảo mật tài khoản quảng cáo', 'mất quyền bm fanpage'],
+    tags: ['Giả mạo thương hiệu', 'Fanpage', 'BM', 'Bị hack', 'Lừa đảo'],
+    intro: [
+      'Ngày 14/12/2026, Apple xác nhận với Fox News rằng hãng đã gỡ toàn bộ 19 ứng dụng bị nêu trong một cuộc điều tra bảo mật về thủ đoạn nhắm vào tài khoản Facebook. Apple cho biết 9 trong số đó chứa tính năng ẩn cho phép đổi cách vận hành sau khi đã qua vòng duyệt, và các nhà phát triển liên quan đã bị loại hoặc đang bị loại khỏi chương trình nhà phát triển của Apple.',
+      'Bài này tách rõ ba lớp thông tin: điều Apple và Meta đã xác nhận, điều nhà nghiên cứu Hussein Saleh công bố trong điều tra ngày 01/12/2026 cùng cập nhật 15–17/12/2026, và phần phân tích của Crisis Shield dành cho chủ Fanpage, BM và tài khoản quảng cáo tại Việt Nam.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã được Apple và Meta xác nhận (14/12/2026)',
+        bullets: [
+          'Apple xác nhận đã gỡ cả 19 ứng dụng được nêu trong điều tra; 9 ứng dụng có tính năng cho phép thay đổi hành vi sau khi được phê duyệt.',
+          'Hai ứng dụng giả từng xuất hiện dưới dạng quảng cáo trả phí ở vị trí trên ứng dụng chính thức của Meta trong kết quả tìm kiếm App Store. Vị trí đầu tiên và nhãn quảng cáo không phải bằng chứng ứng dụng thuộc về Meta.',
+          'Apple dẫn quy định 4.1 trong hướng dẫn duyệt App Store, quy định cấm ứng dụng mạo danh ứng dụng hoặc dịch vụ có sẵn.',
+          'Người phát ngôn của Meta khuyến nghị chỉ tải Meta Ads Manager từ trang niêm yết chính thức của Meta trên App Store; nếu lo ngại về bảo mật tài khoản, hãy đổi mật khẩu trực tiếp trong Facebook, đăng xuất các phiên không nhận ra và bật xác thực hai yếu tố.',
+          'Apple khuyến nghị báo cáo nghi ngờ lừa đảo trên App Store qua reportaproblem.apple.com. Việc ứng dụng bị gỡ khỏi cửa hàng không tự xóa ứng dụng đã cài trên điện thoại của bạn.',
+        ],
+      },
+      {
+        heading: 'Điều nhà nghiên cứu công bố: đăng nhập thật, phiên bị giữ lại',
+        paragraphs: [
+          'Theo điều tra của Hussein Saleh công bố ngày 01/12/2026, 19 ứng dụng xuất hiện trên App Store từ ngày 18 đến 30/11/2026, mỗi ứng dụng dưới một tài khoản nhà phát triển khác nhau và mang dáng dấp của Meta Ads Manager. Ông phân tích kỹ thuật 3 ứng dụng và cho biết mã trong đó phù hợp với hành vi thu thập thông tin phiên đăng nhập Facebook.',
+          'Cơ chế được mô tả khác với trang lừa đảo thông thường: ứng dụng mở trang đăng nhập Facebook thật bên trong trình duyệt do chính ứng dụng kiểm soát. Người dùng nhập mật khẩu thật và mã xác thực hai yếu tố thật, Facebook tạo một phiên đăng nhập hợp lệ, rồi ứng dụng có cơ hội đọc cookie phiên — chiếc thẻ cho phép trình duyệt được nhận diện là đã đăng nhập. Vì phiên bị lấy sau khi đăng nhập thành công, xác thực hai yếu tố có thể không ngăn được việc chiếm quyền. Đây là lý do bật xác thực hai yếu tố vẫn cần thiết nhưng chưa đủ trong tình huống này.',
+          'Trong bản cập nhật ngày 15/12/2026, nhà nghiên cứu cho biết thêm một ứng dụng cùng thủ đoạn mang tên Ads Manager Metrics đã qua vòng duyệt ngày 09/12/2026 và bị Apple gỡ ngày 15/12/2026; một ứng dụng khác mang tên Campaign Ads Manager AI xuất hiện ngày 12/12/2026. Trang theo dõi của ông, cập nhật tới ngày 17/12/2026, vẫn liệt kê một số ứng dụng cùng phương thức đang còn trên App Store. Phần này là ghi nhận của nhà nghiên cứu, chưa phải xác nhận của Apple, nên Crisis Shield không nêu tên các nhà bán lẻ cá nhân trong danh sách đó.',
+          'Giới hạn của điều tra cũng cần nói rõ: chưa xác định được có bao nhiêu người đã tải loạt ứng dụng này và bao nhiêu tài khoản đã bị xâm nhập. Không nên suy diễn mọi tài khoản quảng cáo bị khóa trong tháng 12 đều liên quan tới vụ việc này.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao chủ Fanpage và BM là mục tiêu đáng giá?',
+        paragraphs: [
+          'Một tài khoản cá nhân giữ quyền quản trị Fanpage, BM và tài khoản quảng cáo là chìa khóa của cả hệ thống bán hàng: quyền đăng bài, quyền thêm người, phương thức thanh toán quảng cáo và dữ liệu khách hàng đều gắn với phiên đăng nhập đó. Kẻ gian không cần mật khẩu nếu giữ được phiên đã qua xác thực hai yếu tố.',
+          'Hệ quả thực tế có thể đến theo nhiều hướng cùng lúc: quảng cáo lạ chạy bằng thẻ đã lưu, người lạ được thêm vào BM, Fanpage đăng nội dung vi phạm khiến trang bị hạn chế, hoặc tài khoản bị dùng để nhắn tin lừa đảo khách hàng. Khi đó thiệt hại không chỉ là mất quyền đăng nhập mà còn là chi phí quảng cáo, uy tín thương hiệu và nguy cơ bị Meta xử lý vì nội dung phát sinh từ chính tài khoản của bạn.',
+          'Bài học quan trọng nhất là kiểm tra nhà phát hành, không kiểm tra biểu tượng. Biểu tượng, tên ứng dụng và vị trí đầu kết quả tìm kiếm đều sao chép hoặc mua được; dòng tên nhà phát hành mới là điểm đối chiếu quyết định trước khi đăng nhập.',
+        ],
+      },
+      {
+        heading: 'Kiểm tra ngay: ứng dụng Ads Manager trên máy bạn có phải của Meta không?',
+        bullets: [
+          'Mở trang ứng dụng trên App Store và đọc dòng nhà phát hành: Meta Ads Manager và Meta Business Suite chính thức do Meta Platforms, Inc. phát hành. Tên nhà phát hành là cá nhân hoặc công ty lạ thì dừng lại, không đăng nhập.',
+          'Cảnh giác khi ứng dụng giống thương hiệu lớn nhưng ít hoặc không có đánh giá, mô tả không khớp công dụng quảng cáo, hoặc vừa cài đã yêu cầu đăng nhập Facebook theo cách khác thường.',
+          'Khi cần tải lại, đi từ trang web chính thức của Meta rồi bấm liên kết tới App Store, thay vì chọn kết quả đầu tiên trong tìm kiếm — nhất là kết quả có nhãn quảng cáo.',
+          'Kiểm tra danh sách ứng dụng đã cài trong phần dung lượng iPhone hoặc iPad; ứng dụng đã bị gỡ khỏi App Store vẫn có thể còn trên máy và cần xóa thủ công.',
+        ],
+      },
+      {
+        heading: 'Nếu đã đăng nhập Facebook qua ứng dụng lạ: xử lý theo thứ tự này',
+        bullets: [
+          'Xóa ứng dụng nghi ngờ khỏi điện thoại và báo cáo cho Apple qua reportaproblem.apple.com. Xóa ứng dụng ngăn việc tiếp tục thu thập, nhưng không thu hồi phiên có thể đã bị lấy.',
+          'Trên thiết bị tin cậy, mở ứng dụng Facebook chính thức hoặc trình duyệt quen thuộc, đổi mật khẩu ngay trong Facebook. Nếu mật khẩu đó dùng lại ở nơi khác, đổi cả những nơi đó.',
+          'Đăng xuất khỏi các phiên đăng nhập khác trong phần mật khẩu và bảo mật, kể cả phiên trông quen thuộc, vì phiên bị đánh cắp có thể mang dấu vết của lần đăng nhập thật của chính bạn.',
+          'Kiểm tra email và số điện thoại liên kết với tài khoản còn thuộc về bạn không; bật lại xác thực hai yếu tố bằng ứng dụng xác thực hoặc khóa bảo mật và lưu mã khôi phục an toàn.',
+          'Vào Meta Business Suite và BM rà soát toàn bộ người có quyền truy cập Fanpage, tài khoản quảng cáo và phương thức thanh toán; gỡ người lạ, kiểm tra chiến dịch quảng cáo và bài đăng phát sinh bất thường, tạm dừng chi tiêu nếu chưa rõ quyền kiểm soát.',
+          'Nếu đã phát sinh quảng cáo lạ, bài đăng vi phạm hoặc mất quyền quản trị, chụp lại toàn bộ dấu vết kèm thời gian trước khi thay đổi thêm, để dùng khi khiếu nại qua kênh chính thức của Meta.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần hiểu đúng',
+        paragraphs: [
+          'Apple gỡ ứng dụng khỏi App Store không đồng nghĩa phiên đăng nhập đã bị lấy sẽ tự hết hiệu lực, và cũng không bảo đảm thủ đoạn tương tự không quay lại dưới tên khác — cập nhật của nhà nghiên cứu ngày 15–17/12/2026 cho thấy ứng dụng mới vẫn có thể xuất hiện sau đợt gỡ. Ngược lại, chưa có số liệu chính thức về số nạn nhân, nên không nên hoảng loạn hay tin lời hứa kiểm tra, khôi phục chắc chắn từ người lạ.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu Fanpage, BM hoặc tài khoản quảng cáo của bạn đã mất quyền kiểm soát sau khi đăng nhập qua ứng dụng lạ, chi phí đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem xét tình trạng thực tế, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['mat-quyen-quan-tri-fanpage-bm', 'tai-khoan-quang-cao-bi-han-che-bm-bi-khoa', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to'],
+    serviceLink: { href: '/services/mat-quyen-bm-tai-khoan-quang-cao', label: 'Xem dịch vụ xử lý mất quyền BM và tài khoản quảng cáo' },
+  },
+  {
+    slug: 'facebook-dinh-chi-180-ngay-da-qua-han-con-lam-duoc-gi',
+    publishedAt: '2026-12-18T09:55:00+07:00',
+    title: 'Facebook đình chỉ 180 ngày đã quá hạn: còn làm được gì, khi nào nên dừng?',
+    description: 'Hết hạn đếm ngược 180 ngày không tự mở khóa. Cách kiểm tra Meta còn mở đường xem xét nào không, bảo vệ Fanpage/BM còn lại và nhận biết lời hứa khôi phục chắc chắn là lừa đảo.',
+    excerpt: 'Quá hạn 180 ngày, cơ hội hẹp đi rõ rệt nhưng việc đầu tiên vẫn là đọc đúng thông báo hiện tại: còn nút xem xét, còn biểu mẫu, hay Meta đã kết luận cuối cùng.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-da-qua-han-con-lam-duoc-gi.svg',
+    keywords: ['facebook đình chỉ 180 ngày quá hạn', 'hết hạn kháng nghị facebook', 'facebook vô hiệu hóa vĩnh viễn'],
+    tags: ['Đình chỉ 180 ngày', 'Quá hạn kháng nghị', 'Vô hiệu hóa'],
+    intro: [
+      'Trả lời ngay: 180 ngày là thời hạn Meta cho bạn kháng nghị, không phải thời gian chờ để tài khoản tự mở lại. Khi đếm ngược đã hết, Meta có thể vô hiệu hóa tài khoản vĩnh viễn và không còn nhận yêu cầu xem xét nữa. Tuy nhiên, đừng kết luận chỉ từ lời kể hay ảnh chụp cũ: thông báo hiện tại khi bạn đăng nhập mới là căn cứ quyết định còn đường chính thức nào hay không.',
+      'Bài này giúp bạn phân biệt ba trạng thái sau khi quá hạn, việc cần làm để bảo vệ Fanpage, BM và dữ liệu còn lại, và dấu hiệu cho thấy nên dừng chi tiền thay vì tin lời hứa khôi phục chắc chắn.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Kiểm tra trạng thái thật trên thiết bị quen',
+        bullets: [
+          'Đăng nhập bằng điện thoại hoặc máy tính từng dùng tài khoản, mạng quen thuộc, tắt VPN nếu đang bật.',
+          'Chụp nguyên văn thông báo hiện tại: còn số ngày đếm ngược, còn nút kháng nghị hoặc yêu cầu xem xét lại, còn biểu mẫu xác minh danh tính, hay đã ghi quyết định là cuối cùng.',
+          'Kiểm tra email liên kết, kể cả thư rác, để tìm thư Meta gửi về kết quả kháng nghị hoặc yêu cầu bổ sung mà bạn có thể đã bỏ lỡ.',
+          'Ghi lại dòng thời gian: ngày bắt đầu đình chỉ, ngày bạn đã gửi kháng nghị nếu có, nguyên văn trả lời của Meta và ngày hết hạn hiển thị trên màn hình.',
+        ],
+      },
+      {
+        heading: 'Ba trạng thái sau khi quá hạn và hướng xử lý tương ứng',
+        paragraphs: [
+          'Nếu màn hình vẫn còn nút kháng nghị hoặc biểu mẫu xác minh, hãy đi đúng đường đó một lần với hồ sơ nhất quán: giấy tờ thật khớp tên, ngày sinh, ảnh rõ bốn góc, video selfie đúng hướng dẫn nếu Meta yêu cầu. Đừng gửi trùng nhiều biểu mẫu với nội dung mâu thuẫn.',
+          'Nếu không còn nút nào nhưng email của Meta vẫn mở một liên kết xem xét hoặc yêu cầu bổ sung, chỉ dùng liên kết trong thư chính thức đó sau khi kiểm tra kỹ người gửi. Không đăng nhập qua liên kết lạ gửi qua tin nhắn.',
+          'Nếu Meta đã ghi rõ quyết định là cuối cùng hoặc tài khoản bị vô hiệu hóa vĩnh viễn, cơ hội khôi phục qua kênh chính thức là rất hẹp hoặc không còn. Khi đó ưu tiên chuyển sang bảo vệ tài sản còn lại và xây dựng lại kênh liên lạc với khách hàng, thay vì trả tiền cho lời hứa có cổng nội bộ.',
+        ],
+      },
+      {
+        heading: 'Bảo vệ Fanpage, BM và khách hàng ngay trong lúc chờ kết luận',
+        bullets: [
+          'Nếu Fanpage hoặc BM còn quản trị viên khác, thêm ngay quản trị viên dự phòng tin cậy và gỡ quyền của người không còn liên quan.',
+          'Kiểm tra tài khoản quảng cáo, phương thức thanh toán và các chiến dịch đang chạy; tạm dừng chi tiêu bất thường nếu quyền kiểm soát chưa rõ.',
+          'Thông báo cho khách hàng qua kênh chính thức còn lại nếu tài khoản cũ bị dùng để nhắn tin lạ; cảnh báo không chuyển tiền theo tin nhắn từ tài khoản đó.',
+          'Lưu lại ảnh chụp thông báo, email của Meta và danh sách tài sản liên quan để đối chiếu khi cần khiếu nại sở hữu Fanpage hoặc BM.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất thêm tiền sau khi đã quá hạn',
+        bullets: [
+          'Tin cam kết bao về 100 phần trăm, hẹn mở trong vài giờ hoặc nói có người nội bộ Meta xử lý riêng.',
+          'Đưa mật khẩu, mã xác thực hoặc ảnh giấy tờ qua tin nhắn cá nhân cho người lạ.',
+          'Dùng giấy tờ của người khác, chỉnh sửa ảnh giấy tờ hoặc tạo tài khoản mạo danh để kháng nghị hộ.',
+          'Gửi hàng loạt hồ sơ mâu thuẫn qua nhiều biểu mẫu không dành cho tình trạng tài khoản của bạn.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        paragraphs: [
+          'Hỏi: Hết 180 ngày tài khoản có tự mở lại không? Đáp: Không. Đó là hạn kháng nghị; hết hạn mà không kháng nghị thành công, tài khoản có thể bị vô hiệu hóa vĩnh viễn.',
+          'Hỏi: Tôi chưa từng kháng nghị vì không biết, giờ còn gửi được không? Đáp: Chỉ khi thông báo hiện tại hoặc thư chính thức của Meta còn mở đường xem xét. Nếu không còn, không có biểu mẫu bí mật nào thay thế được.',
+          'Hỏi: Có nên tạo tài khoản mới không? Đáp: Có thể cần cho công việc, nhưng không mạo danh tài khoản cũ, không dùng để lách quyết định của Meta và cần thông báo rõ kênh mới cho khách hàng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định cuối cùng thuộc về Meta. Không đơn vị nào kéo dài hạn 180 ngày hay cam kết khôi phục chắc chắn sau khi Meta đã kết luận cuối cùng. Việc làm được là kiểm tra đúng trạng thái, dùng nốt đường chính thức nếu còn mở và bảo vệ tài sản liên quan.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí đánh giá hồ sơ, nếu bạn cần, được báo riêng qua tin nhắn sau khi xem thông báo hiện tại và lịch sử kháng nghị, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'facebook-dinh-chi-chua-du-tuoi-khai-sai-nam-sinh',
+    publishedAt: '2026-12-18T09:50:00+07:00',
+    title: 'Facebook bị đình chỉ vì chưa đủ tuổi hoặc khai sai năm sinh: giấy tờ nào chứng minh được?',
+    description: 'Tài khoản bị đình chỉ vì nghi chưa đủ tuổi thường do ngày sinh khai sai hoặc giấy tờ không khớp. Cách đối chiếu tuổi thật, chuẩn bị giấy tờ và kháng nghị qua kênh chính thức.',
+    excerpt: 'Nếu tuổi thật của bạn đã đủ nhưng năm sinh trên tài khoản khai sai, hồ sơ kháng nghị phải chứng minh được một điều duy nhất: người dùng thật đã đủ tuổi và giấy tờ thuộc về chính bạn.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/facebook-dinh-chi-chua-du-tuoi-khai-sai-nam-sinh.svg',
+    keywords: ['facebook bị đình chỉ chưa đủ tuổi', 'facebook khai sai năm sinh', 'kháng nghị facebook chưa đủ tuổi'],
+    tags: ['Đình chỉ 180 ngày', 'Chưa đủ tuổi', 'Giấy tờ khớp'],
+    intro: [
+      'Trả lời ngay: Facebook yêu cầu người dùng đáp ứng độ tuổi tối thiểu theo điều khoản và quy định tại nơi sinh sống. Tài khoản bị đình chỉ vì chưa đủ tuổi thường rơi vào hai nhóm: người dùng thật sự chưa đủ tuổi, hoặc đã đủ tuổi nhưng khai sai năm sinh, dùng tên khác, khiến giấy tờ gửi lên không khớp thông tin tài khoản.',
+      'Hai nhóm này xử lý khác nhau. Nhóm đã đủ tuổi cần chứng minh tuổi thật bằng giấy tờ của chính mình qua đúng kênh Meta mở. Nhóm thật sự chưa đủ tuổi không nên mượn giấy tờ người khác hay sửa ảnh giấy tờ, vì việc đó có thể khiến tài khoản bị khóa vĩnh viễn.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Đối chiếu ba mốc thông tin trước khi gửi bất cứ thứ gì',
+        bullets: [
+          'Ngày sinh đang khai trên tài khoản Facebook, nếu bạn còn nhớ hoặc còn thấy trong thông báo, email cũ.',
+          'Ngày sinh trên giấy tờ tùy thân của chính bạn: căn cước công dân, hộ chiếu hoặc giấy tờ do cơ quan nhà nước cấp mà Meta chấp nhận trong biểu mẫu.',
+          'Tên hiển thị trên tài khoản so với họ tên trên giấy tờ; lệch tên gọi thường ngày cần được giải trình nhất quán, không tự sửa ảnh giấy tờ.',
+          'Nguyên văn thông báo đình chỉ: còn hạn kháng nghị bao nhiêu ngày, Meta yêu cầu giấy tờ, video selfie hay cả hai.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Chuẩn bị giấy tờ chứng minh tuổi thật',
+        bullets: [
+          'Chụp giấy tờ rõ nét, đủ bốn góc, trên nền phẳng, không lóa, không che ngày sinh và họ tên mà Meta cần đối chiếu.',
+          'Chỉ tải giấy tờ lên biểu mẫu chính thức của Meta hiển thị cho tài khoản của bạn; không gửi ảnh giấy tờ qua tin nhắn cho người lạ.',
+          'Nếu Meta yêu cầu video selfie, quay đủ sáng, thấy rõ toàn bộ khuôn mặt và làm đúng chuyển động trên màn hình; không đeo khẩu trang hay kính râm.',
+          'Nếu có ô trình bày, viết ngắn và đúng sự thật: năm sinh khai sai do nhập nhầm, tuổi thật của bạn là bao nhiêu và bạn đề nghị Meta cập nhật, xem xét lại.',
+        ],
+      },
+      {
+        heading: 'Trường hợp thật sự chưa đủ tuổi: giới hạn phải nói thẳng',
+        paragraphs: [
+          'Nếu người dùng thật sự chưa đủ tuổi tối thiểu, kháng nghị bằng giấy tờ của cha mẹ, anh chị hoặc người khác không biến tài khoản thành hợp lệ. Cách an toàn là dừng sử dụng tài khoản đó, chờ đủ tuổi rồi tạo tài khoản đúng thông tin thật, đồng thời bảo vệ dữ liệu và thông báo cho bạn bè, khách hàng qua kênh phù hợp.',
+          'Với tài khoản của con do cha mẹ quản lý giúp, vẫn cần tuân theo điều khoản độ tuổi của Meta và quy định tại Việt Nam. Đừng khai tăng tuổi để lách kiểm tra, vì khi Meta rà soát lại, toàn bộ lịch sử, Fanpage và quyền quản trị gắn với tài khoản đều có thể mất.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội',
+        bullets: [
+          'Mượn giấy tờ của người khác hoặc chỉnh sửa ngày sinh trên ảnh giấy tờ.',
+          'Gửi ảnh mờ, cắt góc, che mất ngày sinh, hoặc gửi nhiều lần với thông tin mâu thuẫn.',
+          'Để hết hạn đếm ngược trên thông báo mới bắt đầu chuẩn bị giấy tờ.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa sửa tuổi, mở khóa nhanh.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        paragraphs: [
+          'Hỏi: Tôi đã đủ tuổi nhưng khai năm sinh trẻ hơn thì có kháng nghị được không? Đáp: Có cơ hội nếu còn hạn và giấy tờ của chính bạn chứng minh được tuổi thật, tên và ngày sinh giải trình nhất quán.',
+          'Hỏi: Giấy tờ học sinh, thẻ thư viện có thay được không? Đáp: Chỉ dùng loại giấy tờ biểu mẫu của Meta liệt kê. Nếu biểu mẫu yêu cầu giấy tờ do cơ quan nhà nước cấp, giấy tờ khác thường không đủ căn cứ.',
+          'Hỏi: Kháng nghị bị từ chối rồi có gửi lại được không? Đáp: Chỉ khi Meta còn mở đường xem xét mới. Gửi lại hồ sơ cũ qua biểu mẫu không liên quan thường không tạo thêm cơ hội.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định cuối cùng thuộc về Meta và phụ thuộc vào tuổi thật, giấy tờ khớp và hạn kháng nghị còn lại. Không ai sửa được ngày sinh trong hệ thống của Meta thay bạn bằng một cam kết miệng.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Chi phí rà soát hồ sơ, nếu bạn cần, được báo riêng qua tin nhắn sau khi đánh giá thông báo và mức độ khớp giấy tờ.',
+        ],
+      },
+    ],
+    related: ['giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook', 'anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'facebook-dinh-chi-180-ngay-khong-thay-nut-khang-nghi',
+    publishedAt: '2026-12-18T09:45:00+07:00',
+    title: 'Facebook đình chỉ 180 ngày nhưng không thấy nút kháng nghị: kiểm tra gì trước khi gửi biểu mẫu lạ?',
+    description: 'Không thấy nút kháng nghị khi Facebook đình chỉ 180 ngày có thể do sai thiết bị, sai tài khoản, thông báo đã chuyển trạng thái hoặc Meta đã kết luận. Cách kiểm tra đúng thứ tự.',
+    excerpt: 'Không thấy nút kháng nghị chưa chắc đã hết đường, nhưng gửi bừa biểu mẫu tìm trên mạng là cách nhanh nhất làm rối hồ sơ. Kiểm tra đúng tài khoản, đúng thiết bị và đúng thông báo trước.',
+    category: 'Khôi phục tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-khong-thay-nut-khang-nghi.svg',
+    keywords: ['facebook đình chỉ 180 ngày không thấy nút kháng nghị', 'không có nút kháng nghị facebook', 'facebook vô hiệu hóa không kháng nghị được'],
+    tags: ['Đình chỉ 180 ngày', 'Kháng nghị', 'Vô hiệu hóa'],
+    intro: [
+      'Trả lời ngay: nút kháng nghị, nếu còn, thường nằm ngay trong thông báo khi bạn đăng nhập đúng tài khoản bị đình chỉ, trên thiết bị và mạng quen thuộc. Không thấy nút có thể vì bạn đang đăng nhập nhầm tài khoản, dùng trình duyệt lạ, thông báo đã chuyển sang trạng thái khác, hoặc Meta đã kết luận và đóng đường xem xét.',
+      'Việc cần tránh nhất là tìm biểu mẫu kháng nghị trôi nổi trên mạng rồi gửi giấy tờ vào đó. Bài này đi theo thứ tự kiểm tra an toàn: đúng tài khoản, đúng thiết bị, đọc nguyên văn thông báo, kiểm tra email, rồi mới quyết định còn kênh chính thức nào.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Xác nhận bạn đang ở đúng tài khoản bị đình chỉ',
+        bullets: [
+          'Kiểm tra email, số điện thoại bạn vừa đăng nhập có đúng thông tin gắn với tài khoản bị khóa hay là một tài khoản phụ khác.',
+          'Đăng xuất các tài khoản không liên quan trên cùng trình duyệt, tránh trường hợp thông báo bạn thấy thuộc về tài khoản khác.',
+          'Nếu có đường dẫn trang cá nhân hoặc mã số tài khoản, đối chiếu với thông báo và email Meta đã gửi để chắc chắn cùng một tài khoản.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Đổi về thiết bị và mạng quen thuộc, rồi đọc lại thông báo',
+        bullets: [
+          'Dùng điện thoại hoặc máy tính từng đăng nhập tài khoản trước đây, mạng thường dùng, tắt VPN nếu đang bật.',
+          'Thử cả ứng dụng Facebook chính thức đã cập nhật và trình duyệt trên máy tính; giao diện thông báo có thể khác nhau giữa hai nơi.',
+          'Chụp toàn bộ thông báo, gồm lý do, số ngày còn lại nếu có và mọi nút hoặc liên kết Meta hiển thị; đừng chỉ chụp một dòng chữ.',
+          'Kiểm tra hộp thư hỗ trợ nếu còn vào được và email liên kết, kể cả thư rác, để tìm yêu cầu bổ sung hoặc liên kết xem xét của Meta.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Đọc trạng thái để biết còn đường nào',
+        paragraphs: [
+          'Nếu thông báo còn đếm ngược và có nút yêu cầu xem xét lại, kháng nghị hoặc phản đối quyết định, đó là kênh chính thức duy nhất cần dùng: chuẩn bị giấy tờ khớp tên, ngày sinh rồi hoàn tất một mạch.',
+          'Nếu thông báo chỉ yêu cầu xác minh danh tính bằng giấy tờ hoặc video selfie, hãy hoàn thành đúng bước đó; đây có thể là khóa kiểm tra danh tính dạng 282, 956 chứ chưa phải kết luận vô hiệu hóa.',
+          'Nếu thông báo ghi quyết định là cuối cùng, tài khoản bị vô hiệu hóa vĩnh viễn hoặc đã hết hạn kháng nghị và không còn nút nào, cơ hội qua kênh chính thức rất hẹp hoặc không còn. Khi đó cần đánh giá lại toàn bộ lịch sử trước khi chi thêm tiền.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội khi không thấy nút',
+        bullets: [
+          'Gửi giấy tờ vào biểu mẫu lạ, trang giả giao diện Meta hoặc liên kết nhận qua tin nhắn.',
+          'Đăng nhập dồn dập trên nhiều thiết bị, nhiều mạng, bật VPN khiến hệ thống nghi ngờ thêm.',
+          'Nhờ người lạ đăng nhập hộ và đưa mật khẩu, mã xác thực cho họ.',
+          'Tạo tài khoản mới mạo danh tài khoản cũ để kháng nghị hộ, hoặc gửi nhiều hồ sơ mâu thuẫn cùng lúc.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        paragraphs: [
+          'Hỏi: Không thấy nút kháng nghị có nghĩa là hết cơ hội không? Đáp: Chưa kết luận được cho tới khi kiểm tra đúng tài khoản, thiết bị quen và nguyên văn thông báo hiện tại. Nếu Meta đã ghi quyết định cuối cùng thì cơ hội rất hẹp.',
+          'Hỏi: Có biểu mẫu kháng nghị chung cho mọi tài khoản không? Đáp: Đường chính thức phụ thuộc vào trạng thái Meta mở cho chính tài khoản của bạn. Biểu mẫu tìm thấy trên mạng không bảo đảm đúng kênh và có thể là trang giả mạo.',
+          'Hỏi: Tôi còn giữ email gốc nhưng không vào được tài khoản thì làm gì? Đáp: Giữ nguyên mọi thư của Meta, kiểm tra liên kết xem xét trong thư chính thức và chuẩn bị giấy tờ khớp để dùng khi Meta mở bước xác minh.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Không có nút kháng nghị bí mật mà dịch vụ bên ngoài bấm thay bạn được. Quyết định mở đường xem xét và quyết định cuối cùng đều thuộc về Meta.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu cần giúp phân loại trạng thái từ ảnh chụp thông báo, chi phí được báo riêng qua tin nhắn sau khi đánh giá, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khoa-facebook-282-956-la-gi', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'meta-go-245000-tai-khoan-lua-dao-trung-tam-myanmar',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-18T07:55:00+07:00',
+    sourceLabel: 'Meta Newsroom, công bố ngày 16/12/2026',
+    sourceUrl: 'https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/',
+    title: 'Meta gỡ hơn 245.000 tài khoản lừa đảo từ các trung tâm ở Myanmar, Việt Nam nằm trong nhóm bị nhắm tới',
+    description: 'Ngày 16/12/2026, Meta công bố gỡ hơn 245.000 tài khoản Facebook, Instagram gắn với các trung tâm lừa đảo ở Myanmar và cắt kết nối hơn 18.000 địa chỉ IP. Việt Nam nằm trong nhóm quốc gia bị các mạng lưới này nhắm tới.',
+    excerpt: 'Meta công bố ngày 16/12/2026: hơn 245.000 tài khoản lừa đảo bị gỡ, hơn 18.000 địa chỉ IP bị cắt kết nối, 50 người bị bắt. Phần dưới tách rõ thông tin chính thức của Meta và phân tích của Crisis Shield cho người dùng, Fanpage và BM tại Việt Nam.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/meta-go-245000-tai-khoan-lua-dao-trung-tam-myanmar.svg',
+    keywords: ['meta gỡ tài khoản lừa đảo', 'trung tâm lừa đảo myanmar', 'lừa đảo facebook instagram 2026', 'bảo mật tài khoản facebook'],
+    tags: ['Bị hack', 'Lừa đảo', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 16/12/2026, Meta công bố kết quả đợt phối hợp quốc tế lần thứ năm mang tên Joint Disruption Week, diễn ra tại Bangkok từ ngày 2 đến 4/12/2026, nhắm vào các mạng lưới lừa đảo hoạt động chủ yếu từ Myanmar. Theo Meta, phần lớn các mạng lưới bị phá vỡ lần này nhắm tới người dùng ở nhiều nước, trong đó có Việt Nam.',
+      'Bài này gồm hai phần rõ ràng: thông tin chính thức do Meta công bố, và phần phân tích của Crisis Shield về ý nghĩa thực tế với tài khoản cá nhân, Fanpage và BM tại Việt Nam. Số liệu dưới đây đều lấy từ thông cáo của Meta, không phải ước tính của Crisis Shield.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức từ Meta (công bố 16/12/2026)',
+        bullets: [
+          'Meta đã gỡ hơn 245.000 tài khoản trên Facebook và Instagram gắn với các mạng lưới lừa đảo tội phạm.',
+          'Chiến dịch cắt quyền truy cập internet trái phép tới hơn 18.000 địa chỉ IP, làm gián đoạn liên lạc dọc biên giới Thái Lan – Myanmar; phía Cảnh sát Hoàng gia Thái Lan nêu con số cụ thể hơn 18.286 địa chỉ IP.',
+          '422 ví tiền số gắn với các tổ chức lừa đảo bị xác định, khoảng 231 triệu baht (tương đương 6,8 triệu USD) tài sản số bị đóng băng.',
+          'Thông tin về 40 trung tâm lừa đảo được chia sẻ cho cơ quan thực thi pháp luật; 50 người bị bắt liên quan 36 vụ lừa đảo trực tuyến, điều tra vẫn tiếp diễn.',
+          'Đợt phối hợp do Trung tâm Chống lừa đảo trực tuyến (ACSC) của Cảnh sát Hoàng gia Thái Lan chủ trì cùng Meta và FBI, với sự tham gia của nhà mạng Thái Lan, các công ty công nghệ và cơ quan thực thi pháp luật nhiều nước.',
+          'Tính từ năm ngoái tới nay, Meta cho biết đã gỡ hơn 17,7 triệu tài khoản Facebook, Instagram gắn với các trung tâm lừa đảo tội phạm.',
+        ],
+        paragraphs: [
+          'Meta cũng nêu rõ cách các trung tâm này vận hành: dùng trang web để lừa nạn nhân, dùng tài khoản mạng xã hội để tiếp cận người mới và quản lý hoạt động. Vì vậy chiến dịch lần này không chỉ gỡ tài khoản mà còn cắt hạ tầng kết nối để các mạng lưới khó dựng lại.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: điều này có ý nghĩa gì với người dùng tại Việt Nam?',
+        paragraphs: [
+          'Thứ nhất, Việt Nam được Meta nêu đích danh trong nhóm quốc gia bị nhắm tới. Điều đó khớp với những gì nhiều người dùng và chủ shop tại Việt Nam vẫn gặp: tài khoản lạ nhắn tin dụ đầu tư, giả danh nhân viên hỗ trợ, gửi liên kết giả mạo trang đăng nhập hoặc chiếm tài khoản rồi nhắn tin vay tiền bạn bè. Việc một đợt gỡ lớn diễn ra không có nghĩa các thủ đoạn này biến mất; Meta cũng chỉ nói mục tiêu là làm cho các mạng lưới khó tiếp cận nạn nhân mới và khó tái lập hơn.',
+          'Thứ hai, quy mô hơn 245.000 tài khoản bị gỡ trong một đợt cho thấy tài khoản dùng để lừa đảo thường được tạo và vận hành theo mạng lưới, không phải vài tài khoản lẻ. Với chủ Fanpage và BM, hệ quả thực tế là: một tài khoản quản trị bị chiếm có thể bị dùng làm mắt xích phát tán lừa đảo, kéo theo Fanpage bị hạn chế, tài khoản quảng cáo bị khóa hoặc thương hiệu bị khách hàng hiểu nhầm là bên lừa đảo.',
+          'Thứ ba, chi tiết cắt hơn 18.000 địa chỉ IP và đóng băng ví tiền số cho thấy hướng xử lý của Meta và cơ quan chức năng đang đi vào hạ tầng vận hành, không chỉ nội dung từng bài đăng. Nhưng ở phía người dùng, hàng rào quyết định vẫn nằm ở tài khoản của chính bạn: mật khẩu riêng, xác thực hai yếu tố và quyền quản trị được rà soát thường xuyên.',
+        ],
+      },
+      {
+        heading: 'Việc nên làm ngay để giảm rủi ro bị chiếm tài khoản',
+        bullets: [
+          'Bật xác thực hai yếu tố bằng ứng dụng xác thực hoặc khóa bảo mật, lưu mã khôi phục ở nơi an toàn; không đưa mã xác thực cho bất kỳ ai, kể cả người tự xưng là nhân viên hỗ trợ.',
+          'Không đăng nhập qua liên kết gửi trong tin nhắn, bình luận hay email lạ; tự gõ địa chỉ facebook.com hoặc mở ứng dụng chính thức.',
+          'Rà soát danh sách thiết bị đang đăng nhập, email và số điện thoại liên kết; gỡ thiết bị lạ và đổi mật khẩu nếu thấy dấu hiệu bất thường.',
+          'Với Fanpage và BM: giữ ít nhất hai quản trị viên tin cậy, gỡ quyền của nhân viên cũ và agency không còn hợp tác, kiểm tra ai đang giữ quyền cao nhất.',
+          'Khi thấy tài khoản, Fanpage giả mạo thương hiệu hoặc nhắn tin lừa đảo: chụp màn hình, lưu liên kết và báo cáo qua kênh chính thức trên nền tảng; đồng thời cảnh báo khách hàng trên kênh chính thức của bạn.',
+          'Nếu tài khoản đã bị chiếm và bị dùng nhắn tin vay tiền: cảnh báo ngay cho bạn bè, khách hàng bằng kênh khác, rồi xử lý khôi phục theo quy trình tài khoản bị xâm nhập của Meta.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần hiểu đúng',
+        paragraphs: [
+          'Các con số trên là kết quả Meta công bố cho một đợt phối hợp cụ thể; chúng không đồng nghĩa mọi tài khoản lừa đảo nhắm vào Việt Nam đã bị gỡ, và cũng không bảo đảm tài khoản của bạn an toàn nếu mật khẩu đã lộ hoặc bạn đã đưa mã xác thực cho kẻ gian. Nếu tài khoản, Fanpage hoặc BM của bạn đã bị chiếm quyền, việc khôi phục vẫn phải đi qua quy trình xác minh của Meta và quyết định cuối cùng thuộc về Meta.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu cần hỗ trợ đánh giá tình trạng tài khoản, Fanpage hoặc BM, chi phí được báo riêng qua tin nhắn sau khi xem xét hồ sơ, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack' },
+  },
+  {
     slug: 'facebook-dinh-chi-180-ngay-khang-nghi',
     publishedAt: '2026-12-18T02:06:00+07:00',
     title: 'Facebook bị đình chỉ 180 ngày: còn kịp kháng nghị không, giấy tờ cần khớp gì?',

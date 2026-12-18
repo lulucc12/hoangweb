@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="ĐÃ QUÁ HẠN 180 NGÀY">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a0a12"/><stop offset="1" stop-color="#571827"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1040" cy="70" r="130" fill="#fca5a5" opacity=".14"/><circle cx="90" cy="610" r="95" fill="#ffffff" opacity=".06"/>
+<path d="M0 535 C320 445, 640 625, 1200 485 L1200 675 L0 675Z" fill="#020b16" opacity=".4"/>
+<g transform="translate(800 105)"><path d="M40 0h220M40 330h220" stroke="#fca5a5" stroke-width="18" stroke-linecap="round"/><path d="M70 18c0 95 70 105 80 147-10 42-80 52-80 147M230 18c0 95-70 105-80 147 10 42 80 52 80 147" fill="none" stroke="#fca5a5" stroke-width="12"/><path d="M105 300h90l-45-58z" fill="#fca5a5" opacity=".85"/><circle cx="150" cy="165" r="7" fill="#fff"/></g>
+<text x="72" y="112" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#fca5a5">CRISIS SHIELD</text>
+<text x="72" y="295" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff">ĐÃ QUÁ HẠN</text>
+<rect x="74" y="332" width="150" height="8" rx="4" fill="#fca5a5"/>
+<text x="72" y="405" font-family="Arial, sans-serif" font-size="27" fill="#dbeafe">180 ngày · Còn đường nào không?</text>
+<text x="72" y="610" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" opacity=".72">34 / 36</text>
+</svg>
