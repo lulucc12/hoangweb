@@ -32,6 +32,77 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'canh-bao-link-de-thi-mien-phi-gia-mao-chiem-tai-khoan-facebook',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-18T22:55:00+07:00',
+    sourceLabel: 'Công an tỉnh An Giang, cảnh báo ngày 14/12/2026',
+    sourceUrl: 'https://congan.angiang.gov.vn/canh-giac-thu-doan-lua-dao-qua-duong-link-tai-lieu-hoc-tap-de-thi-mien-phi',
+    title: 'Link “đề thi miễn phí” giả mạo chiếm tài khoản Facebook: công an cảnh báo học sinh, phụ huynh điều gì?',
+    description: 'Ngày 14/12/2026, Công an tỉnh An Giang cảnh báo thủ đoạn phát tán link “tải trọn bộ đề thi miễn phí” trong nhóm học tập trên Facebook, Zalo, dẫn tới trang giả mạo giao diện Facebook để lấy tên đăng nhập, mật khẩu và mã OTP. Cách nhận diện và xử lý nếu đã lỡ nhập thông tin.',
+    excerpt: 'Mồi nhử không phải tin nhắn lạ từ người không quen: đó là bài đăng tài liệu học tập trong chính nhóm học tập quen thuộc. Trang đích trông giống Facebook nhưng yêu cầu cả mật khẩu lẫn mã OTP — hai thứ không trang tài liệu nào có lý do để hỏi.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/canh-bao-link-de-thi-mien-phi-gia-mao-chiem-tai-khoan-facebook.svg',
+    keywords: ['link đề thi miễn phí giả mạo', 'lừa đảo chiếm tài khoản facebook học sinh', 'trang facebook giả mạo lấy otp', 'tài liệu học tập miễn phí lừa đảo', 'khôi phục facebook bị hack'],
+    tags: ['Bị hack', 'Lừa đảo', 'Giả mạo thương hiệu'],
+    intro: [
+      'Ngày 14/12/2026, Công an tỉnh An Giang đăng cảnh báo về thủ đoạn lừa đảo qua đường link tài liệu học tập, đề thi miễn phí. Theo cơ quan này, các đối tượng lợi dụng nhu cầu tìm tài liệu ôn luyện của học sinh, phát tán đường link giả mạo trên mạng xã hội để đánh cắp thông tin đăng nhập và chiếm đoạt tài khoản cá nhân.',
+      'Bài này ghi lại đúng nội dung cảnh báo chính thức của Công an tỉnh An Giang, tách riêng phần phân tích của Crisis Shield về dấu hiệu nhận diện và thứ tự xử lý khi đã lỡ nhập mật khẩu hay mã OTP vào trang giả mạo.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an tỉnh An Giang công bố ngày 14/12/2026',
+        bullets: [
+          'Mồi nhử thường mang nội dung hấp dẫn như “Tải trọn bộ đề thi miễn phí”, “Đề cương ôn tập mới nhất” hay “Tài liệu học tập miễn phí”, được đăng hoặc chia sẻ tại các hội, nhóm học tập trên Facebook, Zalo và các nền tảng mạng xã hội khác.',
+          'Khi người dùng nhấp vào đường link, hệ thống chuyển hướng tới một trang web giả mạo có giao diện tương tự Facebook, yêu cầu nhập tên đăng nhập, mật khẩu và mã xác thực OTP.',
+          'Sau khi thu thập được các thông tin này, đối tượng nhanh chóng chiếm quyền kiểm soát tài khoản, dùng tài khoản bị chiếm để nhắn tin mạo danh chủ tài khoản lừa vay tiền người thân, bạn bè.',
+          'Ngoài ra, theo cảnh báo, chúng còn có thể khai thác tin nhắn, hình ảnh và thông tin riêng tư trong tài khoản để đe dọa, tống tiền hoặc thực hiện hành vi vi phạm pháp luật khác.',
+          'Cảnh báo không công bố số vụ việc hay số nạn nhân cụ thể; đây là khuyến cáo phòng ngừa, không phải thông báo về một vụ án đã khởi tố.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức trong cảnh báo ngày 14/12/2026',
+        bullets: [
+          'Không truy cập đường link lạ, link rút gọn hoặc đường link không rõ nguồn gốc, kể cả khi được chia sẻ trong các hội nhóm học tập.',
+          'Không cung cấp tên đăng nhập, mật khẩu, mã OTP hoặc mã xác thực cho bất kỳ cá nhân, tổ chức hay trang web không đáng tin cậy nào.',
+          'Chỉ đăng nhập Facebook qua ứng dụng chính thức hoặc truy cập trực tiếp địa chỉ www.facebook.com.',
+          'Kích hoạt xác thực hai yếu tố, thường xuyên kiểm tra lịch sử đăng nhập và các thiết bị đang sử dụng tài khoản.',
+          'Không chuyển tiền hoặc làm theo yêu cầu của đối tượng khi bị đe dọa phát tán hình ảnh, thông tin cá nhân.',
+          'Nếu đã truy cập link giả mạo hoặc bị chiếm quyền: bình tĩnh, không làm theo yêu cầu của đối tượng, không chuyển thêm tiền; nhanh chóng khôi phục tài khoản, đổi mật khẩu, đăng xuất khỏi thiết bị lạ; lưu giữ tin nhắn, hình ảnh, đường link liên quan; thông báo cho gia đình, thầy cô và trình báo cơ quan Công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao mồi “tài liệu miễn phí” dễ trúng?',
+        paragraphs: [
+          'Thủ đoạn này không cần tài khoản của bạn có giá trị đặc biệt. Giá trị nằm ở danh sách bạn bè và uy tín sẵn có: một tin nhắn vay tiền gửi từ đúng tài khoản thật của học sinh tới bạn bè, người thân đáng tin hơn nhiều so với tài khoản lạ. Đó là lý do cảnh báo của Công an tỉnh An Giang nhấn mạnh kịch bản mạo danh vay tiền ngay sau khi chiếm được tài khoản.',
+          'Điểm yếu thứ hai là ngữ cảnh nhóm học tập. Link được chia sẻ trong nhóm quen thuộc dễ được hiểu là “bạn trong nhóm đã kiểm tra rồi”, trong khi thực tế tài khoản đăng link có thể là tài khoản giả mạo hoặc chính một nạn nhân trước đó bị chiếm quyền. Nguồn gốc quen thuộc của nơi đăng không bảo chứng cho trang đích.',
+          'Dấu hiệu phân biệt rõ nhất nằm ở yêu cầu đăng nhập. Tải một tệp tài liệu không bao giờ cần mật khẩu Facebook, và càng không cần mã OTP: mã OTP chỉ dùng để xác nhận chính bạn đang đăng nhập vào tài khoản của bạn trên kênh chính thức. Bất kỳ trang nào ngoài ứng dụng Facebook chính thức hoặc www.facebook.com hỏi hai thứ này đều phải dừng lại ngay, dù giao diện giống đến đâu.',
+          'Xác thực hai yếu tố vẫn cần bật, nhưng cần hiểu đúng giới hạn: nếu bạn tự nhập cả mật khẩu lẫn mã OTP vào trang giả mạo, kẻ lừa đảo có thể dùng ngay bộ thông tin đó trong thời gian mã còn hiệu lực. Lớp bảo vệ quyết định ở đây là không nhập thông tin vào trang lạ, chứ không chỉ là bật thêm một tính năng.',
+        ],
+      },
+      {
+        heading: 'Đã lỡ nhập mật khẩu hoặc mã OTP: thứ tự xử lý trong giờ đầu',
+        bullets: [
+          'Mở ứng dụng Facebook chính thức hoặc www.facebook.com trên thiết bị quen thuộc, đổi mật khẩu ngay và chọn đăng xuất khỏi mọi thiết bị khác nếu Meta hiển thị tùy chọn này. Không đổi mật khẩu qua chính đường link vừa bấm.',
+          'Kiểm tra email và số điện thoại liên kết với tài khoản: nếu đã bị đổi, ưu tiên đường khôi phục tài khoản bị hack của Meta từ thiết bị và mạng quen thuộc, đồng thời bảo vệ hộp thư email liên kết trước.',
+          'Bật hoặc kiểm tra lại xác thực hai yếu tố bằng ứng dụng xác thực; rà soát lịch sử đăng nhập và gỡ mọi phiên, thiết bị không nhận ra.',
+          'Báo ngay cho bạn bè, người thân qua kênh khác rằng tài khoản có thể bị mạo danh vay tiền, để không ai chuyển khoản theo tin nhắn từ tài khoản đó trong lúc chờ xử lý.',
+          'Lưu lại đường link giả mạo, ảnh chụp bài đăng, tin nhắn đe dọa (nếu có) và trình báo cơ quan Công an gần nhất như khuyến cáo ngày 14/12/2026; nếu bị đe dọa phát tán hình ảnh, không chuyển tiền theo yêu cầu.',
+          'Không đưa mật khẩu, mã OTP hay ảnh giấy tờ cho người lạ hứa lấy lại tài khoản nhanh qua tin nhắn: đó là lớp lừa đảo thứ hai thường xuất hiện ngay sau khi nạn nhân đăng bài cầu cứu.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo ngày 14/12/2026 là khuyến cáo phòng ngừa của Công an tỉnh An Giang, không công bố số nạn nhân và không khẳng định mọi link tài liệu học tập đều là lừa đảo. Tài liệu thật vẫn được chia sẻ hợp lệ trong nhiều nhóm học tập; điểm cần kiểm tra là trang đích có đòi đăng nhập Facebook hay mã OTP hay không.',
+          'Khả năng khôi phục tài khoản đã bị chiếm phụ thuộc vào việc email, số điện thoại liên kết còn kiểm soát được hay không và quyết định của Meta theo quy trình chính thức. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại của tài khoản, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'facebook-bi-hack-mat-ca-email-so-dien-thoai'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+  {
     slug: 'meta-cam-ket-khang-nghi-15-ngay-canada-tai-khoan-bi-hack-vo-hieu-hoa',
     kind: 'tin-tuc',
     publishedAt: '2026-12-18T17:55:00+07:00',
