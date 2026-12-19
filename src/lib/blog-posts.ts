@@ -33,6 +33,76 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-19T13:55:00+07:00',
+    sourceLabel: 'Công an xã Đại Phước, tỉnh Đồng Nai, cảnh báo đăng ngày 07/12/2026',
+    sourceUrl: 'http://daiphuoc.dongnai.gov.vn/vi/news/an-ninh-quoc-phong/cong-an-xa-dai-phuoc-canh-bao-thu-doan-gia-mao-fanpage-khach-san-resort-5-sao-de-lua-dao-chiem-doat-tai-san-1931.html',
+    title: 'Giả mạo Fanpage khách sạn, resort 5 sao bán combo giá rẻ: công an cảnh báo bẫy đặt cọc rồi “sai cú pháp” chuyển thêm tiền',
+    description: 'Ngày 07/12/2026, Công an xã Đại Phước (Đồng Nai) cảnh báo thủ đoạn lập Fanpage giả mạo khách sạn, resort có thương hiệu, sao chép hình ảnh, logo, bán phòng và combo nghỉ dưỡng giá thấp bất thường, nhận tiền đặt cọc rồi dựng lỗi chuyển khoản sai nội dung, sai cú pháp để yêu cầu chuyển thêm tiền, thậm chí gửi link giả mạo đòi mã OTP, mật khẩu ngân hàng.',
+    excerpt: 'Fanpage nhiều lượt theo dõi, có dấu tích xác minh cũng chưa bảo chứng cho giao dịch: điểm quyết định là bạn có xác minh qua website, hotline chính thức và đúng tài khoản nhận tiền của khách sạn hay không.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking.svg',
+    keywords: ['giả mạo fanpage khách sạn resort', 'lừa đảo đặt cọc booking khách sạn', 'fanpage resort 5 sao giả mạo', 'chuyển khoản sai cú pháp lừa đảo', 'công an đại phước cảnh báo giả mạo fanpage'],
+    tags: ['Giả mạo thương hiệu', 'Lừa đảo', 'Fanpage'],
+    intro: [
+      'Ngày 07/12/2026, Công an xã Đại Phước, tỉnh Đồng Nai đăng cảnh báo về thủ đoạn giả mạo Fanpage khách sạn, resort 5 sao để lừa đảo chiếm đoạt tài sản, lợi dụng nhu cầu du lịch, nghỉ dưỡng tăng cao. Đây là cảnh báo phòng ngừa trên trang thông tin điện tử của địa phương, không công bố số nạn nhân hay số tiền thiệt hại của một vụ việc cụ thể.',
+      'Bài này ghi lại đúng nội dung cảnh báo chính thức, tách riêng phần phân tích của Crisis Shield cho cả hai phía bị hại: khách đặt phòng bị dụ chuyển cọc, và khách sạn, resort thật bị sao chép thương hiệu để lừa khách của chính mình.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an xã Đại Phước công bố ngày 07/12/2026',
+        bullets: [
+          'Các đối tượng tạo lập Fanpage giả mạo, sao chép hình ảnh, video, logo và thông tin của các khách sạn, resort có thương hiệu, rồi quảng cáo phòng nghỉ cao cấp, combo du lịch, nghỉ dưỡng với mức giá thấp hơn đáng kể so với giá niêm yết.',
+          'Để tạo lòng tin, chúng dùng tài khoản mạng xã hội có hình thức chuyên nghiệp, đăng nhiều hình ảnh, phản hồi tích cực, hoặc dùng tài khoản ngân hàng có tên doanh nghiệp, tên đơn vị gần giống tên khách sạn, resort thật để nhận tiền đặt cọc.',
+          'Sau khi khách chuyển tiền, đối tượng thông báo phát sinh sự cố như chuyển khoản sai nội dung, sai cú pháp, hệ thống chưa ghi nhận giao dịch hoặc chưa xuất được mã xác nhận đặt phòng, rồi yêu cầu chuyển thêm tiền với lý do hoàn tất thủ tục, xác minh giao dịch hoặc kích hoạt hoàn tiền.',
+          'Trong một số trường hợp, đối tượng còn gửi đường link giả mạo, yêu cầu nạn nhân cung cấp mã OTP, mật khẩu ngân hàng hoặc thông tin cá nhân để chiếm quyền kiểm soát tài khoản, tiếp tục chiếm đoạt tài sản.',
+          'Cảnh báo nhấn mạnh: Fanpage có nhiều lượt theo dõi, tương tác hoặc dấu tích xác minh không đồng nghĩa mọi thông tin giao dịch trên trang đều an toàn; cần kiểm tra, xác thực qua nhiều nguồn trước khi chuyển tiền.',
+        ],
+      },
+      {
+        heading: 'Dấu hiệu nhận biết và khuyến cáo chính thức',
+        bullets: [
+          'Giá phòng, combo nghỉ dưỡng thấp bất thường so với giá công bố trên các kênh chính thức; liên tục thúc giục đặt cọc ngay để giữ ưu đãi, tạo tâm lý sợ bỏ lỡ.',
+          'Fanpage có lịch sử đổi tên nhiều lần, thông tin liên hệ không thống nhất, hình ảnh và nội dung có dấu hiệu sao chép từ trang chính thức. Hãy kiểm tra mục “Tính minh bạch của Trang”, lịch sử đổi tên, thông tin liên hệ và nội dung đăng tải.',
+          'Chủ động tìm website chính thức, gọi số hotline được công bố trên website của khách sạn, resort để xác minh chương trình khuyến mãi và thông tin đặt phòng, thay vì chỉ liên hệ qua Fanpage đang quảng cáo.',
+          'Đối chiếu tên chủ tài khoản nhận tiền với thông tin đơn vị cung cấp dịch vụ; thận trọng khi bị yêu cầu chuyển vào tài khoản cá nhân hoặc tài khoản không trùng khớp với thông tin đã xác minh.',
+          'Tuyệt đối không cung cấp mã OTP, mật khẩu, thông tin đăng nhập ngân hàng; không truy cập link không rõ nguồn gốc và không chuyển thêm tiền theo yêu cầu xác minh, mở khóa hoặc hoàn tiền.',
+          'Khi đã chuyển tiền hoặc nghi ngờ bị lừa: dừng mọi giao dịch, liên hệ ngay ngân hàng đề nghị hỗ trợ tra soát, lưu giữ hình ảnh Fanpage, đường link, tin nhắn, số điện thoại, số tài khoản nhận tiền, biên lai giao dịch và trình báo cơ quan Công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao bẫy “sai cú pháp” nguy hiểm hơn khoản cọc đầu tiên',
+        paragraphs: [
+          'Khoản đặt cọc đầu tiên thường được tính toán vừa đủ nhỏ để khách dám chuyển nhanh vì sợ mất ưu đãi. Thiệt hại lớn nằm ở bước thứ hai: thông báo “sai nội dung, sai cú pháp, hệ thống chưa ghi nhận” biến lỗi thành của chính khách, khiến khách muốn sửa sai bằng cách chuyển lại một khoản nữa để “kích hoạt hoàn tiền” khoản đầu. Mỗi lần chuyển thêm đều được hứa là lần cuối, trong khi tiền đã chuyển trước không hề được giữ ở một hệ thống đặt phòng thật nào cả.',
+          'Tên tài khoản ngân hàng gần giống tên khách sạn là chi tiết cần đọc kỹ từng chữ. Tên hiển thị gần giống không phải tên pháp nhân của khách sạn; cách kiểm chứng còn giá trị là gọi hotline trên website chính thức — tự bạn tìm, không lấy số từ Fanpage đang bán combo — và hỏi thẳng ba điều: chương trình giá này có thật không, tài khoản nhận cọc chính thức tên là gì, và mã đặt phòng được gửi qua kênh nào.',
+          'Dấu tích xác minh và lượt theo dõi cũng không thay được bước xác minh đó. Một Fanpage có thể được đổi tên, đổi nội dung sau khi đã tích lũy tương tác, hoặc sao chép nguyên hình ảnh của trang thật. Lịch sử đổi tên trong mục Tính minh bạch của Trang và sự không thống nhất của số điện thoại, địa chỉ, website giữa các bài đăng là dấu hiệu kiểm tra được trong vài phút trước khi chuyển tiền.',
+        ],
+      },
+      {
+        heading: 'Phía khách sạn, resort thật bị giả mạo: làm gì để khách không mất tiền vào trang giả',
+        bullets: [
+          'Ghim cố định trên Fanpage, website chính thức thông tin duy nhất để đặt phòng: hotline, website, tên tài khoản nhận cọc chính thức, và cảnh báo rõ khách sạn không yêu cầu chuyển thêm tiền vì “sai cú pháp”, không đòi mã OTP, mật khẩu ngân hàng.',
+          'Giữ bằng chứng trang giả trước khi báo cáo: đường link Fanpage, ảnh chụp bài quảng cáo kèm thời gian hiển thị, số điện thoại, tài khoản nhận tiền mà trang giả đưa cho khách, nội dung tin nhắn khách chuyển lại. Bằng chứng này phục vụ cả hồ sơ khiếu nại giả mạo thương hiệu với nền tảng và trình báo cơ quan Công an.',
+          'Báo cáo Fanpage giả mạo đúng hạng mục giả mạo thương hiệu, kèm tài liệu chứng minh quyền đối với tên, logo và kênh chính thức; đồng thời thông báo công khai để khách đang tìm combo giá rẻ biết kênh thật.',
+          'Hướng dẫn khách đã chuyển tiền cho trang giả dừng giao dịch, liên hệ ngân hàng tra soát và trình báo Công an, thay vì hứa hẹn khách sạn sẽ hoàn lại khoản tiền khách chưa từng chuyển cho khách sạn.',
+          'Rà soát định kỳ các Fanpage, tài khoản dùng tên gần giống thương hiệu, nhất là trước mùa cao điểm du lịch, lễ tết — thời điểm nhu cầu đặt phòng và tâm lý săn giá rẻ cùng tăng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo ngày 07/12/2026 là khuyến cáo phòng ngừa của Công an xã Đại Phước, không khẳng định mọi combo nghỉ dưỡng giá rẻ trên Facebook đều là lừa đảo và không công bố số nạn nhân. Khuyến mãi thật vẫn tồn tại; điểm phân biệt là chương trình có xác minh được qua website, hotline chính thức và tài khoản nhận tiền có khớp pháp nhân của khách sạn hay không.',
+          'Khi tiền đã chuyển vào tài khoản của đối tượng lừa đảo, khả năng thu hồi phụ thuộc vào tốc độ báo ngân hàng, trình báo cơ quan Công an và quá trình điều tra, truy vết dòng tiền; không ai có thể bảo đảm lấy lại được. Việc gỡ Fanpage giả mạo phụ thuộc vào quyết định của nền tảng theo chính sách của họ và chất lượng bằng chứng hồ sơ. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí đánh giá hồ sơ xử lý giả mạo thương hiệu được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'fanpage-bi-doi-ten-khi-bi-chiem-quyen', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+
+  {
     slug: 'tao-tai-khoan-facebook-moi-khi-dang-dinh-chi-180-ngay-co-bi-khoa-tiep-khong',
     kind: 'huong-dan',
     publishedAt: '2026-12-19T09:55:00+07:00',
