@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="TÀI KHOẢN MỚI">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#4c1d95"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1040" cy="70" r="130" fill="#c4b5fd" opacity=".14"/><circle cx="90" cy="610" r="95" fill="#ffffff" opacity=".06"/>
+<path d="M0 535 C320 445, 640 625, 1200 485 L1200 675 L0 675Z" fill="#020b16" opacity=".4"/>
+<g transform="translate(790 110)"><circle cx="120" cy="105" r="72" fill="none" stroke="#c4b5fd" stroke-width="14"/><path d="M35 320c12-78 58-118 85-118s73 40 85 118" fill="none" stroke="#c4b5fd" stroke-width="14" stroke-linecap="round"/><path d="M255 60l70 70M325 60l-70 70" stroke="#fca5a5" stroke-width="16" stroke-linecap="round"/></g>
+<text x="72" y="112" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#c4b5fd">CRISIS SHIELD</text>
+<text x="72" y="295" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff">TÀI KHOẢN MỚI</text>
+<rect x="74" y="329" width="150" height="8" rx="4" fill="#c4b5fd"/>
+<text x="72" y="391" font-family="Arial, sans-serif" font-size="27" fill="#dbeafe">Đang đình chỉ 180 ngày · Có bị khóa tiếp?</text>
+<text x="72" y="610" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" opacity=".72">44 / 44</text>
+</svg>

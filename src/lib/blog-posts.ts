@@ -31,6 +31,276 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+
+  {
+    slug: 'tao-tai-khoan-facebook-moi-khi-dang-dinh-chi-180-ngay-co-bi-khoa-tiep-khong',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-19T09:55:00+07:00',
+    title: 'Đang bị đình chỉ 180 ngày mà tạo tài khoản Facebook mới: có bị khóa tiếp không, nên làm gì thay thế?',
+    description: 'Tài khoản chính bị đình chỉ 180 ngày, nhiều người lập ngay tài khoản mới để liên lạc và bán hàng. Bài này phân tích rủi ro tài khoản mới bị hạn chế, khóa xác minh hoặc liên đới, vì sao không nên dùng tài khoản mới để né quyết định của Meta, và cách giữ liên lạc, Fanpage, khách hàng trong lúc kháng nghị tài khoản chính.',
+    excerpt: 'Tài khoản mới không xóa được quyết định đình chỉ của tài khoản chính, và nếu lập để né tránh, nó có thể trở thành tài khoản thứ hai bị khóa.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/tao-tai-khoan-facebook-moi-khi-dang-dinh-chi-180-ngay-co-bi-khoa-tiep-khong.svg',
+    keywords: ['tạo tài khoản mới khi bị đình chỉ 180 ngày', 'facebook đình chỉ lập nick mới có bị khóa không', 'tài khoản mới bị khóa xác minh danh tính', 'né đình chỉ facebook'],
+    tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa', 'Khóa 282/956'],
+    intro: [
+      'Khi tài khoản chính hiện thông báo đình chỉ 180 ngày, phản xạ thường gặp nhất là lập ngay một tài khoản mới bằng số điện thoại khác để tiếp tục nhắn tin, đăng bán hàng hoặc giữ Fanpage. Nhu cầu đó có thật, nhưng cách làm này mang hai rủi ro riêng: tài khoản mới dễ bị Meta yêu cầu xác minh, hạn chế tính năng vì chưa có lịch sử tin cậy; và nếu tài khoản mới được dùng để né quyết định đình chỉ, tiếp tục đúng hành vi bị xử lý, nó có thể bị khóa tiếp.',
+      'Bài này tách rõ ba việc khác nhau: kháng nghị tài khoản chính trong hạn 180 ngày, duy trì liên lạc hợp lệ trong lúc chờ, và những việc tuyệt đối không nên làm với tài khoản mới vì có thể làm hẹp cơ hội của cả hai tài khoản.',
+    ],
+    sections: [
+      {
+        heading: 'Vì sao tài khoản mới lập thường bị kiểm tra gắt hơn',
+        bullets: [
+          'Tài khoản mới chưa có lịch sử hoạt động, bạn bè, thiết bị và hành vi đăng nhập ổn định; các hành động dồn dập như kết bạn hàng loạt, gửi tin nhắn cho người lạ, đăng bài bán hàng liên tục, tham gia nhiều nhóm trong thời gian ngắn dễ bị hệ thống tự động xếp vào nhóm đáng ngờ.',
+          'Dùng lại đúng ảnh đại diện, tên, số điện thoại, email hoặc thiết bị, mạng của tài khoản đang bị đình chỉ khiến hai tài khoản trông giống một người đang né tránh, thay vì một tài khoản độc lập hợp lệ.',
+          'Tài khoản mới có thể bị yêu cầu xác minh danh tính dạng khóa kiểm tra (thường được gọi là khóa 282, 956) hoặc bị hạn chế tính năng tạm thời; đây là kiểm tra bảo mật, khác với quyết định đình chỉ 180 ngày của tài khoản chính.',
+          'Meta không công bố một quy tắc đơn giản kiểu “cứ lập tài khoản mới là khóa”. Kết quả phụ thuộc vào lý do đình chỉ ban đầu, hành vi trên tài khoản mới và mức độ giống nhau giữa hai tài khoản.',
+        ],
+      },
+      {
+        heading: 'Việc không nên làm với tài khoản mới',
+        bullets: [
+          'Không dùng tài khoản mới để tiếp tục đúng nội dung, hành vi đã khiến tài khoản chính bị đình chỉ: đăng lại nội dung vi phạm, nhắn tin hàng loạt, chạy quảng cáo cho cùng sản phẩm, dịch vụ đang bị xử lý.',
+          'Không dùng giấy tờ của người khác, tên giả, ngày sinh giả để lập tài khoản dự phòng; khi bị yêu cầu xác minh, giấy tờ không khớp là điểm khiến tài khoản mới mất luôn.',
+          'Không mua tài khoản có sẵn, tài khoản “nuôi” từ dịch vụ lạ: nguồn gốc tài khoản không rõ, có thể bị thu hồi, bị khóa liên đới và kéo theo Fanpage, tài khoản quảng cáo gắn vào nó.',
+          'Không dùng tài khoản mới để “kháng nghị hộ”, gửi biểu mẫu thay cho tài khoản chính hoặc mạo danh chính mình ở một danh tính khác; kháng nghị phải đi qua kênh Meta mở cho đúng tài khoản bị đình chỉ.',
+          'Không đưa mật khẩu, mã xác thực của bất kỳ tài khoản nào cho dịch vụ hứa “lập nick né khóa, bao không khóa lại”. Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực.',
+        ],
+      },
+      {
+        heading: 'Cách giữ liên lạc và công việc trong lúc chờ kháng nghị',
+        bullets: [
+          'Ưu tiên số một vẫn là kháng nghị tài khoản chính trong hạn 180 ngày bằng một hồ sơ nhất quán: giấy tờ khớp tên, ngày sinh, ảnh rõ nét, gửi qua đúng nút hoặc biểu mẫu Meta hiển thị.',
+          'Thông báo cho khách hàng, đối tác qua kênh bạn đã có sẵn và hợp lệ: Zalo, số điện thoại, email, website, Fanpage còn quản trị được; ghi rõ tài khoản chính đang chờ xem xét và kênh liên lạc tạm thời, tránh để khách bị kẻ giả mạo lợi dụng khoảng trống này.',
+          'Nếu Fanpage, BM còn tài khoản quản trị khác truy cập được, kiểm tra và bổ sung người quản trị dự phòng đáng tin cậy ngay, sao lưu danh sách khách hàng, nội dung quan trọng ngoài Facebook.',
+          'Nếu buộc phải dùng một tài khoản cá nhân khác của chính bạn cho liên lạc thông thường, hãy dùng thông tin thật, hoạt động chậm và bình thường như một người dùng thật, không sao chép nguyên trạng tài khoản cũ và không dùng nó để né quyết định xử lý.',
+          'Ghi lại dòng thời gian: ngày bị đình chỉ, hạn kháng nghị, lần gửi hồ sơ, nguyên văn trả lời của Meta; đây là căn cứ để đánh giá cơ hội thật thay vì gửi trùng nhiều hồ sơ mâu thuẫn.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội của cả hai tài khoản',
+        bullets: [
+          'Bỏ quên hạn 180 ngày của tài khoản chính vì mải dựng tài khoản mới; hết hạn kháng nghị, cơ hội khôi phục tài khoản gốc hẹp đi rõ rệt.',
+          'Đăng nhập, gửi kháng nghị dồn dập từ nhiều thiết bị, nhiều mạng, nhiều biểu mẫu với nội dung khác nhau khiến hồ sơ thiếu nhất quán.',
+          'Gắn tài khoản mới vào Fanpage, BM, tài khoản quảng cáo đang có vấn đề mà chưa kiểm tra quyền sở hữu, lịch sử vi phạm của các tài sản đó.',
+          'Tin lời hứa “có cổng nội bộ mở cả hai tài khoản trong vài giờ” và trả cọc trước khi được đánh giá tình trạng, hạn kháng nghị, giấy tờ.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Không ai ngoài Meta quyết định tài khoản chính có được khôi phục hay tài khoản mới có bị hạn chế hay không. Bài này không hướng dẫn cách né tránh quyết định của nền tảng; hướng bền vững là kháng nghị đúng kênh cho tài khoản chính và duy trì liên lạc bằng kênh hợp lệ trong lúc chờ. Chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng cụ thể, không báo một giá chung.',
+          'Hỏi: tài khoản mới bị yêu cầu xác minh danh tính thì có ảnh hưởng kháng nghị tài khoản chính không? Hai quá trình là hai hồ sơ riêng, nhưng thông tin mâu thuẫn, giấy tờ giả hoặc hành vi né tránh ở tài khoản mới đều không giúp ích cho hồ sơ chính. Hãy xử lý mỗi tài khoản bằng thông tin thật, nhất quán.',
+          'Hỏi: có nên xóa tài khoản mới vừa lập không? Nếu tài khoản mới dùng thông tin giả, mua từ người lạ hoặc đã gắn vào Fanpage, BM quan trọng, đừng tự ý xóa trước khi kiểm tra quyền quản trị còn lại; xóa sai có thể làm mất đường truy cập tài sản. Cần đánh giá thứ tự xử lý theo tình trạng cụ thể.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khoa-facebook-282-956-la-gi', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'quan-tri-vien-duy-nhat-fanpage-bi-dinh-chi-180-ngay',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-19T09:50:00+07:00',
+    title: 'Quản trị viên duy nhất của Fanpage bị đình chỉ 180 ngày: giữ Fanpage, BM và khách hàng thế nào?',
+    description: 'Fanpage bán hàng chỉ có một tài khoản quản trị và tài khoản đó bị đình chỉ 180 ngày là tình huống nguy hiểm nhất: không đăng bài, không trả lời khách, không thêm được người quản trị. Bài này hướng dẫn thứ tự kiểm tra quyền còn lại ở BM, tài khoản quảng cáo, kháng nghị tài khoản chính và phòng ngừa mất quyền vĩnh viễn.',
+    excerpt: 'Mất tài khoản quản trị duy nhất không đồng nghĩa mất Fanpage ngay, nhưng mỗi ngày chậm kiểm tra quyền còn lại là một ngày rủi ro tăng.',
+    category: 'Fanpage / BM',
+    readTime: '7 phút',
+    image: '/article-images/quan-tri-vien-duy-nhat-fanpage-bi-dinh-chi-180-ngay.svg',
+    keywords: ['admin duy nhất fanpage bị đình chỉ 180 ngày', 'mất quản trị fanpage do tài khoản bị khóa', 'fanpage không còn quản trị viên', 'giữ quyền fanpage bm khi bị đình chỉ'],
+    tags: ['Đình chỉ 180 ngày', 'Fanpage / BM', 'Mất quyền quản trị'],
+    intro: [
+      'Nhiều Fanpage bán hàng, Fanpage doanh nghiệp nhỏ chỉ gắn một tài khoản cá nhân làm quản trị viên duy nhất. Khi tài khoản đó bị đình chỉ 180 ngày, chủ Fanpage lập tức không đăng được bài, không trả lời tin nhắn khách, không chạy quảng cáo và cũng không thêm được người quản trị dự phòng theo cách thông thường.',
+      'Tình huống này cần xử lý theo thứ tự: kiểm tra xem còn đường truy cập hợp lệ nào khác không, kháng nghị tài khoản chính trong hạn, bảo vệ khách hàng khỏi tài khoản giả mạo nhân lúc Fanpage im lặng, và chuẩn bị hồ sơ chứng minh quyền sở hữu nếu phải gửi yêu cầu qua kênh hỗ trợ doanh nghiệp của Meta.',
+    ],
+    sections: [
+      {
+        heading: 'Kiểm tra ngay trong ngày đầu: còn quyền ở đâu?',
+        bullets: [
+          'Liệt kê mọi tài khoản từng có vai trò trên Fanpage: quản trị viên, biên tập viên, nhân viên cũ, agency, người chạy quảng cáo. Chỉ cần một tài khoản còn quyền quản trị, việc bổ sung quản trị dự phòng và duy trì Fanpage đơn giản hơn rất nhiều.',
+          'Kiểm tra Business Manager (BM) sở hữu Fanpage: ai là quản trị viên BM, Fanpage thuộc BM hay chỉ được cấp quyền truy cập, tài khoản quảng cáo và phương thức thanh toán gắn với ai.',
+          'Kiểm tra các kênh còn đăng nhập được: ứng dụng quản lý trang trên điện thoại của nhân viên, máy tính cửa hàng, email doanh nghiệp nhận thông báo của Meta. Không dùng phiên đăng nhập của người khác trái phép; chỉ dùng quyền truy cập hợp lệ của chính doanh nghiệp.',
+          'Chụp lại bằng chứng hiện trạng: trang Fanpage, vai trò hiển thị, thông báo đình chỉ của tài khoản quản trị, ngày bắt đầu sự cố, tin nhắn khách chưa trả lời. Bằng chứng theo thời gian giúp hồ sơ sau này nhất quán.',
+          'Kiểm tra tài khoản quảng cáo: có chiến dịch nào đang chạy, có nợ thanh toán, có giao dịch lạ không; tạm dừng chi tiêu qua kênh còn quyền nếu cần để tránh mất tiền trong lúc không kiểm soát được.',
+        ],
+      },
+      {
+        heading: 'Hai đường xử lý chạy song song, không chờ nhau',
+        bullets: [
+          'Đường một: kháng nghị tài khoản quản trị bị đình chỉ 180 ngày qua đúng nút, biểu mẫu Meta hiển thị, giấy tờ khớp tên, ngày sinh, một hồ sơ nhất quán. Đây thường là đường ngắn nhất để lấy lại quyền Fanpage.',
+          'Đường hai: nếu còn quản trị viên BM hoặc quản trị viên Fanpage khác, bổ sung ngay ít nhất một quản trị dự phòng đáng tin cậy, rà soát vai trò của nhân viên cũ, agency và bật xác thực hai yếu tố cho mọi tài khoản quản trị.',
+          'Nếu không còn bất kỳ quản trị viên nào truy cập được, chuẩn bị hồ sơ chứng minh mối liên hệ doanh nghiệp với Fanpage: giấy đăng ký kinh doanh, giấy tờ của người đại diện, hóa đơn quảng cáo, email tên miền doanh nghiệp, bằng chứng vận hành Fanpage theo thời gian; gửi qua kênh hỗ trợ doanh nghiệp chính thức của Meta khi kênh đó mở cho trường hợp của bạn.',
+          'Không mua tài khoản quản trị, không thuê người lạ “cấp quyền admin” vào Fanpage, không đưa mật khẩu, mã xác thực cho dịch vụ hứa lấy lại quyền trong vài giờ; quyền cấp sai người có thể biến sự cố tạm thời thành mất Fanpage thật.',
+        ],
+      },
+      {
+        heading: 'Giữ khách hàng trong lúc Fanpage không trả lời được',
+        bullets: [
+          'Thông báo trên các kênh còn kiểm soát được — website, Zalo, số điện thoại, email, điểm bán — rằng Fanpage đang tạm gián đoạn quản trị và kênh liên lạc chính thức tạm thời là đâu; ghi rõ doanh nghiệp không yêu cầu khách chuyển tiền vào tài khoản lạ.',
+          'Theo dõi tài khoản, Fanpage giả mạo lập ra nhân lúc Fanpage chính im lặng để nhắn tin khách, nhận cọc; giữ bằng chứng đường link, ảnh chụp kèm thời gian trước khi báo cáo giả mạo.',
+          'Sao lưu dữ liệu ngoài Facebook: danh sách khách hàng, đơn hàng, nội dung bài viết, hình ảnh sản phẩm; đừng để toàn bộ dữ liệu kinh doanh nằm trong một Fanpage không truy cập được.',
+          'Trả lời khách theo thứ tự ưu tiên khi lấy lại quyền: đơn hàng đang chờ, khiếu nại, tin nhắn chứa thông tin thanh toán; đồng thời kiểm tra hộp thư xem có tin nhắn lạ, thay đổi vai trò, thay đổi thông tin Fanpage trong thời gian mất quyền không.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội',
+        bullets: [
+          'Chỉ tập trung kháng nghị tài khoản cá nhân mà không kiểm tra BM, tài khoản quảng cáo, vai trò của người khác; nhiều trường hợp quyền dự phòng vẫn còn nhưng bị bỏ quên tới khi nhân viên cũ nghỉ việc hẳn.',
+          'Để quá hạn kháng nghị 180 ngày của tài khoản quản trị duy nhất; khi tài khoản gốc mất vĩnh viễn, hồ sơ lấy lại Fanpage khó hơn nhiều.',
+          'Cấp quyền quản trị cho tài khoản mới lập, tài khoản mua sẵn hoặc người lạ hứa hỗ trợ, khiến Fanpage có thêm một quản trị viên không kiểm soát được.',
+          'Không sao lưu bằng chứng sở hữu và lịch sử vận hành; khi Meta yêu cầu chứng minh, doanh nghiệp không còn tài liệu nhất quán để gửi.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Quyết định khôi phục tài khoản quản trị và cấp lại quyền Fanpage thuộc về Meta; không đơn vị nào cam kết chắc chắn thay Meta. Cơ hội phụ thuộc vào việc còn quản trị viên dự phòng hay không, Fanpage có thuộc BM của doanh nghiệp không, hạn kháng nghị còn không và hồ sơ chứng minh sở hữu có nhất quán không. Chi phí hỗ trợ được báo riêng qua tin nhắn sau khi đánh giá tình trạng cụ thể.',
+          'Hỏi: Fanpage vẫn hiển thị công khai thì có bị xóa không? Fanpage thường vẫn tồn tại khi tài khoản quản trị bị đình chỉ, nhưng bạn không điều hành được và rủi ro giả mạo, mất khách tăng theo thời gian; vẫn hiển thị không có nghĩa là an toàn.',
+          'Hỏi: sau khi lấy lại quyền, cần làm gì để không lặp lại? Tối thiểu hai quản trị viên đáng tin cậy, BM thuộc doanh nghiệp, xác thực hai yếu tố cho mọi quản trị viên, email doanh nghiệp nhận thông báo và quy trình bàn giao quyền khi nhân viên nghỉ.',
+        ],
+      },
+    ],
+    related: ['mat-quyen-quan-tri-fanpage-bm', 'facebook-dinh-chi-180-ngay-khang-nghi', 'nhan-vien-cu-agency-giu-quyen-fanpage-khong-ban-giao'],
+    serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ mất quyền quản trị Fanpage' },
+  },
+  {
+    slug: 'video-selfie-khang-nghi-facebook-bi-tu-choi-lan-hai',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-19T09:45:00+07:00',
+    title: 'Video selfie kháng nghị Facebook bị từ chối lần hai: kiểm tra gì trước khi quay lại lần nữa?',
+    description: 'Quay video selfie đúng hướng dẫn mà vẫn bị từ chối, nhất là từ lần hai trở đi, thường không nằm ở một lỗi quay đơn lẻ mà ở sự không khớp giữa khuôn mặt, ảnh đại diện, giấy tờ và lịch sử tài khoản. Bài này giúp phân loại nguyên nhân, chuẩn bị lại hồ sơ nhất quán và tránh gửi lặp làm hẹp cơ hội kháng nghị 180 ngày.',
+    excerpt: 'Bị từ chối video selfie lần hai là tín hiệu phải dừng quay lặp và kiểm tra toàn bộ hồ sơ, không phải quay thêm thật nhiều lần.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/video-selfie-khang-nghi-facebook-bi-tu-choi-lan-hai.svg',
+    keywords: ['video selfie facebook bị từ chối lần 2', 'quay video selfie kháng nghị không được chấp nhận', 'xác minh khuôn mặt facebook thất bại', 'đình chỉ 180 ngày video selfie'],
+    tags: ['Đình chỉ 180 ngày', 'Video selfie', 'Giấy tờ khớp'],
+    intro: [
+      'Trong kháng nghị đình chỉ 180 ngày và khóa xác minh danh tính, video selfie là bước Meta dùng để đối chiếu người đang kháng nghị với ảnh, giấy tờ và lịch sử tài khoản. Quay một lần chưa đạt vì thiếu sáng, mờ, sai chuyển động là chuyện thường; nhưng bị từ chối tới lần hai, lần ba thì nguyên nhân thường nằm sâu hơn: khuôn mặt không khớp ảnh đại diện, tài khoản ít ảnh mặt thật, giấy tờ lệch tên, ngày sinh, hoặc hồ sơ các lần gửi mâu thuẫn nhau.',
+      'Bài này giúp bạn dừng đúng lúc, phân loại nguyên nhân trước khi quay lại, và chuẩn bị một lần gửi nhất quán thay vì quay lặp theo cảm tính cho tới khi hết hạn kháng nghị.',
+    ],
+    sections: [
+      {
+        heading: 'Bốn nhóm nguyên nhân thường gặp khi bị từ chối từ lần hai',
+        bullets: [
+          'Nhóm kỹ thuật quay: thiếu sáng, ngược sáng, mặt bị che một phần bởi tóc, kính, khẩu trang, mũ; camera mờ, rung; quay quá nhanh, không làm đúng chuyển động Meta yêu cầu trên màn hình; mạng yếu khiến video tải lên bị nén, gián đoạn.',
+          'Nhóm không khớp hình ảnh tài khoản: ảnh đại diện là ảnh người khác, ảnh phong cảnh, logo, ảnh đã chỉnh sửa nhiều, hoặc tài khoản gần như không có ảnh mặt thật nào để đối chiếu.',
+          'Nhóm không khớp giấy tờ: tên, ngày sinh trên tài khoản lệch giấy tờ tùy thân, dùng giấy tờ của người thân, ảnh giấy tờ mờ, cắt góc; video selfie đúng người nhưng bộ hồ sơ vẫn không nhất quán.',
+          'Nhóm lịch sử tài khoản: tài khoản mới lập, ít hoạt động, từng bị hạn chế, từng kháng nghị với thông tin khác nhau; mỗi lần gửi một kiểu khiến hệ thống và người xét duyệt khó xác nhận đây là cùng một chủ tài khoản.',
+        ],
+      },
+      {
+        heading: 'Kiểm tra trước khi quay lại: một lượt rà soát đầy đủ',
+        bullets: [
+          'Đọc nguyên văn thông báo từ chối và yêu cầu hiện tại của Meta: Meta đang yêu cầu quay lại video, bổ sung giấy tờ, hay đã chuyển sang quyết định khác? Chỉ làm đúng bước Meta đang mở, không gửi biểu mẫu lạ bên ngoài.',
+          'Đối chiếu ba điểm trên cùng một trang giấy: tên, ngày sinh trên tài khoản; tên, ngày sinh trên giấy tờ; khuôn mặt trong ảnh đại diện, ảnh đăng công khai và người sẽ quay video. Điểm nào lệch, chuẩn bị giải trình đúng sự thật cho điểm đó.',
+          'Kiểm tra giấy tờ sẽ gửi kèm: rõ nét, đủ bốn góc, không lóa, không chỉnh sửa; chỉ tải lên biểu mẫu chính thức của Meta, không gửi ảnh giấy tờ qua tin nhắn cho người lạ.',
+          'Chuẩn bị điều kiện quay: nơi đủ sáng đều, nền đơn giản, camera ngang tầm mắt, tháo kính râm, khẩu trang, mũ che mặt; làm chậm đúng chuyển động trên màn hình và giữ kết nối mạng ổn định tới khi tải xong.',
+          'Ghi lại các lần đã gửi: ngày giờ, nội dung, giấy tờ đã dùng, nguyên văn trả lời; lần gửi tiếp theo phải nhất quán với lịch sử này, không đổi tên, đổi ngày sinh, đổi giấy tờ tùy tiện.',
+        ],
+      },
+      {
+        heading: 'Khi nào nên dừng quay lặp và đánh giá lại toàn bộ hồ sơ',
+        bullets: [
+          'Khi Meta thông báo quyết định là cuối cùng, không còn nút quay lại hay biểu mẫu bổ sung; quay thêm qua đường không chính thức không tạo thêm cơ hội.',
+          'Khi nguyên nhân nằm ở giấy tờ không khớp, tài khoản dùng thông tin của người khác hoặc chưa đủ tuổi; quay video rõ hơn không giải quyết được gốc rễ này.',
+          'Khi hạn kháng nghị 180 ngày sắp hết; lúc này một hồ sơ đầy đủ, nhất quán quan trọng hơn nhiều lần quay vội, và cần tính cả phương án bảo vệ Fanpage, BM, dữ liệu liên quan.',
+          'Khi có dịch vụ đề nghị quay hộ, dùng khuôn mặt, giấy tờ người khác hoặc chỉnh sửa video, ảnh giấy tờ: đây là hành vi gian lận xác minh, có thể khiến tài khoản bị khóa vĩnh viễn. Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực và không thực hiện các việc này.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội',
+        bullets: [
+          'Quay lặp liên tục trong thời gian ngắn với cùng điều kiện sai, không thay đổi gì giữa các lần.',
+          'Đổi giấy tờ, đổi thông tin giải trình mỗi lần gửi khiến hồ sơ tự mâu thuẫn.',
+          'Nhờ người khác quay hộ vì nghĩ khuôn mặt giống nhau là đủ; đối chiếu còn dựa trên giấy tờ và lịch sử tài khoản.',
+          'Gửi video, ảnh giấy tờ qua trang giả giao diện Meta hoặc cho dịch vụ lạ qua tin nhắn, vừa mất dữ liệu định danh vừa không vào đúng hồ sơ kháng nghị.',
+          'Để hết hạn 180 ngày trong lúc chờ, quay lại mà không theo dõi hạn và kênh trả lời của Meta.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Meta không công bố tiêu chí chấm điểm video selfie chi tiết và quyết định cuối cùng thuộc về Meta; không ai cam kết quay đúng một mẹo nào đó là chắc chắn được chấp nhận. Việc làm được là loại bỏ lỗi kỹ thuật, làm hồ sơ nhất quán và gửi qua đúng kênh chính thức trong hạn. Chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng cụ thể.',
+          'Hỏi: tài khoản không có ảnh mặt thật thì video selfie có cơ hội không? Cơ hội phụ thuộc vào giấy tờ và các tín hiệu còn lại của tài khoản; càng ít dấu vết mặt thật, hồ sơ càng cần nhất quán ở giấy tờ và giải trình, và càng không nên gửi lặp nhiều phiên bản khác nhau.',
+          'Hỏi: bị từ chối video selfie có nghĩa là bị vô hiệu hóa vĩnh viễn không? Không tự nó kết luận như vậy; cần đọc đúng thông báo hiện tại: còn bước bổ sung, còn hạn kháng nghị hay Meta đã kết luận cuối cùng. Ba tình trạng này có hướng xử lý hoàn toàn khác nhau.',
+        ],
+      },
+    ],
+    related: ['anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook', 'giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'quang-cao-visa-facebook-file-apk-ma-doc-chiem-dien-thoai-ngan-hang',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-19T08:55:00+07:00',
+    sourceLabel: 'Phòng An ninh mạng, Công an thành phố Hải Phòng, cảnh báo đăng ngày 18/12/2026',
+    sourceUrl: 'https://congan.haiphong.gov.vn/Tin-hoat-dong-cua-CATP/Cai-cach-hanh-chinh/Canh-bao-thu-doan-lua-dao-chiem-doat-tai-san-qua-hinh-thuc-lam-visa-truc-tuyen-198222.html',
+    title: 'Quảng cáo làm visa trên Facebook dẫn cài file “thuc thi visa.apk”: công an cảnh báo bị chiếm điện thoại, rút tiền ngân hàng thế nào?',
+    description: 'Ngày 18/12/2026, Phòng An ninh mạng Công an TP Hải Phòng cảnh báo thủ đoạn dùng tài khoản Facebook chạy quảng cáo dịch vụ làm visa, chuyển nạn nhân sang Zalo rồi dụ cài file “thuc thi visa.apk” chứa mã độc, thu thập ảnh CCCD, hộ chiếu, sinh trắc khuôn mặt và từ xa chuyển tiền trong tài khoản ngân hàng.',
+    excerpt: 'Chuỗi lừa đảo bắt đầu bằng một quảng cáo visa trông bình thường trên Facebook, nhưng điểm quyết định nằm ở bước rời nền tảng: sang Zalo, tải file .apk ngoài kho ứng dụng và gọi video để “xác minh” khuôn mặt.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/quang-cao-visa-facebook-file-apk-ma-doc-chiem-dien-thoai-ngan-hang.svg',
+    keywords: ['quảng cáo visa facebook lừa đảo', 'file thuc thi visa apk mã độc', 'lừa đảo làm visa trực tuyến', 'cài apk bị chiếm điện thoại ngân hàng', 'công an hải phòng cảnh báo visa'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Rò rỉ dữ liệu', 'Bị hack'],
+    intro: [
+      'Ngày 18/12/2026, Phòng An ninh mạng, Công an thành phố Hải Phòng đăng cảnh báo về thủ đoạn lợi dụng nhu cầu làm visa du lịch, xuất khẩu lao động để dụ người dân cài đặt ứng dụng chứa mã độc, chiếm quyền điều khiển điện thoại và chiếm đoạt tiền trong tài khoản ngân hàng.',
+      'Bài này ghi lại đúng nội dung cảnh báo chính thức, tách riêng phần phân tích của Crisis Shield về từng mắt xích trong chuỗi Facebook – Zalo – file APK – cuộc gọi video, để bạn nhận diện điểm phải dừng lại trước khi thiệt hại xảy ra.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an TP Hải Phòng công bố ngày 18/12/2026',
+        bullets: [
+          'Các đối tượng thường sử dụng tài khoản Facebook chạy quảng cáo dịch vụ làm visa với nhiều ưu đãi hấp dẫn, nhắm vào người có nhu cầu làm visa đi du lịch, xuất khẩu lao động.',
+          'Khi người dân liên hệ, đối tượng chuyển sang trao đổi qua Zalo và hướng dẫn nạn nhân dùng điện thoại Android truy cập đường link lạ để tải file có tên “thuc thi visa.apk”, giới thiệu là ứng dụng khai hồ sơ trực tuyến.',
+          'Sau khi nạn nhân cài đặt ứng dụng chứa mã độc, đối tượng yêu cầu gửi ảnh căn cước công dân, hộ chiếu, ảnh chân dung, đồng thời hướng dẫn mở tài khoản ngân hàng và nạp tiền vào đó với lý do “chứng minh tài chính”.',
+          'Lợi dụng lúc gọi video trực tiếp để thu thập dữ liệu sinh trắc học khuôn mặt, các đối tượng từ xa thao tác chuyển toàn bộ số tiền trong tài khoản của bị hại để chiếm đoạt.',
+          'Cảnh báo không công bố số nạn nhân, số tiền thiệt hại hay số tài khoản quảng cáo liên quan; đây là khuyến cáo phòng ngừa, không phải thông báo kết quả điều tra một vụ án cụ thể.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức trong cảnh báo ngày 18/12/2026',
+        bullets: [
+          'Cảnh giác khi giao dịch với các tài khoản lạ trên mạng xã hội; lưu ý các cảnh báo về tài khoản nghi vấn lừa đảo trên ứng dụng Zalo. Khi có nhu cầu làm visa, liên hệ trực tiếp các cơ quan chức năng hoặc đơn vị dịch vụ uy tín, hợp pháp.',
+          'Tuyệt đối không truy cập đường link lạ, không tải và cài đặt ứng dụng không rõ nguồn gốc, đặc biệt là các file có định dạng .apk.',
+          'Không cung cấp thông tin cá nhân, hình ảnh căn cước công dân, hộ chiếu hay mã OTP cho người lạ.',
+          'Khi phát hiện điện thoại có dấu hiệu bị chiếm quyền điều khiển, lập tức tắt nguồn, ngắt kết nối Wi-Fi và tháo SIM để cắt đứt đường truyền với đối tượng lừa đảo, sau đó trình báo ngay cho cơ quan Công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: bốn mắt xích, chỉ cần cắt một mắt xích là chuỗi gãy',
+        paragraphs: [
+          'Mắt xích đầu tiên là quảng cáo trên Facebook. Việc một dịch vụ xuất hiện dưới dạng quảng cáo, có Fanpage, có hình ảnh hồ sơ, vé máy bay hay lời hứa đậu visa không tự nó chứng minh đơn vị đó hợp pháp: tài khoản chạy quảng cáo có thể là tài khoản mới lập hoặc giả mạo thương hiệu du lịch, tư vấn du học, xuất khẩu lao động có thật. Uy tín phải kiểm tra ở ngoài quảng cáo — tên pháp nhân, địa chỉ, kênh liên hệ chính thức — chứ không nằm ở số lượt thích hay bình luận dưới bài quảng cáo.',
+          'Mắt xích thứ hai là bước chuyển sang Zalo và gửi link tải file. Đây là dấu hiệu phân biệt rõ nhất trong cảnh báo của Công an TP Hải Phòng: một quy trình khai hồ sơ visa hợp lệ không cần bạn cài một file .apk gửi qua tin nhắn. File cài đặt ngoài kho ứng dụng chính thức là nơi mã độc đi vào điện thoại, và từ thời điểm cài đặt, mọi bước “xác minh” sau đó đều diễn ra trên một thiết bị có thể đã bị theo dõi, điều khiển từ xa.',
+          'Mắt xích thứ ba là bộ hồ sơ giấy tờ kèm yêu cầu nạp tiền “chứng minh tài chính”. Ảnh CCCD, hộ chiếu, ảnh chân dung là dữ liệu định danh khó thu hồi một khi đã gửi đi; còn việc mở tài khoản mới và nạp tiền theo hướng dẫn của người lạ biến một tài khoản sạch thành nơi tập trung tiền để đối tượng thao tác. Yêu cầu nạp tiền vào tài khoản do chính bên “dịch vụ” hướng dẫn mở, thay vì nộp phí qua kênh thanh toán rõ ràng của đơn vị có pháp nhân, là điểm phải dừng lại.',
+          'Mắt xích cuối là cuộc gọi video thu thập sinh trắc học khuôn mặt. Nhiều người nghĩ gọi video thấy mặt thật là đã kiểm chứng được đối phương, nhưng trong thủ đoạn này cuộc gọi video chính là công cụ thu thập dữ liệu khuôn mặt của nạn nhân để phục vụ thao tác chuyển tiền. Thấy mặt người tư vấn không bảo chứng cho file bạn đã cài hay tài khoản bạn đã nạp tiền.',
+        ],
+      },
+      {
+        heading: 'Đã bấm link, đã cài file hoặc đã gửi giấy tờ: thứ tự xử lý ngay',
+        bullets: [
+          'Nếu điện thoại có dấu hiệu bị chiếm quyền — tự thao tác, không tắt được ứng dụng lạ, ngân hàng báo giao dịch không phải của bạn: làm đúng khuyến cáo chính thức, tắt nguồn, ngắt Wi-Fi, tháo SIM, rồi trình báo cơ quan Công an gần nhất. Đừng cố “gỡ ứng dụng” trong lúc đối tượng còn đang kết nối điều khiển máy.',
+          'Từ một thiết bị khác an toàn, liên hệ ngay ngân hàng qua số chính thức để khóa tài khoản, thẻ và dịch vụ ngân hàng điện tử liên quan; giữ lại sao kê, thông báo giao dịch làm bằng chứng.',
+          'Đổi mật khẩu các tài khoản quan trọng — email trước, rồi Facebook, Zalo, ngân hàng — từ thiết bị sạch, bật xác thực hai yếu tố và đăng xuất khỏi mọi phiên đăng nhập lạ. Điện thoại đã cài mã độc không nên tiếp tục dùng cho ngân hàng cho tới khi được kiểm tra, cài đặt lại đúng cách.',
+          'Lưu lại bằng chứng trước khi chặn: đường link quảng cáo, tên tài khoản Facebook, số Zalo, file .apk đã nhận, lịch sử trò chuyện, biên lai chuyển tiền. Đây là dữ liệu cơ quan chức năng và nền tảng cần để truy vết, gỡ tài khoản giả mạo.',
+          'Báo cáo tài khoản, Fanpage quảng cáo visa giả mạo trên Facebook đúng hạng mục giả mạo, lừa đảo, đồng thời cảnh báo người thân không liên hệ tiếp với số Zalo đó. Nếu thương hiệu của doanh nghiệp bạn bị dùng để chạy quảng cáo kiểu này, giữ bằng chứng quảng cáo kèm thời gian hiển thị trước khi báo cáo để hồ sơ khiếu nại bảo vệ thương hiệu có căn cứ.',
+          'Không đưa thêm tiền, mã OTP hay giấy tờ cho bất kỳ ai hứa “thu hồi tiền bị lừa” qua tin nhắn: sau một vụ chiếm đoạt, nạn nhân thường bị nhắm tiếp bởi lớp lừa đảo dịch vụ lấy lại tiền, lấy lại tài khoản.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo ngày 18/12/2026 là khuyến cáo phòng ngừa của Phòng An ninh mạng, Công an TP Hải Phòng, không công bố số nạn nhân và không khẳng định mọi quảng cáo dịch vụ visa trên Facebook đều là lừa đảo. Dịch vụ visa hợp pháp vẫn tồn tại; điểm cần kiểm tra là pháp nhân của đơn vị, kênh nộp hồ sơ, thanh toán chính thức và việc có bị yêu cầu cài file .apk hay nạp tiền “chứng minh tài chính” theo hướng dẫn qua Zalo hay không.',
+          'Khi tiền đã bị chuyển khỏi tài khoản, khả năng thu hồi phụ thuộc vào tốc độ báo ngân hàng, trình báo cơ quan Công an và quá trình điều tra, truy vết dòng tiền; không ai có thể bảo đảm lấy lại được. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí đánh giá hồ sơ xử lý tài khoản giả mạo được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
   {
     slug: 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan',
     kind: 'tin-tuc',
