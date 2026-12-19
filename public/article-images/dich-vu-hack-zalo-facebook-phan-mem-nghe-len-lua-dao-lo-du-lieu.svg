@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Dịch vụ hack Zalo Facebook phần mềm nghe lén lừa đảo làm lộ dữ liệu người mua">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#581c87"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".08" stroke-width="2"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#grid)"/>
+<circle cx="105" cy="80" r="170" fill="#a855f7" opacity=".18"/>
+<circle cx="1120" cy="610" r="190" fill="#ef4444" opacity=".16"/>
+<!-- phone with chat -->
+<g transform="rotate(-3 360 340)">
+<rect x="205" y="80" width="310" height="520" rx="40" fill="#0f172a"/>
+<rect x="224" y="114" width="272" height="452" rx="26" fill="#f8fafc"/>
+<rect x="224" y="114" width="272" height="76" rx="26" fill="#7c3aed"/>
+<text x="360" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff">“HACK ZALO”</text>
+<text x="360" y="176" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#ddd6fe">đọc trộm tin nhắn?</text>
+<rect x="248" y="218" width="190" height="58" rx="18" fill="#e0e7ff"/>
+<text x="268" y="244" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#312e81">Theo dõi bí mật</text>
+<text x="268" y="266" font-family="Arial, sans-serif" font-size="16" fill="#4338ca">không bị phát hiện…</text>
+<rect x="292" y="298" width="180" height="58" rx="18" fill="#dcfce7"/>
+<text x="312" y="324" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#14532d">Chuyển phí kích hoạt</text>
+<text x="312" y="346" font-family="Arial, sans-serif" font-size="16" fill="#166534">trước đã nhé</text>
+<rect x="248" y="378" width="224" height="72" rx="16" fill="#fee2e2"/>
+<text x="360" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" fill="#b91c1c">CÀI FILE LẠ</text>
+<text x="360" y="434" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#991b1b">cấp quyền truy cập sâu</text>
+<circle cx="360" cy="97" r="7" fill="#334155"/>
+</g>
+<!-- spy eye -->
+<g transform="translate(610 150)">
+<path d="M0 110 Q170 -40 340 110 Q170 260 0 110 Z" fill="#ffffff" opacity=".96"/>
+<circle cx="170" cy="110" r="72" fill="#7c3aed"/>
+<circle cx="170" cy="110" r="34" fill="#0f172a"/>
+<circle cx="184" cy="96" r="11" fill="#ffffff"/>
+<path d="M28 42 L312 178" stroke="#dc2626" stroke-width="18" stroke-linecap="round"/>
+</g>
+<!-- broken lock / data leak -->
+<g transform="translate(650 405)">
+<rect x="0" y="70" width="190" height="145" rx="24" fill="#facc15"/>
+<path d="M42 72 V38 a53 53 0 0 1 96 -24" fill="none" stroke="#e2e8f0" stroke-width="24" stroke-linecap="round"/>
+<circle cx="95" cy="128" r="24" fill="#713f12"/>
+<rect x="85" y="140" width="20" height="42" rx="9" fill="#713f12"/>
+<path d="M20 215 L80 160 L112 198 L172 138" fill="none" stroke="#dc2626" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g font-family="Arial, sans-serif" font-weight="800">
+<rect x="880" y="430" width="250" height="56" rx="28" fill="#dc2626"/>
+<text x="1005" y="466" text-anchor="middle" font-size="23" fill="#ffffff">MẤT TIỀN · LỘ DỮ LIỆU</text>
+<rect x="880" y="502" width="250" height="56" rx="28" fill="#ffffff"/>
+<text x="1005" y="538" text-anchor="middle" font-size="22" fill="#7f1d1d">RỦI RO PHÁP LÝ</text>
+</g>
+<text x="610" y="640" font-family="Arial, sans-serif" font-size="27" font-weight="800" fill="#ede9fe">Không mua dịch vụ xâm nhập tài khoản người khác</text>
+</svg>

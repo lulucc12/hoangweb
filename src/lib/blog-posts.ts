@@ -33,6 +33,74 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'dich-vu-hack-zalo-facebook-phan-mem-nghe-len-lua-dao-lo-du-lieu',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-19T18:55:00+07:00',
+    sourceLabel: 'Công an TP Hà Nội thông tin ngày 19/11/2026, VTV.vn đăng cùng ngày',
+    sourceUrl: 'https://vtv.vn/the-thao/mat-tien-lo-du-lieu-vi-mua-phan-mem-nghe-len-theo-doi-nguoi-khac-100261118204528271.htm',
+    title: 'Dịch vụ “hack Zalo, Facebook”, phần mềm nghe lén rao trên mạng xã hội: công an cảnh báo người mua mất tiền, lộ dữ liệu, thêm rủi ro pháp lý',
+    description: 'Ngày 19/11/2026, Công an TP Hà Nội cảnh báo nhiều tài khoản, hội nhóm công khai quảng cáo dịch vụ “hack Zalo”, “đọc trộm tin nhắn Facebook”, theo dõi người khác từ xa. Theo cơ quan công an, đây là chiêu trò lừa đảo, phát tán mã độc: người mua bị vòi tiền nhiều lần, có thể bị đánh cắp mật khẩu, mã OTP, dữ liệu ngân hàng, đồng thời hành vi truy cập, theo dõi trái phép thông tin riêng tư của người khác là vi phạm pháp luật.',
+    excerpt: 'Người muốn xem trộm tin nhắn của người khác lại là người phải chuyển tiền trước, cài file lạ và cấp quyền sâu vào chính điện thoại của mình — đó là điểm đảo ngược nguy hiểm nhất của chiêu trò này.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/dich-vu-hack-zalo-facebook-phan-mem-nghe-len-lua-dao-lo-du-lieu.svg',
+    keywords: ['dịch vụ hack zalo facebook lừa đảo', 'phần mềm nghe lén theo dõi người khác', 'đọc trộm tin nhắn zalo facebook', 'công an hà nội cảnh báo hack tài khoản mạng xã hội', 'mua phần mềm gián điệp lộ dữ liệu'],
+    tags: ['Lừa đảo', 'Bị hack', 'Rò rỉ dữ liệu'],
+    intro: [
+      'Chiều 19/11/2026, Công an TP Hà Nội thông tin về tình trạng nhiều tài khoản, hội nhóm trên mạng xã hội công khai quảng cáo dịch vụ “hack Zalo”, “đọc trộm tin nhắn Facebook”, “theo dõi người khác từ xa”, trong đó Công an xã Bình Minh đã chủ động phát hiện, nắm tình hình và khuyến cáo người dân nâng cao cảnh giác. VTV.vn đăng cảnh báo này cùng ngày 19/11/2026.',
+      'Bài này ghi lại đúng nội dung cảnh báo chính thức, tách riêng phần phân tích của Crisis Shield. Cảnh báo không công bố số nạn nhân hay số tiền thiệt hại của một vụ việc cụ thể; đây là khuyến cáo phòng ngừa, không phải thông báo kết quả điều tra một vụ án.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an TP Hà Nội công bố ngày 19/11/2026',
+        bullets: [
+          'Lợi dụng tâm lý tò mò và nhu cầu theo dõi thông tin cá nhân của người khác, các đối tượng lập tài khoản, hội nhóm trên mạng xã hội để rao bán phần mềm đọc trộm tin nhắn Zalo, Facebook, nghe lén cuộc gọi, định vị từ xa, quảng cáo khả năng theo dõi bí mật, dễ cài đặt, không bị phát hiện.',
+          'Để tạo lòng tin, chúng đăng hình ảnh, video minh họa, dùng tài khoản dùng thử giả, cam kết bảo mật tuyệt đối, thực hiện nhanh chóng. Khi có người liên hệ, đối tượng yêu cầu cung cấp thông tin tài khoản hoặc chuyển tiền trước để mua phần mềm, phí kích hoạt, phí bảo mật, rồi tiếp tục đưa ra lý do thu thêm tiền trước khi chặn liên lạc.',
+          'Nguy hiểm hơn, đường link hoặc tệp cài đặt không rõ nguồn gốc có thể chứa mã độc, dụ người mua cấp quyền truy cập sâu vào điện thoại; qua đó đối tượng đánh cắp dữ liệu, mật khẩu, mã OTP, chiếm quyền điều khiển thiết bị và có thể rút tiền trong tài khoản ngân hàng.',
+          'Cơ quan công an nhấn mạnh hành vi tự ý truy cập, thu thập, theo dõi trái phép thông tin riêng tư và dữ liệu cá nhân của người khác là vi phạm pháp luật. Cảnh báo dẫn điểm đ khoản 2 Điều 8 Nghị định 363/2026/NĐ-CP, có hiệu lực từ ngày 11/11/2026, về mức phạt tiền 40–60 triệu đồng đối với cá nhân trong trường hợp thu thập dữ liệu trái phép dẫn đến làm rò rỉ thông tin nhạy cảm của người khác; mức xử lý cụ thể do cơ quan có thẩm quyền xác định theo hành vi và hậu quả, không phải mọi người từng liên hệ mua đều tự động bị phạt ở mức này.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức trong cảnh báo ngày 19/11/2026',
+        bullets: [
+          'Tuyệt đối không tìm mua, cài đặt phần mềm gián điệp, không sử dụng dịch vụ xâm nhập tài khoản trái phép; không chuyển tiền cho các dịch vụ không rõ nguồn gốc.',
+          'Không bấm đường link lạ, không tải ứng dụng ngoài kho chính thức, không cung cấp mật khẩu, mã OTP và thông tin ngân hàng cho người khác.',
+          'Sử dụng mật khẩu mạnh, bật xác thực hai lớp và thường xuyên kiểm tra lịch sử đăng nhập, thiết bị đang đăng nhập vào các tài khoản cá nhân.',
+          'Nếu đã cài tệp lạ hoặc nghi ngờ điện thoại, tài khoản bị xâm nhập: ngắt kết nối mạng, thay đổi mật khẩu bằng thiết bị an toàn, liên hệ ngân hàng để khóa tài khoản khi có nguy cơ mất tiền, lưu giữ bằng chứng và trình báo cơ quan công an gần nhất.',
+          'Chủ động nhận diện, cảnh báo người thân và kịp thời thông tin về các tài khoản, hội nhóm có dấu hiệu cung cấp dịch vụ xâm nhập trái phép.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: ba lớp thiệt hại chồng lên nhau',
+        paragraphs: [
+          'Lớp thứ nhất là tiền phí không có điểm dừng. Vì người mua đang tìm một việc không thể kiểm chứng công khai, bên bán luôn có lý do thu thêm: phí kích hoạt, phí bảo mật, phí mở khóa kết quả. Không có hợp đồng, không có kênh khiếu nại chính thức, và khi người mua chần chừ, đe dọa công khai việc họ từng tìm cách theo dõi người khác là đòn ép rất hiệu quả khiến nhiều người im lặng chuyển tiếp hoặc không dám trình báo.',
+          'Lớp thứ hai là chính thiết bị của người mua. Để “xem được” tin nhắn của người khác, người mua thường phải cài tệp lạ, cấp quyền trợ năng, quyền đọc thông báo hoặc đăng nhập tài khoản của mình vào một trang giả. Từ thời điểm đó, người bị theo dõi thật sự là người mua: mật khẩu, mã OTP, tin nhắn ngân hàng và cả danh bạ, hình ảnh trong máy đều có thể bị thu thập. Đây là cùng một cơ chế với các vụ chiếm tài khoản Facebook, Zalo rồi nhắn tin vay tiền bạn bè, chỉ khác mồi nhử ban đầu.',
+          'Lớp thứ ba là rủi ro pháp lý và quan hệ. Kể cả khi phần mềm không hoạt động như quảng cáo, việc chủ động tìm cách truy cập trái phép thông tin riêng tư của người khác vẫn để lại dấu vết giao dịch, tin nhắn và tệp đã cài. Nếu dữ liệu của người khác thật sự bị thu thập, chia sẻ hoặc làm rò rỉ, hậu quả không còn dừng ở việc mất tiền cho kẻ lừa đảo. Crisis Shield không hỗ trợ bất kỳ yêu cầu xâm nhập, nghe lén hay theo dõi tài khoản của người khác; phần việc hợp lệ duy nhất ở đây là bảo vệ tài khoản của chính bạn và xử lý hậu quả khi thiết bị của bạn đã bị xâm nhập.',
+        ],
+      },
+      {
+        heading: 'Nếu bạn hoặc người thân đã lỡ liên hệ, chuyển tiền hoặc cài tệp lạ',
+        bullets: [
+          'Dừng chuyển thêm tiền ngay, kể cả khi bị dọa công khai; lưu giữ toàn bộ tin nhắn, số tài khoản nhận tiền, biên lai, đường link và tệp đã cài, không xóa bằng chứng vì xấu hổ.',
+          'Ngắt kết nối mạng của thiết bị nghi bị xâm nhập, sau đó dùng một thiết bị sạch khác để đổi mật khẩu email trước, rồi tới Facebook, Zalo và các tài khoản quan trọng, bật xác thực hai yếu tố và đăng xuất khỏi mọi phiên lạ.',
+          'Liên hệ ngân hàng ngay nếu đã cung cấp thông tin đăng nhập, mã OTP hoặc thấy giao dịch bất thường; đồng thời kiểm tra các ứng dụng lạ, quyền trợ năng và quyền quản trị thiết bị vừa được cấp.',
+          'Thông báo cho bạn bè, người thân rằng tài khoản của bạn có thể bị mạo danh nhắn tin vay tiền, và trình báo cơ quan công an gần nhất kèm bằng chứng đã lưu.',
+          'Nếu mục đích ban đầu là lo cho an toàn của con nhỏ hoặc người thân trong gia đình, hãy dùng các tính năng giám sát chính thức của nền tảng và thiết bị với sự minh bạch trong gia đình, thay vì dịch vụ xâm nhập bí mật rao trên hội nhóm.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo ngày 19/11/2026 là khuyến cáo phòng ngừa của Công an TP Hà Nội, không công bố số nạn nhân và không khẳng định mọi quảng cáo phần mềm giám sát đều là lừa đảo; các công cụ quản lý thiết bị hợp lệ cho doanh nghiệp hoặc gia đình vẫn tồn tại trên kho ứng dụng chính thức với điều kiện minh bạch, có sự đồng ý của người được quản lý. Điểm phân biệt nằm ở lời hứa xâm nhập bí mật vào tài khoản người khác, yêu cầu chuyển tiền trước và cài tệp ngoài kho chính thức.',
+          'Khi tiền đã chuyển cho đối tượng lừa đảo hoặc thiết bị đã bị cài mã độc, khả năng thu hồi tiền phụ thuộc vào tốc độ báo ngân hàng, trình báo cơ quan công an và quá trình điều tra; không ai có thể bảo đảm lấy lại được, cũng không ai có thể bảo đảm dữ liệu đã bị thu thập sẽ không bị sử dụng tiếp. Việc gỡ tài khoản, hội nhóm quảng cáo dịch vụ xâm nhập phụ thuộc vào quyết định của nền tảng theo chính sách của họ. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí đánh giá hồ sơ khôi phục tài khoản bị chiếm quyền được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook', 'facebook-bi-hack-doi-email-so-dien-thoai', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, bị chiếm quyền' },
+  },
+
+  {
     slug: 'gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking',
     kind: 'tin-tuc',
     publishedAt: '2026-12-19T13:55:00+07:00',
