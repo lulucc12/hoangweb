@@ -32,6 +32,89 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-19T03:55:00+07:00',
+    sourceLabel: 'Công an tỉnh Vĩnh Long, cảnh báo “Đừng tự biến mình thành mục tiêu của tội phạm mạng” (báo chí đăng lại ngày 18/12/2026)',
+    sourceUrl: 'https://congan.vinhlong.gov.vn/canh-bao-phuong-thuc-thu-doan-cua-toi-pham/dung-tu-bien-minh-thanh-muc-tieu-cua-toi-pham-mang-8607.html',
+    title: 'Đăng ảnh CCCD, vé máy bay, lịch trình lên Facebook, Zalo: công an cảnh báo bị ghép thành hồ sơ lừa đảo thế nào?',
+    description: 'Công an tỉnh Vĩnh Long cảnh báo không chỉ mật khẩu, mã OTP mới làm lộ thông tin cá nhân: ảnh căn cước công dân, số điện thoại, địa chỉ, hình ảnh gia đình và lịch trình vắng nhà đăng công khai trên Facebook, Zalo có thể bị thu thập để giả danh vay tiền, tạo cuộc gọi AI giả mạo hoặc lập tài khoản giả.',
+    excerpt: 'Người gọi lừa đảo biết đúng tên, ngày sinh, địa chỉ của bạn chưa chắc là cán bộ thật — những mảnh thông tin đó có thể lấy ngay từ chính trang Facebook, Zalo để chế độ công khai của bạn.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan.svg',
+    keywords: ['đăng ảnh cccd lên facebook', 'lộ thông tin cá nhân facebook zalo', 'công an vĩnh long cảnh báo tội phạm mạng', 'giả danh vay tiền bằng thông tin cá nhân', 'cuộc gọi ai giả mạo giọng nói'],
+    tags: ['Rò rỉ dữ liệu', 'Lừa đảo', 'Giả mạo thương hiệu'],
+    intro: [
+      'Công an tỉnh Vĩnh Long vừa đăng cảnh báo với tiêu đề “Đừng tự biến mình thành mục tiêu của tội phạm mạng”, được báo chí đăng lại ngày 18/12/2026. Điểm chính của cảnh báo: đừng nghĩ chỉ khi cung cấp mật khẩu hoặc mã OTP thì thông tin cá nhân mới bị lộ — ngay cả những gì vô tình chia sẻ trên mạng xã hội cũng có thể bị khai thác.',
+      'Bài này ghi lại đúng nội dung cảnh báo chính thức, tách riêng phần phân tích của Crisis Shield về cách các mảnh thông tin công khai bị ghép lại thành kịch bản giả danh, và việc cần rà soát ngay trên tài khoản Facebook, Zalo của bạn.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an tỉnh Vĩnh Long công bố',
+        bullets: [
+          'Ảnh căn cước công dân, giấy phép lái xe, hộ chiếu không nên tùy tiện công khai: có thể bị thu thập, sử dụng trái phép để giả mạo danh tính hoặc phục vụ hành vi gian lận.',
+          'Số điện thoại, địa chỉ nhà, nơi làm việc giúp đối tượng có thêm thông tin để gọi điện giả danh, gửi tin nhắn lừa đảo hoặc tiếp cận người thân.',
+          'Thông tin tài khoản ngân hàng, mã OTP, mật khẩu là dữ liệu đặc biệt quan trọng, tuyệt đối không cung cấp cho người khác dưới bất kỳ hình thức nào.',
+          'Hình ảnh con cái, gia đình, người thân có thể bị sao chép, sử dụng trái phép hoặc khai thác để dựng lên những câu chuyện giả mạo nhằm lừa đảo.',
+          'Lịch trình đi lại, thời gian vắng nhà: đăng công khai kế hoạch đi xa, địa điểm đang có mặt có thể vô tình tiết lộ thói quen sinh hoạt và tình trạng vắng nhà.',
+          'Cảnh báo không công bố số vụ việc hay số nạn nhân cụ thể; đây là khuyến cáo phòng ngừa, không phải thông báo về một vụ án đã khởi tố.',
+        ],
+      },
+      {
+        heading: 'Kẻ xấu dùng thông tin công khai đó để làm gì, theo cảnh báo?',
+        bullets: [
+          'Thu thập thông tin trên Facebook, Zalo để giả danh người thân, bạn bè nhắn tin vay tiền.',
+          'Sử dụng hình ảnh, giọng nói để tạo cuộc gọi giả mạo bằng công nghệ AI.',
+          'Giả danh nhân viên ngân hàng, cơ quan Công an hoặc cơ quan chức năng, đưa ra những thông tin cá nhân chính xác để tạo lòng tin rồi yêu cầu cung cấp mã OTP, mật khẩu hoặc chuyển tiền.',
+          'Sử dụng hình ảnh, thông tin cá nhân của người khác để lập tài khoản mạng xã hội giả mạo, thực hiện hành vi lừa đảo.',
+          'Cảnh báo nhấn mạnh: khi đối tượng nắm được một số thông tin chính xác, cuộc gọi hay tin nhắn lừa đảo có thể trở nên rất đáng tin — đừng vội tin chỉ vì người gọi biết tên, ngày sinh, địa chỉ hoặc một số thông tin riêng tư của mình.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức để tự bảo vệ',
+        bullets: [
+          'Hạn chế đăng tải hình ảnh giấy tờ tùy thân, thông tin tài khoản và dữ liệu cá nhân lên mạng xã hội.',
+          'Cài đặt quyền riêng tư đối với tài khoản Facebook, Zalo; chỉ cho phép người quen xem những thông tin cần thiết.',
+          'Không công khai số điện thoại, địa chỉ nhà, lịch trình cá nhân nếu không thực sự cần thiết.',
+          'Sử dụng mật khẩu mạnh, khác nhau cho từng tài khoản quan trọng và bật xác thực hai yếu tố.',
+          'Không nhấp vào đường link lạ, không cài đặt ứng dụng không rõ nguồn gốc; tuyệt đối không cung cấp mật khẩu, mã OTP, mã xác thực cho bất kỳ ai qua điện thoại, tin nhắn hoặc mạng xã hội.',
+          'Thường xuyên kiểm tra tài khoản, thay đổi mật khẩu khi có dấu hiệu bất thường; thông báo ngay cho ngân hàng và cơ quan chức năng khi phát hiện bị chiếm đoạt thông tin hoặc tài sản.',
+          'Kiểm tra lại tài khoản đã công khai những gì: ảnh giấy tờ tùy thân; số điện thoại, địa chỉ nhà, nơi làm việc; thông tin tài khoản ngân hàng; hình ảnh con cái, người thân kèm thông tin riêng tư; lịch trình đi xa; danh sách bạn bè và thông tin cá nhân đang để chế độ công khai.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao từng mảnh nhỏ lại nguy hiểm khi ghép lại?',
+        paragraphs: [
+          'Một bức ảnh CCCD riêng lẻ, một tấm vé máy bay riêng lẻ hay một bài đăng “cả nhà đi du lịch” riêng lẻ trông đều vô hại. Rủi ro nằm ở phép ghép: họ tên và ngày sinh từ giấy tờ, số điện thoại từ trang cá nhân, nơi làm việc từ phần giới thiệu, lịch vắng nhà từ bài đăng du lịch, gương mặt và giọng nói từ video công khai. Ghép đủ mảnh, kẻ lừa đảo có sẵn kịch bản giả danh người thân vay tiền, cuộc gọi AI giả giọng, hoặc cuộc gọi giả danh cơ quan chức năng đọc đúng thông tin của bạn để tạo lòng tin — đúng các kịch bản cảnh báo của Công an tỉnh Vĩnh Long liệt kê.',
+          'Điểm cần đổi trong thói quen kiểm chứng: “người gọi biết đúng thông tin của tôi” không còn là bằng chứng họ là người thật của cơ quan đó. Thông tin đúng có thể đến từ chính những gì bạn đã công khai. Cách kiểm chứng còn giá trị là kênh liên lạc: tự gọi lại số chính thức của ngân hàng, cơ quan qua số công bố công khai, hoặc hỏi người thân qua một kênh khác ngoài cuộc gọi, tin nhắn đang yêu cầu chuyển tiền.',
+          'Xóa bài đăng cũ vẫn nên làm ngay, nhưng cần hiểu giới hạn mà cảnh báo đã nêu: thông tin cá nhân một khi đã phát tán trên không gian mạng thì rất khó kiểm soát việc sao chép, lưu trữ và sử dụng trái phép. Vì vậy thứ tự đúng là khóa quyền riêng tư và gỡ nội dung nhạy cảm trước, đồng thời coi phần thông tin đã từng công khai là “đã có thể bị người lạ biết” khi đánh giá mọi cuộc gọi, tin nhắn lạ sau này.',
+          'Với chủ Fanpage, doanh nghiệp nhỏ, rủi ro còn thêm một lớp: thông tin cá nhân công khai của quản trị viên — số điện thoại, nơi làm việc, lịch đi lại — là nguyên liệu để giả danh chính chủ shop, nhân viên hoặc đối tác, rồi dẫn tới yêu cầu chuyển tiền, gửi mã xác thực hay bấm link “xác minh Fanpage”. Rà soát quyền riêng tư tài khoản cá nhân của quản trị viên là một phần của bảo mật Fanpage, không phải việc riêng tư tách rời.',
+        ],
+      },
+      {
+        heading: 'Rà soát 15 phút trên Facebook, Zalo sau khi đọc cảnh báo này',
+        bullets: [
+          'Tìm lại các bài đăng, ảnh bìa, ảnh đại diện cũ có ảnh CCCD, giấy phép lái xe, hộ chiếu, vé máy bay, thẻ lên máy bay, hóa đơn có địa chỉ: xóa hoặc chuyển về chế độ chỉ mình tôi, không chỉ che một phần rồi đăng lại.',
+          'Kiểm tra phần giới thiệu trang cá nhân: số điện thoại, địa chỉ nhà, nơi làm việc, ngày sinh đầy đủ, danh sách bạn bè — thu hẹp về bạn bè hoặc chỉ mình tôi nếu không có lý do công khai.',
+          'Xem lại bài đăng lịch trình du lịch, check-in thời gian thực: cân nhắc đăng sau khi đã về, và không công khai thời gian nhà vắng người.',
+          'Bật xác thực hai yếu tố, đổi mật khẩu nếu đang dùng chung một mật khẩu cho nhiều tài khoản quan trọng, và kiểm tra lịch sử đăng nhập, thiết bị đang dùng tài khoản.',
+          'Thống nhất trước với gia đình một cách kiểm chứng khi có tin nhắn, cuộc gọi vay tiền gấp: gọi lại qua số đã lưu hoặc hỏi một chi tiết chỉ người trong nhà biết, trước khi chuyển bất kỳ khoản nào.',
+          'Nếu phát hiện tài khoản giả mạo dùng ảnh, thông tin của mình: giữ ảnh chụp màn hình kèm đường link tài khoản giả, báo cáo đúng hạng mục giả mạo của nền tảng và trình báo cơ quan Công an khi có dấu hiệu bị thu thập, sử dụng thông tin trái phép hoặc nguy cơ bị lừa đảo, như khuyến cáo trong cảnh báo.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an tỉnh Vĩnh Long là khuyến cáo phòng ngừa, không công bố số nạn nhân và không khẳng định mọi thông tin công khai đều sẽ bị khai thác. Mục đích của việc rà soát là giảm nguyên liệu cho kịch bản giả danh, không phải đảm bảo tuyệt đối không bị nhắm tới.',
+          'Nếu tài khoản giả mạo đã xuất hiện hoặc nội dung bôi nhọ đã lan truyền, việc gỡ bỏ phụ thuộc vào quyết định của nền tảng theo chính sách của họ và bằng chứng hồ sơ khiếu nại. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+  {
     slug: 'canh-bao-link-de-thi-mien-phi-gia-mao-chiem-tai-khoan-facebook',
     kind: 'tin-tuc',
     publishedAt: '2026-12-18T22:55:00+07:00',
