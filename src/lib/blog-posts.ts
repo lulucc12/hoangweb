@@ -33,6 +33,72 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'meta-xoa-vinh-vien-ho-so-phu-facebook-chuyen-quyen-nhom-fanpage',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-19T23:55:00+07:00',
+    sourceLabel: 'Meta Newsroom cập nhật ngày 12/11/2026; Trung tâm trợ giúp Facebook về hồ sơ phụ',
+    sourceUrl: 'https://about.fb.com/news/2023/09/you-can-now-have-multiple-personal-profiles-on-facebook/amp/',
+    title: 'Meta xóa vĩnh viễn hồ sơ phụ Facebook: hồ sơ chính và Fanpage không bị ảnh hưởng, nhưng quyền quản trị nhóm phải chuyển ngay',
+    description: 'Meta thông báo loại bỏ các hồ sơ phụ Facebook — những hồ sơ cá nhân thứ hai, thứ ba tạo thêm bên cạnh hồ sơ chính trong cùng một tài khoản. Cập nhật trên Meta Newsroom ngày 12/11/2026 nêu hồ sơ phụ sẽ bị xóa vĩnh viễn sau ngày 14/12/2026, hồ sơ chính và Fanpage không bị ảnh hưởng; trong khi một số trang Trung tâm trợ giúp được báo chí ghi nhận lại nêu mốc sau ngày 15/01/2027. Bài này tách rõ hai mốc, việc cần làm với nhóm, Fanpage, BM và giới hạn thật của thay đổi.',
+    excerpt: 'Hồ sơ phụ biến mất không đồng nghĩa Fanpage bị xóa. Rủi ro thật nằm ở những nơi hồ sơ phụ đang là quản trị viên duy nhất của nhóm, hoặc là cầu nối duy nhất tới khách hàng, cộng đồng của bạn.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/meta-xoa-vinh-vien-ho-so-phu-facebook-chuyen-quyen-nhom-fanpage.svg',
+    keywords: ['meta xóa hồ sơ phụ facebook', 'hồ sơ phụ facebook bị xóa vĩnh viễn', 'additional profiles facebook deleted', 'chuyển quyền quản trị nhóm facebook', 'hồ sơ phụ facebook 15/01/2027', 'fanpage có bị xóa theo hồ sơ phụ không'],
+    tags: ['Chính sách Meta', 'Fanpage', 'BM'],
+    intro: [
+      'Ngày 12/11/2026, Meta cập nhật bài viết trên Meta Newsroom về tính năng nhiều hồ sơ cá nhân trên Facebook, thông báo loại bỏ các hồ sơ phụ — tức những hồ sơ cá nhân bổ sung mà người dùng từng được tạo thêm bên cạnh hồ sơ chính trong cùng một tài khoản, tối đa bốn hồ sơ phụ khi tính năng ra mắt tháng 9/2023. Meta cho biết đã thông báo cho người có hồ sơ phụ qua email và, khi áp dụng được, qua thông báo trong ứng dụng và trên Bảng feed.',
+      'Điểm dễ gây nhầm lẫn nhất là mốc thời gian: bản cập nhật Newsroom ngày 12/11/2026 ghi hồ sơ phụ sẽ bị xóa vĩnh viễn sau ngày 14/12/2026, trong khi một số trang Trung tâm trợ giúp của Facebook được các nguồn báo chí và phân tích ghi nhận trong tháng 12/2026 lại nêu mốc sau ngày 15/01/2027, kèm khả năng xuất thông tin của hồ sơ phụ tới mốc đó. Bài này ghi rõ cả hai mốc theo đúng nguồn của từng mốc, tách phần thông tin chính thức khỏi phân tích của Crisis Shield, và không khẳng định mốc nào sẽ áp dụng cho từng tài khoản cụ thể.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Meta công bố ngày 12/11/2026',
+        bullets: [
+          'Meta loại bỏ hồ sơ phụ Facebook để đơn giản hóa cách hồ sơ hoạt động, quay về một hồ sơ duy nhất. Theo Meta, hồ sơ phụ vốn để người dùng tách các phần đời sống như sở thích, cộng đồng, mối quan tâm, nhưng trên thực tế gây thêm phức tạp và khó mang lại trải nghiệm nhất quán.',
+          'Hồ sơ phụ sẽ bị xóa vĩnh viễn sau ngày 14/12/2026 theo bản cập nhật Newsroom ngày 12/11/2026. Đây là mốc đã qua tại thời điểm bài này đăng, nên hồ sơ phụ còn hiển thị hôm nay không có nghĩa là nó sẽ được giữ lại.',
+          'Hồ sơ chính — hồ sơ đầu tiên tạo khi đăng ký tài khoản — và các Fanpage (Trang) không bị ảnh hưởng bởi thay đổi này, theo đúng tuyên bố của Meta.',
+          'Meta cho biết đã đăng bài Trung tâm trợ giúp hướng dẫn từng bước chuyển đổi và sẽ cập nhật bài đó trong suốt quá trình chuyển đổi. Một số trang Trung tâm trợ giúp được ghi nhận trong tháng 12/2026 nêu mốc xóa sau ngày 15/01/2027 và việc xuất thông tin hồ sơ phụ tới mốc đó; Meta chưa có thông báo Newsroom riêng giải thích sự chênh lệch giữa hai mốc tại thời điểm bài này đăng.',
+          'Theo hướng dẫn được trích dẫn từ Trung tâm trợ giúp: thông tin của hồ sơ phụ có thể xuất ra; nếu hồ sơ phụ đang quản trị một nhóm, cần chuyển quyền quản trị nhóm sang hồ sơ chính; người dùng cũng có thể kết nối lại trên hồ sơ chính bằng cách thêm bạn bè, tham gia lại nhóm hoặc theo dõi lại các Trang.',
+        ],
+      },
+      {
+        heading: 'Hồ sơ phụ khác gì tài khoản thứ hai và khác gì Fanpage',
+        paragraphs: [
+          'Hồ sơ phụ là hồ sơ cá nhân bổ sung nằm trong cùng một tài khoản đăng nhập với hồ sơ chính, có tên, tên người dùng, danh sách bạn bè và Bảng feed riêng, chuyển đổi qua lại không cần đăng nhập lại. Nó không phải một tài khoản Facebook độc lập thứ hai, và cũng không phải Fanpage: Fanpage là Trang dành cho doanh nghiệp, thương hiệu, tổ chức hoặc nhân vật công chúng, được quản trị từ tài khoản cá nhân và theo tuyên bố của Meta thì không nằm trong diện bị xóa lần này.',
+          'Phân biệt này quyết định cách xử lý. Nếu hoạt động kinh doanh của bạn nằm trên Fanpage và BM được cấp quyền cho hồ sơ chính cùng các nhân sự thật, thay đổi hồ sơ phụ gần như không chạm tới bạn. Ngược lại, nếu bạn từng dùng hồ sơ phụ để tham gia nhóm ngành, giữ liên lạc khách hàng, hoặc hồ sơ phụ đang là quản trị viên duy nhất của một nhóm cộng đồng, phần bị mất khi hồ sơ phụ bị xóa là chính các kết nối và quyền quản trị đó — và chúng không tự động chuyển sang hồ sơ chính.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: bốn việc cần rà soát ngay, theo thứ tự rủi ro',
+        bullets: [
+          'Nhóm mà hồ sơ phụ là quản trị viên duy nhất: đây là rủi ro cao nhất. Theo hướng dẫn được trích từ Trung tâm trợ giúp, nhóm không còn quản trị viên có thể bị tạm dừng cho tới khi có quản trị viên mới. Hãy thêm hồ sơ chính — và tốt hơn là thêm một người thật thứ hai đáng tin cậy — làm quản trị viên nhóm ngay khi còn truy cập được hồ sơ phụ.',
+          'Kết nối chỉ tồn tại trên hồ sơ phụ: bạn bè, nhóm đã tham gia, Trang đang theo dõi bằng hồ sơ phụ sẽ không tự sang hồ sơ chính. Nếu còn vào được hồ sơ phụ, hãy xuất thông tin của nó theo hướng dẫn Trung tâm trợ giúp (chuyển sang hồ sơ phụ, vào Cài đặt và quyền riêng tư, chọn Cài đặt, mục Thông tin và quyền của bạn, chọn Xuất thông tin của bạn), đồng thời thông báo cho khách hàng, cộng đồng chuyển sang theo dõi Fanpage hoặc kết nối với hồ sơ chính.',
+          'Quyền truy cập Fanpage, BM, tài khoản quảng cáo: rà soát danh sách người có quyền trên từng Fanpage và BM, bảo đảm hồ sơ chính của chủ sở hữu thật và ít nhất một nhân sự dự phòng còn quyền quản trị đầy đủ, thay vì phụ thuộc vào một hồ sơ phụ hoặc một cá nhân duy nhất. Đây là cùng bài học với các vụ quản trị viên duy nhất bị đình chỉ 180 ngày khiến cả Fanpage tê liệt.',
+          'Email, thông báo giả mạo ăn theo thay đổi: Meta cho biết thông báo qua email, trong ứng dụng và trên Bảng feed. Phân tích của Crisis Shield là các đợt thay đổi chính sách lớn thường bị kẻ lừa đảo lợi dụng bằng email, tin nhắn giả danh Meta dọa xóa tài khoản, dụ bấm link đăng nhập lại hoặc cung cấp mật khẩu, mã OTP. Meta không cần mật khẩu hay mã OTP của bạn để xóa hồ sơ phụ; mọi yêu cầu như vậy đều phải coi là dấu hiệu lừa đảo và chỉ đăng nhập qua ứng dụng chính thức hoặc địa chỉ facebook.com bạn tự gõ.',
+        ],
+      },
+      {
+        heading: 'Nếu hồ sơ phụ của bạn đã biến mất',
+        bullets: [
+          'Kiểm tra thông báo trong ứng dụng và email Meta đã gửi để xác nhận đó là việc loại bỏ hồ sơ phụ theo chính sách, phân biệt với trường hợp tài khoản bị đình chỉ, vô hiệu hóa vì vi phạm — hai việc này có nguyên nhân và cách xử lý hoàn toàn khác nhau.',
+          'Nếu nhóm bị tạm dừng vì mất quản trị viên, hãy làm theo hướng dẫn hiện hành trong Trung tâm trợ giúp để bổ sung quản trị viên từ hồ sơ chính; thời gian và kết quả phụ thuộc vào quy trình của Meta, không có đường tắt bảo đảm.',
+          'Dựng lại kết nối trên hồ sơ chính và Fanpage: tham gia lại nhóm bằng hồ sơ chính, mời khách hàng, thành viên cũ theo dõi Fanpage chính thức, ghim thông báo về kênh liên lạc chính thức duy nhất để tránh bị giả mạo trong giai đoạn chuyển đổi.',
+          'Không mua, thuê tài khoản, hồ sơ của người khác để thay thế hồ sơ phụ đã bị xóa, và không tạo tài khoản mới nhằm lách chính sách một tài khoản cho mỗi người; các tài khoản như vậy có nguy cơ bị hạn chế, vô hiệu hóa và kéo theo rủi ro cho Fanpage, BM liên kết.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Hai mốc 14/12/2026 trên Newsroom và 15/01/2027 trên một số trang Trung tâm trợ giúp đang cùng tồn tại trong các nguồn công khai tại thời điểm bài này đăng; Crisis Shield không có căn cứ để khẳng định mốc nào áp dụng cho tài khoản của bạn, và cách an toàn là coi mốc sớm hơn đã qua là mốc hành động, đồng thời đọc đúng thông báo Meta gửi cho chính tài khoản của bạn. Việc hồ sơ phụ còn hiển thị sau ngày 14/12/2026 không phải bằng chứng nó được giữ lại lâu dài.',
+          'Thay đổi này không xóa hồ sơ chính và không xóa Fanpage theo tuyên bố của Meta, nhưng cũng không bảo đảm khôi phục được thông tin, bạn bè, quyền quản trị nhóm đã gắn với hồ sơ phụ sau khi nó bị xóa vĩnh viễn; khả năng xuất thông tin phụ thuộc vào việc hồ sơ phụ còn truy cập được và mốc áp dụng cho tài khoản. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí đánh giá hồ sơ rà soát quyền quản trị Fanpage, BM được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['mat-quyen-quan-tri-fanpage-bm', 'quan-tri-vien-duy-nhat-fanpage-bi-dinh-chi-180-ngay', 'nhan-vien-cu-agency-giu-quyen-fanpage-khong-ban-giao'],
+    serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ xử lý mất quyền quản trị Fanpage' },
+  },
+
+  {
     slug: 'dich-vu-hack-zalo-facebook-phan-mem-nghe-len-lua-dao-lo-du-lieu',
     kind: 'tin-tuc',
     publishedAt: '2026-12-19T18:55:00+07:00',
