@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Cảnh báo giả mạo Fanpage đại lý vé máy bay tàu xe dịp Tết, lừa chuyển tiền giữ chỗ bằng mã đặt chỗ giả">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#450a0a"/><stop offset=".55" stop-color="#7f1d1d"/><stop offset="1" stop-color="#134e4a"/></linearGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="2"/></pattern>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect width="1200" height="675" fill="url(#grid)"/>
+<circle cx="110" cy="90" r="170" fill="#facc15" opacity=".13"/>
+<circle cx="1100" cy="600" r="190" fill="#2dd4bf" opacity=".14"/>
+<!-- fake ticket -->
+<g transform="rotate(-3 600 320)">
+<rect x="250" y="120" width="700" height="360" rx="36" fill="#fff7ed"/>
+<rect x="250" y="120" width="700" height="92" rx="36" fill="#b91c1c"/>
+<text x="600" y="162" text-anchor="middle" font-family="Arial, sans-serif" font-size="31" font-weight="900" fill="#ffffff">FANPAGE BÁN VÉ TẾT GIẢ MẠO</text>
+<text x="600" y="194" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fecaca">vé máy bay · vé tàu · vé xe khách — giá rẻ bất thường</text>
+<line x1="760" y1="232" x2="760" y2="460" stroke="#d6d3d1" stroke-width="4" stroke-dasharray="10 10"/>
+<text x="300" y="285" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#78716c">MÃ ĐẶT CHỖ</text>
+<text x="300" y="335" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#1c1917">ABC123</text>
+<rect x="300" y="365" width="380" height="30" rx="15" fill="#e7e5e4"/>
+<rect x="300" y="412" width="300" height="30" rx="15" fill="#e7e5e4"/>
+<path d="M800 280 L920 420 M920 280 L800 420" stroke="#dc2626" stroke-width="16" stroke-linecap="round"/>
+<text x="860" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="900" fill="#b91c1c">MÃ GIẢ</text>
+</g>
+<rect x="170" y="520" width="860" height="62" rx="31" fill="#0f172a" opacity=".85"/>
+<text x="600" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="800" fill="#ffffff">Chỉ chuyển tiền khi hãng xác nhận trực tiếp mã đặt chỗ</text>
+<text x="600" y="75" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#fde68a">Cảnh báo 17/12/2026 · Báo Công An Đà Nẵng</text>
+</svg>
