@@ -33,6 +33,75 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'lua-trung-thuong-iphone-18-pro-max-nop-8979000-tien-thue-facebook-zalo',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-20T14:55:00+07:00',
+    sourceLabel: 'Báo Dân trí dẫn cảnh báo của Công an TP Hà Nội ngày 18/12/2026 về thủ đoạn mạo danh chương trình trúng thưởng iPhone 18 Pro Max',
+    sourceUrl: 'https://dantri.com.vn/phap-luat/chieu-lua-yeu-cau-dong-gan-9-trieu-dong-tien-thue-de-nhan-iphone-18-pro-max-20261218134047240.htm',
+    title: 'Tin nhắn trúng thưởng iPhone 18 Pro Max, nộp 8.979.000 đồng tiền thuế: Công an Hà Nội cảnh báo bẫy qua Facebook, Zalo',
+    description: 'Ngày 18/12/2026, Công an TP Hà Nội cảnh báo thủ đoạn mạo danh chương trình trúng thưởng: gửi tin nhắn qua điện thoại, Facebook, Zalo thông báo trúng iPhone 18 Pro Max 256G trị giá 45.500.000 đồng, yêu cầu thanh toán 8.979.000 đồng tiền thuế để nhận máy sớm, hoặc bấm đường link chuyển một khoản phí nhỏ làm thủ tục nhận quà. Bài này ghi lại đúng cảnh báo chính thức và nguyên tắc “4 không”, tách riêng phân tích của Crisis Shield về cách kiểm chứng một chương trình trúng thưởng thật và việc doanh nghiệp cần làm khi thương hiệu bị mạo danh tặng quà.',
+    excerpt: 'Đơn vị tổ chức thật không bao giờ đòi mã OTP, mật khẩu hay tiền chuyển trước để trao thưởng. Khoản “thuế” phải nộp ngay hôm nay chính là dấu hiệu phải dừng lại.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/lua-trung-thuong-iphone-18-pro-max-nop-8979000-tien-thue-facebook-zalo.svg',
+    keywords: ['lừa trúng thưởng iphone 18 pro max facebook zalo', 'nộp tiền thuế nhận thưởng lừa đảo', 'tin nhắn trúng thưởng yêu cầu chuyển tiền', 'mạo danh chương trình trúng thưởng công an hà nội', 'phí nhận thưởng lừa đảo'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bị hack'],
+    intro: [
+      'Ngày 18/12/2026, Công an TP Hà Nội cảnh báo thủ đoạn lừa đảo mạo danh chương trình trúng thưởng nhằm chiếm đoạt tài sản, xuất hiện trên địa bàn thời gian gần đây. Kênh tiếp cận được nêu cụ thể: tin nhắn, thông báo qua điện thoại, Facebook và Zalo — tức là nạn nhân không cần bấm vào quảng cáo nào, thông báo “trúng thưởng” tự tìm đến hộp thư của họ.',
+      'Cảnh báo không công bố số nạn nhân, số tiền thiệt hại hay tên chương trình, thương hiệu cụ thể bị mạo danh; đây là khuyến cáo phòng ngừa dựa trên phương thức thủ đoạn đã ghi nhận. Bài viết dưới đây ghi lại đúng nội dung cảnh báo, rồi tách riêng phần phân tích của Crisis Shield: vì sao con số “tiền thuế” được tính lẻ đến từng nghìn đồng, cách kiểm chứng độc lập một giải thưởng, và doanh nghiệp tổ chức khuyến mãi thật cần chuẩn bị gì khi tên mình bị dùng làm mồi tặng quà giả.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức trong cảnh báo ngày 18/12/2026',
+        bullets: [
+          'Kịch bản thứ nhất — nộp thuế nhận máy: tin nhắn có nội dung “Chúc mừng bạn đã trúng thưởng 1 chiếc iPhone 18 Pro Max 256G Xanh Băng Thanh trị giá 45.500.000 đồng. Xin vui lòng thanh toán 8.979.000 đồng tiền thuế để nhận được máy sớm trong ngày mai!”',
+          'Kịch bản thứ hai — phí nhỏ qua đường link: sau khi thông báo trúng thưởng iPhone 18 Pro Max, các đối tượng yêu cầu người dân bấm vào đường link và chuyển một khoản phí nhỏ để làm thủ tục nhận quà.',
+          'Mục đích thật theo cơ quan công an: dụ dỗ người dân cung cấp thông tin cá nhân, tài khoản ngân hàng, mã OTP hoặc chuyển tiền dưới danh nghĩa “phí nhận thưởng”, “phí vận chuyển”, “thuế”. Sau khi nạn nhân làm theo hướng dẫn, các đối tượng chiếm đoạt tiền trong tài khoản hoặc tiếp tục yêu cầu chuyển thêm nhiều khoản khác.',
+          'Điểm chốt của cảnh báo: khi người dân thực sự trúng thưởng, đơn vị tổ chức sự kiện không bao giờ yêu cầu người trúng thưởng cung cấp mã OTP, mật khẩu hay chuyển tiền trước.',
+        ],
+      },
+      {
+        heading: 'Nguyên tắc “4 không” Công an Hà Nội khuyến cáo',
+        bullets: [
+          'Không tin ngay các thông báo trúng thưởng từ nguồn không rõ ràng.',
+          'Không bấm vào đường link lạ được gửi qua tin nhắn, Facebook, Zalo.',
+          'Không cung cấp căn cước công dân, thông tin tài khoản ngân hàng, tên đăng nhập, mật khẩu, mã OTP cho bất kỳ ai.',
+          'Không chuyển tiền với bất kỳ lý do gì để nhận thưởng khi chưa xác minh rõ chương trình, đơn vị tổ chức và tính hợp pháp của yêu cầu.',
+          'Khi phát hiện dấu hiệu nghi vấn: lưu giữ số điện thoại, tài khoản mạng xã hội, nội dung tin nhắn, đường link và hình ảnh giao dịch liên quan để phục vụ xác minh, xử lý. Nếu nghi ngờ bị lừa đảo hoặc đã lỡ chuyển tiền: nhanh chóng liên hệ ngân hàng để được hỗ trợ khóa, phong tỏa giao dịch, đồng thời trình báo cơ quan công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao con số 8.979.000 đồng lại đáng tin trong mắt nạn nhân',
+        bullets: [
+          'Số tiền lẻ đến từng nghìn là một thủ thuật tạo cảm giác “đã được tính toán theo quy định”: 8.979.000 đồng nghe như kết quả của một phép tính thuế trên giá trị 45.500.000 đồng, trong khi một con số tròn như 9.000.000 đồng dễ bị nhận ra là bịa. Kèm theo đó là hạn chót mềm “nhận được máy sớm trong ngày mai” — đủ gấp để nạn nhân không kịp hỏi lại người thân hay kiểm chứng với đơn vị tổ chức, nhưng không gấp đến mức phi lý.',
+          'Kịch bản “phí nhỏ qua đường link” nguy hiểm theo cách khác: khoản phí đầu tiên nhỏ khiến nạn nhân ít cảnh giác, nhưng đường link mới là phần chính — trang đích có thể yêu cầu đăng nhập Facebook, Zalo hoặc thông tin ngân hàng, mã OTP. Khi đó thiệt hại không dừng ở khoản phí nhỏ mà mở sang chiếm quyền tài khoản và rút tiền, đúng như cảnh báo mô tả việc tiếp tục yêu cầu chuyển thêm nhiều khoản khác.',
+          'Cách kiểm chứng độc lập chỉ cần một bước: tự tìm kênh chính thức của đơn vị được cho là tổ chức chương trình — website, Fanpage có dấu xác minh, số điện thoại công bố công khai — rồi hỏi trực tiếp chương trình có tồn tại không, danh sách trúng thưởng công bố ở đâu. Không dùng số điện thoại, đường link trong chính tin nhắn trúng thưởng để kiểm chứng, vì đó là kênh của người gửi. Một chương trình thật luôn công bố thể lệ, thời gian quay thưởng và danh sách người trúng trên kênh chính thức của họ.',
+          'Với doanh nghiệp hay tổ chức khuyến mãi, tặng quà thật: mùa cuối năm là lúc tên thương hiệu dễ bị mạo danh nhất, vì khách hàng quen với việc nhận thông báo trúng thưởng. Doanh nghiệp nên ghim sẵn thông báo trên Fanpage và website chính thức nêu rõ: chương trình đang chạy, kênh công bố kết quả duy nhất, và cam kết không bao giờ yêu cầu khách chuyển tiền, cung cấp mã OTP để nhận thưởng. Khi xuất hiện tin nhắn, Fanpage mạo danh, bộ chứng cứ gồm ảnh chụp tin nhắn, đường link, số điện thoại, tài khoản nhận tiền và giấy tờ quyền đối với tên, logo thương hiệu giúp hồ sơ báo cáo giả mạo trên nền tảng đi đúng hạng mục.',
+        ],
+      },
+      {
+        heading: 'Nếu bạn đã bấm link, cung cấp thông tin hoặc chuyển tiền',
+        bullets: [
+          'Dừng mọi khoản chuyển thêm, kể cả khi đối tượng nói khoản trước sai cú pháp, cần đóng thêm phí để hoàn tiền hay kích hoạt nhận thưởng.',
+          'Liên hệ ngân hàng ngay qua kênh chính thức để đề nghị khóa, phong tỏa giao dịch và tra soát khoản đã chuyển; đồng thời đổi mật khẩu ngân hàng điện tử nếu đã cung cấp thông tin đăng nhập hay mã OTP.',
+          'Nếu đã nhập mật khẩu Facebook, Zalo vào trang lạ: đăng nhập lại qua ứng dụng chính thức, đổi mật khẩu, bật xác thực hai yếu tố, đăng xuất khỏi thiết bị lạ và cảnh báo người thân về khả năng tài khoản bị dùng để nhắn tin vay tiền.',
+          'Lưu giữ số điện thoại, tài khoản mạng xã hội, nội dung tin nhắn, đường link, hình ảnh giao dịch và trình báo cơ quan công an gần nhất; báo cáo tài khoản, Fanpage mạo danh trên nền tảng đúng hạng mục giả mạo, lừa đảo.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo ngày 18/12/2026 là khuyến cáo phòng ngừa của Công an TP Hà Nội, không công bố số nạn nhân và không khẳng định mọi chương trình trúng thưởng trên Facebook, Zalo đều là lừa đảo. Nhiều doanh nghiệp tổ chức khuyến mãi hợp lệ; điểm phân biệt nằm ở yêu cầu chuyển tiền, cung cấp mã OTP, mật khẩu trước khi nhận thưởng — điều cảnh báo khẳng định đơn vị tổ chức thật không bao giờ làm — và ở khả năng kiểm chứng chương trình qua kênh chính thức do bạn tự tìm.',
+          'Crisis Shield không tổ chức trúng thưởng, không giữ giải thưởng và không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu doanh nghiệp của bạn bị mạo danh chương trình tặng quà, trúng thưởng trên mạng xã hội, chi phí đánh giá hồ sơ khiếu nại giả mạo thương hiệu được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho', 'gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+
+
+  {
     slug: 'gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho',
     kind: 'tin-tuc',
     publishedAt: '2026-12-20T09:55:00+07:00',

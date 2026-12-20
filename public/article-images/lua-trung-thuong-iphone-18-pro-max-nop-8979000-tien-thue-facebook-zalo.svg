@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Cảnh báo tin nhắn trúng thưởng iPhone 18 Pro Max yêu cầu nộp 8.979.000 đồng tiền thuế qua Facebook Zalo">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#082f49"/><stop offset=".55" stop-color="#0c4a6e"/><stop offset="1" stop-color="#7f1d1d"/></linearGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".07" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#grid)"/>
+<circle cx="1050" cy="90" r="180" fill="#38bdf8" opacity=".16"/><circle cx="90" cy="610" r="190" fill="#facc15" opacity=".13"/>
+<g transform="rotate(-2 600 340)">
+<rect x="230" y="105" width="740" height="460" rx="42" fill="#f0f9ff"/>
+<rect x="230" y="105" width="740" height="96" rx="42" fill="#b91c1c"/>
+<text x="600" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="900" fill="#ffffff">TIN NHẮN TRÚNG THƯỞNG GIẢ</text>
+<text x="600" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#fecaca">điện thoại · Facebook · Zalo</text>
+<rect x="300" y="245" width="600" height="105" rx="24" fill="#e0f2fe"/>
+<text x="600" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" fill="#0c4a6e">“Trúng iPhone 18 Pro Max”</text>
+<text x="600" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#475569">trị giá ghi trong tin: 45.500.000 đồng</text>
+<text x="600" y="420" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="800" fill="#991b1b">Nộp 8.979.000 đồng “tiền thuế”?</text>
+<rect x="385" y="455" width="430" height="58" rx="29" fill="#dc2626"/>
+<text x="600" y="493" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#ffffff">KHÔNG CHUYỂN TIỀN TRƯỚC</text>
+</g>
+<path d="M905 470 L1010 575 M1010 470 L905 575" stroke="#facc15" stroke-width="20" stroke-linecap="round"/>
+</svg>
