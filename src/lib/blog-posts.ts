@@ -33,6 +33,347 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-20T09:55:00+07:00',
+    sourceLabel: 'Báo Công An Đà Nẵng, cảnh báo thủ đoạn giả mạo đại lý bán vé máy bay, vé tàu, vé xe khách dịp Tết, đăng ngày 17/12/2026',
+    sourceUrl: 'https://cadn.com.vn/print/canh-bao-thu-doan-gia-mao-dai-ly-ban-ve-may-bay-ve-tau-ve-xe-khach-dip-tet-de-lua-dao-chiem-doat-tai-san-post362551.html',
+    title: 'Giả mạo Fanpage đại lý vé máy bay, tàu, xe dịp Tết: báo công an cảnh báo bẫy chuyển tiền giữ chỗ, mã đặt chỗ giả',
+    description: 'Ngày 17/12/2026, Báo Công An Đà Nẵng đăng cảnh báo về thủ đoạn giả mạo đại lý, nhân viên bán vé máy bay, vé tàu, vé xe khách dịp Tết Nguyên đán: lập Fanpage, hội nhóm, website giống hãng và nhà xe uy tín, báo còn chỗ giá ưu đãi, yêu cầu chuyển tiền đặt cọc hoặc thanh toán toàn bộ, rồi gửi ảnh vé, mã đặt chỗ giả để kéo dài thời gian trước khi chặn liên lạc. Bài này ghi lại đúng cảnh báo chính thức, tách riêng phân tích của Crisis Shield cho người mua vé và cho doanh nghiệp vận tải, đại lý bị giả mạo thương hiệu.',
+    excerpt: 'Ảnh vé và mã đặt chỗ người bán gửi cho bạn không chứng minh vé có thật. Chỉ khi hãng bay, đường sắt hoặc nhà xe xác nhận trực tiếp mã đó, vé mới đáng để chuyển tiền.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho.svg',
+    keywords: ['giả mạo fanpage đại lý vé máy bay tết', 'lừa đảo bán vé tàu xe dịp tết facebook', 'mã đặt chỗ giả chuyển tiền giữ chỗ', 'fanpage bán vé giả mạo hãng hàng không', 'mua vé tết bị lừa facebook'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage'],
+    intro: [
+      'Ngày 17/12/2026, Báo Công An Đà Nẵng đăng bài cảnh báo thủ đoạn giả mạo đại lý bán vé máy bay, vé tàu, vé xe khách dịp Tết để lừa đảo chiếm đoạt tài sản. Bối cảnh được nêu rõ: dịp Tết Nguyên đán, nhu cầu đi lại, về quê và du lịch tăng cao, nhiều người tìm mua vé trên không gian mạng, và các đối tượng lợi dụng tâm lý muốn nhanh chóng có vé, nhất là khi phương tiện vận tải khan hiếm chỗ.',
+      'Cảnh báo này không công bố số vụ việc, số nạn nhân hay số tiền thiệt hại cụ thể; đây là khuyến cáo phòng ngừa dựa trên phương thức thủ đoạn đã ghi nhận, không phải thông báo kết quả điều tra một vụ án. Bài viết dưới đây ghi lại đúng nội dung cảnh báo, rồi tách riêng phần phân tích của Crisis Shield: cách tự kiểm chứng trước khi chuyển tiền, và việc doanh nghiệp vận tải, đại lý thật cần làm khi thương hiệu của mình bị lập Fanpage giả mạo đúng mùa cao điểm.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức trong cảnh báo ngày 17/12/2026',
+        bullets: [
+          'Lập kênh giả giống thật: các đối tượng tạo tài khoản mạng xã hội, Fanpage, hội nhóm hoặc website giả mạo đại lý, nhà xe, hãng hàng không, đơn vị vận tải có uy tín; dùng tên gọi, hình ảnh, logo và thông tin quảng cáo tương tự đơn vị chính thống để tạo lòng tin. Một số còn đăng ảnh vé, lịch trình, bảng giá, thông tin chuyến đi và phản hồi khách hàng giả để tăng độ tin cậy.',
+          'Báo còn chỗ, giá ưu đãi, thúc chuyển tiền: khi có người hỏi mua, đối tượng tư vấn nhiệt tình, thông báo còn nhiều chỗ, có thể giữ chỗ hoặc xuất vé nhanh với giá ưu đãi, rồi yêu cầu chuyển tiền đặt cọc, thanh toán toàn bộ tiền vé hoặc chuyển thêm các khoản phí với lý do xác nhận thông tin, hoàn tất thủ tục xuất vé.',
+          'Gửi vé giả để câu giờ: sau khi nhận tiền, đối tượng có thể gửi hình ảnh vé, mã đặt chỗ giả hoặc thông báo giao dịch đang được xử lý nhằm kéo dài thời gian và tiếp tục yêu cầu chuyển thêm tiền. Khi bị yêu cầu cung cấp vé hợp lệ hoặc xác nhận với đơn vị vận tải, chúng chặn liên lạc, xóa tài khoản, gỡ Fanpage, website hoặc thay đổi phương thức liên hệ.',
+          'Thiệt hại kép: người dân không chỉ mất tiền mà còn có nguy cơ lỡ chuyến, ảnh hưởng kế hoạch về quê, sum họp gia đình dịp Tết — tức là thiệt hại phát hiện muộn, đúng lúc vé thay thế gần như không còn hoặc giá rất cao.',
+        ],
+      },
+      {
+        heading: 'Dấu hiệu nghi vấn cảnh báo nêu tên cụ thể',
+        bullets: [
+          'Fanpage, tài khoản hoặc website bán vé có tên gọi, hình ảnh giống đơn vị vận tải chính thức nhưng không có thông tin xác thực rõ ràng; mới thành lập, ít hoạt động hoặc có dấu hiệu thay đổi tên, địa chỉ liên hệ.',
+          'Quảng cáo vé giá rẻ bất thường, cam kết chắc chắn có vé vào thời điểm cao điểm, thúc giục chuyển tiền nhanh để giữ chỗ.',
+          'Yêu cầu chuyển tiền vào tài khoản cá nhân không trùng khớp với thông tin của đơn vị bán vé.',
+          'Cung cấp mã đặt chỗ, hình ảnh vé nhưng không thể xác nhận trực tiếp với hãng hoặc nhà xe.',
+          'Sau khi nhận tiền, viện nhiều lý do yêu cầu chuyển thêm phí hoặc né tránh cung cấp thông tin xác nhận vé.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của cơ quan chức năng',
+        bullets: [
+          'Chỉ đặt vé qua website, ứng dụng, phòng vé chính thức của hãng hàng không, đường sắt, nhà xe hoặc các đại lý được xác nhận, có uy tín; không đặt mua qua tài khoản, Fanpage, hội nhóm không rõ nguồn gốc.',
+          'Kiểm tra kỹ thông tin người bán, địa chỉ, số điện thoại, lịch sử hoạt động và thông tin tài khoản nhận tiền; không chuyển tiền chỉ dựa trên hình ảnh quảng cáo, lời cam kết hoặc mã đặt chỗ do người bán cung cấp.',
+          'Chủ động liên hệ trực tiếp với hãng hàng không, đơn vị đường sắt hoặc nhà xe để kiểm tra tình trạng vé, mã đặt chỗ trước khi thanh toán; ưu tiên phương thức thanh toán có chứng từ, thông tin giao dịch rõ ràng.',
+          'Không cung cấp mã OTP, mật khẩu ngân hàng, thông tin thẻ hoặc truy cập đường link lạ theo hướng dẫn của người bán.',
+          'Khi phát hiện dấu hiệu bị lừa đảo: nhanh chóng liên hệ ngân hàng đề nghị hỗ trợ xử lý giao dịch, lưu giữ tin nhắn, đường link, thông tin tài khoản nhận tiền, chứng từ chuyển khoản và trình báo cơ quan công an nơi gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: mã đặt chỗ chỉ có giá trị khi hãng xác nhận được',
+        bullets: [
+          'Điểm yếu tâm lý của thủ đoạn này nằm ở thứ tự kiểm chứng bị đảo ngược: người mua thường chuyển tiền trước, nhận ảnh vé và mã đặt chỗ sau, rồi yên tâm vì đã có “bằng chứng”. Nhưng ảnh vé và mã do chính người bán gửi thì người bán giả nào cũng tạo được. Thứ tự đúng là ngược lại: lấy mã đặt chỗ, tự liên hệ hãng hoặc nhà xe qua số điện thoại, website chính thức do bạn tự tìm — không dùng số người bán đưa — xác nhận mã đó có thật, đúng tên hành khách, đúng chuyến, rồi mới thanh toán phần còn lại.',
+          'Tên chủ tài khoản nhận tiền là một phép thử rẻ và nhanh: đại lý, nhà xe thật thu tiền qua tài khoản doanh nghiệp hoặc cổng thanh toán mang tên đơn vị. Yêu cầu chuyển vào tài khoản cá nhân không trùng tên đơn vị bán vé, kèm thúc giục giữ chỗ trong vài phút, là tổ hợp dấu hiệu cảnh báo ngày 17/12/2026 đã nêu — gặp tổ hợp này thì dừng, dù giá rẻ đến đâu.',
+          'Với doanh nghiệp vận tải, đại lý vé thật: mùa Tết là mùa thương hiệu của bạn bị giả mạo nhiều nhất, vì nhu cầu tìm vé tăng vọt và khách ít thời gian kiểm chứng. Việc cần làm trước cao điểm gồm ghim bài thông báo kênh bán vé chính thức duy nhất kèm số điện thoại, số tài khoản nhận tiền của công ty; rà soát Fanpage, hội nhóm trùng tên, trùng logo; và chuẩn bị sẵn hồ sơ khiếu nại giả mạo thương hiệu gồm giấy phép, bằng chứng quyền sở hữu nhãn hiệu, đường link trang giả, ảnh chụp quảng cáo và thông tin tài khoản nhận tiền của đối tượng, để gửi báo cáo đúng hạng mục giả mạo thay vì một báo cáo ngắn không chứng cứ.',
+          'Khách bị lừa bởi Fanpage giả mạo thường quay lại trách thương hiệu thật, và ảnh chụp tin nhắn chuyển tiền lan truyền trên mạng xã hội có thể thành khủng hoảng uy tín đúng mùa bán hàng quan trọng nhất. Doanh nghiệp vì vậy nên có sẵn mẫu thông báo cảnh báo và đầu mối tiếp nhận phản ánh, vừa giúp khách trình báo, vừa giữ bằng chứng cho hồ sơ khiếu nại nền tảng.',
+        ],
+      },
+      {
+        heading: 'Nếu bạn đã chuyển tiền cho Fanpage bán vé nghi giả mạo',
+        bullets: [
+          'Dừng mọi khoản chuyển thêm theo lý do xác nhận thông tin, hoàn tất xuất vé hay giữ chỗ; gọi trực tiếp hãng, nhà xe qua kênh chính thức để kiểm tra mã đặt chỗ bạn đã nhận.',
+          'Liên hệ ngân hàng ngay để đề nghị hỗ trợ xử lý, tra soát giao dịch; đồng thời lưu toàn bộ tin nhắn, đường link Fanpage, số điện thoại, thông tin tài khoản nhận tiền và chứng từ chuyển khoản.',
+          'Trình báo cơ quan công an nơi gần nhất kèm bộ chứng cứ trên, và báo cáo Fanpage, tài khoản giả mạo trên nền tảng đúng hạng mục giả mạo, lừa đảo.',
+          'Chủ động đặt lại vé qua kênh chính thức sớm nhất có thể, vì thiệt hại thứ hai — lỡ chuyến về quê — thường không chờ được kết quả xử lý vụ việc.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo ngày 17/12/2026 là khuyến cáo phòng ngừa: không công bố số vụ, số nạn nhân, và không khẳng định mọi Fanpage bán vé trên mạng xã hội đều là giả mạo. Nhiều đại lý thật bán vé qua Fanpage hợp lệ; điểm phân biệt nằm ở khả năng xác nhận độc lập — kênh chính thức của hãng xác nhận được mã đặt chỗ, tài khoản nhận tiền trùng tên đơn vị, thông tin người bán kiểm chứng được.',
+          'Crisis Shield không bán vé, không giữ chỗ và không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu doanh nghiệp của bạn bị giả mạo Fanpage bán vé, bán hàng mùa cao điểm, chi phí đánh giá hồ sơ khiếu nại giả mạo thương hiệu được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'eu-ket-luan-so-bo-meta-chua-ngan-du-quang-cao-lua-dao-facebook-instagram'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+
+
+  {
+    slug: 'tai-khoan-ban-hang-facebook-bi-dinh-chi-180-ngay-giu-don-hang-khach-hang',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-20T09:45:00+07:00',
+    title: 'Tài khoản bán hàng trên Facebook bị đình chỉ 180 ngày: giữ đơn hàng và khách hàng trong lúc kháng nghị thế nào?',
+    description: 'Người bán hàng bằng trang cá nhân, nhóm hoặc livestream bị đình chỉ 180 ngày sẽ mất kênh chốt đơn, tin nhắn khách và lịch sử giao dịch cùng lúc. Bài này hướng dẫn thứ tự việc cần làm trong 24 giờ đầu: rà soát đơn đang chờ, thông báo kênh liên lạc chính thức, chống giả mạo nhận cọc, sao lưu dữ liệu khách và kháng nghị đúng kênh.',
+    excerpt: 'Mất tài khoản bán hàng không chỉ là mất một tài khoản: đó là mất hộp thư đơn hàng, danh sách khách và uy tín tích lũy. Việc cần làm ngay là giữ khách bằng kênh thật, không phải lập nick mới bán tiếp.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/tai-khoan-ban-hang-facebook-bi-dinh-chi-180-ngay-giu-don-hang-khach-hang.svg',
+    keywords: ['tài khoản bán hàng facebook bị đình chỉ 180 ngày', 'bán hàng facebook bị khóa mất đơn hàng', 'facebook bị đình chỉ khách không liên lạc được', 'giữ khách hàng khi facebook bị khóa'],
+    tags: ['Đình chỉ 180 ngày', 'Bán hàng online', 'Fanpage / BM'],
+    intro: [
+      'Với người bán hàng bằng trang cá nhân, nhóm mua bán hoặc livestream, thông báo đình chỉ 180 ngày không chỉ khóa một tài khoản: nó cắt luôn kênh chốt đơn, hộp thư chứa địa chỉ giao hàng, lịch sử chuyển khoản, danh sách khách quen và cả những bài đăng, bình luận đã xây uy tín nhiều năm. Nhiều người vì hoảng mà lập ngay tài khoản mới, đăng bán tiếp và nhắn tin cho khách cũ — rồi tài khoản mới bị khóa xác minh, khách thì không biết đâu là người bán thật, đâu là kẻ giả mạo.',
+      'Bài này sắp xếp lại thứ tự xử lý đúng: rà soát và cứu các đơn hàng đang dở bằng kênh liên lạc bạn đã có, thông báo rõ kênh chính thức tạm thời để khách không bị lừa chuyển cọc, sao lưu dữ liệu kinh doanh ra ngoài Facebook, và song song kháng nghị tài khoản chính trong hạn 180 ngày qua kênh chính thức của Meta.',
+    ],
+    sections: [
+      {
+        heading: '24 giờ đầu: rà soát đơn hàng và nghĩa vụ đang dở',
+        bullets: [
+          'Liệt kê mọi đơn đang chờ: khách đã chuyển khoản chưa nhận hàng, đơn COD đang giao, khách đã đặt cọc, lịch livestream hoặc hẹn giao đã hứa. Ưu tiên những đơn có tiền của khách đang nằm ở phía bạn, vì đó là nơi uy tín và tranh chấp phát sinh nhanh nhất.',
+          'Tìm lại thông tin khách từ các nguồn bạn còn giữ hợp lệ: sổ đơn hàng, ứng dụng giao hàng, sao kê ngân hàng, tin nhắn Zalo, email, ảnh chụp màn hình chốt đơn. Đừng chờ lấy lại Facebook mới xử lý đơn, vì thời gian kháng nghị không ai cam kết được.',
+          'Chủ động liên lạc với từng khách có đơn dở qua số điện thoại hoặc Zalo bạn đã có từ giao dịch thật: nói rõ tài khoản Facebook đang bị đình chỉ và đang kháng nghị, đơn của khách ở trạng thái nào, bạn sẽ giao tiếp, hoàn tiền hay chờ theo lựa chọn của khách. Một tin nhắn chủ động giữ được khách; sự im lặng khiến khách nghĩ bạn đã biến mất.',
+          'Tạm dừng nhận đơn mới qua kênh không kiểm soát được và ghi lại toàn bộ dòng thời gian: ngày bị đình chỉ, hạn kháng nghị, số đơn bị ảnh hưởng. Đây vừa là căn cứ vận hành, vừa là bằng chứng thiệt hại nếu sau này cần giải trình.',
+        ],
+      },
+      {
+        heading: 'Thông báo kênh chính thức tạm thời và chặn giả mạo nhận cọc',
+        bullets: [
+          'Đăng thông báo trên mọi kênh bạn còn kiểm soát hợp lệ — Zalo, website, Fanpage còn quản trị được, biển hiệu tại cửa hàng: tài khoản Facebook chính đang tạm gián đoạn, kênh liên lạc và số tài khoản nhận tiền chính thức duy nhất là gì. Ghi rõ bạn không yêu cầu khách chuyển tiền vào bất kỳ tài khoản nào khác.',
+          'Khoảng trống khi người bán biến mất là lúc kẻ gian lập tài khoản, Fanpage giả mạo giống hệt bạn để nhắn tin khách cũ, nhận cọc rồi chặn. Hãy cảnh báo khách kiểm tra đúng số điện thoại, đúng tên chủ tài khoản ngân hàng trước khi chuyển tiền, và giữ bằng chứng đường link, ảnh chụp tài khoản giả mạo kèm thời gian để báo cáo.',
+          'Không nhờ người lạ, tài khoản mua sẵn đứng tên bán hàng thay, không mượn tài khoản của người thân để né quyết định đình chỉ rồi tiếp tục đúng hành vi bị xử lý. Nếu buộc phải duy trì liên lạc, dùng kênh thật của chính bạn như điện thoại, Zalo, website — đó là kênh kinh doanh hợp lệ, khác với việc tạo danh tính Facebook mới để lách quyết định của Meta.',
+          'Giữ nguyên giá, chính sách đổi trả, bảo hành như đã cam kết với khách cũ. Sự cố tài khoản không phải lý do để thay đổi điều kiện giao dịch đã thỏa thuận; giữ đúng cam kết là cách rẻ nhất để giữ khách khi tài khoản được khôi phục.',
+        ],
+      },
+      {
+        heading: 'Sao lưu dữ liệu kinh doanh ra ngoài Facebook ngay từ hôm nay',
+        bullets: [
+          'Đưa danh sách khách hàng, số điện thoại, lịch sử đơn, nhà cung cấp, ảnh sản phẩm, nội dung bài bán hàng ra một nơi bạn kiểm soát: bảng tính, phần mềm bán hàng, ổ lưu trữ của chính bạn. Bài học đắt nhất của các ca đình chỉ là toàn bộ dữ liệu kinh doanh nằm trong một tài khoản duy nhất.',
+          'Nếu bạn bán qua Fanpage hoặc BM, kiểm tra ngay còn quản trị viên dự phòng nào không, bổ sung người đáng tin cậy nếu còn quyền, bật xác thực hai yếu tố cho mọi tài khoản quản trị và tách tài khoản cá nhân dùng để bán hàng khỏi tài khoản giữ quyền quản trị tài sản quan trọng.',
+          'Lưu bằng chứng vận hành: hóa đơn quảng cáo, sao kê, ảnh chụp Fanpage, nhóm bán hàng theo thời gian. Khi cần chứng minh quyền sở hữu tài sản với Meta, hồ sơ nhất quán theo thời gian có giá trị hơn mọi lời giải thích viết vội.',
+        ],
+      },
+      {
+        heading: 'Kháng nghị tài khoản chính: việc quyết định còn lại',
+        bullets: [
+          'Kháng nghị trong hạn 180 ngày qua đúng nút, biểu mẫu Meta hiển thị cho tài khoản bị đình chỉ, một hồ sơ nhất quán: giấy tờ tùy thân khớp tên, ngày sinh, ảnh rõ nét, giải trình ngắn gọn đúng sự thật về cách bạn dùng tài khoản để bán hàng.',
+          'Không gửi nhiều hồ sơ mâu thuẫn qua nhiều biểu mẫu, không dùng giấy tờ của người khác, không chỉnh sửa ảnh giấy tờ. Mỗi lần gửi sai đều có thể làm hẹp cơ hội của lần gửi đúng.',
+          'Không đưa mật khẩu, mã xác thực cho bất kỳ dịch vụ nào hứa mở khóa bán hàng trong vài giờ, bao về chắc chắn. Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực; chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng, hạn kháng nghị và giấy tờ cụ thể.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Quyết định khôi phục tài khoản thuộc về Meta; không ai cam kết được thời gian hay kết quả thay Meta. Điều bạn kiểm soát được là đơn hàng không bị bỏ rơi, khách không bị giả mạo lừa cọc, dữ liệu kinh doanh không mất theo tài khoản và hồ sơ kháng nghị được gửi đúng ngay từ đầu.',
+          'Hỏi: lập tài khoản mới bán tiếp trong lúc chờ có sao không? Tài khoản mới dễ bị khóa xác minh, và dùng nó để né quyết định đình chỉ, tiếp tục đúng hành vi bị xử lý có thể khiến cả tài khoản mới bị khóa, đồng thời làm khách nhầm lẫn với tài khoản giả mạo. Kênh an toàn là điện thoại, Zalo, website của chính bạn.',
+          'Hỏi: khách đã chuyển khoản mà tôi không vào được tin nhắn thì làm gì? Đối chiếu sao kê ngân hàng với sổ đơn và thông tin giao hàng bạn còn giữ, chủ động gọi cho khách theo số điện thoại trong giao dịch thật. Nếu không xác định được đơn, thông báo công khai kênh liên lạc chính thức để khách tự đối chiếu, và hoàn tiền cho những trường hợp không giao được hàng.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'quan-tri-vien-duy-nhat-fanpage-bi-dinh-chi-180-ngay', 'tao-tai-khoan-facebook-moi-khi-dang-dinh-chi-180-ngay-co-bi-khoa-tiep-khong'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'khang-nghi-facebook-180-ngay-bang-ho-chieu-gplx-thay-cccd',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-20T09:50:00+07:00',
+    title: 'Kháng nghị Facebook đình chỉ 180 ngày bằng hộ chiếu hoặc giấy phép lái xe thay CCCD: khi nào được, chọn giấy tờ nào?',
+    description: 'Mất CCCD, CCCD hết hạn hoặc đang chờ cấp lại, nhiều người hỏi có kháng nghị Facebook 180 ngày bằng hộ chiếu hay giấy phép lái xe được không. Bài này giải thích nguyên tắc chọn một giấy tờ tùy thân do cơ quan nhà nước cấp mà biểu mẫu của Meta chấp nhận, cách đối chiếu tên không dấu, ngày sinh, hiệu lực giấy tờ và lỗi khiến hồ sơ bị từ chối.',
+    excerpt: 'Không có CCCD không đồng nghĩa hết đường kháng nghị. Điều quyết định là biểu mẫu Meta mở cho tài khoản của bạn chấp nhận giấy tờ nào, và giấy tờ đó có khớp tên, ngày sinh hay không.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/khang-nghi-facebook-180-ngay-bang-ho-chieu-gplx-thay-cccd.svg',
+    keywords: ['kháng nghị facebook bằng hộ chiếu', 'không có cccd kháng nghị facebook 180 ngày', 'kháng nghị facebook bằng giấy phép lái xe', 'giấy tờ thay cccd xác minh facebook'],
+    tags: ['Đình chỉ 180 ngày', 'Giấy tờ khớp', 'Kháng nghị bị từ chối'],
+    intro: [
+      'Không ít người bị đình chỉ 180 ngày đúng lúc CCCD bị mất, hết hạn, đang chờ cấp lại hoặc để ở quê. Câu hỏi đầu tiên thường là: dùng hộ chiếu hay giấy phép lái xe thay CCCD có được không, hay phải chờ có CCCD mới kháng nghị, trong khi đồng hồ 180 ngày vẫn đang chạy?',
+      'Nguyên tắc chung là Meta xét giấy tờ tùy thân do cơ quan nhà nước cấp có ảnh, tên và ngày sinh, theo đúng danh sách mà biểu mẫu trên tài khoản của bạn hiển thị. Bài này hướng dẫn cách chọn một giấy tờ duy nhất cho hồ sơ, đối chiếu các điểm dễ lệch như tên không dấu trên hộ chiếu, ngày sinh, hiệu lực giấy tờ, và những trường hợp nên chờ hoặc bổ sung giấy tờ khác thay vì gửi vội một hồ sơ yếu.',
+    ],
+    sections: [
+      {
+        heading: 'Nguyên tắc chọn giấy tờ: biểu mẫu của Meta quyết định',
+        bullets: [
+          'Danh sách giấy tờ được chấp nhận không giống nhau ở mọi biểu mẫu và có thể thay đổi theo khu vực, loại khóa. Căn cứ cuối cùng là màn hình kháng nghị, xác minh danh tính mà Meta hiển thị cho chính tài khoản của bạn: biểu mẫu liệt kê loại giấy tờ nào thì chỉ gửi đúng loại đó.',
+          'Hộ chiếu và giấy phép lái xe là giấy tờ tùy thân do cơ quan nhà nước cấp, có ảnh, họ tên và ngày sinh, nên thường nằm trong nhóm giấy tờ Meta chấp nhận cho xác minh danh tính. Nếu biểu mẫu của bạn có liệt kê chúng, bạn không cần chờ CCCD mới kháng nghị.',
+          'Chỉ chọn một giấy tờ chính cho một hồ sơ và dùng nhất quán trong mọi lần bổ sung. Gửi CCCD một lần, hộ chiếu một lần, giấy phép lái xe một lần với thông tin trình bày khác nhau khiến hồ sơ trông mâu thuẫn dù tất cả đều là giấy tờ thật của bạn.',
+          'Không dùng giấy tờ của người thân, không mượn giấy tờ người trùng tên, không chỉnh sửa ảnh giấy tờ. Giấy tờ không phải của chủ tài khoản là lỗi có thể khiến tài khoản mất vĩnh viễn, nặng hơn nhiều so với việc chờ thêm vài ngày để có giấy tờ đúng.',
+        ],
+      },
+      {
+        heading: 'Đối chiếu ba điểm dễ lệch trước khi gửi',
+        bullets: [
+          'Tên: hộ chiếu Việt Nam ghi họ tên không dấu, thứ tự họ trước tên sau. Đối chiếu với tên hiển thị trên Facebook: nếu tài khoản dùng tên gọi khác, tên rút gọn hoặc tên sau kết hôn khác giấy tờ, cần giải trình ngắn gọn mối liên hệ thay vì im lặng để hệ thống tự đoán.',
+          'Ngày sinh: kiểm tra ngày, tháng, năm trên giấy tờ với ngày sinh khai trên tài khoản. Lệch do nhập sai ngày tháng, khai năm sinh khác để đủ tuổi đăng ký là tình huống phải nói rõ trong giải trình; tự sửa ảnh giấy tờ cho khớp là hành vi gian lận.',
+          'Hiệu lực và tình trạng giấy tờ: giấy tờ hết hạn, rách, mờ số, ảnh trên giấy tờ quá cũ khác hẳn khuôn mặt hiện tại đều làm hồ sơ yếu đi. Nếu giấy tờ sắp hết hạn nhưng còn hiệu lực và thông tin khớp, gửi trong hạn kháng nghị vẫn tốt hơn chờ giấy tờ mới mà để quá hạn 180 ngày.',
+          'Ảnh chụp giấy tờ: chụp rõ nét, đủ bốn góc, không lóa, không cắt mất thông tin, không che tay lên ảnh và số giấy tờ. Chỉ tải ảnh giấy tờ lên biểu mẫu chính thức của Meta, không gửi qua tin nhắn cho người lạ hay trang giả giao diện Meta.',
+        ],
+      },
+      {
+        heading: 'Trường hợp nào nên chờ, trường hợp nào nên gửi ngay',
+        bullets: [
+          'Gửi ngay khi bạn có một giấy tờ còn hiệu lực, khớp tên và ngày sinh, và biểu mẫu chấp nhận loại giấy tờ đó — kể cả đó là hộ chiếu hay giấy phép lái xe thay vì CCCD. Hạn 180 ngày là tài nguyên không lấy lại được.',
+          'Cân nhắc chờ ngắn hạn khi giấy tờ duy nhất bạn có đã hết hạn hoặc thông tin lệch nặng, đồng thời CCCD mới sắp được cấp và hạn kháng nghị còn dài. Quyết định này cần cân giữa chất lượng hồ sơ và thời gian còn lại, không có một đáp án chung cho mọi tài khoản.',
+          'Nếu đã gửi bằng hộ chiếu và bị từ chối, đọc kỹ nguyên văn lý do Meta trả lời trước khi gửi lại: từ chối vì ảnh mờ khác hẳn từ chối vì thông tin không khớp. Gửi lại y nguyên một hồ sơ đã bị từ chối thường chỉ nhận cùng một kết quả.',
+          'Ghi lại dòng thời gian: ngày bị đình chỉ, hạn kháng nghị, loại giấy tờ đã gửi, nguyên văn trả lời của Meta. Đây là căn cứ để đánh giá lần gửi tiếp theo nên đổi giấy tờ, bổ sung giải trình hay dừng lại.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội',
+        bullets: [
+          'Chờ CCCD trong khi hộ chiếu còn hiệu lực và khớp thông tin, để hạn 180 ngày trôi qua. Quá hạn, cơ hội khôi phục hẹp đi rõ rệt bất kể giấy tờ sau đó đẹp đến đâu.',
+          'Gửi luân phiên nhiều loại giấy tờ, nhiều biểu mẫu với nội dung giải trình khác nhau, khiến hồ sơ thiếu nhất quán.',
+          'Gửi ảnh giấy tờ cho dịch vụ lạ qua tin nhắn để nhờ kiểm tra hộ. Ảnh giấy tờ tùy thân là dữ liệu định danh khó thu hồi; Crisis Shield không bao giờ hỏi mật khẩu, mã xác thực và chỉ cần bạn mô tả tình trạng giấy tờ, không cần gửi ảnh giấy tờ qua tin nhắn.',
+          'Tin lời hứa có cổng nội bộ bỏ qua giấy tờ, mở khóa không cần xác minh danh tính. Kháng nghị chính thức luôn xoay quanh việc chứng minh bạn là chủ tài khoản.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Việc chấp nhận giấy tờ nào và quyết định khôi phục thuộc về Meta theo biểu mẫu, chính sách tại thời điểm xét. Bài này không cam kết hộ chiếu hay giấy phép lái xe chắc chắn được chấp nhận cho mọi tài khoản; nó giúp bạn chọn giấy tờ đúng nguyên tắc và tránh gửi một hồ sơ tự làm yếu cơ hội của mình. Chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng cụ thể.',
+          'Hỏi: hộ chiếu ghi tên không dấu còn Facebook có dấu thì có sao không? Tên không dấu trên hộ chiếu là cách ghi chuẩn, hệ thống của Meta quen với việc này. Điểm cần giải trình là khi tên gọi trên Facebook khác hẳn tên trên giấy tờ, không phải chuyện có dấu hay không dấu.',
+          'Hỏi: giấy phép lái xe cũ, ảnh chụp từ nhiều năm trước thì sao? Nếu giấy tờ còn hiệu lực, thông tin khớp và ảnh chụp rõ, vẫn có thể dùng khi biểu mẫu chấp nhận. Nếu khuôn mặt đã thay đổi nhiều, chuẩn bị sẵn bước xác minh bổ sung như video selfie khi Meta yêu cầu, quay đủ sáng và làm đúng chuyển động trên màn hình.',
+        ],
+      },
+    ],
+    related: ['giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook', 'anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'facebook-dinh-chi-180-ngay-du-lieu-anh-tin-nhan-co-mat-khong',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-20T09:55:00+07:00',
+    title: 'Facebook đình chỉ 180 ngày: ảnh, tin nhắn và dữ liệu có mất không, cần sao lưu gì trước khi quá hạn?',
+    description: 'Bị đình chỉ 180 ngày, nhiều người lo nhất không phải tài khoản mà là ảnh gia đình, tin nhắn, danh sách bạn bè và dữ liệu nhiều năm trong đó. Bài này phân biệt dữ liệu trong thời gian đình chỉ, khi kháng nghị thành công, khi quá hạn hoặc bị vô hiệu hóa vĩnh viễn, và những việc sao lưu còn làm được qua kênh hợp lệ.',
+    excerpt: 'Đình chỉ 180 ngày chưa phải xóa tài khoản, nhưng cũng không phải kho lưu trữ an toàn vô hạn. Hiểu đúng trạng thái dữ liệu giúp bạn ưu tiên kháng nghị và sao lưu những gì còn cứu được.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-du-lieu-anh-tin-nhan-co-mat-khong.svg',
+    keywords: ['facebook đình chỉ 180 ngày có mất dữ liệu không', 'tài khoản bị đình chỉ ảnh tin nhắn có mất không', 'quá hạn 180 ngày facebook dữ liệu bị xóa', 'sao lưu dữ liệu facebook bị khóa'],
+    tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa', 'Dữ liệu cá nhân'],
+    intro: [
+      'Với nhiều người, tài khoản Facebook là nơi giữ ảnh gia đình mười mấy năm, tin nhắn với người thân đã mất, danh sách bạn bè, nhóm lớp, Fanpage và cả lịch sử bán hàng. Khi thông báo đình chỉ 180 ngày xuất hiện, câu hỏi đầu tiên thường không phải mở khóa thế nào mà là: dữ liệu trong đó có mất không, còn lấy lại được không?',
+      'Câu trả lời cần tách ba trạng thái khác nhau: trong thời gian đình chỉ còn hạn kháng nghị, khi kháng nghị thành công, và khi quá hạn hoặc Meta giữ nguyên quyết định vô hiệu hóa. Bài này giải thích từng trạng thái theo đúng giới hạn thật, cùng những việc sao lưu, bảo vệ tài sản liên quan bạn còn làm được ngay bằng kênh hợp lệ.',
+    ],
+    sections: [
+      {
+        heading: 'Trong thời gian đình chỉ: dữ liệu chưa bị xóa nhưng bạn không truy cập được',
+        bullets: [
+          'Đình chỉ 180 ngày là trạng thái Meta tạm khóa quyền truy cập và cho bạn thời hạn kháng nghị, không phải lệnh xóa tài khoản ngay lập tức. Ảnh, bài viết, tin nhắn về nguyên tắc vẫn nằm trong hệ thống của Meta trong giai đoạn này, nhưng bạn không đăng nhập để xem, tải xuống hay chỉnh sửa được như bình thường.',
+          'Trang cá nhân thường không hiển thị công khai như trước, bạn bè có thể không tìm thấy bạn, tin nhắn cũ phía người đối thoại vẫn còn trong hộp thư của họ. Điều này có nghĩa một phần dữ liệu quan trọng — ảnh, thông tin bạn từng gửi cho người thân, khách hàng — có thể xin lại từ chính người nhận qua kênh liên lạc khác.',
+          'Tính năng tải xuống thông tin của bạn trên Facebook cần đăng nhập vào tài khoản, nên khi đang bị đình chỉ, đa số trường hợp bạn không tự tải được bản sao lưu đầy đủ. Đừng tin dịch vụ nào hứa trích xuất toàn bộ dữ liệu từ tài khoản đang bị đình chỉ mà không cần kháng nghị; đó là dấu hiệu lừa đảo hoặc truy cập trái phép.',
+          'Fanpage, nhóm, BM mà tài khoản của bạn giữ quyền quản trị không tự biến mất khi tài khoản bị đình chỉ, nhưng bạn mất đường điều hành chúng. Kiểm tra ngay còn quản trị viên dự phòng nào truy cập hợp lệ được không để sao lưu nội dung, danh sách khách và bổ sung quyền dự phòng.',
+        ],
+      },
+      {
+        heading: 'Khi kháng nghị thành công và khi quá hạn: hai kết cục rất khác nhau',
+        bullets: [
+          'Kháng nghị thành công, tài khoản được khôi phục thì quyền truy cập dữ liệu quay lại theo trạng thái Meta khôi phục. Việc đầu tiên sau khi lấy lại tài khoản nên là tải xuống bản sao thông tin của bạn, kiểm tra email, số điện thoại, xác thực hai yếu tố và bổ sung quản trị dự phòng cho Fanpage, BM.',
+          'Quá hạn 180 ngày mà không kháng nghị, hoặc kháng nghị bị từ chối và Meta giữ nguyên quyết định, tài khoản có thể bị vô hiệu hóa vĩnh viễn. Khi đó bạn mất đường truy cập chính thức vào ảnh, tin nhắn, danh sách bạn bè trong tài khoản; Meta không cam kết một mốc thời gian xóa dữ liệu cụ thể cho từng trường hợp và cũng không có kênh chính thức để xin lại dữ liệu của tài khoản đã bị vô hiệu hóa vĩnh viễn.',
+          'Chính vì vậy, 180 ngày không phải thời gian chờ an toàn để dữ liệu nằm yên: đó là hạn chót để giữ lại cả tài khoản lẫn dữ liệu trong đó. Mỗi tuần trì hoãn kháng nghị là một tuần rút ngắn cơ hội cứu cả hai.',
+          'Dữ liệu bạn đã chia sẻ ra ngoài tài khoản — ảnh gửi cho người thân, file trong email, nội dung trên website, Fanpage còn quản trị khác — không phụ thuộc vào kết quả kháng nghị. Rà soát và gom những phần này về nơi bạn kiểm soát ngay trong lúc chờ.',
+        ],
+      },
+      {
+        heading: 'Việc sao lưu và bảo vệ còn làm được ngay',
+        bullets: [
+          'Liệt kê dữ liệu quan trọng nhất theo thứ tự không thể thay thế: ảnh gia đình chưa có bản gốc, tin nhắn công việc, thông tin khách hàng, tài liệu trong nhóm kín. Với mỗi mục, ghi rõ còn nguồn nào khác không: điện thoại, máy tính, email, người đối thoại, quản trị viên dự phòng.',
+          'Nhờ người thân, bạn bè, khách hàng gửi lại ảnh, thông tin quan trọng họ còn giữ trong hộp thư của họ, qua kênh liên lạc hợp lệ như điện thoại, Zalo, email. Đây là cách cứu dữ liệu thật, không cần chờ kết quả kháng nghị.',
+          'Với Fanpage, BM, nhóm còn quản trị khác: sao lưu danh sách khách, nội dung, hình ảnh sản phẩm ra ngoài Facebook, bổ sung quản trị dự phòng đáng tin cậy và rà soát vai trò của nhân viên cũ, agency.',
+          'Chuẩn bị hồ sơ kháng nghị như việc cứu dữ liệu: giấy tờ khớp tên, ngày sinh, một hồ sơ nhất quán gửi qua đúng nút, biểu mẫu Meta hiển thị, trong hạn 180 ngày. Không gửi trùng nhiều hồ sơ mâu thuẫn, không dùng giấy tờ người khác, không đưa mật khẩu, mã xác thực cho bất kỳ ai.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cả tài khoản lẫn dữ liệu',
+        bullets: [
+          'Nghĩ rằng hết 180 ngày tài khoản tự mở lại nên không kháng nghị. Đình chỉ không tự hết; quá hạn là mất cơ hội chính thức để giữ tài khoản và dữ liệu.',
+          'Dồn toàn bộ thời gian lập tài khoản mới, bỏ quên hạn kháng nghị của tài khoản gốc nơi dữ liệu thật đang nằm.',
+          'Trả tiền cho dịch vụ hứa lấy lại ảnh, tin nhắn từ tài khoản đang bị đình chỉ mà không qua kháng nghị chính thức, hoặc yêu cầu mật khẩu, mã xác thực. Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực của bạn.',
+          'Không sao lưu gì trong lúc chờ vì tin chắc kháng nghị sẽ thành công. Không ai cam kết được kết quả thay Meta; sao lưu phần cứu được là việc không bao giờ thừa.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Meta quyết định trạng thái tài khoản và dữ liệu trong đó; bài này không cam kết dữ liệu được giữ bao lâu sau vô hiệu hóa vĩnh viễn hay có khôi phục được hay không. Điều chắc chắn làm được là kháng nghị đúng trong hạn, sao lưu mọi phần dữ liệu còn truy cập hợp lệ và bảo vệ Fanpage, BM, nhóm liên quan. Chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng cụ thể.',
+          'Hỏi: bạn bè còn thấy tin nhắn cũ với tôi không? Tin nhắn đã gửi vẫn nằm trong hộp thư của người đối thoại theo trạng thái cuộc trò chuyện của họ, nên bạn có thể nhờ họ gửi lại nội dung quan trọng qua kênh khác. Ngược lại, bạn không tự vào lại hộp thư của mình khi đang bị đình chỉ.',
+          'Hỏi: lấy lại được tài khoản rồi thì làm gì trước? Tải xuống bản sao thông tin của bạn, đổi mật khẩu nếu có nghi ngờ bảo mật, bật xác thực hai yếu tố, kiểm tra email, số điện thoại gắn với tài khoản và bổ sung quản trị dự phòng cho mọi Fanpage, BM, nhóm quan trọng.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-da-qua-han-con-lam-duoc-gi', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+
+  {
+    slug: 'eu-ket-luan-so-bo-meta-chua-ngan-du-quang-cao-lua-dao-facebook-instagram',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-20T04:55:00+07:00',
+    sourceLabel: 'Ủy ban châu Âu, thông cáo báo chí IP/26/2670 ngày 03/12/2026; phản hồi của Meta qua Channel News Asia cùng ngày',
+    sourceUrl: 'https://europa.eu/newsroom/ecpc-failover/pdf/ip-26-2670_en.pdf',
+    title: 'EU kết luận sơ bộ Meta chưa ngăn đủ quảng cáo lừa đảo trên Facebook, Instagram: người dùng Việt Nam cần hiểu đúng điều gì?',
+    description: 'Ngày 03/12/2026, Ủy ban châu Âu công bố kết luận sơ bộ rằng Meta vi phạm Đạo luật Dịch vụ số (DSA) vì chưa bảo vệ đủ người dùng Facebook, Instagram trước quảng cáo lừa đảo — hàng triệu quảng cáo gian dối tạo hàng tỷ lượt hiển thị tại EU, trong đó có nội dung AI giả mạo người nổi tiếng hứa hẹn lợi nhuận đầu tư. Đây chưa phải quyết định cuối cùng và chưa có khoản phạt nào; Meta bác bỏ kết luận. Bài này tách rõ thông tin chính thức, phản hồi của Meta và phân tích của Crisis Shield cho người dùng, doanh nghiệp tại Việt Nam.',
+    excerpt: 'Một quảng cáo xuất hiện trên Facebook hay Instagram không đồng nghĩa nhà quảng cáo đã được xác minh. Đó là điểm cốt lõi trong kết luận sơ bộ của EU — và cũng là lý do quảng cáo giả mạo thương hiệu, người nổi tiếng vẫn lừa được người mua tại Việt Nam.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/eu-ket-luan-so-bo-meta-chua-ngan-du-quang-cao-lua-dao-facebook-instagram.svg',
+    keywords: ['eu meta quảng cáo lừa đảo facebook instagram', 'ủy ban châu âu meta dsa quảng cáo lừa đảo', 'quảng cáo giả mạo người nổi tiếng đầu tư facebook', 'xác minh nhà quảng cáo meta', 'deepfake quảng cáo lừa đảo meta'],
+    tags: ['Chính sách Meta', 'Lừa đảo', 'Giả mạo thương hiệu'],
+    intro: [
+      'Ngày 03/12/2026 tại Brussels, Ủy ban châu Âu (European Commission) công bố kết luận sơ bộ (preliminary findings) rằng Meta vi phạm Đạo luật Dịch vụ số của Liên minh châu Âu (Digital Services Act — DSA) vì không bảo vệ đủ người dùng trước quảng cáo lừa đảo trên Facebook và Instagram. Theo Ủy ban, cuộc điều tra cho thấy hàng triệu quảng cáo gian dối đã tạo ra hàng tỷ lượt hiển thị tại EU, khiến người dùng đối mặt nguy cơ thiệt hại tài chính nghiêm trọng.',
+      'Cần nói rõ ngay từ đầu: đây là kết luận sơ bộ trong một thủ tục chính thức mở từ tháng 4/2024, chưa phải quyết định cuối cùng và chưa kèm khoản phạt nào. Meta có quyền tiếp cận hồ sơ điều tra, trả lời bằng văn bản để bảo vệ quan điểm của mình, và người phát ngôn của Meta đã bác bỏ mạnh mẽ các kết luận này. Bài viết dưới đây ghi lại đúng nội dung thông cáo chính thức của Ủy ban châu Âu, phản hồi của Meta được báo chí ghi nhận cùng ngày, rồi tách riêng phần phân tích của Crisis Shield.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Ủy ban châu Âu công bố ngày 03/12/2026',
+        bullets: [
+          'Đánh giá rủi ro chưa đủ: Ủy ban kết luận sơ bộ rằng Meta chưa phân tích, đánh giá đầy đủ nguy cơ lan truyền quảng cáo lừa đảo trên Instagram và Facebook, cũng chưa đánh giá đúng mức độ nghiêm trọng và khả năng xảy ra của rủi ro này trên nền tảng của mình.',
+          'Thủ đoạn được nêu tên cụ thể: quảng cáo dùng nội dung do AI tạo ra hoặc đã chỉnh sửa để giả mạo nhân vật công chúng, kèm thông điệp sai sự thật rằng những người này đã kiếm lời từ các cơ hội đầu tư. Khi người dùng bấm vào quảng cáo lừa đảo, họ thường bị chuyển tới một trang web giả mạo, nơi họ có thể bị dụ nhập thông tin thanh toán.',
+          'Biện pháp giảm thiểu yếu: theo Ủy ban, Meta chưa triển khai các biện pháp tương xứng, hợp lý và hiệu quả; bằng chứng cho thấy Meta chưa rút kinh nghiệm từ các lần trước dù rủi ro này đã được xác định và gần như không thay đổi qua bốn báo cáo đánh giá rủi ro thường niên đầu tiên của Instagram và Facebook.',
+          'Ví dụ cụ thể Ủy ban đưa ra: Meta chưa đưa ra hoặc điều chỉnh biện pháp phát hiện tài khoản giả lập ra để đăng số lượng lớn quảng cáo lừa đảo, thường theo cách tự động; và ngay cả khi người dùng nhận diện được các quảng cáo đó, Meta cũng chưa cung cấp công cụ đủ tốt để báo cáo chúng.',
+          'Hướng khắc phục Ủy ban gợi ý: quy trình hiệu quả để biết ai đứng sau quảng cáo hiển thị cho người dùng Facebook, Instagram, chẳng hạn xác minh nhà quảng cáo; cho phép người dùng dễ dàng báo cáo số lượng lớn quảng cáo nghi lừa đảo; đưa bằng chứng và thông tin khoa học tốt nhất về thủ đoạn của kẻ lừa đảo vào đánh giá rủi ro; trao đổi tín hiệu chủ động về nội dung nghi lừa đảo với bên thứ ba đáng tin cậy, bao gồm ngành ngân hàng; đào tạo và cấp đủ nguồn lực cho người kiểm duyệt để nhận diện, xử lý quảng cáo lừa đảo; triển khai biện pháp chủ động và phản ứng hiệu quả để phát hiện, xử lý quảng cáo lừa đảo.',
+          'Bước tiếp theo: Meta được thực hiện quyền bào chữa, xem tài liệu trong hồ sơ điều tra và trả lời bằng văn bản; song song, Ban Dịch vụ số châu Âu sẽ được tham vấn. Nếu quan điểm của Ủy ban cuối cùng được xác nhận, Ủy ban có thể ra quyết định không tuân thủ, với mức phạt tương xứng và tối đa 6% tổng doanh thu toàn cầu hằng năm của nhà cung cấp. Con số 6% là trần phạt theo luật nếu vi phạm được xác nhận, không phải khoản phạt đã áp dụng.',
+        ],
+      },
+      {
+        heading: 'Phản hồi của Meta được ghi nhận cùng ngày 03/12/2026',
+        paragraphs: [
+          'Người phát ngôn của Meta bác bỏ mạnh mẽ các kết luận sơ bộ của EU. Theo Channel News Asia đăng ngày 03/12/2026, Meta cho biết từ năm ngoái tới nay đã gỡ 16 triệu tài khoản liên quan các trung tâm lừa đảo, và chỉ riêng trong năm qua đã gỡ hơn 159 triệu quảng cáo lừa đảo, trong đó 92% bị gỡ trước khi có người báo cáo; Meta nói sẽ tiếp tục làm việc với Ủy ban châu Âu. Đây là số liệu do Meta tự công bố qua người phát ngôn, Crisis Shield không có điều kiện kiểm chứng độc lập các con số này.',
+          'Cũng theo Channel News Asia, một quan chức cấp cao của EU cho rằng Meta có triển khai một số biện pháp nhưng chúng dễ bị qua mặt và chưa xác lập đầy đủ danh tính nhà quảng cáo lừa đảo; quan chức này cảnh báo AI khiến quảng cáo gian dối nhanh hơn, rẻ hơn và thuyết phục hơn, với ví dụ deepfake người nổi tiếng. Hai phía vì vậy đang tranh luận đúng vào một điểm: gỡ bỏ số lượng lớn sau khi quảng cáo đã chạy có đủ thay cho việc xác minh ai đứng sau quảng cáo ngay từ đầu hay không.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao kết luận ở EU vẫn liên quan trực tiếp tới Việt Nam',
+        bullets: [
+          'DSA là luật của EU và kết luận này áp dụng cho dịch vụ tại EU; nó không tự động thay đổi quyền của người dùng Việt Nam, không tạo thêm kênh kháng nghị mới cho tài khoản tại Việt Nam và không bảo đảm Meta sẽ áp dụng mọi biện pháp khắc phục ra toàn cầu. Ai hứa hẹn điều ngược lại đều đang nói quá căn cứ.',
+          'Nhưng cơ chế lừa đảo thì không có biên giới. Quảng cáo giả mạo người nổi tiếng hứa lãi đầu tư, Fanpage giả mạo thương hiệu bán hàng giảm giá sâu, quảng cáo dịch vụ dẫn tới trang giả yêu cầu nhập thông tin thanh toán hoặc mã OTP — đây là đúng các thủ đoạn cơ quan công an tại Việt Nam liên tục cảnh báo trong tháng 12/2026, và là cùng họ hàng với quảng cáo lừa đảo mà Ủy ban châu Âu mô tả.',
+          'Bài học thực tế nhất nằm ở câu hỏi Ủy ban đặt ra: ai đứng sau quảng cáo? Một quảng cáo chạy trên Facebook, một Fanpage có nhiều lượt theo dõi, hình ảnh chuyên nghiệp hay thậm chí dấu tích xác minh đều không tự chứng minh người bán là thật. Trước khi chuyển tiền, hãy tự xác minh qua kênh chính thức của thương hiệu mà bạn tự tìm, đối chiếu tên chủ tài khoản nhận tiền, và coi mọi yêu cầu nhập mật khẩu, mã OTP hay thông tin thẻ trên trang đích của quảng cáo là dấu hiệu dừng lại ngay.',
+          'Với doanh nghiệp bị giả mạo: kết luận của EU cho thấy ngay cả cơ quan quản lý lớn cũng coi việc báo cáo quảng cáo lừa đảo hiện nay là chưa đủ dễ. Doanh nghiệp vì vậy không nên chỉ chờ nền tảng tự quét; cần chủ động giám sát Fanpage, tài khoản giả mạo thương hiệu của mình, lưu bằng chứng đường link, ảnh chụp, thông tin tài khoản nhận tiền và gửi khiếu nại đúng kênh, đồng thời ghim thông báo kênh chính thức duy nhất để khách hàng tự đối chiếu.',
+          'Với người chạy quảng cáo hợp lệ: hướng khắc phục Ủy ban gợi ý — xác minh nhà quảng cáo, biết ai đứng sau quảng cáo — nếu được Meta mở rộng, sẽ khiến tài khoản quảng cáo, BM dùng thông tin thật, giấy tờ khớp và lịch sử thanh toán sạch trở thành lợi thế, còn tài khoản mua, thuê, dùng thông tin không khớp sẽ ngày càng dễ bị hạn chế. Đây là phân tích xu hướng của Crisis Shield, không phải thông báo chính sách mới của Meta tại Việt Nam.',
+        ],
+      },
+      {
+        heading: 'Nếu bạn đã bấm vào quảng cáo nghi lừa đảo',
+        bullets: [
+          'Đã nhập thông tin thanh toán, mật khẩu hoặc mã OTP trên trang đích của quảng cáo: liên hệ ngân hàng ngay để khóa, tra soát giao dịch; đổi mật khẩu email và Facebook từ thiết bị quen thuộc, bật xác thực hai yếu tố, đăng xuất khỏi các phiên lạ.',
+          'Đã chuyển tiền đặt cọc cho Fanpage nghi giả mạo: dừng mọi khoản chuyển thêm theo lý do sai cú pháp, xác minh hay hoàn tiền; lưu đường link Fanpage, tin nhắn, số tài khoản nhận tiền, biên lai và trình báo cơ quan công an gần nhất.',
+          'Báo cáo quảng cáo, Fanpage giả mạo ngay trên nền tảng bằng nút báo cáo cạnh nội dung, đồng thời thông báo cho bạn bè, khách hàng qua kênh chính thức của bạn để họ không tiếp tục bị dụ.',
+          'Nếu thương hiệu của bạn bị giả mạo chạy quảng cáo lừa khách, hãy lập hồ sơ khiếu nại gồm bằng chứng quyền sở hữu thương hiệu, đường link trang giả, nội dung quảng cáo và thiệt hại ghi nhận được, thay vì chỉ gửi một báo cáo ngắn không kèm chứng cứ.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Tại thời điểm bài này đăng, kết luận của Ủy ban châu Âu vẫn là kết luận sơ bộ: Meta chưa bị phạt, chưa có quyết định không tuân thủ, và kết quả cuối cùng phụ thuộc quá trình bào chữa của Meta cùng tham vấn Ban Dịch vụ số châu Âu. Các con số hàng triệu quảng cáo, hàng tỷ lượt hiển thị là của Ủy ban trong phạm vi EU; các con số 16 triệu tài khoản và 159 triệu quảng cáo bị gỡ là của Meta tự công bố. Crisis Shield ghi rõ nguồn của từng con số và không gộp chúng thành một kết luận chung.',
+          'Kết luận này cũng không có nghĩa mọi quảng cáo trên Facebook, Instagram đều là lừa đảo, và không thay thế việc tự kiểm chứng từng giao dịch cụ thể. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí đánh giá hồ sơ giả mạo thương hiệu, mất quyền Fanpage, BM được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking', 'bao-cao-noi-dung-sai-su-that-tren-facebook'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+
+  {
     slug: 'meta-xoa-vinh-vien-ho-so-phu-facebook-chuyen-quyen-nhom-fanpage',
     kind: 'tin-tuc',
     publishedAt: '2026-12-19T23:55:00+07:00',
