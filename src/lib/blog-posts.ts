@@ -33,6 +33,84 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'zalo-gia-mao-ban-than-dung-kich-ban-goi-facebook-mat-100-trieu-nghe-an',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-20T19:55:00+07:00',
+    sourceLabel: 'Trang Thông tin điện tử Công an tỉnh Nghệ An, bài cảnh báo của Phòng Cảnh sát hình sự về vụ mất 100 triệu đồng sau cuộc gọi với bạn thân, được báo chí đăng lại ngày 17/12/2026',
+    sourceUrl: 'https://congan.nghean.gov.vn/thong-tin-chuyen-de/202612/nguoi-that-giong-that-van-sap-bay-canh-bao-thu-oan-lua-ao-ao-dien-cuoc-goi-d16686f/',
+    title: 'Zalo giả mạo bạn thân dựng kịch bản gọi Facebook thật, mất 100 triệu đồng: công an Nghệ An cảnh báo lừa đảo không cần hack, không giả giọng',
+    description: 'Phòng Cảnh sát hình sự Công an tỉnh Nghệ An tiếp nhận trình báo một phụ nữ mất 100 triệu đồng sau khi tài khoản Zalo giả mạo bạn thân dựng sẵn kịch bản: nhờ chị gọi Messenger cho chính người bạn thật để vay tiền gấp, tiền chuyển vào tài khoản chính chủ của chị rồi bị yêu cầu chuyển tiếp sang tài khoản khác. Không tài khoản nào bị hack, không giọng nói nào bị giả. Bài này ghi lại đúng diễn biến và khuyến cáo chính thức, tách riêng phân tích của Crisis Shield về ba câu hỏi phải kiểm chứng trước mọi khoản chuyển tiền qua trung gian.',
+    excerpt: 'Gọi đúng người quen, nghe đúng giọng thật vẫn chưa đủ an toàn. Phải kiểm chứng cả mục đích giao dịch và nơi tiền cuối cùng đi đến.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/zalo-gia-mao-ban-than-dung-kich-ban-goi-facebook-mat-100-trieu-nghe-an.svg',
+    keywords: ['zalo giả mạo bạn thân vay tiền lừa đảo', 'người thật giọng thật mất 100 triệu nghệ an', 'giả mạo tài khoản zalo nhắn tin vay tiền', 'chuyển tiền qua tài khoản trung gian lừa đảo', 'xác minh mục đích giao dịch vay tiền mạng xã hội'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Rò rỉ dữ liệu'],
+    intro: [
+      'Phòng Cảnh sát hình sự Công an tỉnh Nghệ An cho biết đã tiếp nhận trình báo của một phụ nữ về việc bị lừa 100 triệu đồng sau khi nhận tin nhắn từ một tài khoản Zalo mới lập, sử dụng tên và hình ảnh của người bạn thân lâu năm. Bài cảnh báo của cơ quan công an được báo chí đăng lại ngày 17/12/2026 với điểm nhấn xuyên suốt: trong vụ việc này, cả ba người liên quan đều là người thật, cuộc gọi diễn ra giữa hai tài khoản Facebook thật, và khoản tiền đầu tiên được chuyển vào tài khoản ngân hàng chính chủ.',
+      'Đây là điểm khác căn bản so với thủ đoạn giả danh người thân nhắn tin vay tiền quen thuộc. Kẻ gian không chiếm quyền tài khoản của ai, không giả giọng, không dùng deepfake; chúng đứng ở giữa, dựng một câu chuyện khiến hai người quen tự liên lạc với nhau nhưng mỗi người hiểu cuộc trò chuyện theo một cách khác nhau. Bài viết dưới đây ghi lại đúng thông tin cơ quan công an công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao “gọi xác minh chính chủ” có thể vẫn thất bại, và ba câu hỏi cần trả lời trước khi chuyển bất kỳ khoản tiền nào qua một người trung gian.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức cơ quan công an công bố',
+        bullets: [
+          'Bước một — tài khoản giả tạo niềm tin: kẻ gian lập tài khoản Zalo dùng tên và hình ảnh của người bạn thân, gửi lời mời kết bạn và nhắn tin cho nạn nhân. Khi thấy tài khoản hiển thị “người lạ” và bị hỏi lại, chúng giải thích điện thoại của người bạn đang do chồng giữ, có việc riêng không muốn chồng biết nên phải dùng tài khoản khác, đồng thời dặn tuyệt đối không nhắn vào tài khoản Zalo cũ.',
+          'Bước hai — nạn nhân bị đưa vào kịch bản: tài khoản giả nhờ nạn nhân gọi cho chính người bạn thật qua Facebook, giả vờ nói mình đang có việc gấp cần vay 100 triệu đồng, hứa sáng hôm sau trả đủ. Kẻ gian hướng dẫn cả nội dung cần nói, dặn phải “diễn thật sâu” và đề nghị người bạn bật loa ngoài để chồng cùng nghe, nhằm khiến việc chuyển tiền trông hợp lý, tránh bị người thân nghi ngờ.',
+          'Bước ba — cuộc gọi thật, tiền thật: nạn nhân gọi Messenger cho tài khoản Facebook thật của bạn. Ở đầu dây bên kia, người bạn nghe đúng giọng nói quen thuộc, nhận cuộc gọi từ tài khoản thật nên tin bạn mình đang cần tiền và chuyển 100 triệu đồng vào tài khoản ngân hàng của nạn nhân.',
+          'Bước cuối — tiền đi vòng sang kẻ gian: ngay khi nạn nhân báo đã nhận được tiền, tài khoản Zalo giả gửi một số tài khoản ngân hàng khác và yêu cầu chuyển toàn bộ số tiền vừa nhận vào đó. Nghĩ đây là tài khoản bí mật của bạn, nạn nhân chuyển đủ 100 triệu đồng; giao dịch xong, tài khoản giả chặn liên lạc.',
+          'Kịch bản còn có phương án dự phòng: theo trình bày của nạn nhân, nếu người bạn nói không đủ 100 triệu đồng, nạn nhân được hướng dẫn trả lời theo hướng “còn bao nhiêu thì mượn tạm bấy nhiêu”, để cuộc gọi diễn ra tự nhiên và hạn chế khả năng phát hiện bất thường.',
+        ],
+      },
+      {
+        heading: 'Nhận định của cơ quan công an: vì sao gọi xác minh vẫn không đủ',
+        bullets: [
+          'Kẻ gian nghiên cứu thông tin trên Facebook, các mối quan hệ bạn bè, người thân; từ số điện thoại từng được đăng tải trên mạng, chúng tìm tài khoản Zalo rồi tiếp cận người quen của mục tiêu. Chúng không cần trực tiếp đóng giả người bạn trong các cuộc liên lạc quan trọng.',
+          'Giọng nói là giọng thật, tài khoản Facebook là tài khoản thật, người nhận tiền ban đầu dùng tài khoản ngân hàng chính chủ. Vì vậy cách kiểm tra thông thường “gọi điện trực tiếp cho người quen để xác minh” có thể không đủ nếu chỉ xác minh danh tính mà không kiểm tra lại mục đích của giao dịch.',
+          'Hai người trong cuộc gọi hiểu hai câu chuyện khác nhau: nạn nhân nghĩ mình đang giúp bạn vay tiền mà không để chồng biết; người bạn nghĩ nạn nhân đang thực sự gặp việc gấp và cần vay tiền. Kẻ gian “đạo diễn” để hai người tự liên lạc, tự tin nhau và tự đưa tiền vào tay chúng.',
+          'Khác với giả danh người thân thông thường, thủ đoạn này không nhất thiết phải chiếm quyền tài khoản, giả giọng hay trực tiếp yêu cầu nạn nhân chuyển tiền ngay từ đầu. Chúng khai thác mối quan hệ quen biết, dựng câu chuyện giả rồi điều khiển dòng tiền qua một tài khoản trung gian — mà tài khoản nhận tiền đầu tiên lại chính là của người bị lợi dụng, khiến giao dịch ban đầu trông hoàn toàn hợp lệ.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức từ vụ việc',
+        bullets: [
+          'Khi nhận tin nhắn nhờ vay tiền, chuyển tiền hoặc đề nghị giao dịch bất thường, cần xác minh đồng thời người liên hệ và mục đích giao dịch. Gọi trực tiếp cho người quen là cần thiết, nhưng chỉ nghe giọng nói hoặc thực hiện một cuộc gọi vẫn chưa đủ để khẳng định giao dịch an toàn.',
+          'Cảnh giác với các câu chuyện có yếu tố “giữ bí mật với chồng/vợ”, “không muốn người thân biết”, “đang có việc gấp”, “vay vòng qua tài khoản khác”, hoặc yêu cầu đóng vai, nói nội dung không đúng sự thật để người thứ ba tin tưởng.',
+          'Khi xuất hiện các dấu hiệu trên: chậm lại, không chuyển tiền ngay, xác minh qua một kênh độc lập khác hoặc trực tiếp gặp người liên quan nếu có thể. Không mặc định rằng “đã gọi được cho chính chủ thì chắc chắn không lừa đảo”.',
+          'Trước mọi giao dịch tài chính bất thường, giữ bình tĩnh, không để sự thân thiết hay tâm lý “giúp bạn lúc khó khăn” thúc đẩy quyết định quá nhanh.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: ba câu hỏi trước khi chuyển tiền qua trung gian',
+        bullets: [
+          'Câu hỏi một — yêu cầu gốc đến từ đâu? Trong vụ việc này, mọi chỉ đạo đều xuất phát từ một tài khoản Zalo mới hiển thị “người lạ”, còn cuộc gọi Facebook thật chỉ là một mắt xích được dựng sẵn. Nguyên tắc rút ra: kênh nào đưa ra yêu cầu tiền thì phải kiểm chứng chính kênh đó qua đường độc lập — nhắn vào tài khoản cũ, gọi số điện thoại đã lưu từ trước — chứ không kiểm chứng bằng một cuộc gọi do chính tài khoản lạ sắp xếp. Lời dặn “đừng nhắn vào tài khoản cũ” tự nó là dấu hiệu phải dừng lại, vì nó cắt đúng kênh kiểm chứng độc lập nhất.',
+          'Câu hỏi hai — tiền cuối cùng đi đến đâu? Khoản chuyển đầu tiên vào tài khoản chính chủ khiến cả hai người đều yên tâm, nhưng thiệt hại chỉ xảy ra ở khoản chuyển tiếp sang tài khoản lạ. Quy tắc an toàn là không bao giờ chuyển tiếp tiền vừa nhận hộ người khác sang một tài khoản thứ ba theo chỉ đạo qua tin nhắn, dù lý do là “tài khoản bí mật”, “trả nợ giúp” hay “hoàn tiền sai cú pháp”. Nếu người quen thật sự cần tiền, tiền phải đi thẳng đến tài khoản mang tên chính người đó và dừng ở đó.',
+          'Câu hỏi ba — vì sao phải bí mật và đóng vai? Yêu cầu giữ bí mật với vợ/chồng, nói một câu chuyện không đúng sự thật trong cuộc gọi, bật loa ngoài để tạo vỏ bọc hợp lý — cả ba đều là công cụ cách ly nạn nhân khỏi người có thể phản biện. Một giao dịch vay mượn bình thường không cần bạn phải diễn. Chỉ cần một trong ba yếu tố này xuất hiện cùng yêu cầu tiền, hãy coi đó là điều kiện dừng giao dịch để kiểm chứng, bất kể giọng nói trong cuộc gọi quen thuộc đến đâu.',
+          'Với doanh nghiệp, Fanpage và đội ngũ bán hàng, kịch bản tương tự có thể đổi vai: tài khoản giả mạo sếp, kế toán hoặc đối tác nhắn nhân viên gọi xác nhận với một người thật khác, rồi đổi tài khoản nhận tiền ở bước cuối. Cách phòng thủ là quy trình cố định ngoài luồng chat: mọi thay đổi tài khoản nhận tiền, khoản chi bất thường phải được xác nhận qua số điện thoại hoặc kênh nội bộ đã biết từ trước, và người thực hiện chuyển tiền không đồng thời là người duy nhất phê duyệt. Đồng thời, hạn chế công khai số điện thoại cá nhân và sơ đồ quan hệ trên Facebook, vì đó chính là nguyên liệu cơ quan công an nêu trong vụ việc này để kẻ gian chọn mục tiêu và dựng câu chuyện.',
+        ],
+      },
+      {
+        heading: 'Nếu bạn đang ở trong một kịch bản tương tự hoặc đã chuyển tiền',
+        bullets: [
+          'Dừng mọi khoản chuyển tiếp, kể cả khi tài khoản lạ thúc giục việc gấp hay nói khoản trước chưa đủ, sai nội dung. Liên hệ ngay người quen qua tài khoản, số điện thoại cũ để đối chiếu toàn bộ câu chuyện — ai thực sự yêu cầu, tiền đang ở đâu, tài khoản đích thuộc về ai.',
+          'Nếu đã chuyển tiền: liên hệ ngân hàng ngay qua kênh chính thức để đề nghị tra soát, hỗ trợ phong tỏa khoản đã chuyển, đồng thời lưu giữ ảnh chụp tin nhắn, thông tin tài khoản Zalo giả, số tài khoản nhận tiền, biên lai giao dịch và trình báo cơ quan công an gần nhất. Việc thu hồi phụ thuộc vào tốc độ báo tin và tình trạng dòng tiền, không có cam kết chắc chắn lấy lại được.',
+          'Báo cáo tài khoản giả mạo trên nền tảng đúng hạng mục giả mạo người khác, đồng thời cảnh báo người thân, bạn bè chung qua kênh quen thuộc rằng tên và hình ảnh của bạn đang bị dùng để dựng kịch bản vay tiền — vì mục tiêu tiếp theo thường nằm trong chính vòng quan hệ đó.',
+          'Rà soát lại thông tin công khai trên Facebook, Zalo: số điện thoại, danh sách bạn bè, ảnh gia đình và các mối quan hệ dễ bị ghép thành kịch bản. Thu hẹp đối tượng xem các thông tin này không loại bỏ hoàn toàn rủi ro, nhưng làm kẻ gian khó dựng câu chuyện khớp với đời sống thật của bạn hơn.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thông tin trên là một vụ việc cụ thể do Phòng Cảnh sát hình sự Công an tỉnh Nghệ An tiếp nhận trình báo và công bố để cảnh báo; bài viết của cơ quan công an không công bố kết quả điều tra, danh tính đối tượng hay việc thu hồi 100 triệu đồng. Không nên suy ra mọi tài khoản mới lập mang tên người quen đều là lừa đảo — điểm phân biệt nằm ở tổ hợp dấu hiệu: cấm liên lạc kênh cũ, yêu cầu giữ bí mật, đóng vai trong cuộc gọi và chuyển tiền vòng qua tài khoản thứ ba.',
+          'Crisis Shield không cho vay tiền, không nhận chuyển tiền hộ và không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu tên, hình ảnh cá nhân hoặc thương hiệu của bạn bị giả mạo trên Facebook, Zalo, TikTok để lừa người quen, khách hàng, chi phí đánh giá hồ sơ khiếu nại giả mạo được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+
+
+  {
     slug: 'lua-trung-thuong-iphone-18-pro-max-nop-8979000-tien-thue-facebook-zalo',
     kind: 'tin-tuc',
     publishedAt: '2026-12-20T14:55:00+07:00',

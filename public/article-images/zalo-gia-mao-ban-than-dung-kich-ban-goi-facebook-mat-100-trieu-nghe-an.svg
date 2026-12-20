@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Cảnh báo Zalo giả mạo bạn thân dựng kịch bản để hai người thật gọi Facebook, tiền chuyển vòng qua trung gian và mất 100 triệu đồng tại Nghệ An">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#312e81"/><stop offset="1" stop-color="#701a3a"/></linearGradient>
+<pattern id="dots" width="42" height="42" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r="3" fill="#ffffff" opacity=".08"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#bg)"/><rect width="1200" height="675" fill="url(#dots)"/>
+<circle cx="1080" cy="80" r="190" fill="#f59e0b" opacity=".14"/><circle cx="70" cy="620" r="200" fill="#22d3ee" opacity=".12"/>
+<text x="600" y="82" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="900" fill="#ffffff">NGƯỜI THẬT · GIỌNG THẬT · VẪN BỊ LỪA</text>
+<text x="600" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#c7d2fe">kẻ gian đứng giữa dựng kịch bản, không cần hack tài khoản</text>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="70" y="215" width="300" height="190" rx="30" fill="#fef3c7"/>
+<text x="220" y="272" font-size="29" font-weight="900" fill="#92400e">ZALO GIẢ MẠO</text>
+<text x="220" y="314" font-size="22" font-weight="700" fill="#78350f">tên + ảnh bạn thân</text>
+<text x="220" y="350" font-size="22" font-weight="700" fill="#78350f">“đừng nhắn tài khoản cũ”</text>
+<rect x="450" y="215" width="300" height="190" rx="30" fill="#e0f2fe"/>
+<text x="600" y="272" font-size="29" font-weight="900" fill="#075985">GỌI FACEBOOK THẬT</text>
+<text x="600" y="314" font-size="22" font-weight="700" fill="#334155">hai người quen tự nói chuyện</text>
+<text x="600" y="350" font-size="22" font-weight="700" fill="#334155">vay gấp 100 triệu đồng</text>
+<rect x="830" y="215" width="300" height="190" rx="30" fill="#fee2e2"/>
+<text x="980" y="272" font-size="29" font-weight="900" fill="#991b1b">TIỀN ĐI VÒNG</text>
+<text x="980" y="314" font-size="22" font-weight="700" fill="#7f1d1d">nhận vào tài khoản chính chủ</text>
+<text x="980" y="350" font-size="22" font-weight="700" fill="#7f1d1d">rồi chuyển tiếp cho kẻ gian</text>
+</g>
+<path d="M378 310 H442 M758 310 H822" stroke="#facc15" stroke-width="12" stroke-linecap="round"/>
+<path d="M442 310 l-24 -16 v32 z M822 310 l-24 -16 v32 z" fill="#facc15"/>
+<rect x="285" y="478" width="630" height="88" rx="44" fill="#dc2626"/>
+<text x="600" y="534" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="900" fill="#ffffff">XÁC MINH CẢ MỤC ĐÍCH + NƠI NHẬN TIỀN</text>
+<text x="600" y="622" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#e0e7ff">Giữ bí mật · đóng vai · chuyển qua trung gian = dừng lại</text>
+</svg>
