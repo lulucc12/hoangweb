@@ -33,6 +33,76 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'livestream-khui-ngoc-trai-facebook-trung-25-ty-dong-300-trieu-quang-ninh',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-21T00:55:00+07:00',
+    sourceLabel: 'Tuổi Trẻ Online ngày 15/12/2026 và Lao Động ngày 15/12/2026, dẫn thông tin Phòng Cảnh sát hình sự Công an Quảng Ninh tiếp nhận trình báo về livestream khui ngọc trai trên Facebook',
+    sourceUrl: 'https://tuoitre.vn/print/quang-ninh-boc-tran-thu-doan-livestream-khui-ngoc-trai-du-khach-nop-300-trieu-dong-de-nhan-tien-ti-100261215200919709.htm',
+    title: 'Livestream khui ngọc trai trên Facebook báo trúng 2,5 tỉ đồng rồi đòi đóng trước 300 triệu: công an Quảng Ninh cảnh báo',
+    description: 'Ngày 15/12/2026, Phòng Cảnh sát hình sự Công an Quảng Ninh cho biết đã tiếp nhận trình báo của một phụ nữ mua combo khui trai 399.000 đồng trên livestream Facebook, được thông báo trúng 4 viên ngọc trai trị giá 2,5 tỉ đồng, rồi bị yêu cầu chuyển trước 300 triệu đồng làm phí xác minh và bảo đảm giao dịch. Chị không chuyển tiền, đến trình báo và trang bán hàng cắt liên lạc. Bài này ghi lại đúng diễn biến theo nguồn báo chí dẫn cơ quan công an, tách riêng phân tích của Crisis Shield về vì sao livestream tạo niềm tin mạnh hơn một tin nhắn trúng thưởng, và nguyên tắc phí thật thì trừ vào tiền nhận.',
+    excerpt: 'Người bán tự khui, tự định giá 2,5 tỉ đồng, tự hứa thu mua, rồi đòi bạn đóng trước 300 triệu. Bốn vai trong một tay là dấu hiệu phải dừng lại.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/livestream-khui-ngoc-trai-facebook-trung-25-ty-dong-300-trieu-quang-ninh.svg',
+    keywords: ['livestream khui ngọc trai lừa đảo facebook', 'khui trai trúng ngọc 2,5 tỉ đóng 300 triệu', 'lừa đảo livestream bán hàng trúng thưởng', 'phí xác minh bảo đảm giao dịch lừa đảo', 'công an quảng ninh cảnh báo ngọc trai livestream'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage'],
+    intro: [
+      'Ngày 15/12/2026, Tuổi Trẻ Online và Lao Động cùng đưa tin Phòng Cảnh sát hình sự Công an Quảng Ninh đã tiếp nhận đơn trình báo của một phụ nữ, được gọi là chị T., về thủ đoạn lừa đảo qua phiên livestream khui ngọc trai trên Facebook. Chị mua một combo giá 399.000 đồng, được thông báo khui trúng 4 viên ngọc trai trị giá tới 2,5 tỉ đồng, nhưng để bán lại số ngọc đó, chị bị yêu cầu chuyển trước 300 triệu đồng vào tài khoản công ty làm phí xác minh và bảo đảm khoản tiền giao dịch, với cam kết khoản phí sẽ được hoàn trả sau khi hoàn tất thủ tục.',
+      'Chị T. không chuyển số tiền 300 triệu đồng. Thấy nhân viên liên tục gọi điện thúc giục với nhiều biểu hiện bất thường, chị đến cơ quan công an trình báo; sau khi được cán bộ công an phân tích, chị liên hệ lại thì trang bán hàng cắt đứt liên lạc, không nghe máy. Bài viết dưới đây ghi lại đúng thông tin được công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao một phiên livestream có thể thuyết phục hơn nhiều so với một tin nhắn báo trúng thưởng, và phép kiểm tra đơn giản nhất để nhận diện khoản phí không có thật.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin cơ quan công an công bố qua báo chí ngày 15/12/2026',
+        bullets: [
+          'Trang bán hàng trong trình báo mang tên Ngọc Trai Hoàng Gia, livestream bán combo khui trai trực tiếp với giá 399.000 đồng hoặc 699.000 đồng; mỗi combo gồm 3 con trai được nhân viên lựa chọn ngẫu nhiên và khui ngay trên livestream.',
+          'Người bán giới thiệu nếu khui được ngọc trai kích thước lớn, giá trị cao, đơn vị sẽ hỗ trợ thu mua lại với giá lên tới hàng tỉ đồng. Để tạo lòng tin, phiên livestream liên tục giới thiệu những trường hợp được cho là đã trúng ngọc trị giá 1 đến 2 tỉ đồng, kèm hình ảnh chuyển khoản thành công và bình luận chúc mừng.',
+          'Chị T. mua combo 399.000 đồng. Sau khi khui trên livestream, nhân viên thông báo chị tìm được 4 viên ngọc trai, tổng giá trị được định giá lên tới 2,5 tỉ đồng.',
+          'Khi chị có ý định bán lại, một người tự xưng nhân viên trang bán hàng yêu cầu chị chuyển trước 300 triệu đồng vào tài khoản công ty để làm phí xác minh và bảo đảm khoản tiền giao dịch, cam kết hoàn trả khoản phí và chi đủ 2,5 tỉ đồng sau khi hoàn tất thủ tục.',
+          'Chị T. nghi ngờ vì bị gọi điện thúc giục chuyển tiền liên tục nên đến Phòng Cảnh sát hình sự trình báo, qua đó tránh được nguy cơ bị chiếm đoạt 300 triệu đồng. Khi liên hệ lại, các đối tượng không nghe máy, cắt đứt liên lạc.',
+          'Theo Lao Động dẫn cơ quan công an, qua công tác nắm tình hình, thủ đoạn tương tự đã khiến không ít người dân trên cả nước sập bẫy, bị chiếm đoạt số tiền lên tới hàng tỉ đồng. Nguồn tin không công bố số nạn nhân cụ thể, danh tính đối tượng hay kết quả điều tra vụ việc này.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức từ vụ việc',
+        bullets: [
+          'Tuyệt đối không tin các lời mời gọi khui trai, cắt đá trúng thưởng rồi cam kết thu mua với giá cao bất thường trên mạng xã hội.',
+          'Không chuyển tiền trước để nhận thưởng, xác minh tài sản, bảo đảm giao dịch hoặc nộp các khoản phí bất thường cho cá nhân, tổ chức chưa được kiểm chứng.',
+          'Không cung cấp thông tin tài khoản ngân hàng, mật khẩu, mã OTP cho người lạ trong quá trình mua bán, nhận thưởng trên mạng xã hội.',
+          'Khi phát hiện dấu hiệu nghi vấn, lưu giữ hình ảnh, tin nhắn, đường dẫn livestream và thông tin tài khoản giao dịch, đồng thời trình báo cơ quan công an gần nhất để được hỗ trợ xử lý.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao livestream thuyết phục hơn tin nhắn trúng thưởng',
+        bullets: [
+          'Bốn vai nằm trong một tay. Trong một giao dịch mua bán tài sản giá trị lớn thật, người bán, người định giá, người giám định và người thu mua là các bên khác nhau, và giá trị được kiểm chứng độc lập. Trong kịch bản này, cùng một trang bán hàng khui trai, tuyên bố giá trị 2,5 tỉ đồng, hứa thu mua lại và thu phí. Không có khâu nào nằm ngoài tầm kiểm soát của họ, nên con số 2,5 tỉ đồng chỉ là một câu nói trên livestream, không phải giá trị đã được thị trường hay đơn vị giám định nào xác nhận. Nguồn tin cũng không cho biết số ngọc có được giao tận tay hay được giám định độc lập hay không.',
+          'Bằng chứng xã hội trong livestream tự tạo được. Bình luận chúc mừng, ảnh chuyển khoản, những người được giới thiệu là đã trúng 1 đến 2 tỉ đồng đều xuất hiện trong không gian do chính trang bán hàng điều hành: họ chọn bình luận nào được ghim, hình ảnh nào được chiếu, ai được lên tiếng. Khán giả nhìn thấy một đám đông đồng thuận nhưng không kiểm chứng được bất kỳ trường hợp nào trong đó. Đây là điểm khác căn bản so với đánh giá trên một nền tảng độc lập mà người bán không xóa được.',
+          'Khoản nhỏ mở đường cho khoản lớn. Combo 399.000 đồng đủ rẻ để thử một lần cho vui, nhưng sau khi đã mua, đã được gọi tên là người trúng 2,5 tỉ đồng trước hàng loạt khán giả, việc rút lui trở nên khó hơn về tâm lý: bỏ cuộc lúc đó đồng nghĩa tự tay buông khoản tiền tỉ vừa được tuyên bố là của mình. Khoản 300 triệu đồng vì thế không được cảm nhận theo giá trị tuyệt đối, mà theo tỉ lệ so với 2,5 tỉ đồng — khoảng 12 phần trăm — nghe như một khoản phí hợp lý. Kẻ gian định giá giải thưởng càng cao, khoản phí đòi trước càng trông nhỏ.',
+          'Phép kiểm tra quyết định: phí thật thì trừ vào tiền nhận. Nếu một đơn vị thật sự sắp chi cho bạn 2,5 tỉ đồng, mọi khoản phí xác minh, bảo đảm, thủ tục đều có thể khấu trừ trực tiếp vào số tiền chi trả, kèm biên bản rõ ràng. Yêu cầu bạn chuyển tiền từ tài khoản của mình sang tài khoản của họ trước, rồi hứa hoàn trả, không có lý do vận hành nào ngoài việc đưa tiền vào tay họ trước khi bạn kịp kiểm chứng. Chỉ cần một yêu cầu đóng tiền trước để nhận một khoản tiền lớn hơn, bạn có thể dừng giao dịch ngay tại đó, bất kể phiên livestream trông chuyên nghiệp đến đâu.',
+        ],
+      },
+      {
+        heading: 'Nếu bạn đang xem một livestream tương tự, hoặc thương hiệu của bạn bị mạo danh livestream',
+        bullets: [
+          'Dừng ở khoản mua nhỏ, không chuyển thêm bất kỳ khoản phí nào. Lưu lại đường dẫn livestream, tên trang, ảnh chụp màn hình phần định giá và cam kết thu mua, tin nhắn yêu cầu chuyển tiền, số tài khoản nhận tiền và số điện thoại liên hệ, rồi trình báo cơ quan công an gần nhất. Nếu đã chuyển tiền, liên hệ ngay ngân hàng qua kênh chính thức để đề nghị tra soát, hỗ trợ phong tỏa, vì khả năng thu hồi phụ thuộc vào tốc độ báo tin và tình trạng dòng tiền.',
+          'Kiểm chứng độc lập trước khi tin giá trị được tuyên bố: một viên ngọc, viên đá hay vật phẩm được định giá hàng tỉ đồng trên livestream cần giấy giám định của đơn vị không liên quan tới người bán, và người mua thật sẽ không yêu cầu bạn đóng phí để được bán tài sản của chính mình.',
+          'Với doanh nghiệp, cửa hàng có Fanpage bán hàng thật: ghim sẵn trên trang chính thức cam kết không thu phí nhận thưởng, không yêu cầu khách chuyển tiền vào tài khoản cá nhân, và chỉ công bố một số tài khoản nhận tiền duy nhất nếu có. Khi phát hiện trang giả mạo dùng tên, logo, video livestream của bạn để bán hàng, lưu toàn bộ bằng chứng gồm đường dẫn, thời gian phát, nội dung cam kết với khách, đồng thời đăng cảnh báo trên kênh chính thức và báo cáo giả mạo trên nền tảng, vì khách bị lừa thường tìm đến thương hiệu thật đầu tiên.',
+          'Cảnh báo người thân, đặc biệt người ít kinh nghiệm mua hàng livestream, bằng đúng một câu dễ nhớ: trúng thưởng mà phải đóng tiền trước để nhận thì không phải trúng thưởng. Câu này áp dụng được cho cả khui ngọc trai, cắt đá, quay thưởng và thông báo trúng điện thoại.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thông tin trên là một trình báo cụ thể được Phòng Cảnh sát hình sự Công an Quảng Ninh tiếp nhận và công bố để cảnh báo ngày 15/12/2026; tên trang bán hàng được nêu theo đơn trình báo, và nguồn tin không công bố kết quả điều tra hay kết luận cuối cùng về đối tượng. Không nên suy ra mọi phiên livestream bán ngọc trai, đá quý đều là lừa đảo. Điểm phân biệt nằm ở tổ hợp dấu hiệu: giá trị trúng thưởng bất thường do chính người bán tuyên bố, cam kết thu mua lại giá cao, bằng chứng trúng thưởng không kiểm chứng được, yêu cầu đóng một khoản tiền lớn trước và thúc giục liên tục.',
+          'Crisis Shield không tổ chức quay thưởng, không thu phí nhận thưởng và không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu Fanpage, thương hiệu của bạn bị giả mạo để livestream bán hàng, lừa khách chuyển tiền, chi phí đánh giá hồ sơ khiếu nại giả mạo được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['lua-trung-thuong-iphone-18-pro-max-nop-8979000-tien-thue-facebook-zalo', 'gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+
+
+  {
     slug: 'zalo-gia-mao-ban-than-dung-kich-ban-goi-facebook-mat-100-trieu-nghe-an',
     kind: 'tin-tuc',
     publishedAt: '2026-12-20T19:55:00+07:00',
