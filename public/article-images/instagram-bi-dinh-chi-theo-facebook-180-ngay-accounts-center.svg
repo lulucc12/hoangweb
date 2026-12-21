@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="INSTAGRAM BỊ ĐÌNH CHỈ THEO FACEBOOK">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#500724"/><stop offset="1" stop-color="#9d174d"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1040" cy="70" r="130" fill="#f9a8d4" opacity=".16"/><circle cx="90" cy="610" r="95" fill="#ffffff" opacity=".06"/>
+<path d="M0 535 C320 445, 640 625, 1200 485 L1200 675 L0 675Z" fill="#020b16" opacity=".4"/>
+<g transform="translate(800 105)"><rect x="30" y="30" width="260" height="260" rx="62" fill="none" stroke="#f9a8d4" stroke-width="16"/><circle cx="160" cy="160" r="62" fill="none" stroke="#f9a8d4" stroke-width="15"/><circle cx="238" cy="82" r="14" fill="#f9a8d4"/><path d="M70 330h180" stroke="#fca5a5" stroke-width="16" stroke-linecap="round"/><path d="M115 305l90 50M205 305l-90 50" stroke="#fca5a5" stroke-width="15" stroke-linecap="round"/></g>
+<text x="72" y="112" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#f9a8d4">CRISIS SHIELD</text>
+<text x="72" y="295" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">INSTAGRAM BỊ</text><text x="72" y="359" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">ĐÌNH CHỈ THEO FB</text>
+<rect x="74" y="393" width="150" height="8" rx="4" fill="#f9a8d4"/>
+<text x="72" y="455" font-family="Arial, sans-serif" font-size="27" fill="#dbeafe">Accounts Center · Kháng nghị nào trước?</text>
+<text x="72" y="610" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" opacity=".72">57 / 59</text>
+</svg>

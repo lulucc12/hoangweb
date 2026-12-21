@@ -33,6 +33,265 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'instagram-bi-dinh-chi-theo-facebook-180-ngay-accounts-center',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-21T09:45:00+07:00',
+    title: 'Instagram bị đình chỉ theo Facebook 180 ngày vì liên kết Accounts Center: kháng nghị tài khoản nào trước?',
+    description: 'Facebook bị đình chỉ 180 ngày, Instagram liên kết trong cùng Accounts Center cũng bị khóa theo dù không đăng gì vi phạm. Bài này giải thích vì sao Meta xử lý theo chủ tài khoản, cách xác định tài khoản gốc gây ra quyết định, thứ tự kháng nghị đúng và lỗi gỡ liên kết, lập tài khoản mới làm mất cơ hội.',
+    excerpt: 'Hai tài khoản cùng sập một lúc thường không phải hai lỗi riêng: một tài khoản là gốc, tài khoản còn lại bị kéo theo vì cùng chủ. Kháng nghị sai thứ tự là tự làm hồ sơ yếu đi.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/instagram-bi-dinh-chi-theo-facebook-180-ngay-accounts-center.svg',
+    keywords: ['instagram bị đình chỉ theo facebook', 'facebook bị đình chỉ 180 ngày instagram bị khóa', 'accounts center bị đình chỉ kháng nghị', 'instagram bị vô hiệu hóa vì tài khoản liên kết'],
+    tags: ['Đình chỉ 180 ngày', 'Instagram liên kết', 'Kháng nghị bị từ chối'],
+    intro: [
+      'Sáng mở điện thoại, Facebook báo đình chỉ 180 ngày, chuyển sang Instagram cũng thấy thông báo tài khoản bị đình chỉ hoặc vô hiệu hóa vì liên quan đến một tài khoản khác không tuân thủ quy định. Nhiều người hoảng vì Instagram của họ chỉ đăng ảnh bán hàng, ảnh cá nhân bình thường, không nhận cảnh báo nào trước đó, rồi vội gỡ liên kết Accounts Center hoặc lập Instagram mới để bán tiếp.',
+      'Meta không chỉ xét từng tài khoản riêng lẻ: chính sách toàn vẹn tài khoản của Meta cho phép hạn chế hoặc vô hiệu hóa các tài khoản thuộc cùng một người, cùng một doanh nghiệp với tài khoản đã bị vô hiệu hóa. Vì vậy việc quyết định là xác định tài khoản nào là gốc của quyết định, kháng nghị tài khoản đó trước bằng đúng lý do Meta nêu, rồi mới xử lý tài khoản bị kéo theo bằng cùng một bộ sự thật nhất quán.',
+    ],
+    sections: [
+      {
+        heading: 'Vì sao Instagram không vi phạm vẫn bị đình chỉ theo',
+        bullets: [
+          'Liên kết rõ nhất là Accounts Center: Facebook, Instagram và Threads của cùng một người thường nằm chung một trung tâm tài khoản, đôi khi do chính bạn thêm vào, đôi khi do Meta gợi ý thêm tài khoản đang đăng nhập trên cùng thiết bị. Cùng email, cùng số điện thoại, cùng thiết bị đăng nhập, cùng tài sản doanh nghiệp cũng là những mối liên hệ Meta có thể nhận diện, dù Meta không công bố chi tiết cách xác định cùng chủ.',
+          'Thông báo trên tài khoản bị kéo theo thường chỉ nói chung chung là liên quan đến tài khoản khác vi phạm, không nêu nội dung cụ thể. Lý do cụ thể nằm ở thông báo của tài khoản gốc: bài đăng, bình luận, hành vi hoặc vấn đề danh tính khiến Meta ra quyết định đầu tiên.',
+          'Threads đi cùng Instagram nên cũng cần kiểm tra: nếu hồ sơ Threads bị vô hiệu hóa, thông báo và nút yêu cầu xem xét nằm trong ứng dụng Threads, tách khỏi kháng nghị Facebook và Instagram.',
+          'Chụp màn hình toàn bộ trước khi bấm bất cứ nút nào: thông báo trên từng tài khoản kèm tên tài khoản được nêu, hạn kháng nghị, danh sách tài khoản trong Accounts Center nếu còn mở được, email thông báo của Meta kể cả trong thư rác. Đây là bằng chứng để xác định tài khoản gốc và giữ hồ sơ nhất quán.',
+        ],
+      },
+      {
+        heading: 'Xác định tài khoản gốc và thứ tự kháng nghị',
+        bullets: [
+          'Liệt kê mọi tài khoản Facebook, Instagram, Threads bạn từng đăng nhập trong thời gian gần đây, kể cả tài khoản phụ cũ, tài khoản của cửa hàng đã đóng, tài khoản khách hàng còn lưu trên máy. Tài khoản bị xử lý đầu tiên và có lý do cụ thể trong thông báo thường là tài khoản gốc.',
+          'Kháng nghị tài khoản gốc trước, trả lời đúng lý do Meta nêu cho tài khoản đó: nếu là nhầm lẫn danh tính thì giấy tờ khớp tên, ngày sinh; nếu là nội dung thì giải trình đúng nội dung đó; nếu tài khoản bị chiếm quyền trước khi vi phạm thì nói rõ mốc thời gian mất quyền và việc bạn đã đổi mật khẩu, bật xác thực hai yếu tố.',
+          'Sau đó kháng nghị tài khoản bị kéo theo qua đúng nút yêu cầu xem xét trên màn hình đăng nhập của chính tài khoản đó, nêu ngắn gọn mối liên kết, tài khoản gốc là tài khoản nào, đã kháng nghị ngày nào. Nếu tài khoản gốc được khôi phục, lý do đình chỉ tài khoản liên kết không còn đứng vững và bạn có căn cứ cụ thể để yêu cầu xem xét lại.',
+          'Mọi hồ sơ phải kể cùng một câu chuyện: cùng mốc thời gian, cùng quan hệ sở hữu, cùng giấy tờ. Hai hồ sơ mâu thuẫn nhau là lý do để người xét duyệt nghi ngờ cả hai.',
+          'Đi theo hạn ghi trên thông báo của từng tài khoản, thường là 180 ngày nhưng có trường hợp ngắn hơn. Đừng chờ tài khoản gốc có kết quả mới bắt đầu hồ sơ tài khoản còn lại nếu hạn của nó đang chạy.',
+        ],
+      },
+      {
+        heading: 'Ba tình huống đặc biệt cần xử lý khác nhau',
+        bullets: [
+          'Tài khoản gốc là của người thân dùng chung thiết bị hoặc từng đăng nhập trên máy bạn: người đó phải tự kháng nghị tài khoản của họ bằng đăng nhập của họ. Hồ sơ của bạn cần nói rõ hai người là hai cá nhân khác nhau, kèm bằng chứng về quan hệ sở hữu nếu Meta yêu cầu.',
+          'Tài khoản gốc lạ hoắc, bạn chưa từng thấy: đây có thể là dấu hiệu tài khoản của bạn từng bị chiếm quyền và kẻ gian liên kết tài khoản của chúng vào Accounts Center. Hãy bảo mật lại email, đổi mật khẩu, bật xác thực hai yếu tố, rồi trong hồ sơ kháng nghị nêu rõ tên tài khoản lạ, thời điểm liên kết ước tính và việc bạn không sở hữu, không sử dụng tài khoản đó.',
+          'Bạn quản lý tài khoản cho khách hàng, agency và tài khoản gốc thuộc về khách: chuẩn bị bằng chứng quan hệ công việc như hợp đồng, tin nhắn bàn giao, thời gian bạn ngừng quản lý, và đề nghị Meta xem xét tài khoản của bạn trên hồ sơ riêng của nó.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội',
+        bullets: [
+          'Gỡ liên kết Accounts Center ngay khi thấy thông báo với hy vọng tách ra là thoát. Việc tách liên kết sau khi bị đình chỉ không tự khôi phục tài khoản nào, mà còn làm mất bằng chứng sở hữu và có thể mất luôn đường đăng nhập còn lại để vào kháng nghị tài khoản kia.',
+          'Lập Instagram, Facebook mới để dùng tiếp trong lúc chờ. Tài khoản mới của cùng một người trong lúc tài khoản cũ đang bị đình chỉ dễ bị khóa xác minh và bị coi là né quyết định, đồng thời làm hồ sơ kháng nghị tài khoản chính thêm rối.',
+          'Kháng nghị tài khoản bị kéo theo bằng giải trình chung chung kiểu tôi không vi phạm gì, trong khi không hề xử lý lý do cụ thể ở tài khoản gốc. Người xét duyệt nhìn thấy quyết định gốc vẫn còn nguyên.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa gỡ đình chỉ cả cụm trong vài giờ. Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực; chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem thông báo, hạn kháng nghị và quan hệ giữa các tài khoản.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Quyết định khôi phục từng tài khoản thuộc về Meta; khôi phục được tài khoản gốc làm tăng cơ hội cho tài khoản liên kết nhưng không bảo đảm tự động mở cả cụm, mỗi tài khoản vẫn có thể phải qua xem xét riêng. Điều bạn kiểm soát được là xác định đúng tài khoản gốc, gửi hồ sơ nhất quán trong hạn và không tự phá bằng chứng liên kết.',
+          'Hỏi: chỉ cần lấy lại Instagram để bán hàng, bỏ Facebook được không? Nếu Facebook là tài khoản gốc, bỏ qua nó thì lý do đình chỉ Instagram vẫn còn. Thứ tự đúng vẫn là xử lý tài khoản gốc trước, song song giữ hạn kháng nghị của Instagram.',
+          'Hỏi: màn hình Instagram chỉ còn nút đăng xuất và tải thông tin xuống thì sao? Khi đó đường kháng nghị trên màn hình có thể đã đóng; hãy tải dữ liệu của bạn xuống để giữ ảnh và thông tin, đồng thời kiểm tra email thông báo và tài khoản gốc xem còn đường yêu cầu xem xét nào khác không, trước khi kết luận là hết cách.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'tao-tai-khoan-facebook-moi-khi-dang-dinh-chi-180-ngay-co-bi-khoa-tiep-khong', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'nhom-facebook-mat-quan-tri-vien-bi-dinh-chi-180-ngay',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-21T09:50:00+07:00',
+    title: 'Nhóm Facebook mất quản trị viên duy nhất bị đình chỉ 180 ngày: nhóm bị tạm dừng, ai lấy lại quyền được?',
+    description: 'Quản trị viên duy nhất của nhóm bán hàng, cộng đồng bị đình chỉ 180 ngày thì nhóm ra sao, thành viên còn đăng bài được không, người kiểm duyệt có tự lên quản trị viên được không và đường nào để giữ nhóm trong lúc kháng nghị tài khoản chính.',
+    excerpt: 'Nhóm không có quản trị viên đang hoạt động sẽ bị tạm dừng và không ai bổ nhiệm thay từ bên ngoài được. Đường cứu nhóm nằm ở kháng nghị tài khoản quản trị viên và ở người đồng quản trị bạn đã chuẩn bị từ trước.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/nhom-facebook-mat-quan-tri-vien-bi-dinh-chi-180-ngay.svg',
+    keywords: ['nhóm facebook mất quản trị viên', 'quản trị viên nhóm bị đình chỉ 180 ngày', 'nhóm facebook bị tạm dừng không có quản trị viên', 'lấy lại quyền quản trị nhóm facebook'],
+    tags: ['Đình chỉ 180 ngày', 'Nhóm Facebook', 'Fanpage / BM'],
+    intro: [
+      'Nhiều nhóm bán hàng, nhóm cư dân, nhóm lớp học, cộng đồng nghề nghiệp chỉ có một quản trị viên duy nhất là tài khoản cá nhân của người sáng lập. Ngày tài khoản đó bị đình chỉ 180 ngày, cả nhóm đứng hình: không ai duyệt thành viên, duyệt bài, xử lý bài vi phạm, đổi cài đặt, và thành viên bắt đầu hỏi nhóm còn hoạt động không, có phải nhóm đã bị xóa.',
+      'Bài này phân biệt rõ ba trạng thái dễ nhầm là nhóm bị tạm dừng vì không còn quản trị viên, nhóm bị Meta vô hiệu hóa vì vi phạm tiêu chuẩn cộng đồng và nhóm bị xóa; đồng thời nói thẳng ai có thể làm gì trong từng trường hợp, để bạn không mất tiền cho những lời hứa bổ nhiệm quản trị viên từ bên ngoài.',
+    ],
+    sections: [
+      {
+        heading: 'Nhóm không còn quản trị viên đang hoạt động sẽ ra sao',
+        bullets: [
+          'Theo trang trợ giúp của Meta, khi quản trị viên duy nhất rời nhóm, hủy kích hoạt hoặc xóa tài khoản, Meta nhắc họ mời quản trị viên mới; nếu không chọn ai hoặc không ai chấp nhận trong bảy ngày, nhóm tự động bị tạm dừng. Quy định tương tự áp dụng khi Fanpage là quản trị viên duy nhất của nhóm.',
+          'Meta không mô tả riêng trường hợp quản trị viên duy nhất bị đình chỉ, vô hiệu hóa, nhưng hệ quả thực tế tương tự: tài khoản không dùng được thì nhóm không còn quản trị viên đang hoạt động, và trong các trường hợp được ghi nhận, nhóm bị tạm dừng rồi hoạt động lại khi tài khoản quản trị viên được khôi phục và tự mở lại nhóm.',
+          'Nhóm bị tạm dừng vẫn còn đó, nội dung cũ vẫn xem được, nhưng thành viên không đăng bài, bình luận hay tham gia mới được cho tới khi quản trị viên mở lại. Tạm dừng khác hẳn bị xóa: xóa nhóm là vĩnh viễn, còn tạm dừng thì khôi phục được.',
+          'Khác với tạm dừng, nếu chính nhóm bị Meta vô hiệu hóa vì vi phạm tiêu chuẩn cộng đồng, quản trị viên có đường yêu cầu xem xét theo thông báo trong nhóm, thường trong thời hạn Meta nêu kèm quyết định. Hai tình huống này cần hai cách xử lý khác nhau, đừng gộp làm một.',
+        ],
+      },
+      {
+        heading: 'Ai lấy lại được quyền quản trị, ai không',
+        bullets: [
+          'Chỉ quản trị viên hiện tại mới bổ nhiệm được quản trị viên, người kiểm duyệt mới, gỡ quản trị viên khác và đổi cài đặt nhóm. Người kiểm duyệt duyệt bài, gỡ bài, gỡ thành viên được, nhưng không tự nâng mình lên quản trị viên và không bổ nhiệm thay được theo phân quyền Meta công bố.',
+          'Nếu nhóm còn một quản trị viên khác, dù ít hoạt động, đó là đường nhanh nhất: nhờ họ đăng thông báo giữ nhóm, bổ sung thêm quản trị viên đáng tin cậy, xử lý bài chờ duyệt và báo cáo nội dung vi phạm trong lúc tài khoản chính kháng nghị.',
+          'Nếu không còn quản trị viên nào, Facebook không có biểu mẫu công khai để thành viên xin cấp quyền quản trị nhóm, và Meta cũng không bán quyền quản trị. Mọi trang, dịch vụ hứa bổ nhiệm quản trị viên cho nhóm không còn quản trị viên lấy phí đều đáng ngờ; nếu giao diện nhóm hiển thị gợi ý trở thành quản trị viên cho một thành viên, đó là gợi ý của chính Meta trong nhóm, không phải dịch vụ bên ngoài.',
+          'Đường chính còn lại là kháng nghị tài khoản quản trị viên bị đình chỉ trong hạn 180 ngày qua kênh chính thức. Tài khoản được khôi phục thì quyền quản trị quay lại cùng tài khoản, và việc đầu tiên cần làm là mở lại nhóm nếu đang tạm dừng, bổ sung ngay quản trị viên dự phòng.',
+        ],
+      },
+      {
+        heading: 'Giữ cộng đồng trong lúc chờ kháng nghị',
+        bullets: [
+          'Thông báo qua mọi kênh bạn còn kiểm soát hợp lệ như Fanpage còn quản trị được, Zalo, website, email thành viên: nhóm đang tạm gián đoạn do tài khoản quản trị viên bị đình chỉ và đang kháng nghị, kênh liên lạc chính thức tạm thời là gì, và cảnh báo thành viên về nhóm, tài khoản giả mạo mạo danh ban quản trị để thu phí, nhận cọc.',
+          'Không lập nhóm mới trùng tên rồi kéo thành viên sang như thể đó là nhóm cũ, trừ khi bạn nói rõ đó là kênh tạm thời của chính bạn. Nhóm giả mạo cùng tên là chiêu lừa đảo phổ biến đúng lúc nhóm thật đứng hình; sự minh bạch về kênh chính thức bảo vệ cả thành viên lẫn uy tín của bạn.',
+          'Lưu bằng chứng về nhóm theo thời gian: đường link nhóm, ảnh chụp số thành viên, vai trò quản trị, các bài ghim, quy tắc nhóm. Nếu sau này cần chứng minh quyền quản lý cộng đồng, hồ sơ nhất quán theo thời gian có giá trị hơn lời giải thích viết vội.',
+          'Rà soát các tài sản khác cùng phụ thuộc một tài khoản: Fanpage, BM, tài khoản quảng cáo, Instagram liên kết. Sự cố một tài khoản cho thấy toàn bộ điểm yếu của hệ thống; bổ sung người dự phòng ở mọi tài sản còn quyền ngay hôm nay.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội và phòng ngừa từ hôm nay',
+        bullets: [
+          'Để nhóm chỉ có một quản trị viên trong nhiều năm. Chuẩn tối thiểu là hai quản trị viên là hai người thật khác nhau, đã chấp nhận vai trò, bật xác thực hai yếu tố, và ít nhất một người kiểm duyệt hoạt động thường xuyên.',
+          'Bổ nhiệm quản trị viên dự phòng bằng tài khoản phụ của chính mình rồi để đó không đăng nhập: khi tài khoản chính bị đình chỉ, tài khoản phụ của cùng một người cũng dễ bị khóa theo, và việc dùng tài khoản phụ né quyết định đình chỉ có thể làm hồ sơ kháng nghị xấu đi.',
+          'Chờ đợi mà không kháng nghị tài khoản quản trị viên, hy vọng nhóm tự có quản trị viên mới. Thời gian nhóm tạm dừng càng lâu, thành viên càng rời đi và kẻ giả mạo càng có đất hoạt động.',
+          'Đưa mật khẩu, mã xác thực cho người hứa lấy lại nhóm. Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực; chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng tài khoản quản trị viên, hạn kháng nghị và cấu trúc quản trị hiện tại của nhóm.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Không ai ngoài Meta khôi phục được tài khoản quản trị viên bị đình chỉ, và không có đường chính thức nào bổ nhiệm quản trị viên mới cho nhóm đã mất hết quản trị viên. Điều bạn kiểm soát được là kháng nghị đúng hạn, giữ liên lạc minh bạch với thành viên và không để cộng đồng bị giả mạo chiếm mất trong lúc chờ.',
+          'Hỏi: người kiểm duyệt của nhóm có mở lại nhóm bị tạm dừng được không? Mở lại nhóm là việc của quản trị viên. Người kiểm duyệt giữ được trật tự trong phạm vi quyền của mình, nhưng không thay được quản trị viên trong việc bổ nhiệm vai trò hay mở lại nhóm.',
+          'Hỏi: tài khoản quản trị viên kháng nghị thất bại thì nhóm mất hẳn không? Nhóm bị tạm dừng vẫn còn tồn tại, nhưng không có quản trị viên đang hoạt động thì không vận hành được. Đó là lý do hồ sơ kháng nghị tài khoản quản trị viên cần được chuẩn bị kỹ ngay từ lần gửi đầu, và cấu trúc hai quản trị viên cần có trước khi sự cố xảy ra.',
+        ],
+      },
+    ],
+    related: ['quan-tri-vien-duy-nhat-fanpage-bi-dinh-chi-180-ngay', 'facebook-dinh-chi-180-ngay-khang-nghi', 'mat-quyen-quan-tri-fanpage-bm'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'facebook-dinh-chi-180-ngay-doi-dien-thoai-dang-nhap-thiet-bi-khac',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-21T09:55:00+07:00',
+    title: 'Facebook bị đình chỉ 180 ngày, đổi điện thoại hay đăng nhập thiết bị khác để kháng nghị có sao không?',
+    description: 'Điện thoại cũ hỏng, mất máy hoặc phải mượn máy người thân để kháng nghị Facebook đình chỉ 180 ngày: đăng nhập thiết bị khác có làm hồ sơ bị từ chối không, nên dùng trình duyệt hay ứng dụng, và những việc tuyệt đối tránh như VPN, máy lạ nhiều tài khoản, nhờ người khác đăng nhập hộ.',
+    excerpt: 'Đổi thiết bị không tự làm mất cơ hội kháng nghị. Điều làm hồ sơ yếu đi là đăng nhập hộ qua máy lạ, đổi mạng liên tục và để nhiều người cùng gửi hồ sơ mâu thuẫn.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-doi-dien-thoai-dang-nhap-thiet-bi-khac.svg',
+    keywords: ['facebook đình chỉ 180 ngày đổi điện thoại', 'kháng nghị facebook trên thiết bị khác', 'đăng nhập facebook bị đình chỉ máy khác', 'kháng nghị facebook bằng điện thoại người khác'],
+    tags: ['Đình chỉ 180 ngày', 'Video selfie', 'Giấy tờ khớp'],
+    intro: [
+      'Bị đình chỉ 180 ngày đã lo, điện thoại cũ lại hỏng màn hình, mất máy hoặc camera mờ không quay được video selfie, nhiều người chần chừ không dám đăng nhập tài khoản trên điện thoại mới hay máy tính của người thân vì sợ Meta thấy thiết bị lạ sẽ từ chối kháng nghị, thậm chí khóa vĩnh viễn.',
+      'Nỗi sợ này có phần cơ sở nhưng thường bị thổi phồng bởi các hội nhóm. Bài này tách rõ việc nào là bình thường và cần làm, việc nào thật sự làm hồ sơ yếu đi, để bạn không để hạn 180 ngày trôi qua chỉ vì chờ sửa xong chiếc điện thoại cũ.',
+    ],
+    sections: [
+      {
+        heading: 'Đổi thiết bị: điều bình thường Meta vẫn xử lý mỗi ngày',
+        bullets: [
+          'Người dùng đổi điện thoại, đăng nhập lại tài khoản là việc diễn ra hằng ngày; Meta có cơ chế nhận diện đăng nhập mới và có thể yêu cầu xác nhận thêm, nhưng một lần đăng nhập trên thiết bị mới của chính bạn không phải lý do tự động từ chối kháng nghị đình chỉ.',
+          'Ưu tiên thiết bị và mạng bạn sẽ dùng lâu dài: điện thoại mới của bạn, máy tính cá nhân, mạng nhà hoặc mạng di động quen thuộc. Đăng nhập, vào đúng màn hình thông báo đình chỉ và đi theo nút kháng nghị, yêu cầu xem xét Meta hiển thị cho tài khoản.',
+          'Nếu Meta yêu cầu video selfie hoặc ảnh giấy tờ, thiết bị có camera rõ nét quan trọng hơn việc đó có phải máy cũ hay không. Video selfie quay trên máy mới, đủ sáng, đúng hướng dẫn trên màn hình tốt hơn nhiều so với video mờ, ngược sáng trên máy cũ sắp hỏng.',
+          'Giữ một thiết bị chính cho toàn bộ quá trình: gửi hồ sơ, nhận thông báo, bổ sung giấy tờ nếu Meta yêu cầu đều trên cùng thiết bị, cùng trình duyệt hoặc ứng dụng, để dòng thời gian hồ sơ liền mạch.',
+        ],
+      },
+      {
+        heading: 'Những việc thật sự làm hồ sơ yếu đi',
+        bullets: [
+          'Nhờ người khác đăng nhập hộ tài khoản của bạn trên máy của họ, nhất là máy từng đăng nhập nhiều tài khoản bị khóa, máy của dịch vụ mở khóa. Bạn vừa giao mật khẩu cho người lạ, vừa tạo dấu vết đăng nhập khó giải trình, trong khi người gửi hồ sơ không phải chủ tài khoản.',
+          'Đổi mạng liên tục, bật VPN, proxy đổi quốc gia với hy vọng hồ sơ được xét dễ hơn. Kháng nghị xét trên giấy tờ, danh tính và lịch sử tài khoản, không xét theo địa chỉ mạng; mạng bất thường chỉ thêm tín hiệu rủi ro không cần thiết.',
+          'Đăng nhập thử trên nhiều máy, nhiều trình duyệt trong thời gian ngắn, mỗi nơi gửi một biểu mẫu khác nhau với nội dung giải trình khác nhau. Hồ sơ mâu thuẫn làm yếu cơ hội hơn bất kỳ việc đổi thiết bị nào.',
+          'Dùng điện thoại mượn của người thân để lập thêm tài khoản mới, nhắn tin cho bạn bè cũ trong lúc tài khoản chính bị đình chỉ. Thiết bị đó sau này đăng nhập tài khoản thật của người thân cũng bị liên đới tín hiệu.',
+        ],
+      },
+      {
+        heading: 'Cách chuyển thiết bị an toàn trong lúc kháng nghị',
+        bullets: [
+          'Trước khi bỏ máy cũ, ghi lại thông tin cần thiết: email, số điện thoại gắn với tài khoản, hạn kháng nghị ghi trên thông báo, nguyên văn lý do đình chỉ, các lần đã gửi hồ sơ và trả lời của Meta. Chụp màn hình các thông tin này lưu ở nơi bạn kiểm soát.',
+          'Trên thiết bị mới, đăng nhập bằng đúng email hoặc số điện thoại của tài khoản, đi theo hướng dẫn xác nhận Meta hiển thị. Không bỏ qua bước xác thực hai yếu tố bằng cách nhờ người lạ nhận mã hộ; mã xác thực chỉ nhập trên màn hình chính thức của Meta.',
+          'Chuẩn bị giấy tờ tùy thân khớp tên, ngày sinh và nơi đủ sáng để quay video selfie nếu được yêu cầu, trước khi bắt đầu gửi hồ sơ, tránh gửi dở dang rồi để hồ sơ treo nhiều ngày.',
+          'Sau khi gửi, ghi lại ngày giờ gửi, thiết bị đã dùng, nội dung giải trình nguyên văn. Nếu Meta trả lời từ chối, đây là căn cứ để lần gửi sau sửa đúng điểm yếu thay vì gửi lại y nguyên trên một máy khác với hy vọng may mắn.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Không thiết bị nào bảo đảm hồ sơ được chấp nhận; quyết định thuộc về Meta dựa trên lý do đình chỉ, giấy tờ và lịch sử tài khoản. Đổi sang thiết bị mới của chính bạn là việc bình thường, còn đăng nhập hộ, mạng giả lập vị trí và hồ sơ mâu thuẫn mới là những thứ tự làm hẹp cơ hội. Chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng cụ thể; Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực.',
+          'Hỏi: máy cũ mất hẳn, không còn phiên đăng nhập nào thì kháng nghị từ máy mới có được không? Được, đi theo màn hình đăng nhập và thông báo đình chỉ trên thiết bị mới, chuẩn bị giấy tờ khớp thông tin tài khoản. Mất máy cũ là mất tiện lợi, không phải mất quyền kháng nghị trong hạn.',
+          'Hỏi: dùng máy tính ở quán, máy công ty để gửi hồ sơ có sao không? Máy dùng chung nhiều người đăng nhập nhiều tài khoản là lựa chọn kém nhất: rủi ro lộ mật khẩu, phiên đăng nhập và tín hiệu thiết bị dùng chung. Nếu buộc phải dùng, hãy dùng cửa sổ trình duyệt riêng tư, đăng xuất hoàn toàn sau khi xong và đổi mật khẩu ngay khi về thiết bị của mình.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'video-selfie-khang-nghi-facebook-bi-tu-choi-lan-hai', 'mat-so-dien-thoai-email-khi-facebook-dinh-chi-180-ngay'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+
+  {
+    slug: 'link-tra-cuu-thuong-tet-zalo-messenger-gia-mao-nhan-su-chiem-tai-khoan',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-21T05:55:00+07:00',
+    sourceLabel: 'Cảnh báo của Công an xã Bình Hiệp, tỉnh Gia Lai ngày 04/12/2026, đăng trên Cổng thông tin điện tử Công an tỉnh Gia Lai; CafeBiz đăng lại ngày 05/12/2026 và VietBao ngày 06/12/2026',
+    sourceUrl: 'https://cafebiz.vn/cong-an-phat-thong-bao-dac-biet-quan-trong-den-nhung-ai-nhan-duoc-tin-nhan-zalo-messenger-co-noi-dung-nay-17626120515355338.chn',
+    title: 'Link “tra cứu thưởng Tết” qua Zalo, Messenger giả mạo nhân sự, kế toán: công an Gia Lai cảnh báo bẫy chiếm tài khoản',
+    description: 'Ngày 04/12/2026, Công an xã Bình Hiệp, tỉnh Gia Lai cảnh báo chiêu lừa đảo “tra cứu thưởng Tết” trên không gian mạng: đối tượng thu thập thông tin công khai của doanh nghiệp, dựng tài khoản, website, nhóm giả mạo phòng nhân sự, kế toán hoặc công đoàn, gửi link yêu cầu kiểm tra mức thưởng, đăng ký quà, cập nhật thông tin nhận tiền, rồi đòi mật khẩu, mã OTP, cài ứng dụng lạ, chia sẻ màn hình hoặc chuyển trước phí kích hoạt nhận thưởng. Bài này ghi lại đúng cảnh báo chính thức, tách riêng phân tích của Crisis Shield về vì sao tin nhắn nội bộ giả mạo nguy hiểm hơn tin nhắn người lạ, và cách doanh nghiệp chặn đường lan truyền trong nhóm nhân viên.',
+    excerpt: 'Tin nhắn đúng tên công ty, đúng tên cán bộ nhân sự, đúng mùa thưởng Tết — nhưng đường link không thuộc doanh nghiệp của bạn. Kiểm tra kênh gửi trước khi kiểm tra mức thưởng.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/link-tra-cuu-thuong-tet-zalo-messenger-gia-mao-nhan-su-chiem-tai-khoan.svg',
+    keywords: ['tra cứu thưởng tết lừa đảo zalo messenger', 'link giả mạo nhân sự kế toán thưởng tết', 'giả mạo công đoàn doanh nghiệp chiếm tài khoản', 'phí kích hoạt nhận thưởng tết lừa đảo', 'công an gia lai cảnh báo thưởng tết'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bị hack'],
+    intro: [
+      'Ngày 04/12/2026, Công an xã Bình Hiệp, tỉnh Gia Lai phát cảnh báo về chiêu trò lừa đảo “tra cứu thưởng Tết” trên không gian mạng, được đăng trên Cổng thông tin điện tử Công an tỉnh Gia Lai và báo chí đăng lại ngày 05 và 06/12/2026. Điểm đáng chú ý theo cơ quan công an: đối tượng không yêu cầu chuyển tiền ngay từ đầu, mà tạo ra thông tin có vẻ hợp lý, gắn với quyền lợi thiết thực của người lao động — một đường link gửi đến đúng thời điểm cuối năm, kèm nội dung “đã có danh sách thưởng”, “kiểm tra khoản tiền được nhận” hay “xác nhận thông tin nhận quà Tết”.',
+      'Cuối năm là lúc nhiều cơ quan, doanh nghiệp tổng kết, công bố lương, thưởng Tết và chính sách chăm lo người lao động, nên một thông báo thưởng đến qua Zalo hay Messenger rất dễ được tin là thật. Bài viết dưới đây ghi lại đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield: vì sao thông tin công khai của doanh nghiệp đủ để dựng một kênh nội bộ giả mạo thuyết phục, và doanh nghiệp cần làm gì trước khi nhân viên của mình trở thành mắt xích phát tán tiếp theo.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an xã Bình Hiệp, tỉnh Gia Lai công bố ngày 04/12/2026',
+        bullets: [
+          'Đối tượng chủ động tìm kiếm thông tin về doanh nghiệp, cơ quan, đơn vị trên mạng xã hội và các nguồn công khai để nắm tên gọi, hình ảnh nhận diện, thông tin liên hệ, thậm chí tên một số cán bộ phụ trách nhân sự, kế toán.',
+          'Từ những dữ liệu đó, đối tượng xây dựng tài khoản, website hoặc nhóm trao đổi giả mạo, khiến người nhận lầm tưởng đây là kênh thông tin chính thức của nơi mình đang làm việc.',
+          'Chúng phát tán thông báo giả dưới danh nghĩa phòng nhân sự, phòng kế toán hoặc công đoàn, yêu cầu người lao động truy cập đường link để kiểm tra mức thưởng, đăng ký quà tặng, cập nhật thông tin nhận tiền.',
+          'Khi truy cập, người lao động có thể bị dẫn đến trang web giả mạo có giao diện tương tự hệ thống nội bộ, yêu cầu nhập số điện thoại, mật khẩu email, tài khoản mạng xã hội, số căn cước công dân hoặc thông tin ngân hàng.',
+          'Sau khi có thông tin ban đầu, đối tượng tiếp tục đưa ra nhiều lý do để yêu cầu cung cấp mã OTP, mã xác thực, cài đặt ứng dụng lạ hoặc bật chức năng chia sẻ màn hình điện thoại. Một số trường hợp còn bị yêu cầu chuyển trước tiền với lý do thanh toán phí xác nhận hồ sơ, phí kích hoạt tài khoản nhận thưởng — thực chất là chiếm quyền kiểm soát thiết bị, tài khoản hoặc chiếm đoạt tiền trong tài khoản ngân hàng.',
+          'Sau khi chiếm được tài khoản Zalo, Facebook hoặc email, đối tượng dùng danh tính người bị hại nhắn tin cho đồng nghiệp, người thân, gửi đường link độc hại hoặc đưa ra thông báo giả khác, khiến lừa đảo lan rộng, đặc biệt trong các nhóm công nhân, người lao động đông thành viên. Cảnh báo là khuyến cáo phòng ngừa, không công bố số nạn nhân hay thiệt hại cụ thể.',
+        ],
+      },
+      {
+        heading: 'Dấu hiệu đáng nghi và khuyến cáo chính thức',
+        bullets: [
+          'Thông báo được gửi từ tài khoản cá nhân không rõ danh tính; đường link không thuộc tên miền chính thức của cơ quan, doanh nghiệp.',
+          'Yêu cầu xác nhận ngay trong thời gian ngắn, đe dọa không thực hiện sẽ mất quyền lợi; yêu cầu cung cấp mật khẩu, mã OTP hoặc chuyển tiền trước để được nhận thưởng.',
+          'Chỉ tiếp nhận thông tin lương, thưởng, phúc lợi từ lãnh đạo, bộ phận nhân sự, kế toán, tổ chức công đoàn hoặc các kênh thông tin chính thức của cơ quan, doanh nghiệp nơi mình làm việc.',
+          'Không tùy tiện nhấn đường link gửi qua tin nhắn, mạng xã hội hoặc email khi chưa xác định được nguồn gửi; không đăng nhập tài khoản cá nhân trên website không rõ nguồn gốc.',
+          'Tuyệt đối không cung cấp mật khẩu, mã OTP, mã xác thực ngân hàng cho bất kỳ cá nhân nào; không cài ứng dụng lạ, không cho phép người khác điều khiển hoặc truy cập từ xa vào điện thoại.',
+          'Không chuyển tiền dưới bất kỳ hình thức nào để được nhận thưởng, nhận quà hoặc xác nhận quyền lợi khi chưa kiểm tra, xác minh với đơn vị phụ trách. Khi phát hiện tài khoản, trang web, thông báo giả mạo, cảnh báo cho người thân, đồng nghiệp và thông tin đến cơ quan công an.',
+          'Nếu đã truy cập đường link giả mạo hoặc cung cấp thông tin cá nhân: nhanh chóng thay đổi mật khẩu, kiểm tra và đăng xuất các phiên đăng nhập bất thường, liên hệ ngân hàng để áp dụng biện pháp bảo vệ tài khoản; nếu bị chiếm đoạt tài sản, lưu giữ thông tin, chứng cứ và trình báo ngay cơ quan công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: tin nhắn “nội bộ” giả mạo nguy hiểm ở chỗ nào',
+        bullets: [
+          'Niềm tin được mượn từ chính doanh nghiệp của bạn. Một tin nhắn trúng thưởng từ người lạ khiến người nhận đề phòng, nhưng thông báo mang logo công ty, đúng tên cán bộ nhân sự, đúng thời điểm xét thưởng thì đi qua lớp đề phòng đó. Cảnh báo của Công an tỉnh Gia Lai cho thấy nguyên liệu dựng kênh giả đều là thông tin công khai — tên gọi, hình ảnh nhận diện, thông tin liên hệ, tên cán bộ phụ trách — nên việc tin nhắn “biết đúng” thông tin công ty không chứng minh được nó do công ty gửi.',
+          'Mục tiêu đầu tiên không phải tiền mà là tài khoản. Chuỗi yêu cầu đi từ nhẹ đến nặng: nhập thông tin để tra cứu, rồi mã OTP để xác thực, rồi cài ứng dụng hoặc chia sẻ màn hình, cuối cùng mới là phí kích hoạt. Mỗi bước trông nhỏ và hợp lý trong bối cảnh nhận thưởng, nhưng cộng lại là quyền kiểm soát thiết bị, email, Zalo, Facebook và ngân hàng. Người lao động thường chỉ nhận ra khi tài khoản của mình đã bị dùng để nhắn cho đồng nghiệp.',
+          'Một nạn nhân trở thành kênh phát tán đáng tin nhất. Khi tài khoản của một nhân viên bị chiếm, thông báo giả tiếp theo đến từ đúng đồng nghiệp thật, trong đúng nhóm làm việc thật. Đây là lý do cảnh báo nhấn mạnh nguy cơ lan rộng trong nhóm đông thành viên: tốc độ lan truyền không còn phụ thuộc vào kẻ gian, mà vào niềm tin nội bộ. Chặn được mắt xích đầu tiên — một người dừng lại xác minh với nhân sự qua kênh quen thuộc — là chặn cả chuỗi.',
+          'Phép kiểm tra quyết định nằm ở kênh, không nằm ở nội dung. Logo, tên cán bộ, mức thưởng nghe hợp lý đều sao chép được; thứ khó giả mạo là kênh chính thức bạn đã dùng từ trước: số điện thoại nhân sự đã lưu, nhóm nội bộ cũ, bảng thông báo tại nơi làm việc, tên miền doanh nghiệp. Nhận được link thưởng Tết, hãy tự liên hệ nhân sự hoặc kế toán qua kênh cũ để hỏi một câu duy nhất: công ty có gửi thông báo này không. Đừng trả lời, đừng bấm link trong chính tin nhắn đáng nghi để “xác minh”, vì đầu bên kia vẫn là đối tượng.',
+        ],
+      },
+      {
+        heading: 'Doanh nghiệp và người lao động nên làm gì ngay trong mùa thưởng Tết',
+        bullets: [
+          'Doanh nghiệp công bố trước một kênh duy nhất cho thông tin lương, thưởng, quà Tết và cam kết rõ: không gửi link tra cứu qua tài khoản cá nhân, không yêu cầu nhân viên nhập mật khẩu, mã OTP, không thu phí kích hoạt hay phí xác nhận nhận thưởng. Thông báo này cần đến trước khi tin nhắn giả đến, vì sau khi nhân viên đã bấm link, cảnh báo chỉ còn là xử lý hậu quả.',
+          'Rà soát thông tin công khai của doanh nghiệp và cán bộ nhân sự, kế toán trên mạng xã hội: ảnh, chức danh, số điện thoại cá nhân, lịch trình là nguyên liệu dựng kênh giả. Không cần giấu toàn bộ thông tin doanh nghiệp, nhưng cần biết đối tượng có thể biết gì để cảnh báo nhân viên đúng điểm đó.',
+          'Khi phát hiện tài khoản, nhóm hoặc website giả mạo danh nghĩa doanh nghiệp: lưu đường dẫn, ảnh chụp màn hình thông báo, thời gian gửi, danh sách người đã nhận; đăng cảnh báo trên kênh chính thức và trong các nhóm nội bộ thật; báo cáo giả mạo trên nền tảng tương ứng. Nếu một nhân viên đã nhập thông tin hoặc mất tài khoản, ưu tiên đổi mật khẩu từ thiết bị sạch, đăng xuất mọi phiên lạ, bật xác thực hai yếu tố, liên hệ ngân hàng nếu đã lộ thông tin tài chính, và thông báo ngay cho đồng nghiệp rằng tin nhắn từ tài khoản đó không còn đáng tin.',
+          'Người lao động giữ một nguyên tắc dễ nhớ cho cả mùa cuối năm: thưởng thật do doanh nghiệp chi trả theo quy trình đã công bố, không cần bạn đóng phí để được nhận, không cần mã OTP của bạn để xác nhận. Bất kỳ yêu cầu nào ngược lại đều phải dừng và xác minh qua kênh chính thức trước khi làm theo.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo ngày 04/12/2026 của Công an xã Bình Hiệp, tỉnh Gia Lai là khuyến cáo phòng ngừa về một thủ đoạn có thể xảy ra trong mùa thưởng Tết; nguồn tin không công bố vụ việc cụ thể, số nạn nhân hay số tiền thiệt hại, và không khẳng định mọi thông báo thưởng Tết qua Zalo, Messenger đều là giả mạo. Nhiều doanh nghiệp thật sự thông báo phúc lợi qua nhóm nội bộ. Điểm phân biệt nằm ở tổ hợp dấu hiệu: tài khoản gửi không rõ danh tính, đường link ngoài tên miền chính thức, thúc ép xác nhận gấp, đe dọa mất quyền lợi, đòi mật khẩu, mã OTP, cài ứng dụng lạ, chia sẻ màn hình hoặc chuyển tiền trước.',
+          'Crisis Shield không gửi link tra cứu thưởng, không yêu cầu mật khẩu hay mã xác thực của bạn. Nếu doanh nghiệp, thương hiệu của bạn bị giả mạo để gửi thông báo nội bộ giả, lừa nhân viên và khách hàng, chi phí đánh giá hồ sơ khiếu nại giả mạo được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục tài khoản Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'livestream-khui-ngoc-trai-facebook-trung-25-ty-dong-300-trieu-quang-ninh',
     kind: 'tin-tuc',
     publishedAt: '2026-12-21T00:55:00+07:00',
