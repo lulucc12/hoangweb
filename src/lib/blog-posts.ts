@@ -32,6 +32,76 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'lo-lot-150-tai-khoan-he-thong-trong-yeu-luu-mat-khau-trinh-duyet-ma-doc',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-22T02:05:00+07:00',
+    sourceLabel: 'Cảnh báo của Cục An ninh mạng, Bộ Công an ngày 10/12/2026 về vụ lộ lọt 150 tài khoản hệ thống trọng yếu tại TP.HCM, Báo Thanh Niên đăng ngày 10/12/2026',
+    sourceUrl: 'https://thanhnien.vn/cuc-an-ninh-mang-khuyen-cao-sau-vu-lo-lot-150-tai-khoan-tai-tphcm-185261210115034303.htm',
+    title: 'Lộ lọt 150 tài khoản hệ thống trọng yếu ở TP.HCM: Cục An ninh mạng cảnh báo lưu mật khẩu trên trình duyệt, cài phần mềm không rõ nguồn gốc',
+    description: 'Ngày 10/12/2026, Cục An ninh mạng, Bộ Công an cảnh báo 150 tài khoản truy cập hệ thống trọng yếu của TP.HCM cùng 12 tài khoản VPN bị rò rỉ dữ liệu do mã độc trên máy tính người dùng; nguyên nhân ban đầu gồm cài phần mềm không rõ nguồn gốc, mật khẩu đơn giản và lưu mật khẩu trực tiếp trên trình duyệt. Bài này ghi lại đúng cảnh báo chính thức, tách riêng phân tích của Crisis Shield về vì sao cùng thói quen đó khiến quản trị viên Fanpage, BM mất tài khoản mà không cần bấm link lạ.',
+    excerpt: 'Không cần link giả mạo, không cần ai hỏi mã OTP: mã độc trên máy tự lấy mật khẩu đã lưu trong trình duyệt. Đó là cách 150 tài khoản hệ thống trọng yếu bị lộ.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/lo-lot-150-tai-khoan-he-thong-trong-yeu-luu-mat-khau-trinh-duyet-ma-doc.svg',
+    keywords: ['lộ lọt 150 tài khoản hệ thống trọng yếu tphcm', 'cục an ninh mạng cảnh báo lưu mật khẩu trình duyệt', 'mã độc đánh cắp mật khẩu đã lưu chrome', 'phần mềm bẻ khóa chứa mã độc mất facebook', 'quản trị viên fanpage bm bảo mật máy tính'],
+    tags: ['Bị hack', 'Rò rỉ dữ liệu', 'Fanpage', 'BM'],
+    intro: [
+      'Ngày 10/12/2026, Cục An ninh mạng, Bộ Công an đưa ra cảnh báo sau khi cơ quan chức năng phát hiện 150 tài khoản truy cập vào các hệ thống trọng yếu của TP.HCM, cùng 12 tài khoản mạng riêng ảo (VPN) kết nối mạng nội bộ, bị rò rỉ dữ liệu do mã độc xâm nhập trên máy tính người dùng. Báo Thanh Niên đăng cảnh báo này cùng ngày 10/12/2026.',
+      'Điểm đáng chú ý nhất của vụ việc không nằm ở con số 150, mà ở nguyên nhân ban đầu được nêu: thói quen tải, cài phần mềm không rõ nguồn gốc, đặt mật khẩu đơn giản, dễ đoán và lưu trực tiếp mật khẩu đăng nhập trên trình duyệt web. Đây cũng là thói quen phổ biến ở máy tính của quản trị viên Fanpage, chủ BM và người bán hàng online. Bài viết dưới đây ghi lại đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Cục An ninh mạng công bố ngày 10/12/2026',
+        bullets: [
+          'Cơ quan chức năng phát hiện 150 tài khoản truy cập vào các hệ thống trọng yếu của TP.HCM cùng 12 tài khoản VPN kết nối mạng nội bộ bị rò rỉ dữ liệu do mã độc xâm nhập trên máy tính người dùng tại TP.HCM.',
+          'Về cơ cấu, 116 tài khoản thuộc hệ thống cơ sở dữ liệu cán bộ, công chức, viên chức và 34 tài khoản thuộc các hệ thống dùng chung quan trọng như quản lý văn bản, thư điện tử công vụ và văn phòng điện tử.',
+          'Đánh giá bước đầu, nguyên nhân chủ yếu xuất phát từ sự lơ là trong bảo đảm an toàn thông tin của một bộ phận người sử dụng, điển hình là thói quen tải và cài đặt phần mềm không rõ nguồn gốc, đặt mật khẩu đơn giản, dễ đoán hoặc lưu trực tiếp mật khẩu đăng nhập trên trình duyệt web, tạo điều kiện cho mã độc đánh cắp dữ liệu.',
+          'UBND TP.HCM yêu cầu các cơ quan, đơn vị khẩn trương tổng rà soát, kiểm tra và bóc gỡ triệt để mã độc trên toàn bộ máy tính, thiết bị đầu cuối; đồng thời bắt buộc triển khai xác thực đa yếu tố (MFA) và siết chặt quy trình kiểm soát thiết bị truy cập vào mạng công vụ. Người đứng đầu cơ quan, đơn vị chịu trách nhiệm trực tiếp nếu để xảy ra lộ lọt dữ liệu, mất an toàn thông tin do nguyên nhân chủ quan.',
+          'Cảnh báo không công bố danh sách tài khoản bị lộ, tên mã độc hay thiệt hại cụ thể đã xảy ra; đây là thông tin về một sự cố đã được phát hiện kèm khuyến cáo phòng ngừa, không phải kết luận điều tra đầy đủ.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức trong cảnh báo ngày 10/12/2026',
+        bullets: [
+          'Tuyệt đối không lưu trữ mật khẩu quan trọng trên trình duyệt web.',
+          'Không cài đặt phần mềm bẻ khóa hoặc phần mềm không rõ nguồn gốc.',
+          'Sử dụng mật khẩu mạnh, kết hợp thay đổi định kỳ.',
+          'Luôn kích hoạt xác thực hai lớp (2FA/MFA) cho tất cả tài khoản phục vụ công việc lẫn cá nhân.',
+          'Khuyến cáo được Cục An ninh mạng gửi tới cả cán bộ, công chức và người dùng cá nhân, không chỉ riêng cơ quan nhà nước.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao quản trị viên Fanpage, BM cần đọc vụ việc này',
+        paragraphs: [
+          'Phần lớn cảnh báo chiếm tài khoản trên mạng xã hội xoay quanh link giả mạo và mã OTP, tức là nạn nhân phải tự tay nhập thông tin vào trang của kẻ xấu. Vụ lộ lọt 150 tài khoản cho thấy một đường khác lặng lẽ hơn: mã độc nằm sẵn trên máy, đọc kho mật khẩu trình duyệt đã lưu và gửi đi, chủ máy không bấm link lạ, không nhận cuộc gọi nào và cũng không thấy dấu hiệu bất thường cho tới khi tài khoản bị dùng ở nơi khác. Crisis Shield phân tích: với quản trị viên Fanpage, BM, máy tính làm việc thường chứa đúng những mật khẩu giá trị nhất — Facebook giữ quyền quản trị, email khôi phục, tài khoản quảng cáo, ngân hàng, sàn thương mại điện tử — nên một lần cài phần mềm bẻ khóa, bản crack phần mềm thiết kế, kế toán hay công cụ hỗ trợ bán hàng không rõ nguồn gốc có thể mở toàn bộ chuỗi tài khoản đó cùng lúc.',
+          'Điểm thứ hai là thứ tự thiệt hại. Khi mật khẩu email cũng nằm trong trình duyệt bị mã độc đọc, kẻ tấn công không chỉ vào được Facebook mà còn nhận được thư đặt lại mật khẩu, qua mặt được nhiều bước khôi phục của chủ tài khoản. Đó là lý do nhiều hồ sơ bị hack mà Crisis Shield tiếp nhận có chung một mẫu: chủ tài khoản đổi mật khẩu Facebook xong vẫn bị vào lại, vì email hoặc chính máy tính dùng để đổi mật khẩu vẫn còn trong tay đối tượng. Đổi mật khẩu trên máy đã nhiễm mã độc giống như thay khóa trong lúc kẻ trộm vẫn đứng trong nhà.',
+          'Điểm thứ ba là xác thực hai yếu tố không phải tấm khiên tuyệt đối nhưng vẫn là lớp chặn quyết định trong kịch bản này. Mật khẩu bị đánh cắp từ trình duyệt chỉ là một yếu tố; nếu tài khoản Facebook, email đã bật 2FA bằng ứng dụng xác thực hoặc khóa bảo mật, kẻ tấn công có mật khẩu vẫn thiếu mã thứ hai. Ngược lại, tài khoản chưa bật 2FA và dùng chung một mật khẩu đơn giản cho nhiều nơi thì một lần lộ là lộ tất cả — đúng tổ hợp thói quen mà Cục An ninh mạng đã nêu trong cảnh báo.',
+        ],
+      },
+      {
+        heading: 'Việc nên làm ngay trên máy tính đang giữ quyền Fanpage, BM',
+        bullets: [
+          'Xóa mật khẩu quan trọng đã lưu trong trình duyệt (Facebook, email, ngân hàng, tài khoản quảng cáo) và chuyển sang trình quản lý mật khẩu chuyên dụng có mật khẩu chủ mạnh, bật xác thực hai yếu tố cho chính trình quản lý đó.',
+          'Gỡ phần mềm bẻ khóa, phần mềm không rõ nguồn gốc; chỉ cài từ trang chính thức của nhà phát hành hoặc kho ứng dụng chính thống, và quét toàn bộ máy bằng phần mềm diệt mã độc cập nhật mới nhất.',
+          'Bật xác thực hai yếu tố bằng ứng dụng xác thực hoặc khóa bảo mật cho email trước, rồi tới Facebook, tài khoản quảng cáo và ngân hàng; lưu mã khôi phục ở nơi không nằm trên cùng một máy tính.',
+          'Không dùng chung một mật khẩu cho email, Facebook và các dịch vụ khác; mật khẩu email phải là mật khẩu mạnh nhất vì nó là chìa khóa đặt lại mọi tài khoản còn lại.',
+          'Rà soát phiên đăng nhập đang hoạt động trên Facebook và email, đăng xuất mọi thiết bị lạ; kiểm tra lại danh sách quản trị viên Fanpage, người trong BM và gỡ quyền của tài khoản không còn làm việc.',
+          'Nếu máy tính từng cài phần mềm lạ và tài khoản đã có dấu hiệu bị vào trái phép, đổi mật khẩu từ một thiết bị sạch khác, không đổi ngay trên máy nghi nhiễm, và xử lý máy đó trước khi đăng nhập lại các tài khoản quan trọng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo ngày 10/12/2026 là đánh giá bước đầu về nguyên nhân, chưa phải kết luận cuối cùng về toàn bộ sự cố, và cơ quan chức năng không công bố danh sách tài khoản bị lộ để người dân tự kiểm tra. Vì vậy không nên tin bất kỳ trang web, tin nhắn hay dịch vụ nào tự xưng kiểm tra giúp bạn có nằm trong 150 tài khoản bị lộ hay không rồi yêu cầu nhập mật khẩu, mã OTP — đó là cách biến một cảnh báo thật thành mồi lừa đảo mới.',
+          'Crisis Shield không yêu cầu mật khẩu hay mã xác thực của bạn. Nếu Fanpage, BM hoặc tài khoản Facebook của bạn đã bị chiếm quyền, chi phí đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'dich-vu-hack-zalo-facebook-phan-mem-nghe-len-lua-dao-lo-du-lieu', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, bị chiếm quyền' },
+  },
+
+  {
     slug: 'deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan',
     kind: 'tin-tuc',
     publishedAt: '2026-12-21T21:05:00+07:00',
