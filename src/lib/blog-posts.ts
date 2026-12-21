@@ -31,6 +31,66 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'meta-siet-tai-khoan-thanh-thieu-nien-facebook-instagram-xac-dinh-do-tuoi',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-21T16:05:00+07:00',
+    sourceLabel: 'Thông cáo chính thức của Meta trên Meta Newsroom ngày 16/12/2026 về tiêu chuẩn bảo vệ thanh thiếu niên trên Instagram và Facebook tại Mỹ',
+    sourceUrl: 'https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/',
+    title: 'Chính sách Meta siết tài khoản thanh thiếu niên Facebook, Instagram: nhắc nghỉ 15 phút, giới hạn 2 giờ và tăng xác định độ tuổi',
+    description: 'Meta thông báo ngày 16/12/2026 bắt đầu triển khai tại Mỹ các biện pháp bảo vệ thanh thiếu niên trên Instagram và Facebook: nhắc nghỉ sau 15 phút dùng liên tục, phụ huynh khóa bảng tin theo trình tự thời gian, từ tháng 2/2027 thêm giới hạn mặc định 2 giờ mỗi ngày, chế độ đêm, chế độ giờ học, cảnh báo tài khoản phụ và tăng biện pháp xác định độ tuổi. Bài này ghi đúng phạm vi chính thức tại Mỹ, tách riêng phân tích của Crisis Shield về điều phụ huynh và chủ tài khoản khai sai tuổi ở Việt Nam cần hiểu để không bị bất ngờ.',
+    excerpt: 'Meta không chỉ nhắc nghỉ: giới hạn thời gian tính gộp cả Facebook lẫn Instagram, kể cả khi phát hiện nhiều tài khoản, và biện pháp xác định độ tuổi sẽ được tăng thêm.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/meta-siet-tai-khoan-thanh-thieu-nien-facebook-instagram-xac-dinh-do-tuoi.svg',
+    keywords: ['meta tài khoản thanh thiếu niên facebook instagram', 'meta nhắc nghỉ 15 phút giới hạn 2 giờ', 'meta xác định độ tuổi tài khoản khai sai tuổi', 'chính sách meta thanh thiếu niên 16/12/2026', 'facebook chưa đủ tuổi bị đình chỉ'],
+    tags: ['Chính sách Meta', 'Chưa đủ tuổi', 'Đình chỉ 180 ngày'],
+    intro: [
+      'Ngày 16/12/2026, Meta đăng thông cáo trên Meta Newsroom cho biết bắt đầu triển khai các biện pháp bảo vệ mạnh nhất từ trước đến nay cho thanh thiếu niên và phụ huynh trên Instagram và Facebook. Đây là giai đoạn đầu của thỏa thuận tháng 8/2026 giữa Meta với nhóm 52 tổng chưởng lý các bang của Mỹ, và phạm vi công bố lần này là thanh thiếu niên tại Mỹ, chưa phải thông báo áp dụng tại Việt Nam.',
+      'Điểm đáng chú ý không nằm ở một lời nhắc nghỉ giải lao, mà ở hướng đi chung: thời gian sử dụng bị giới hạn mặc định, bảng tin thuật toán có thể bị phụ huynh khóa lại, tài khoản phụ bị cảnh báo cho phụ huynh và biện pháp xác định độ tuổi được tăng thêm. Bài viết dưới đây ghi lại đúng nội dung Meta công bố, rồi tách riêng phần phân tích của Crisis Shield cho phụ huynh, người bán hàng và chủ tài khoản đang khai sai năm sinh.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Meta công bố ngày 16/12/2026',
+        bullets: [
+          'Từ ngày công bố, thanh thiếu niên tại Mỹ bắt đầu nhận nhắc nghỉ lướt nội dung sau mỗi 15 phút sử dụng liên tục Instagram hoặc Facebook, kèm lời nhắc bổ sung khi tổng thời gian dùng trong ngày đạt 60 phút và 90 phút. Lời nhắc yêu cầu dừng lại và quyết định có tiếp tục hay không.',
+          'Phụ huynh dùng công cụ giám sát có thể yêu cầu tài khoản của con chỉ hiển thị bài viết theo trình tự thời gian từ bạn bè và tài khoản đang theo dõi, thay vì nội dung do thuật toán gợi ý, mỗi lần mở ứng dụng. Thanh thiếu niên cũng có thể tự chọn chế độ này làm mặc định.',
+          'Các tính năng trên đang triển khai dần và dự kiến áp dụng đầy đủ cho thanh thiếu niên cùng phụ huynh giám sát tại các bang Mỹ tham gia thỏa thuận vào cuối tháng 12/2026.',
+          'Từ tháng 2/2027, Meta dự kiến thêm giới hạn chặn mặc định 2 giờ mỗi ngày, tính gộp thời gian dùng cả Facebook và Instagram, kể cả khi hệ thống phát hiện một người có nhiều tài khoản; thanh thiếu niên chỉ tắt được giới hạn này khi có sự cho phép của phụ huynh.',
+          'Cùng đợt tháng 2/2027 còn có chế độ đêm chặn mặc định từ 0 giờ đến 6 giờ sáng và tắt thông báo từ 22 giờ đến 7 giờ, chế độ giờ học tắt thông báo đẩy từ 8 giờ đến 15 giờ trong năm học trừ tin nhắn trực tiếp và cảnh báo bảo mật, ẩn mặc định số lượt thích và lượt bày tỏ cảm xúc, mở rộng hạn chế bộ lọc mô phỏng phẫu thuật thẩm mỹ hoặc trang điểm quá mức, và bổ sung biện pháp xác định độ tuổi. Một kiểm toán viên độc lập sẽ kiểm tra và báo cáo việc Meta tuân thủ thỏa thuận cho các bang.',
+          'Meta cũng cho biết phụ huynh sẽ nhận cảnh báo khi hệ thống xác định thanh thiếu niên cố lập thêm tài khoản, thêm thông tin về thời gian sử dụng và thông báo về tương tác với tài khoản có dấu hiệu đáng ngờ. Tin nhắn trực tiếp được loại trừ khỏi giới hạn thời gian, chế độ đêm và chế độ giờ học để thanh thiếu niên vẫn liên lạc được với bạn bè, gia đình, trừ khi phụ huynh chọn chặn toàn bộ ứng dụng trên Instagram.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: ba điểm người dùng Việt Nam cần đọc đúng',
+        paragraphs: [
+          'Điểm thứ nhất là phạm vi. Thông cáo ngày 16/12/2026 nói rõ về thanh thiếu niên tại Mỹ và các bang tham gia thỏa thuận; Meta không công bố trong thông cáo này ngày áp dụng tại Việt Nam. Vì vậy, nếu tài khoản của con bạn ở Việt Nam chưa thấy nhắc nghỉ 15 phút hay giới hạn 2 giờ, điều đó không mâu thuẫn với thông cáo, và ngược lại cũng không nên tin bất kỳ dịch vụ nào rao bán cách tắt giới hạn thanh thiếu niên của Meta khi tính năng còn chưa được công bố cho thị trường Việt Nam.',
+          'Điểm thứ hai là độ tuổi khai báo trở thành dữ kiện vận hành, không còn là ô điền cho xong. Khi giới hạn thời gian, chế độ đêm và quyền giám sát của phụ huynh đều bám vào việc tài khoản có phải của thanh thiếu niên hay không, Meta có lý do vận hành rõ ràng để tăng biện pháp xác định độ tuổi, đúng như thông cáo đã ghi. Crisis Shield phân tích: tài khoản khai năm sinh lớn hơn tuổi thật để né giới hạn, hoặc tài khoản người lớn nhưng giấy tờ, ảnh đại diện, hành vi cho thấy người dùng chưa đủ tuổi, đều là nhóm dễ bị hệ thống yêu cầu xác minh lại nhất khi các biện pháp này mở rộng. Đây là phân tích về hướng rủi ro, không phải khẳng định Meta đã áp dụng biện pháp xác định độ tuổi mới tại Việt Nam.',
+          'Điểm thứ ba là tài khoản phụ không còn là đường vòng lặng lẽ. Giới hạn 2 giờ được tính gộp kể cả khi phát hiện nhiều tài khoản, và phụ huynh được cảnh báo khi thanh thiếu niên cố lập thêm tài khoản. Với người bán hàng, bài học tương tự đã quen thuộc ở các đợt đình chỉ 180 ngày: lập tài khoản mới để né một giới hạn của tài khoản cũ thường làm hồ sơ yếu đi, vì hệ thống xét theo chủ tài khoản và mối liên kết, không xét từng tài khoản rời rạc.',
+        ],
+      },
+      {
+        heading: 'Phụ huynh và chủ tài khoản nên làm gì từ bây giờ',
+        bullets: [
+          'Kiểm tra lại ngày sinh đang khai trên Facebook và Instagram của con: khai đúng tuổi thật giúp tài khoản nhận đúng lớp bảo vệ thanh thiếu niên và tránh bị yêu cầu xác minh tuổi bất ngờ; khai sai năm sinh là nguyên nhân đã gặp trong nhiều hồ sơ đình chỉ vì chưa đủ tuổi.',
+          'Bật công cụ giám sát của Meta nếu gia đình đang dùng, và thống nhất trước với con về giới hạn thời gian, giờ học và giờ ngủ thay vì chờ ứng dụng tự chặn; tính năng chỉ hỗ trợ, không thay được thỏa thuận trong nhà.',
+          'Không mua, thuê hay mượn tài khoản người lớn cho trẻ vị thành niên dùng để né giới hạn: tài khoản đó mang danh tính và giấy tờ của người khác, khi bị khóa hoặc yêu cầu xác minh thì gia đình gần như không có hồ sơ hợp lệ để kháng nghị.',
+          'Nếu tài khoản đã bị đình chỉ vì nghi chưa đủ tuổi hoặc khai sai năm sinh, chuẩn bị giấy tờ chứng minh tuổi thật và kháng nghị qua kênh chính thức trong ứng dụng; không gửi giấy tờ, mật khẩu hay mã xác thực cho người lạ hứa mở khóa nhanh.',
+          'Chủ Fanpage, nhóm bán hàng có quản trị viên trẻ tuổi nên rà soát lại quyền quản trị: đừng để tài khoản duy nhất giữ Fanpage là tài khoản khai sai tuổi hoặc tài khoản phụ không rõ chủ, vì khi tài khoản đó bị giới hạn hay đình chỉ, cả kênh bán hàng mất người điều hành.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thông cáo của Meta là cam kết triển khai tại Mỹ theo thỏa thuận với các bang; mốc tháng 2/2027 là kế hoạch Meta công bố, chưa phải tính năng đã có mặt trên mọi tài khoản, và thông cáo không nêu lịch áp dụng cho Việt Nam. Hiệu quả thật của nhắc nghỉ, giới hạn 2 giờ và xác định độ tuổi còn chờ kiểm toán độc lập và số liệu sau triển khai, nên không nên kết luận trước rằng các biện pháp này đã giải quyết được vấn đề nghiện mạng xã hội ở thanh thiếu niên.',
+          'Crisis Shield không bán tài khoản người lớn, không nhận khai gian tuổi và không yêu cầu mật khẩu hay mã xác thực của bạn. Nếu tài khoản của bạn hoặc của con bạn đã bị đình chỉ vì chưa đủ tuổi, khai sai năm sinh, chi phí đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-chua-du-tuoi-khai-sai-nam-sinh', 'meta-xoa-vinh-vien-ho-so-phu-facebook-chuyen-quyen-nhom-fanpage', 'meta-cam-ket-khang-nghi-15-ngay-canada-tai-khoan-bi-hack-vo-hieu-hoa'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ' },
+  },
+
 
   {
     slug: 'hoi-nhom-san-ma-giam-gia-san-sale-0-dong-lua-dao-chiem-tai-khoan',
@@ -1752,7 +1812,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
+    related: ['khoi-phuc-tai-khoan-facebook-bi-khoa', 'facebook-dinh-chi-180-ngay-khang-nghi', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
     serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
   },
   {
@@ -1890,7 +1950,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khoa-facebook-282-956-la-gi', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
+    related: ['khoi-phuc-tai-khoan-facebook-bi-khoa', 'facebook-dinh-chi-180-ngay-khang-nghi', 'khoa-facebook-282-956-la-gi', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
     serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
   },
   {
@@ -2010,7 +2070,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'khang-nghi-facebook-dang-cho-xet-duyet-bao-lau', 'khoa-facebook-282-956-la-gi'],
+    related: ['khoi-phuc-tai-khoan-facebook-bi-khoa', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'khang-nghi-facebook-dang-cho-xet-duyet-bao-lau', 'khoa-facebook-282-956-la-gi'],
   },
   {
     slug: 'facebook-bi-hack-doi-email-so-dien-thoai',
@@ -3019,7 +3079,7 @@ export const blogPosts: BlogPost[] = [
         ],
       },
     ],
-    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
+    related: ['khoi-phuc-tai-khoan-facebook-bi-khoa', 'facebook-dinh-chi-180-ngay-khang-nghi', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao'],
     serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa' },
   },
   {
@@ -3576,21 +3636,74 @@ export const blogPosts: BlogPost[] = [
 export const legacyPosts: BlogPost[] = [
   {
     slug: 'khoi-phuc-tai-khoan-facebook-bi-khoa',
-    publishedAt: '2026-07-20T00:00:00+07:00',
-    title: 'Facebook bị vô hiệu hóa, đình chỉ 180 ngày: cách kháng nghị đúng kênh',
-    description: 'Hướng dẫn xử lý tài khoản Facebook bị khóa, bị hack hoặc mất quyền truy cập bằng quy trình chuẩn và bằng chứng hợp lệ.',
-    excerpt: 'Hướng dẫn bước cốt lõi để khôi phục tài khoản Facebook khi bị khóa, bị chiếm quyền hoặc mất quyền truy cập.',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-21T15:40:00+07:00',
+    title: 'Cách lấy lại tài khoản Facebook bị khóa 180 ngày (cập nhật 21/12/2026)',
+    description: 'Cách lấy lại tài khoản Facebook bị khóa, đình chỉ 180 ngày: 180 ngày là hạn kháng nghị, không phải thời gian chờ mở khóa. Các bước kháng nghị đúng kênh chính thức, giấy tờ cần khớp gì, lỗi làm mất cơ hội và giới hạn thật.',
+    excerpt: '180 ngày không phải án chờ mở khóa — đó là hạn cuối để bạn kháng nghị. Còn đếm ngược trên màn hình là còn cửa; việc quyết định là gửi đúng một lần, giấy tờ khớp thông tin tài khoản.',
     category: 'Khôi phục tài khoản',
-    readTime: '7 phút',
+    readTime: '8 phút',
     image: '/article-images/khoi-phuc-tai-khoan-facebook-bi-khoa.svg',
-    keywords: ['facebook bị vô hiệu hóa', 'khôi phục tài khoản facebook'],
-    tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa'],
-    intro: ['Tài khoản Facebook bị khóa đột ngột, bị hack hoặc mất quyền truy cập khiến bạn không thể đăng nhập và liên lạc với khách hàng. Bài này tóm tắt quy trình cốt lõi; trường hợp đình chỉ 180 ngày, hãy đọc bài chuyên sâu về kháng nghị trong hạn.'],
-    sections: [
-      { heading: 'Quy trình cốt lõi', bullets: ['Xác minh danh tính và thu thập bằng chứng: email, số điện thoại liên kết, giấy tờ tùy thân, ảnh màn hình lỗi đăng nhập.', 'Soạn hồ sơ khôi phục đúng nguyên nhân, bằng chứng và yêu cầu hỗ trợ qua kênh chính thức.', 'Theo dõi phản hồi, bổ sung thông tin khi nền tảng yêu cầu và chờ quyết định cuối cùng từ Meta.'] },
-      { heading: 'Giới hạn thật', paragraphs: ['Quyết định cuối cùng thuộc về Meta, không đơn vị nào cam kết chắc chắn khôi phục được. Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn; chi phí hỗ trợ được báo riêng qua tin nhắn sau khi đánh giá tình trạng tài khoản.'] },
+    keywords: ['cách lấy lại tài khoản facebook bị khóa 180 ngày', 'facebook bị khóa 180 ngày', 'lấy lại facebook bị đình chỉ 180 ngày', 'kháng nghị facebook 180 ngày', 'facebook bị vô hiệu hóa'],
+    tags: ['Đình chỉ 180 ngày', 'Vô hiệu hóa', 'Kháng nghị'],
+    intro: [
+      'Trả lời ngay: cách lấy lại tài khoản Facebook bị khóa 180 ngày là kháng nghị ngay trên màn hình thông báo khi đăng nhập, trong thời gian đếm ngược còn hiện trên màn hình. Hiểu đúng một điểm này quyết định gần như toàn bộ kết quả: 180 ngày không phải thời gian tài khoản bị khóa rồi tự mở lại, mà là hạn cuối để bạn yêu cầu Meta xem xét lại. Hết hạn đó mà chưa kháng nghị, hoặc kháng nghị bị từ chối sau khi rà soát, tài khoản có thể bị vô hiệu hóa vĩnh viễn.',
+      'Nhiều hướng dẫn cũ trên mạng vẫn khuyên chờ hết 180 ngày, gửi biểu mẫu rời rạc, đổi giao diện mbasic hay đổi ngôn ngữ để “lách” màn hình khóa. Những mẹo đó không còn đúng quy trình hiện tại và có thể làm bạn mất nốt cơ hội còn lại. Bài này, cập nhật ngày 21/12/2026, đi đúng một đường: đọc màn hình thông báo, chuẩn bị giấy tờ khớp thông tin, kháng nghị một lần cho đúng, rồi theo dõi kết quả.',
     ],
-    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'khoa-facebook-282-956-la-gi'],
+    sections: [
+      {
+        heading: 'Bước 1: Đăng nhập trên thiết bị quen và đọc kỹ màn hình thông báo',
+        paragraphs: [
+          'Dùng đúng điện thoại hoặc máy tính bạn vẫn dùng Facebook trước đây, trên mạng quen thuộc, không bật VPN. Đăng nhập và chụp lại toàn bộ màn hình thông báo: lý do đình chỉ, số ngày còn lại để kháng nghị và các nút lựa chọn. Số ngày trên màn hình của bạn mới là căn cứ thật, vì thời hạn có thể khác nhau tùy trường hợp và khu vực.',
+          'Nếu màn hình còn nút kháng nghị, phản đối quyết định hoặc yêu cầu xem xét lại, bạn đang còn cửa. Nếu chỉ còn nút đăng xuất và không có lựa chọn kháng nghị nào, hãy kiểm tra thêm email liên kết và ứng dụng Facebook bản mới nhất trước khi tin bất kỳ biểu mẫu lạ nào được chia sẻ trên mạng.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Chuẩn bị giấy tờ khớp thông tin tài khoản trước khi bấm',
+        bullets: [
+          'Một giấy tờ tùy thân do cơ quan nhà nước cấp — căn cước công dân, hộ chiếu hoặc bằng lái xe — còn hiệu lực, chụp rõ đủ bốn góc trên nền phẳng, không lóa sáng, không cắt mất thông tin.',
+          'Họ tên trên giấy tờ phải khớp tên hiển thị trên tài khoản; ngày sinh trên tài khoản nên khớp giấy tờ. Lệch tên, lệch ngày sinh hoặc dùng tên biệt danh không có trên giấy tờ là lý do rớt kiểm tra rất thường gặp.',
+          'Nếu hệ thống yêu cầu video selfie: khuôn mặt rõ trong khung hình, đủ sáng, không đeo khẩu trang hay kính râm, xoay đầu đúng hướng dẫn trên màn hình, quay một mạch không cắt ghép.',
+          'Không dùng ảnh chụp lại màn hình, ảnh đã chỉnh sửa hay giấy tờ của người khác. Giấy tờ không thật không những bị từ chối mà còn có thể làm mất cơ hội kháng nghị.',
+          'Mất số điện thoại hoặc không vào được email liên kết thì xử lý riêng theo đúng tình trạng đó, đừng mượn số của người khác để nhận mã.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Kháng nghị một lần, hoàn tất một mạch',
+        paragraphs: [
+          'Bấm nút kháng nghị ngay trên màn hình thông báo và hoàn tất mọi bước kiểm tra bảo mật, mã xác nhận, video selfie hoặc tải giấy tờ trong một lần ngồi, không bỏ dở giữa chừng. Đây là kênh chính thức duy nhất cần dùng; không có biểu mẫu riêng nào ngoài màn hình này giúp hồ sơ được ưu tiên hơn.',
+          'Nếu có ô trình bày, viết ngắn gọn và đúng sự thật: tài khoản là của bạn, bạn cho rằng quyết định chưa đúng ở điểm nào, và bạn đề nghị xem xét lại. Không sao chép văn mẫu dài trên mạng, không khai thêm tình tiết không có thật. Gửi xong, chụp lại màn hình xác nhận và theo dõi email liên kết, kể cả mục thư rác.',
+          'Trong lúc chờ, đừng gửi thêm nhiều hồ sơ trùng lặp với thông tin mâu thuẫn nhau. Mỗi lần gửi lại không làm hồ sơ được xét nhanh hơn, mà có thể khiến quy trình rối thêm.',
+        ],
+      },
+      {
+        heading: 'Những lỗi làm mất cơ hội lấy lại tài khoản',
+        bullets: [
+          'Hiểu 180 ngày là thời gian chờ, để đếm ngược chạy hết mới bắt đầu xử lý.',
+          'Đăng nhập từ thiết bị lạ, mạng lạ hoặc bật VPN khiến hệ thống nghi ngờ thêm ngay lúc xác minh danh tính.',
+          'Giấy tờ lệch tên, lệch ngày sinh so với tài khoản; ảnh mờ, lóa, cắt mất góc.',
+          'Đưa mật khẩu, mã xác thực cho người lạ “làm hộ” — không ai cần mật khẩu của bạn để kháng nghị, và đưa ra là mất luôn quyền kiểm soát.',
+          'Tạo tài khoản mới cùng thông tin trong lúc tài khoản cũ đang bị đình chỉ, khiến hệ thống đánh giá thêm về hành vi lách hạn chế.',
+          'Tin lời cam kết mở khóa chắc chắn trong vài giờ và chuyển tiền cọc trước.',
+        ],
+      },
+      {
+        heading: 'Đã quá hạn 180 ngày hoặc kháng nghị bị từ chối thì sao?',
+        paragraphs: [
+          'Khi đếm ngược đã hết hoặc Meta đã rà soát và giữ nguyên quyết định, cửa kháng nghị thông thường coi như đóng và khả năng lấy lại tài khoản rất thấp, đặc biệt với vi phạm nghiêm trọng. Lúc này việc nên làm là kiểm tra xem còn lựa chọn tải dữ liệu của bạn xuống hay không, rà soát các tài sản liên kết như Fanpage, nhóm, tài khoản quảng cáo để chuyển quyền quản trị sang tài khoản còn hoạt động, và dừng mọi khoản chi cho lời hứa mở khóa chắc chắn.',
+          'Ngược lại, nếu bạn còn trong hạn mà giấy tờ chưa khớp, chưa đủ tuổi trên giấy tờ, hoặc không thấy nút kháng nghị, mỗi tình trạng có cách chuẩn bị riêng trong cụm bài đình chỉ 180 ngày của Crisis Shield liên kết ở cuối bài này. Đọc đúng tình trạng của mình trước khi bấm gửi là cách giữ cơ hội tốt nhất.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước khi bắt đầu',
+        paragraphs: [
+          'Quyết định cuối cùng thuộc về Meta. Không đơn vị nào cam kết chắc chắn lấy lại được tài khoản, cũng không ai kéo dài được hạn kháng nghị thay bạn. Việc làm được — và đáng làm — là chuẩn bị hồ sơ đúng, đủ, khớp thông tin và nộp đúng kênh chính thức ngay từ lần đầu.',
+          'Crisis Shield không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn. Nếu bạn cần đội ngũ rà soát tình trạng và hồ sơ trước khi gửi, chi phí hỗ trợ được báo riêng qua tin nhắn sau khi đánh giá tình trạng tài khoản, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'facebook-dinh-chi-180-ngay-khong-thay-nut-khang-nghi', 'facebook-dinh-chi-180-ngay-da-qua-han-con-lam-duoc-gi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
   },
   {
     slug: 'xu-ly-thong-tin-tieu-cuc-fb',
