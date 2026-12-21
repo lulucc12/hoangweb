@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Deepfake gọi video giả mạo người thân trên Facebook Zalo công an cảnh báo thấy mặt nghe đúng giọng vẫn chưa đủ để chuyển tiền">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#450a0a"/><stop offset=".55" stop-color="#991b1b"/><stop offset="1" stop-color="#1c0a0a"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="105" cy="610" r="185" fill="#fca5a5" opacity=".14"/><circle cx="1115" cy="70" r="165" fill="#fbbf24" opacity=".13"/>
+<rect x="370" y="32" width="460" height="54" rx="27" fill="#fbbf24"/>
+<text x="600" y="69" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="900" fill="#451a03">CẢNH BÁO CÔNG AN 08/12/2026</text>
+<text x="600" y="146" text-anchor="middle" font-family="Arial, sans-serif" font-size="50" font-weight="900" fill="#ffffff">DEEPFAKE GỌI VIDEO</text>
+<text x="600" y="192" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#fecaca">Giả mặt, giả giọng người thân trên Facebook · Zalo</text>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="120" y="238" width="300" height="252" rx="30" fill="#ffffff" opacity=".97"/>
+<circle cx="270" cy="330" r="52" fill="#991b1b"/>
+<path d="M 185 462 a 85 62 0 0 1 170 0 Z" fill="#991b1b"/>
+<rect x="150" y="300" width="240" height="9" fill="#fbbf24" opacity=".9"/>
+<rect x="150" y="356" width="240" height="9" fill="#fbbf24" opacity=".9"/>
+<text x="270" y="540" font-size="29" font-weight="900" fill="#ffffff">THẤY MẶT QUEN</text>
+<text x="270" y="576" font-size="21" font-weight="700" fill="#fecaca">khẩu hình có thể không khớp tiếng</text>
+<rect x="450" y="238" width="300" height="252" rx="30" fill="#ffffff" opacity=".97"/>
+<g fill="#991b1b"><rect x="515" y="330" width="20" height="70" rx="10"/><rect x="555" y="300" width="20" height="130" rx="10"/><rect x="595" y="322" width="20" height="86" rx="10"/><rect x="635" y="288" width="20" height="154" rx="10"/><rect x="675" y="318" width="20" height="94" rx="10"/></g>
+<text x="600" y="540" font-size="29" font-weight="900" fill="#ffffff">NGHE ĐÚNG GIỌNG</text>
+<text x="600" y="576" font-size="21" font-weight="700" fill="#fecaca">giọng nói cũng dựng được bằng AI</text>
+<rect x="780" y="238" width="300" height="252" rx="30" fill="#fbbf24"/>
+<text x="930" y="356" font-size="74" font-weight="900" fill="#450a0a">DỪNG</text>
+<text x="930" y="424" font-size="30" font-weight="900" fill="#7f1d1d">NGẮT CUỘC GỌI</text>
+<text x="930" y="540" font-size="29" font-weight="900" fill="#ffffff">XÁC MINH KÊNH KHÁC</text>
+<text x="930" y="576" font-size="21" font-weight="700" fill="#fecaca">gọi lại số điện thoại đã lưu</text>
+</g>
+<text x="600" y="640" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="700" fill="#fee2e2">Video call giống người quen chưa chắc người gọi là người quen</text>
+</svg>

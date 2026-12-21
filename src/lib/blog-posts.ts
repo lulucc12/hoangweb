@@ -32,6 +32,76 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-21T21:05:00+07:00',
+    sourceLabel: 'Cảnh báo chính thức của Công an xã Đại Phước, tỉnh Đồng Nai, đăng ngày 08/12/2026 về thủ đoạn dùng AI, deepfake giả mạo người thân qua cuộc gọi video',
+    sourceUrl: 'https://daiphuoc.dongnai.gov.vn/vi/news/an-ninh-quoc-phong/cong-an-xa-dai-phuoc-canh-bao-thu-doan-lua-dao-gia-mao-nguoi-than-qua-cuoc-goi-video-1947.html',
+    title: 'Deepfake gọi video giả mạo người thân trên Facebook, Zalo: công an cảnh báo thấy mặt, nghe đúng giọng vẫn chưa đủ để chuyển tiền',
+    description: 'Công an xã Đại Phước, tỉnh Đồng Nai cảnh báo ngày 08/12/2026: sau khi chiếm quyền tài khoản Facebook, Zalo, đối tượng khai thác ảnh, video, giọng nói công khai của chủ tài khoản, dùng AI và deepfake dựng hình ảnh, âm thanh giống người thật rồi gọi video cho người thân, bạn bè, dựng tình huống khẩn cấp để yêu cầu chuyển tiền. Bài này ghi lại đúng cảnh báo chính thức, tách riêng phân tích của Crisis Shield về vì sao gọi video không còn là bước xác minh cuối cùng, và quy trình dừng lại, ngắt cuộc gọi, xác minh qua kênh khác trước khi quyết định.',
+    excerpt: 'Cuộc gọi video hiện đúng khuôn mặt, đúng giọng người thân — nhưng cả hai đều có thể là deepfake dựng từ chính tài khoản đã bị chiếm quyền.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan.svg',
+    keywords: ['deepfake gọi video giả mạo người thân', 'giả giọng người thân vay tiền zalo facebook', 'công an cảnh báo deepfake video call 08/12/2026', 'chiếm tài khoản facebook dựng video giả', 'xác minh người thân gọi video chuyển tiền'],
+    tags: ['Lừa đảo', 'Bị hack', 'Deepfake'],
+    intro: [
+      'Ngày 08/12/2026, Công an xã Đại Phước, tỉnh Đồng Nai đăng cảnh báo về thủ đoạn lừa đảo dùng trí tuệ nhân tạo (AI) và deepfake để giả mạo hình ảnh, giọng nói của người thân, bạn bè qua cuộc gọi video nhằm chiếm đoạt tài sản. Đây là cảnh báo phòng ngừa của cơ quan công an địa phương, không công bố số vụ việc hay số tiền thiệt hại cụ thể.',
+      'Điểm khác với kiểu nhắn tin vay tiền quen thuộc nằm ở bước xác minh mà nhiều gia đình vẫn tin nhất: gọi video để nhìn mặt, nghe giọng. Theo cảnh báo, chính khuôn mặt và giọng nói trong cuộc gọi cũng có thể được làm giả bằng công nghệ, nên thấy mặt quen, nghe giọng quen không còn đủ để kết luận người đang gọi là người thân thật. Bài viết dưới đây ghi lại đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an xã Đại Phước công bố ngày 08/12/2026',
+        bullets: [
+          'Sau khi chiếm quyền sử dụng tài khoản Facebook, Zalo hoặc nền tảng mạng xã hội khác, đối tượng khai thác hình ảnh, video, giọng nói được công khai trên Internet hoặc lấy từ chính tài khoản bị chiếm đoạt, kết hợp công nghệ AI, deepfake và các công cụ giả mạo để tạo dựng hình ảnh, âm thanh giống người thật.',
+          'Tiếp đó, đối tượng dùng tài khoản bị chiếm quyền hoặc tài khoản giả mạo gọi video cho người thân, bạn bè của chủ tài khoản, tạo tình huống khẩn cấp như bị tai nạn, cần tiền cấp cứu, gặp sự cố khi đi công tác, ở sân bay hoặc cần tiền thanh toán công việc gấp. Hình ảnh, giọng nói có vẻ quen thuộc cộng với tâm lý lo lắng khiến nạn nhân dễ mất cảnh giác và nhanh chóng chuyển tiền theo yêu cầu.',
+          'Dấu hiệu cần cảnh giác gồm: khuôn mặt biểu hiện thiếu tự nhiên, chuyển động bất thường hoặc khẩu hình không khớp với âm thanh; cuộc gọi thường ngắn, người gọi viện lý do mạng yếu, hết pin hoặc né tránh việc xác minh; liên tục tạo áp lực yêu cầu chuyển tiền ngay; yêu cầu giữ bí mật, không gọi cho người khác; thông tin tài khoản nhận tiền không phù hợp với người đang liên hệ; né tránh câu hỏi xác minh về thông tin cá nhân, kỷ niệm chung.',
+          'Cảnh báo nhấn mạnh các dấu hiệu hình ảnh, âm thanh không phải căn cứ duy nhất để xác định một cuộc gọi có dùng deepfake hay không, vì vậy cần chủ động kiểm chứng danh tính người liên hệ bằng phương thức độc lập thay vì chỉ dựa vào cảm nhận khi quan sát cuộc gọi.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức trong cảnh báo ngày 08/12/2026',
+        bullets: [
+          'Bình tĩnh, không chuyển tiền ngay: khi nhận cuộc gọi video từ người thân, bạn bè yêu cầu chuyển tiền khẩn cấp, dừng lại để kiểm tra, tuyệt đối không vội làm theo khi chưa xác minh rõ danh tính.',
+          'Chủ động liên hệ qua kênh khác: ngắt cuộc gọi và gọi trực tiếp vào số điện thoại đã lưu từ trước hoặc dùng một phương thức liên lạc khác để xác nhận; không chỉ gọi lại qua chính tài khoản đang có dấu hiệu bị chiếm quyền kiểm soát.',
+          'Đặt câu hỏi xác minh bằng thông tin cá nhân, sự việc hoặc kỷ niệm riêng mà chỉ người thân thật mới biết; không dùng thông tin đã công khai trên mạng xã hội làm căn cứ duy nhất.',
+          'Kiểm tra kỹ tên người thụ hưởng, số tài khoản, ngân hàng và nội dung chuyển tiền; tài khoản mang tên người thân cũng chưa đủ chứng minh người đang yêu cầu chuyển tiền là chính chủ.',
+          'Bảo vệ tài khoản cá nhân: hạn chế công khai hình ảnh, video và thông tin cá nhân không cần thiết; không cung cấp mật khẩu, mã OTP, mã xác thực cho người khác; bật xác thực hai yếu tố cho tài khoản mạng xã hội.',
+          'Nếu phát hiện tài khoản người thân có dấu hiệu bị chiếm quyền, báo ngay cho chủ tài khoản bằng phương thức liên lạc khác. Nếu đã chuyển tiền, nhanh chóng liên hệ ngân hàng đề nghị hỗ trợ xử lý giao dịch, đồng thời lưu giữ tin nhắn, hình ảnh cuộc gọi, số điện thoại, tài khoản nhận tiền và các chứng cứ liên quan để trình báo cơ quan công an nơi gần nhất.',
+          'Nguyên tắc Công an xã Đại Phước nhấn mạnh: DỪNG LẠI – NGẮT CUỘC GỌI – XÁC MINH QUA KÊNH KHÁC – SAU ĐÓ MỚI QUYẾT ĐỊNH.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: cuộc gọi video không còn là bước xác minh cuối cùng',
+        paragraphs: [
+          'Chuỗi lừa đảo này có hai tầng, và tầng đầu tiên mới là gốc. Deepfake cần nguyên liệu: ảnh, video, giọng nói của nạn nhân. Cảnh báo chỉ rõ nguyên liệu đó lấy từ nội dung công khai trên Internet hoặc từ chính tài khoản đã bị chiếm quyền. Nghĩa là một tài khoản Facebook, Zalo bị hack không chỉ mất quyền đăng bài hay nhắn tin vay tiền như trước; nó còn cung cấp kho tư liệu để dựng một bản sao nghe được, nhìn được của chủ tài khoản, rồi dùng bản sao đó gọi cho đúng danh sách người thân, bạn bè trong tài khoản. Vì vậy, bảo vệ tài khoản khỏi bị chiếm quyền — mật khẩu riêng, xác thực hai yếu tố, cảnh giác link đăng nhập giả — cũng chính là bảo vệ khuôn mặt và giọng nói của bạn khỏi bị dùng ngược lại với gia đình mình.',
+          'Tầng thứ hai là thói quen xác minh đã cũ. Nhiều gia đình thống nhất: ai nhắn vay tiền thì gọi video kiểm tra. Cách đó từng hiệu quả với tin nhắn mạo danh, nhưng cảnh báo ngày 08/12/2026 cho thấy nó không còn đủ với deepfake, nhất là khi cuộc gọi cố tình ngắn, hình mờ, viện cớ mạng yếu để không lộ lỗi khẩu hình. Crisis Shield phân tích: điểm xác minh đáng tin không nằm trong cuộc gọi đó nữa, mà nằm ở kênh độc lập ngoài cuộc gọi — số điện thoại đã lưu từ trước, một người thân thứ hai cùng biết chuyện, hoặc câu hỏi kỷ niệm riêng chưa từng đăng công khai. Người thân thật trong tình huống khẩn cấp thật sẽ chờ được vài phút cho bước xác minh này; chỉ kẻ lừa đảo mới cần bạn chuyển tiền trước khi kịp kiểm tra.',
+          'Một chi tiết trong cảnh báo đáng đọc kỹ: tài khoản nhận tiền mang tên người thân cũng chưa đủ chứng minh chính chủ. Tên hiển thị của tài khoản ngân hàng có thể trùng tên, còn số tài khoản thì người nhận ít khi đối chiếu. Trước bất kỳ khoản chuyển khẩn cấp nào, hãy đối chiếu cả số tài khoản với số đã từng giao dịch trước đây, không chỉ đọc tên người thụ hưởng trên màn hình xác nhận.',
+        ],
+      },
+      {
+        heading: 'Gia đình nên thống nhất trước điều gì, và xử lý thế nào khi tài khoản đã bị chiếm',
+        bullets: [
+          'Thống nhất một câu hỏi hoặc mật khẩu gia đình không đăng lên mạng xã hội, dùng riêng cho tình huống vay tiền khẩn cấp qua tin nhắn hay cuộc gọi video; người không trả lời được thì dừng giao dịch, bất kể khuôn mặt trên màn hình giống đến đâu.',
+          'Dặn người cao tuổi trong nhà nguyên tắc bốn bước của công an: dừng lại, ngắt cuộc gọi, gọi lại số đã lưu, rồi mới quyết định. Nhóm này là đối tượng cảnh báo nhắc riêng cần được tuyên truyền, chia sẻ thông tin.',
+          'Rà soát lại ảnh, video công khai trên Facebook, Zalo: hạn chế đăng video nói rõ giọng, ảnh giấy tờ, lịch trình; bật xác thực hai yếu tố và kiểm tra các phiên đăng nhập đang hoạt động, gỡ thiết bị lạ.',
+          'Nếu tài khoản của bạn hoặc người thân đã bị chiếm quyền và đang bị dùng để gọi video, nhắn tin vay tiền: báo ngay cho người thân bằng kênh khác để chặn các cuộc gọi tiếp theo, đồng thời khôi phục tài khoản qua kênh chính thức của nền tảng, đổi mật khẩu từ thiết bị sạch và đăng xuất khỏi mọi thiết bị lạ.',
+          'Nếu đã chuyển tiền: liên hệ ngân hàng ngay để đề nghị hỗ trợ xử lý giao dịch, lưu giữ toàn bộ tin nhắn, hình ảnh cuộc gọi, số điện thoại và tài khoản nhận tiền, rồi trình báo cơ quan công an nơi gần nhất; đừng xóa cuộc trò chuyện vì xấu hổ, đó là chứng cứ.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an xã Đại Phước là khuyến cáo phòng ngừa về một thủ đoạn, không công bố số vụ, số nạn nhân hay khẳng định mọi cuộc gọi video ngắn, hình mờ đều là deepfake; mạng yếu thật cũng gây hình ảnh chập chờn. Điều cảnh báo khẳng định là khuôn mặt và giọng nói có thể bị làm giả, nên không được mặc nhiên tin chỉ vì thấy mặt, nghe đúng giọng.',
+          'Crisis Shield không yêu cầu mật khẩu hay mã xác thực của bạn và không nhận dựng, chỉnh sửa video giả mạo người khác. Nếu tài khoản Facebook của bạn đã bị chiếm quyền và đang bị dùng để lừa người thân, chi phí đánh giá hồ sơ khôi phục được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['zalo-gia-mao-ban-than-dung-kich-ban-goi-facebook-mat-100-trieu-nghe-an', 'facebook-bi-hack-doi-email-so-dien-thoai', 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, bị chiếm quyền' },
+  },
+
+  {
     slug: 'meta-siet-tai-khoan-thanh-thieu-nien-facebook-instagram-xac-dinh-do-tuoi',
     kind: 'tin-tuc',
     publishedAt: '2026-12-21T16:05:00+07:00',
