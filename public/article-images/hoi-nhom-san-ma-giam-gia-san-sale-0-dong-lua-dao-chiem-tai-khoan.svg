@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Cảnh báo hội nhóm săn mã giảm giá săn sale 0 đồng dùng link giả và tool săn sale chứa mã độc để chiếm tài khoản">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#042f2e"/><stop offset=".55" stop-color="#0f766e"/><stop offset="1" stop-color="#134e4a"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="90" cy="90" r="170" fill="#2dd4bf" opacity=".13"/><circle cx="1130" cy="610" r="210" fill="#facc15" opacity=".12"/>
+<rect x="430" y="36" width="340" height="54" rx="27" fill="#facc15"/>
+<text x="600" y="73" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="900" fill="#422006">SĂN MÃ GIẢM GIÁ GIẢ</text>
+<text x="600" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="46" font-weight="900" fill="#ffffff">“SĂN SALE 0 ĐỒNG”</text>
+<text x="600" y="194" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#99f6e4">hội nhóm đông thành viên không chứng minh được điều gì</text>
+<g>
+<rect x="180" y="240" width="840" height="190" rx="26" fill="#f8fafc"/>
+<line x1="820" y1="252" x2="820" y2="418" stroke="#0f766e" stroke-width="5" stroke-dasharray="12 12"/>
+<circle cx="820" cy="240" r="20" fill="#0b3f3a"/><circle cx="820" cy="430" r="20" fill="#0b3f3a"/>
+<text x="250" y="310" font-family="Arial, sans-serif" font-size="34" font-weight="900" fill="#0f766e">VOUCHER GIẢM 80%</text>
+<text x="250" y="360" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#334155">nhập mật khẩu + mã OTP để nhận mã</text>
+<text x="250" y="400" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#b91c1c">→ mất tài khoản, mất tiền ngân hàng</text>
+<text x="920" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="64" font-weight="900" fill="#b91c1c">✕</text>
+<text x="920" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="900" fill="#334155">LINK GIẢ</text>
+</g>
+<g font-family="Arial, sans-serif" font-size="24" font-weight="800" fill="#ffffff" text-anchor="middle">
+<rect x="150" y="480" width="270" height="64" rx="32" fill="#115e59" stroke="#5eead4" stroke-width="3"/><text x="285" y="521">TOOL SĂN SALE ĐỘC</text>
+<rect x="465" y="480" width="270" height="64" rx="32" fill="#115e59" stroke="#5eead4" stroke-width="3"/><text x="600" y="521">ĐẶT CỌC GOM ĐƠN</text>
+<rect x="780" y="480" width="270" height="64" rx="32" fill="#115e59" stroke="#5eead4" stroke-width="3"/><text x="915" y="521">NHIỆM VỤ NẠP TIỀN</text>
+</g>
+<text x="600" y="615" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="900" fill="#fde68a">Ưu đãi thật không cần mật khẩu, mã OTP của bạn</text>
+</svg>

@@ -33,6 +33,72 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'hoi-nhom-san-ma-giam-gia-san-sale-0-dong-lua-dao-chiem-tai-khoan',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-21T11:20:00+07:00',
+    sourceLabel: 'Cảnh báo của Công an tỉnh Hưng Yên về lừa đảo trong các hội nhóm săn mã giảm giá, Báo Dân trí đăng ngày 11/12/2026; VTV đăng cảnh báo tương tự về hội nhóm “săn sale 0 đồng”',
+    sourceUrl: 'https://dantri.com.vn/phap-luat/cong-an-canh-bao-loat-kich-ban-lua-dao-trong-nhung-hoi-nhom-san-ma-giam-gia-20261211111123956.htm',
+    title: 'Hội nhóm “săn mã giảm giá”, “săn sale 0 đồng”: Công an Hưng Yên cảnh báo link giả, tool săn sale chứa mã độc và bẫy nhiệm vụ nhận voucher',
+    description: 'Công an tỉnh Hưng Yên cảnh báo các hội nhóm săn mã giảm giá, săn sale 0 đồng, gom đơn giá sỉ trên Facebook, Zalo, Telegram đang bị lợi dụng để phát tán link giả mạo sàn thương mại điện tử, dụ cài ứng dụng “tool săn sale” chứa mã độc, bán mã giảm giá giá trị cao rồi chặn liên lạc, và dẫn dụ làm nhiệm vụ nhận voucher với khoản nạp ngày càng lớn. Bài này ghi lại đúng cảnh báo chính thức, tách riêng phân tích của Crisis Shield về vì sao một hội nhóm đông thành viên không chứng minh được điều gì, và cách săn ưu đãi mà không trao mật khẩu, mã OTP cho người lạ.',
+    excerpt: 'Voucher giảm 50–80%, mã độc quyền, gom đơn giá gốc — nhưng đường link nhận ưu đãi lại đòi đăng nhập và mã OTP. Ưu đãi thật không cần mật khẩu của bạn.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/hoi-nhom-san-ma-giam-gia-san-sale-0-dong-lua-dao-chiem-tai-khoan.svg',
+    keywords: ['hội nhóm săn mã giảm giá lừa đảo', 'săn sale 0 đồng tiktok shop lừa đảo', 'tool săn sale chứa mã độc', 'link giả mạo shopee nhận voucher otp', 'công an hưng yên cảnh báo săn mã giảm giá'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bị hack'],
+    intro: [
+      'Báo Dân trí ngày 11/12/2026 đăng cảnh báo của Công an tỉnh Hưng Yên về các hội nhóm chia sẻ mã giảm giá, săn ưu đãi trên mạng xã hội. Theo cơ quan công an, trên Facebook, Zalo, Telegram xuất hiện nhiều hội nhóm mang tên “săn mã giảm giá Shopee”, “săn sale 0 đồng TikTok Shop”, “gom đơn giá sỉ”, thu hút từ hàng trăm đến hàng chục nghìn thành viên, với lời mời gọi như chia sẻ voucher giảm giá 50–80%, mã ưu đãi độc quyền hoặc mua hàng giá rẻ bất thường.',
+      'Đằng sau những lời mời gọi đó, theo cảnh báo, có thể là các kịch bản lừa đảo chuẩn bị từ trước: link giả mạo, ứng dụng chứa mã độc, bán mã giảm giá rồi biến mất, và nhiệm vụ nhận thưởng với khoản nạp tăng dần. Bài viết dưới đây ghi lại đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield: vì sao số thành viên của một hội nhóm không phải bằng chứng an toàn, và điểm dừng nằm ở đâu trước khi tài khoản, tiền trong ngân hàng bị lấy mất.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an tỉnh Hưng Yên công bố, Dân trí đăng ngày 11/12/2026',
+        bullets: [
+          'Thủ đoạn thứ nhất là phát tán đường link giả mạo: đối tượng tạo website có giao diện tương tự sàn thương mại điện tử hoặc trang thanh toán ngân hàng, yêu cầu người dùng đăng nhập, cung cấp thông tin tài khoản và mã OTP để nhận ưu đãi. Làm theo thì thông tin có thể bị đánh cắp, dẫn đến mất tiền hoặc bị chiếm quyền kiểm soát tài khoản.',
+          'Thủ đoạn thứ hai là dụ tải ứng dụng “hỗ trợ săn mã tự động”, “tool săn sale” qua đường link ngoài kho ứng dụng chính thống. Những tệp cài đặt này có thể chứa mã độc, cho phép theo dõi thao tác trên thiết bị, đọc tin nhắn chứa mã OTP hoặc chiếm quyền điều khiển điện thoại từ xa.',
+          'Thủ đoạn thứ ba là giả danh người bán uy tín, rao bán mã giảm giá giá trị cao hoặc kêu gọi chuyển tiền đặt cọc để gom đơn hàng giá sỉ. Sau khi nhận được tiền, đối tượng lập tức chặn liên lạc, xóa tài khoản để chiếm đoạt tài sản.',
+          'Thủ đoạn thứ tư là dẫn dụ thực hiện nhiệm vụ nhận thưởng: ban đầu nạn nhân được mời tương tác, tăng đơn hàng hoặc làm nhiệm vụ nhận voucher và nhận khoản tiền nhỏ để tạo lòng tin, sau đó bị yêu cầu chuyển tiền hoặc nạp số tiền ngày càng lớn với lý do hoàn thành nhiệm vụ rồi bị chiếm đoạt.',
+          'Cảnh báo không công bố số nạn nhân, số tiền thiệt hại hay tên hội nhóm cụ thể; đây là khuyến cáo phòng ngừa về một nhóm thủ đoạn, không phải thông báo kết quả điều tra một vụ án.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức trong cảnh báo',
+        bullets: [
+          'Chỉ tìm kiếm, sử dụng mã giảm giá trên ứng dụng hoặc website chính thức của các sàn thương mại điện tử, nhãn hàng uy tín; không truy cập đường link không rõ nguồn gốc được chia sẻ trong các hội nhóm.',
+          'Không tải, cài đặt ứng dụng từ các tệp tin hoặc đường dẫn không xác thực; tuyệt đối không cung cấp mật khẩu, mã OTP, thông tin thẻ ngân hàng hay hình ảnh căn cước công dân cho người lạ dưới danh nghĩa xác minh nhận ưu đãi.',
+          'Cẩn trọng trước yêu cầu chuyển tiền đặt cọc, đặc biệt với tài khoản chưa được xác minh danh tính hoặc có dấu hiệu bất thường.',
+          'Khi phát hiện dấu hiệu lừa đảo hoặc đã trở thành nạn nhân: lưu giữ tin nhắn, đường link, thông tin tài khoản nhận tiền và lịch sử giao dịch, đồng thời nhanh chóng trình báo cơ quan công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: hội nhóm đông không chứng minh được điều gì',
+        paragraphs: [
+          'Điểm yếu tâm lý mà cả bốn thủ đoạn cùng khai thác là niềm tin mượn từ đám đông. Một hội nhóm có hàng chục nghìn thành viên, bài đăng có nhiều lượt thích và bình luận “đã nhận được mã” trông giống một kênh đã được cộng đồng kiểm chứng. Nhưng số thành viên chỉ đo sức hút của lời hứa giảm giá, không đo danh tính người quản trị, và bình luận khen thưởng có thể do chính nhóm đối tượng tạo ra. Crisis Shield phân tích: trong các hội nhóm săn ưu đãi, thứ cần kiểm tra không phải độ đông, mà là đường đi của tiền và thông tin — ưu đãi thật kết thúc trong ứng dụng chính thức của sàn, còn cả bốn kịch bản trên đều kéo bạn ra ngoài: ra link lạ, ra file cài đặt lạ, ra chuyển khoản cho cá nhân, hoặc ra nhóm kín làm nhiệm vụ.',
+          'Dấu hiệu phân biệt rõ nhất nằm ở yêu cầu đi kèm ưu đãi. Một mã giảm giá thật là một chuỗi ký tự bạn tự nhập trong ứng dụng của sàn; nó không cần mật khẩu của bạn, không cần mã OTP, không cần ảnh căn cước, không cần bạn cài thêm ứng dụng và không cần bạn chuyển tiền trước để “kích hoạt”. Bất kỳ bước nào trong số đó xuất hiện, thứ đang được săn không còn là mã giảm giá mà là tài khoản và tiền của bạn. Riêng với “tool săn sale”, rủi ro nặng hơn một lần nhập sai mật khẩu: mã độc đọc được tin nhắn OTP và điều khiển thiết bị từ xa thì đổi mật khẩu trên chính điện thoại đó cũng không còn an toàn, phải xử lý từ thiết bị sạch.',
+        ],
+      },
+      {
+        heading: 'Nếu đã bấm link, cài tool hoặc chuyển tiền đặt cọc',
+        bullets: [
+          'Đã nhập mật khẩu hoặc mã OTP trên trang lạ: đổi mật khẩu ngay từ thiết bị sạch, đăng xuất mọi phiên đăng nhập lạ, bật xác thực hai yếu tố cho tài khoản sàn thương mại điện tử, Facebook, Zalo và email; kiểm tra lịch sử đơn hàng, địa chỉ nhận hàng và phương thức thanh toán đã lưu có bị thay đổi không.',
+          'Đã cài ứng dụng săn mã từ link ngoài kho chính thống: ngắt kết nối mạng của điện thoại, không đăng nhập ngân hàng trên thiết bị đó, liên hệ ngân hàng để khóa hoặc giới hạn giao dịch nếu đã lộ thông tin tài chính, và nhờ kỹ thuật viên kiểm tra, gỡ ứng dụng, khôi phục thiết bị trước khi dùng lại cho giao dịch tiền.',
+          'Đã chuyển tiền đặt cọc gom đơn hoặc nạp tiền làm nhiệm vụ: lưu toàn bộ tin nhắn, đường link hội nhóm, thông tin tài khoản nhận tiền, biên lai chuyển khoản và trình báo cơ quan công an gần nhất càng sớm càng tốt; đồng thời cảnh báo trong hội nhóm bằng tài khoản thật của bạn để người khác không đi tiếp vào cùng kịch bản.',
+          'Người bán hàng, chủ Fanpage cũng cần chú ý chiều ngược lại: thương hiệu của bạn có thể bị lấy tên, logo để lập hội nhóm “săn mã” giả, bán voucher không tồn tại và thu tiền đặt cọc của khách. Khi phát hiện, lưu đường dẫn, ảnh chụp màn hình, thời gian hoạt động, đăng cảnh báo trên kênh chính thức và báo cáo giả mạo trên nền tảng tương ứng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an tỉnh Hưng Yên là khuyến cáo phòng ngừa về các thủ đoạn trong hội nhóm săn ưu đãi; nguồn tin không khẳng định mọi hội nhóm săn mã giảm giá đều là lừa đảo, và nhiều cộng đồng chia sẻ ưu đãi thật vẫn hoạt động bình thường. Điểm phân biệt nằm ở tổ hợp dấu hiệu: link ngoài tên miền chính thức của sàn, yêu cầu đăng nhập kèm mã OTP, file cài đặt ngoài kho ứng dụng, chuyển tiền đặt cọc cho tài khoản cá nhân chưa xác minh, hoặc nhiệm vụ nhận thưởng đòi nạp tiền tăng dần.',
+          'Crisis Shield không bán mã giảm giá, không yêu cầu mật khẩu hay mã xác thực của bạn. Nếu tài khoản của bạn đã bị chiếm quyền sau khi bấm link nhận voucher, hoặc thương hiệu của bạn bị giả mạo để lập hội nhóm săn mã lừa khách hàng, chi phí đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['quang-cao-visa-facebook-file-apk-ma-doc-chiem-dien-thoai-ngan-hang', 'canh-bao-link-de-thi-mien-phi-gia-mao-chiem-tai-khoan-facebook', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục tài khoản Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'instagram-bi-dinh-chi-theo-facebook-180-ngay-accounts-center',
     kind: 'huong-dan',
     publishedAt: '2026-12-21T09:45:00+07:00',
