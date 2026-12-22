@@ -32,6 +32,86 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'fanpage-tu-thien-gia-mao-dip-tet-cong-an-quang-ninh-canh-bao-quyen-gop',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-22T17:05:00+07:00',
+    sourceLabel: 'Cảnh báo của Phòng Cảnh sát hình sự, Công an TP Quảng Ninh, đăng trên Cổng thông tin điện tử Công an TP Quảng Ninh; Gia đình & Xã hội (Sức khỏe & Đời sống) đăng lại ngày 22/12/2026',
+    sourceUrl: 'https://giadinh.suckhoedoisong.vn/canh-bao-thu-doan-loi-dung-hoat-dong-quyen-gop-tu-thien-dip-giap-tet-de-lua-dao-172261222154937146.htm',
+    title: 'Fanpage từ thiện giả mạo dịp giáp Tết: công an Quảng Ninh cảnh báo chiêu quyên góp quà Tết, tặng tiền, học bổng để lấy OTP',
+    description: 'Phòng Cảnh sát hình sự, Công an TP Quảng Ninh cảnh báo thủ đoạn lập tài khoản Facebook, Zalo, TikTok hoặc Fanpage giả mạo tổ chức thiện nguyện, cơ quan, cá nhân có uy tín để kêu gọi quyên góp tiền, quà Tết cho người nghèo, trẻ em khó khăn, dùng hình ảnh người bệnh, trẻ mồ côi, gia đình gặp nạn để đánh vào lòng trắc ẩn. Một biến thể khác là chương trình tặng quà, hỗ trợ tiền mặt, trao học bổng dịp Tết nhằm lấy thông tin cá nhân, số tài khoản, mã OTP hoặc dẫn vào link giả mạo. Bài này ghi lại đúng cảnh báo chính thức, tách riêng phân tích của Crisis Shield và cách kiểm chứng trước khi chuyển tiền.',
+    excerpt: 'Ảnh người bệnh, trẻ mồ côi và lời kêu gọi quà Tết chưa chứng minh được Fanpage đó là thật. Công an Quảng Ninh khuyến cáo chỉ chuyển qua kênh chính thức, xác minh rõ chủ tài khoản, và tuyệt đối không đưa mã OTP cho bất kỳ chương trình tặng quà, học bổng nào.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/fanpage-tu-thien-gia-mao-dip-tet-cong-an-quang-ninh-canh-bao-quyen-gop.svg',
+    keywords: ['fanpage từ thiện giả mạo dịp tết', 'công an quảng ninh cảnh báo quyên góp từ thiện', 'lừa đảo quyên góp quà tết facebook zalo tiktok', 'chương trình tặng quà học bổng tết lấy otp', 'kiểm chứng fanpage thiện nguyện trước khi chuyển tiền'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage'],
+    intro: [
+      'Dịp giáp Tết Nguyên đán là thời điểm các lời kêu gọi quyên góp tiền, quà Tết cho người nghèo, trẻ em có hoàn cảnh khó khăn xuất hiện dày trên Facebook, Zalo, TikTok. Theo cảnh báo của Phòng Cảnh sát hình sự, Công an TP Quảng Ninh, đăng trên Cổng thông tin điện tử Công an TP Quảng Ninh và được Gia đình & Xã hội đăng lại ngày 22/12/2026, các đối tượng xấu lợi dụng tinh thần tương thân tương ái, sự tin tưởng và lòng hảo tâm của người dân để núp bóng hoạt động quyên góp, từ thiện nhằm lừa đảo chiếm đoạt tài sản.',
+      'Cảnh báo nêu hai hướng thủ đoạn cần phân biệt rõ: một là Fanpage, tài khoản giả mạo kêu gọi chuyển tiền ủng hộ; hai là chương trình tặng quà, hỗ trợ tiền mặt, trao học bổng, hỗ trợ người nghèo dịp Tết để yêu cầu người tham gia cung cấp thông tin cá nhân, số tài khoản ngân hàng, mã OTP hoặc truy cập đường link giả mạo. Bài viết dưới đây ghi lại đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield để bạn biết cách kiểm chứng một lời kêu gọi trước khi chuyển tiền và việc cần làm nếu đã lỡ chuyển hoặc đã đưa mã OTP.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức trong cảnh báo của công an Quảng Ninh',
+        bullets: [
+          'Các đối tượng lập tài khoản Facebook, Zalo, TikTok hoặc Fanpage giả mạo các tổ chức thiện nguyện, cơ quan, đơn vị, cá nhân có uy tín để kêu gọi quyên góp tiền, quà Tết cho người nghèo, trẻ em có hoàn cảnh khó khăn.',
+          'Chúng sử dụng hình ảnh, video của những người bệnh hiểm nghèo, trẻ em mồ côi, gia đình gặp tai nạn hoặc thiên tai để đăng tải thông tin sai sự thật, đánh vào lòng trắc ẩn của cộng đồng nhằm kêu gọi chuyển tiền.',
+          'Sau khi nhận được tiền ủng hộ, các đối tượng lập tức xóa bài viết, khóa tài khoản, chặn liên lạc hoặc đưa ra nhiều lý do để tiếp tục yêu cầu người dân chuyển thêm tiền.',
+          'Ngoài ra, các đối tượng còn đăng tải thông tin về các chương trình tặng quà, hỗ trợ tiền mặt, trao học bổng, hỗ trợ người nghèo dịp Tết để yêu cầu người tham gia cung cấp thông tin cá nhân, số tài khoản ngân hàng, mã OTP hoặc truy cập đường link giả mạo nhằm chiếm đoạt tài sản.',
+          'Cảnh báo không công bố số vụ, số nạn nhân hay số tiền thiệt hại cụ thể; đây là khuyến cáo phòng ngừa dịp giáp Tết, không phải thông báo kết quả điều tra một vụ án, và không khẳng định mọi lời kêu gọi quyên góp trên mạng xã hội đều là giả mạo.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Phòng Cảnh sát hình sự, Công an TP Quảng Ninh',
+        bullets: [
+          'Tìm hiểu, xác minh rõ danh tính cá nhân, tổ chức đứng ra kêu gọi quyên góp; kiểm tra tính xác thực của hoàn cảnh cần giúp đỡ trước khi ủng hộ.',
+          'Chỉ chuyển tiền thông qua các kênh chính thức, tài khoản được công khai và xác minh rõ chủ tài khoản.',
+          'Không tin tưởng tuyệt đối vào hình ảnh, video hoặc những câu chuyện kêu gọi từ thiện được chia sẻ trên mạng xã hội.',
+          'Tuyệt đối không cung cấp mật khẩu ngân hàng, mã OTP, thông tin thẻ, căn cước công dân cho người lạ; không truy cập đường link không rõ nguồn gốc.',
+          'Khi phát hiện dấu hiệu nghi vấn lừa đảo, lưu giữ hình ảnh, tin nhắn, thông tin tài khoản nhận tiền và kịp thời trình báo cơ quan Công an nơi gần nhất; chủ động kiểm chứng thông tin trước khi quyên góp.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao ảnh thật vẫn có thể là lời kêu gọi giả',
+        paragraphs: [
+          'Crisis Shield phân tích: điểm nguy hiểm nhất của thủ đoạn này là hình ảnh, video trong bài kêu gọi có thể hoàn toàn thật — người bệnh thật, trẻ mồ côi thật, gia đình gặp nạn thật — nhưng tài khoản nhận tiền thì không liên quan gì tới họ. Ảnh thật chỉ chứng minh hoàn cảnh đó từng tồn tại ở đâu đó, không chứng minh Fanpage đang đăng lại ảnh là đơn vị được ủy quyền quyên góp, càng không chứng minh số tài khoản trong bài thuộc về người cần giúp. Vì vậy, bước kiểm chứng quyết định không nằm ở cảm xúc khi xem ảnh, mà ở ba câu hỏi khô khan: tổ chức đứng ra kêu gọi là ai, kênh chính thức của họ có đăng cùng lời kêu gọi và cùng số tài khoản hay không, và tên chủ tài khoản nhận tiền có khớp với tổ chức, cá nhân được công bố hay không. Cảnh báo của công an Quảng Ninh cũng đặt trọng tâm đúng vào việc xác minh danh tính, hoàn cảnh và chủ tài khoản, thay vì khuyên người dân ngừng làm từ thiện.',
+          'Điểm thứ hai là biến thể “nhận quà, nhận học bổng” nguy hiểm hơn biến thể quyên góp ở chỗ nó đổi chiều dòng tiền trong đầu nạn nhân: bạn tưởng mình sắp nhận hỗ trợ nên sẵn sàng cung cấp thông tin cá nhân, số tài khoản, thậm chí mã OTP để “xác nhận nhận tiền”, trong khi không một chương trình tặng quà, hỗ trợ tiền mặt hay trao học bổng hợp lệ nào cần mã OTP ngân hàng của người nhận. Mã OTP là chìa khóa phê duyệt giao dịch từ tài khoản của bạn, không phải mã xác nhận bạn được nhận tiền. Bất kỳ chương trình nào yêu cầu OTP, mật khẩu ngân hàng, thông tin thẻ hay ảnh căn cước để trao quà Tết đều phải dừng ngay, dù Fanpage trông giống cơ quan, tổ chức có uy tín đến đâu.',
+          'Điểm thứ ba liên quan trực tiếp tới chủ Fanpage, tổ chức thiện nguyện và doanh nghiệp làm chương trình Tết thật. Khi Fanpage giả mạo dùng đúng tên, logo, hình ảnh của bạn để kêu gọi quyên góp, thiệt hại không chỉ là tiền của người ủng hộ bị chiếm đoạt mà còn là uy tín của chính tổ chức bị giả mạo, nhất là khi đối tượng xóa bài, khóa tài khoản, chặn liên lạc ngay sau khi nhận tiền khiến người dân quay lại chất vấn kênh chính thức. Vì vậy, đơn vị tổ chức quyên góp thật cần công bố duy nhất một kênh, một số tài khoản nhận tiền trên kênh chính thức đã xác minh, ghim bài cảnh báo tài khoản giả mạo trong suốt đợt kêu gọi, và rà soát, báo cáo các Fanpage, tài khoản trùng tên, trùng logo mỗi ngày trong dịp giáp Tết.',
+        ],
+      },
+      {
+        heading: 'Cách kiểm chứng một lời kêu gọi quyên góp trước khi chuyển tiền',
+        bullets: [
+          'Tìm kênh chính thức của tổ chức, cá nhân kêu gọi bằng cách tự gõ tên, tự vào trang đã biết từ trước, không bấm vào link trong bài kêu gọi, tin nhắn hay bình luận được chia sẻ lại.',
+          'Đối chiếu ba điểm trên kênh chính thức: có đúng đợt kêu gọi này không, số tài khoản nhận tiền có trùng khớp không, tên chủ tài khoản có khớp với tổ chức, cá nhân được công bố không. Lệch một điểm là dừng và hỏi lại qua kênh chính thức.',
+          'Cảnh giác tài khoản, Fanpage mới lập, ít bài đăng cũ, đổi tên gần đây, tắt bình luận, chỉ nhận tiền vào tài khoản cá nhân không rõ chủ, thúc giục chuyển gấp hoặc hứa tặng quà, học bổng kèm điều kiện cung cấp thông tin.',
+          'Không cung cấp mật khẩu ngân hàng, mã OTP, thông tin thẻ, ảnh căn cước cho bất kỳ chương trình tặng quà, hỗ trợ tiền mặt, học bổng nào; không truy cập link đăng ký nhận hỗ trợ không rõ nguồn gốc.',
+          'Nếu muốn ủng hộ nhưng chưa kiểm chứng được, chuyển qua kênh chính thức của cơ quan, tổ chức thiện nguyện đã biết hoặc liên hệ trực tiếp đơn vị, địa phương nơi hoàn cảnh được nêu, thay vì chuyển theo số tài khoản trong bài chia sẻ.',
+          'Chụp lại bài kêu gọi, tên Fanpage, đường link, số tài khoản nhận tiền trước khi chuyển; đây là bằng chứng cần thiết nếu sau đó phát hiện giả mạo, vì đối tượng thường xóa bài, khóa tài khoản rất nhanh.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay nếu đã chuyển tiền hoặc đã đưa mã OTP',
+        bullets: [
+          'Liên hệ ngay ngân hàng của bạn, báo giao dịch nghi ngờ lừa đảo, đề nghị hỗ trợ tra soát, phong tỏa hoặc thu hồi nếu còn kịp; đồng thời đổi mật khẩu ngân hàng, kiểm tra thiết bị đăng nhập và các giao dịch lạ nếu đã cung cấp mã OTP, thông tin thẻ.',
+          'Lưu giữ toàn bộ bằng chứng: ảnh chụp bài kêu gọi, tin nhắn, đường link Fanpage, tài khoản, số tài khoản nhận tiền, biên lai chuyển khoản, thời gian giao dịch; không xóa đoạn chat dù đối tượng đã chặn liên lạc.',
+          'Trình báo cơ quan Công an nơi gần nhất kèm bằng chứng đã lưu, đúng khuyến cáo của Phòng Cảnh sát hình sự, Công an TP Quảng Ninh.',
+          'Báo cáo Fanpage, tài khoản giả mạo trên Facebook, Zalo, TikTok và thông báo cho tổ chức, cá nhân bị giả mạo qua kênh chính thức để họ cảnh báo cộng đồng, tránh thêm người chuyển tiền.',
+          'Cảnh báo người thân, bạn bè đã chia sẻ bài kêu gọi đó, vì một lượt chia sẻ từ người quen là cách lời kêu gọi giả mạo vượt qua được sự cảnh giác ban đầu.',
+          'Không trả tiền cho bất kỳ dịch vụ nào hứa lấy lại tiền quyên góp, xóa Fanpage giả mạo hay “can thiệp ngân hàng” bằng cách yêu cầu mật khẩu, mã OTP của bạn; Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của công an Quảng Ninh là khuyến cáo phòng ngừa dịp giáp Tết Nguyên đán; cảnh báo không công bố số vụ, số tiền thiệt hại, không nêu tên một Fanpage, tổ chức cụ thể nào bị giả mạo và không khẳng định mọi hoạt động quyên góp, tặng quà, trao học bổng trên mạng xã hội đều là lừa đảo. Nhiều chương trình thiện nguyện dịp Tết là thật và cần sự ủng hộ của cộng đồng; điều cảnh báo yêu cầu là kiểm chứng danh tính, hoàn cảnh và chủ tài khoản trước khi chuyển tiền, thay vì tin tuyệt đối vào hình ảnh, câu chuyện được chia sẻ.',
+          'Nếu tổ chức, doanh nghiệp hoặc Fanpage của bạn đang bị giả mạo để kêu gọi quyên góp, nhận quà Tết hoặc chiếm đoạt tiền của khách hàng, người ủng hộ, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem bằng chứng, tình trạng Fanpage giả mạo và thiệt hại cụ thể, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be'],
+    serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ xử lý Fanpage bị giả mạo, mất quyền quản trị' },
+  },
+  {
     slug: 'trao-luu-dang-anh-can-cuoc-tiktok-cong-an-gia-lai-canh-bao-lo-du-lieu-ca-nhan',
     kind: 'tin-tuc',
     publishedAt: '2026-12-22T12:05:00+07:00',
