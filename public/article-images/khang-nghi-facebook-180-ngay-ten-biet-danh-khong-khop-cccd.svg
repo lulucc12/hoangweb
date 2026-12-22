@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="TÊN BIỆT DANH KHÔNG KHỚP CCCD">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#172554"/><stop offset="1" stop-color="#1e40af"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1040" cy="70" r="130" fill="#93c5fd" opacity=".16"/><circle cx="90" cy="610" r="95" fill="#ffffff" opacity=".06"/>
+<path d="M0 535 C320 445, 640 625, 1200 485 L1200 675 L0 675Z" fill="#020b16" opacity=".4"/>
+<g transform="translate(800 130)"><rect x="20" y="40" width="300" height="200" rx="24" fill="none" stroke="#93c5fd" stroke-width="15"/><circle cx="105" cy="125" r="38" fill="none" stroke="#93c5fd" stroke-width="13"/><path d="M55 205c18-30 82-30 100 0" fill="none" stroke="#93c5fd" stroke-width="13" stroke-linecap="round"/><path d="M185 105h95M185 145h95M185 185h60" stroke="#93c5fd" stroke-width="13" stroke-linecap="round"/><text x="170" y="330" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#fca5a5">≠ BIỆT DANH</text></g>
+<text x="72" y="112" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#93c5fd">CRISIS SHIELD</text>
+<text x="72" y="295" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">TÊN BIỆT DANH</text><text x="72" y="359" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">KHÔNG KHỚP CCCD</text>
+<rect x="74" y="393" width="150" height="8" rx="4" fill="#93c5fd"/>
+<text x="72" y="455" font-family="Arial, sans-serif" font-size="27" fill="#dbeafe">Kháng nghị 180 ngày · Giải trình thế nào?</text>
+<text x="72" y="610" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" opacity=".72">65 / 67</text>
+</svg>

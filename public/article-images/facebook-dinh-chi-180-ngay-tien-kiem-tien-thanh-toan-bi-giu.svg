@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="TIỀN KIẾM TIỀN KHI ĐÌNH CHỈ 180 NGÀY">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#451a03"/><stop offset="1" stop-color="#92400e"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1040" cy="70" r="130" fill="#fcd34d" opacity=".16"/><circle cx="90" cy="610" r="95" fill="#ffffff" opacity=".06"/>
+<path d="M0 535 C320 445, 640 625, 1200 485 L1200 675 L0 675Z" fill="#020b16" opacity=".4"/>
+<g transform="translate(820 120)"><circle cx="150" cy="150" r="120" fill="none" stroke="#fcd34d" stroke-width="16"/><text x="150" y="195" text-anchor="middle" font-family="Arial, sans-serif" font-size="110" font-weight="800" fill="#fcd34d">₫</text><path d="M40 330h220" stroke="#fca5a5" stroke-width="16" stroke-linecap="round"/><path d="M90 305l120 50M210 305l-120 50" stroke="#fca5a5" stroke-width="15" stroke-linecap="round"/></g>
+<text x="72" y="112" font-family="Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="6" fill="#fcd34d">CRISIS SHIELD</text>
+<text x="72" y="295" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">TIỀN KIẾM TIỀN</text><text x="72" y="359" font-family="Arial, sans-serif" font-size="54" font-weight="800" fill="#ffffff">CÓ BỊ MẤT KHÔNG?</text>
+<rect x="74" y="393" width="150" height="8" rx="4" fill="#fcd34d"/>
+<text x="72" y="455" font-family="Arial, sans-serif" font-size="27" fill="#dbeafe">Đình chỉ 180 ngày · Sao, thưởng, thanh toán</text>
+<text x="72" y="610" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#ffffff" opacity=".72">64 / 67</text>
+</svg>
