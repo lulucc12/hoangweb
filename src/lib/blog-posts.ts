@@ -32,6 +32,241 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'facebook-dinh-chi-180-ngay-tien-kiem-tien-thanh-toan-bi-giu',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-22T09:45:00+07:00',
+    title: 'Facebook bị đình chỉ 180 ngày, tiền kiếm tiền và khoản thanh toán đang chờ có bị mất không?',
+    description: 'Tài khoản Facebook bị đình chỉ 180 ngày trong lúc đang có tiền từ sao, quảng cáo trong luồng, tiền thưởng hoặc khoản thanh toán của khách hàng chờ xử lý. Bài này tách rõ tiền của Meta trả cho người sáng tạo, tiền khách trả qua kênh bán hàng và số dư quảng cáo, điều gì bị giữ, điều gì vẫn về tài khoản ngân hàng và việc cần làm trong hạn kháng nghị.',
+    excerpt: 'Ba loại tiền bị ảnh hưởng khác nhau khi tài khoản đình chỉ: tiền Meta trả bạn, tiền khách trả bạn và tiền bạn nạp quảng cáo. Nhầm lẫn ba loại này là lý do nhiều người hoảng loạn sai chỗ và bỏ quên hạn kháng nghị.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-tien-kiem-tien-thanh-toan-bi-giu.svg',
+    keywords: ['facebook bị đình chỉ 180 ngày tiền kiếm tiền', 'tài khoản bị đình chỉ tiền sao facebook có mất không', 'thanh toán facebook bị giữ khi tài khoản đình chỉ', 'kiếm tiền facebook bị đình chỉ 180 ngày'],
+    tags: ['Đình chỉ 180 ngày', 'Kiếm tiền / thanh toán', 'Fanpage / BM'],
+    intro: [
+      'Người sáng tạo nội dung, chủ Fanpage bán hàng, người chạy quảng cáo thường hỏi cùng một câu khi tài khoản cá nhân bị đình chỉ 180 ngày: tiền đang chờ thanh toán có mất không. Câu trả lời phụ thuộc vào việc đó là tiền gì, vì Meta xử lý ba dòng tiền theo ba cơ chế khác nhau, và đình chỉ tài khoản cá nhân không đồng nghĩa mọi dòng tiền đều bị xóa.',
+      'Bài này tách rõ ba trường hợp: tiền Meta trả cho bạn qua chương trình kiếm tiền, tiền khách hàng trả cho bạn qua kênh bán hàng, và số dư quảng cáo bạn đã nạp. Với mỗi trường hợp, bài viết nêu điều gì thường xảy ra, bạn kiểm tra được ở đâu bằng kênh chính thức, và việc nào phải làm ngay trong hạn kháng nghị 180 ngày để không tự làm mất tiền của mình.',
+    ],
+    sections: [
+      {
+        heading: 'Tiền Meta trả cho người sáng tạo: sao, quảng cáo trong luồng, tiền thưởng',
+        bullets: [
+          'Thu nhập từ sao, quảng cáo trong luồng, đăng ký trả phí hay chương trình tiền thưởng được Meta ghi nhận vào tài khoản thanh toán của Fanpage hoặc hồ sơ chuyên nghiệp, chi trả theo chu kỳ khi đạt ngưỡng tối thiểu và thông tin thuế, ngân hàng hợp lệ. Tài khoản cá nhân quản trị bị đình chỉ không tự động xóa khoản thu nhập đã ghi nhận của trang, nhưng bạn mất đường vào để xem bảng điều khiển, sửa thông tin thanh toán và nhận thông báo nếu có vấn đề.',
+          'Rủi ro thật nằm ở chỗ khác: nếu chính Fanpage hoặc hồ sơ kiếm tiền bị hạn chế kiếm tiền vì vi phạm chính sách kiếm tiền, Meta có thể giữ khoản thanh toán liên quan tới nội dung vi phạm và yêu cầu khắc phục trước khi trả. Đây là quyết định riêng về kiếm tiền, tách khỏi quyết định đình chỉ tài khoản cá nhân, và có đường yêu cầu xem xét riêng trong mục chất lượng trang, trạng thái kiếm tiền.',
+          'Nếu bạn là quản trị viên duy nhất và không còn ai vào được trang, khoản thanh toán vẫn có thể về ngân hàng theo lịch nếu thông tin thanh toán đã hoàn chỉnh từ trước, nhưng bất kỳ lỗi nào như sai thông tin thuế, tài khoản ngân hàng đóng, ngưỡng chưa đạt đều không có người xử lý. Đó là lý do bổ sung quản trị viên dự phòng cho trang kiếm tiền quan trọng không kém kháng nghị.',
+          'Lưu lại bằng chứng thu nhập theo thời gian nếu còn truy cập được qua quản trị viên khác: ảnh chụp bảng điều khiển thu nhập, lịch sử thanh toán, email thông báo thanh toán của Meta. Hồ sơ này giúp đối chiếu khi tài khoản được khôi phục và là căn cứ nếu phải khiếu nại khoản thanh toán cụ thể.',
+        ],
+      },
+      {
+        heading: 'Tiền khách hàng trả bạn và số dư quảng cáo đã nạp',
+        bullets: [
+          'Tiền khách chuyển khoản, đặt cọc qua ngân hàng, ví điện tử của chính bạn không nằm trong tay Meta nên không bị đình chỉ tài khoản làm mất. Vấn đề là vận hành: khách không nhắn được vào trang, không thấy bài đăng mới, đơn đang giao dở không có kênh xác nhận. Hãy thông báo kênh liên lạc chính thức tạm thời qua Zalo, website, số điện thoại đã công bố trước đó, và cảnh báo khách về tài khoản giả mạo nhân lúc trang của bạn gián đoạn để nhận cọc.',
+          'Số dư quảng cáo trả trước trong tài khoản quảng cáo thuộc về tài khoản quảng cáo đó, không chuyển sang tài khoản khác được theo quy định của Meta. Nếu tài khoản cá nhân bị đình chỉ nhưng tài khoản quảng cáo và BM còn quản trị viên khác, số dư vẫn dùng tiếp được. Nếu không còn ai vào được BM, số dư nằm yên trong đó; khôi phục tài khoản quản trị là đường lấy lại quyền sử dụng, không có biểu mẫu rút số dư về ngân hàng cho trường hợp này.',
+          'Thẻ thanh toán gắn với tài khoản quảng cáo cần được kiểm tra: nếu quảng cáo vẫn đang chạy mà bạn không còn quyền dừng, hãy nhờ quản trị viên còn lại tắt chiến dịch, hoặc liên hệ ngân hàng để cân nhắc khóa giao dịch quảng cáo trong thời gian mất quyền kiểm soát, tránh chi tiêu ngoài ý muốn. Ghi lại mốc thời gian và lý do để đối chiếu hóa đơn sau này.',
+          'Đơn hàng, tin nhắn khách, lịch sử giao dịch nên được sao lưu ra ngoài Facebook từ trước; nếu chưa, hãy khôi phục từ email thông báo, ứng dụng vận chuyển, sổ bán hàng và tin nhắn Zalo để tiếp tục phục vụ khách trong lúc kháng nghị.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay trong hạn 180 ngày',
+        bullets: [
+          'Kháng nghị tài khoản cá nhân bị đình chỉ qua đúng nút yêu cầu xem xét trên màn hình đăng nhập, trong hạn ghi trên thông báo, thường là 180 ngày. Đây là đường gốc để lấy lại quyền quản trị trang, BM và tài khoản thanh toán; mọi việc khác chỉ là giữ vận hành tạm thời.',
+          'Nhờ quản trị viên còn lại kiểm tra ba nơi: trạng thái kiếm tiền và thông tin thanh toán của trang, số dư và chiến dịch đang chạy trong tài khoản quảng cáo, và hộp thư hỗ trợ của BM xem có thông báo giữ thanh toán, hạn chế nào khác không. Chụp màn hình từng nơi kèm ngày giờ.',
+          'Không đổi thông tin thanh toán, không chuyển quyền sở hữu trang, BM trong lúc hồ sơ đang rối nếu không thật cần thiết; thay đổi dồn dập quanh thời điểm đình chỉ dễ kích hoạt thêm kiểm tra bảo mật và làm chậm mọi xem xét.',
+          'Không đưa mật khẩu, mã xác thực cho bất kỳ ai hứa rút tiền, gỡ đình chỉ nhanh lấy phí phần trăm. Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực; chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem thông báo đình chỉ, trạng thái trang và hạn kháng nghị.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Quyết định đình chỉ tài khoản, hạn chế kiếm tiền và giữ thanh toán đều thuộc về Meta theo từng chính sách riêng; khôi phục được tài khoản cá nhân không tự động gỡ hạn chế kiếm tiền của trang nếu trang có vi phạm riêng, và ngược lại. Điều bạn kiểm soát được là kháng nghị đúng hạn, giữ bằng chứng thu nhập, giữ kênh liên lạc với khách và không để trang, BM phụ thuộc một tài khoản duy nhất nữa.',
+          'Hỏi: tài khoản bị đình chỉ vĩnh viễn, không kháng nghị được nữa thì tiền kiếm tiền sao? Khi đó đường còn lại là kiểm tra xem trang còn quản trị viên hợp lệ nào khác không và khoản thanh toán đã ghi nhận có đủ điều kiện chi trả theo thông tin thanh toán hiện có hay không; không có kênh chính thức nào cho phép người ngoài rút thay khoản tiền này.',
+          'Hỏi: lập Fanpage mới, tài khoản mới để kiếm tiền tiếp có sao không? Tài khoản mới của cùng một người trong lúc tài khoản cũ đang đình chỉ dễ bị khóa xác minh, bị coi là né quyết định, và thu nhập của trang mới không gộp được với trang cũ. Ưu tiên vẫn là kháng nghị tài khoản chính trong hạn.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'quan-tri-vien-duy-nhat-fanpage-bi-dinh-chi-180-ngay', 'tai-khoan-ban-hang-facebook-bi-dinh-chi-180-ngay-giu-don-hang-khach-hang'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'khang-nghi-facebook-180-ngay-ten-biet-danh-khong-khop-cccd',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-22T09:50:00+07:00',
+    title: 'Tên Facebook là biệt danh, tên cửa hàng, không khớp CCCD: kháng nghị đình chỉ 180 ngày thế nào?',
+    description: 'Nhiều tài khoản Facebook dùng biệt danh, tên rút gọn, tên cửa hàng từ nhiều năm, đến khi bị đình chỉ 180 ngày mới lo giấy tờ không khớp tên trên tài khoản. Bài này giải thích Meta đối chiếu điều gì trên giấy tờ, cách giải trình biệt danh cho nhất quán, giấy tờ bổ sung nào giúp ích và lỗi sửa tên, mượn giấy tờ người khác làm hồ sơ bị từ chối.',
+    excerpt: 'Biệt danh không tự động làm hồ sơ kháng nghị thất bại. Điều làm hồ sơ yếu là giấy tờ, ngày sinh và lời giải trình không kể cùng một câu chuyện về cùng một con người.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/khang-nghi-facebook-180-ngay-ten-biet-danh-khong-khop-cccd.svg',
+    keywords: ['tên facebook biệt danh kháng nghị 180 ngày', 'facebook đình chỉ tên không khớp cccd', 'kháng nghị facebook giấy tờ không khớp tên', 'đổi tên facebook biệt danh bị đình chỉ'],
+    tags: ['Đình chỉ 180 ngày', 'Giấy tờ không khớp', 'Kháng nghị bị từ chối'],
+    intro: [
+      'Rất nhiều tài khoản Facebook ở Việt Nam dùng biệt danh, tên gọi ở nhà, tên rút gọn bỏ dấu, hoặc tên cửa hàng, tên thương hiệu cá nhân từ thời mới lập tài khoản. Khi tài khoản bị đình chỉ 180 ngày và Meta yêu cầu giấy tờ tùy thân, nỗi lo đầu tiên là tên trên CCCD không giống tên hiển thị trên Facebook thì kháng nghị có bị từ chối ngay không.',
+      'Câu trả lời ngắn là không tự động. Meta xét giấy tờ để xác nhận bạn là một người thật, đủ tuổi, và là chủ của tài khoản theo tổng thể thông tin; tên hiển thị là một yếu tố trong tổng thể đó, không phải điều kiện duy nhất. Bài này nói rõ cách chuẩn bị hồ sơ khi tên Facebook là biệt danh, để lời giải trình và giấy tờ khớp nhau thành một câu chuyện nhất quán.',
+    ],
+    sections: [
+      {
+        heading: 'Meta đối chiếu điều gì trên giấy tờ của bạn',
+        bullets: [
+          'Chính sách tên của Meta yêu cầu tên trên Facebook là tên bạn dùng trong đời sống hằng ngày, có thể là biệt danh nếu đó là cách mọi người gọi bạn, nhưng không được là từ ngữ chung chung, tên tổ chức hay tên của người khác. Vì vậy biệt danh thật, dùng lâu năm, bạn bè khách hàng đều biết, khác hẳn tên cửa hàng hay tên vay mượn.',
+          'Khi xét giấy tờ, những điểm được đối chiếu gồm họ tên, ngày sinh, ảnh chân dung trên giấy tờ so với ảnh hồ sơ, và tính nhất quán với thông tin tài khoản như ngày sinh đã khai, email, số điện thoại lâu năm. Ngày sinh khớp giấy tờ là điểm tựa quan trọng; nhiều hồ sơ biệt danh vẫn qua được nhờ ngày sinh đúng và ảnh rõ.',
+          'Nếu cả tên lẫn ngày sinh trên tài khoản đều khác giấy tờ, hồ sơ yếu đi rõ rệt vì người xét duyệt không còn điểm neo nào để tin đây là cùng một người. Khi đó giải trình cần nói thẳng lý do khai sai từ đầu, kèm bằng chứng phụ về quá trình sử dụng tài khoản.',
+          'Meta có thể yêu cầu đổi tên hiển thị về tên thật sau khi khôi phục, hoặc từ chối tên không tuân thủ chính sách tên. Được khôi phục tài khoản nhưng phải đổi tên là kết quả bình thường, không phải thất bại; bạn có thể thêm biệt danh vào mục tên khác trên hồ sơ nếu giao diện cho phép.',
+        ],
+      },
+      {
+        heading: 'Cách chuẩn bị hồ sơ khi tên là biệt danh',
+        bullets: [
+          'Chụp giấy tờ của chính bạn, rõ nét, đủ bốn góc, không che, không phản sáng: CCCD gắn chip là lựa chọn phổ biến nhất; hộ chiếu, giấy phép lái xe cũng được Meta chấp nhận trong nhiều trường hợp xác minh. Không chỉnh sửa ảnh giấy tờ, không dùng ảnh chụp màn hình mờ.',
+          'Viết giải trình ngắn, đúng sự thật, theo thứ tự: tên thật trên giấy tờ là gì, tên hiển thị trên Facebook là biệt danh nào, dùng từ khi nào, vì sao dùng, ngày sinh trên tài khoản có khớp giấy tờ không. Nếu là tên cửa hàng, nói rõ đó là tên kinh doanh bạn dùng cho tài khoản cá nhân và bạn sẵn sàng đổi về tên thật.',
+          'Bổ sung bằng chứng phụ nếu biểu mẫu cho phép đính kèm hoặc nếu được yêu cầu thêm: ảnh chụp màn hình tin nhắn, bài đăng cũ cho thấy bạn bè, khách hàng gọi bạn bằng biệt danh đó; giấy phép kinh doanh, hóa đơn, thẻ ngân hàng mang tên thật gắn với hoạt động của tài khoản. Bằng chứng phụ chỉ có giá trị khi nó nối được biệt danh với con người trên giấy tờ.',
+          'Gửi qua đúng nút yêu cầu xem xét trên màn hình đăng nhập của tài khoản bị đình chỉ, trong hạn ghi trên thông báo. Mỗi lần gửi lại sau khi bị từ chối cần sửa đúng điểm yếu của lần trước, không gửi y nguyên một bộ hồ sơ nhiều lần.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm hồ sơ biệt danh bị từ chối',
+        bullets: [
+          'Mượn giấy tờ của người thân, bạn bè vì nghĩ tên của họ gần với biệt danh hơn. Giấy tờ không phải của chủ tài khoản là gian dối danh tính; khi bị phát hiện, tài khoản có thể bị vô hiệu hóa vĩnh viễn và mất luôn cơ hội kháng nghị bằng giấy tờ thật.',
+          'Thuê dịch vụ làm giấy tờ giả, chỉnh sửa ảnh CCCD cho khớp tên Facebook. Đây là hành vi giả mạo giấy tờ, rủi ro pháp lý thật, và Meta có hệ thống kiểm tra tính xác thực của giấy tờ; hồ sơ giả bị từ chối còn để lại dấu vết xấu cho mọi lần xét sau.',
+          'Giải trình vòng vo, mỗi lần một lý do khác nhau, hoặc đổ lỗi cho người khác lập tài khoản hộ mà không có bằng chứng. Người xét duyệt cần một câu chuyện đơn giản, nhất quán, kiểm chứng được.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa đổi tên, gỡ đình chỉ không cần giấy tờ. Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực; chi phí hỗ trợ đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem thông báo đình chỉ, mức độ lệch tên và ngày sinh, và hạn kháng nghị.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Quyết định khôi phục thuộc về Meta; hồ sơ biệt danh được chuẩn bị tốt vẫn có thể bị yêu cầu bổ sung hoặc bị từ chối nếu tổng thể thông tin không đủ thuyết phục, và không ai ngoài Meta hứa chắc kết quả được. Điều bạn kiểm soát được là giấy tờ thật của chính mình, giải trình nhất quán và gửi trong hạn 180 ngày.',
+          'Hỏi: tên Facebook là tên cửa hàng, Fanpage cũng cùng tên đó thì sao? Tài khoản cá nhân nên mang tên người thật; trang kinh doanh nên là Fanpage. Trong giải trình, hãy tách rõ hai thứ này và cam kết đổi tên tài khoản cá nhân về tên thật, đồng thời bổ sung quản trị viên dự phòng cho Fanpage để không phụ thuộc một tài khoản.',
+          'Hỏi: đã bị từ chối một lần vì giấy tờ không khớp, còn gửi lại được không? Nếu màn hình đăng nhập vẫn còn nút yêu cầu xem xét và còn trong hạn, bạn gửi lại được với hồ sơ đã sửa: ảnh giấy tờ rõ hơn, giải trình nối biệt danh với tên thật, bằng chứng phụ. Nếu nút đã biến mất hoặc quá hạn, đường kháng nghị chính thức coi như đóng và cần đánh giá lại toàn bộ tình trạng tài khoản trước khi quyết định bước tiếp theo.',
+        ],
+      },
+    ],
+    related: ['giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'facebook-dinh-chi-180-ngay-khong-nhan-duoc-email-thong-bao',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-22T09:55:00+07:00',
+    title: 'Facebook bị đình chỉ 180 ngày nhưng không nhận được email thông báo: kiểm tra ở đâu, hạn kháng nghị tính thế nào?',
+    description: 'Đăng nhập Facebook thấy thông báo đình chỉ 180 ngày nhưng hộp thư không có email nào của Meta. Bài này hướng dẫn kiểm tra thư rác, email cũ gắn với tài khoản, thông báo trong ứng dụng, cách xác định hạn kháng nghị khi không có email và lỗi chờ email rồi để quá hạn.',
+    excerpt: 'Không thấy email không có nghĩa là chưa bị đình chỉ, và hạn kháng nghị vẫn chạy từ thông báo trên màn hình đăng nhập. Chờ email là cách nhiều người tự để quá hạn 180 ngày.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-khong-nhan-duoc-email-thong-bao.svg',
+    keywords: ['facebook đình chỉ 180 ngày không nhận được email', 'không thấy email thông báo đình chỉ facebook', 'hạn kháng nghị facebook 180 ngày tính từ khi nào', 'email meta đình chỉ tài khoản thư rác'],
+    tags: ['Đình chỉ 180 ngày', 'Kháng nghị bị từ chối', 'Mất email / số điện thoại'],
+    intro: [
+      'Một tình huống rất phổ biến: đăng nhập Facebook, màn hình báo tài khoản bị đình chỉ, bạn có 180 ngày để kháng nghị, nhưng kiểm tra hộp thư thì không thấy email nào của Meta. Nhiều người nghĩ chưa có email chính thức thì chưa tính hạn, cứ chờ thêm, hoặc nghĩ thông báo trên màn hình là lỗi và vài hôm nữa tự hết.',
+      'Thực tế, thông báo trên màn hình đăng nhập mới là căn cứ chính: đó là nơi Meta nêu lý do, hạn kháng nghị và đặt nút yêu cầu xem xét. Email chỉ là kênh thông báo phụ, có thể bị lọc vào thư rác, gửi về địa chỉ cũ bạn không còn dùng, hoặc không gửi trong một số trường hợp. Bài này hướng dẫn kiểm tra đầy đủ các nơi email có thể nằm, và quan trọng hơn là cách xử lý hạn kháng nghị khi không có email.',
+    ],
+    sections: [
+      {
+        heading: 'Email thông báo của Meta có thể đang nằm ở đâu',
+        bullets: [
+          'Kiểm tra thư rác, thư quảng cáo, mục cập nhật và toàn bộ hộp thư bằng từ khóa tìm kiếm như Facebook, Meta, đình chỉ, vô hiệu hóa, kháng nghị, kể cả bằng tiếng Anh như suspended, disabled, appeal. Email của Meta thường đến từ các địa chỉ thuộc facebookmail.com hoặc meta.com; hãy cảnh giác email giả mạo yêu cầu nhập mật khẩu, mã xác thực qua đường link lạ.',
+          'Nhớ lại email nào gắn với tài khoản: nhiều tài khoản lập từ nhiều năm trước bằng email công ty cũ, email trường học, hộp thư Yahoo, Hotmail đã lâu không mở. Nếu còn đăng nhập được vào các hộp thư đó, kiểm tra cả thư rác của chúng; nếu không, ghi lại địa chỉ đó vì nó có thể được hỏi khi xác minh danh tính.',
+          'Kiểm tra thông báo trong ứng dụng và hộp thư hỗ trợ: với tài khoản còn vào được một phần, mục thông báo, trạng thái tài khoản, hộp thư hỗ trợ trong cài đặt thường lưu quyết định và yêu cầu bổ sung của Meta. Với tài khoản bị đình chỉ hẳn, màn hình đăng nhập là nơi duy nhất hiển thị quyết định.',
+          'Kiểm tra cả Instagram, Threads liên kết trong cùng Accounts Center và email gắn với chúng, vì thông báo về tài khoản liên kết đôi khi đến qua kênh của tài khoản còn lại.',
+        ],
+      },
+      {
+        heading: 'Hạn kháng nghị tính từ đâu khi không có email',
+        bullets: [
+          'Hạn kháng nghị là hạn ghi trên thông báo khi đăng nhập, thường là 180 ngày kể từ quyết định đình chỉ, có trường hợp ngắn hơn tùy loại vi phạm. Không nhận được email không làm hạn này dừng lại hay tính lại từ đầu.',
+          'Chụp màn hình thông báo đình chỉ ngay lần đầu nhìn thấy, kèm ngày giờ trên điện thoại, tên tài khoản, lý do Meta nêu và hạn kháng nghị. Đây là mốc bằng chứng của bạn nếu sau này cần đối chiếu.',
+          'Nếu màn hình chỉ báo đình chỉ mà không ghi rõ số ngày còn lại, hãy coi như hạn đang chạy và gửi kháng nghị sớm nhất có thể qua nút yêu cầu xem xét trên chính màn hình đó, thay vì chờ email xác nhận rồi mới chuẩn bị giấy tờ.',
+          'Chuẩn bị sẵn giấy tờ tùy thân của chính bạn, ảnh chụp rõ nét, và giải trình trả lời đúng lý do Meta nêu. Gửi hồ sơ trong hạn quan trọng hơn gửi hồ sơ hoàn hảo nhưng muộn.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội khi không thấy email',
+        bullets: [
+          'Chờ email chính thức rồi mới kháng nghị, trong lúc hạn 180 ngày âm thầm chạy. Khi email không bao giờ đến hoặc đến hộp thư cũ không mở được, bạn đã mất phần lớn thời gian chuẩn bị.',
+          'Bấm vào đường link trong email lạ tự xưng là Meta yêu cầu xác minh gấp, nhập mật khẩu và mã xác thực. Đây là chiêu chiếm tài khoản kinh điển đúng lúc người dùng đang hoảng; Meta không yêu cầu mật khẩu qua email, và Crisis Shield cũng không bao giờ hỏi mật khẩu hay mã xác thực của bạn.',
+          'Đăng nhập thử liên tục trên nhiều thiết bị, nhiều địa chỉ mạng lạ để xem có vào được không. Việc này không gỡ được đình chỉ mà còn kích hoạt thêm kiểm tra bảo mật, làm hồ sơ kháng nghị thêm rối.',
+          'Lập tài khoản mới dùng tiếp và bỏ mặc tài khoản cũ tới khi quá hạn. Tài khoản mới của cùng một người trong lúc tài khoản cũ đang đình chỉ dễ bị khóa xác minh; còn tài khoản cũ quá hạn kháng nghị có thể bị vô hiệu hóa vĩnh viễn và xóa dữ liệu.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật và câu hỏi thường gặp',
+        paragraphs: [
+          'Việc Meta gửi email thông báo hay không, và quyết định khôi phục sau kháng nghị, đều thuộc về Meta; không có kênh chính thức nào để yêu cầu gửi lại email đình chỉ theo yêu cầu. Điều bạn kiểm soát được là nhận diện đúng thông báo trên màn hình đăng nhập, giữ bằng chứng mốc thời gian và gửi kháng nghị trong hạn bằng giấy tờ thật.',
+          'Hỏi: không có email, không nhớ email gắn với tài khoản thì kháng nghị được không? Được, nếu màn hình đăng nhập còn nút yêu cầu xem xét: bạn đăng nhập bằng thông tin vẫn nhớ, gửi giấy tờ và giải trình qua chính luồng đó. Mất cả mật khẩu lẫn email, số điện thoại là tình huống khó hơn và cần đánh giá riêng trước khi hứa hẹn bất cứ điều gì.',
+          'Hỏi: đã quá 180 ngày mới phát hiện vì không thấy email thì sao? Khi quá hạn, nút kháng nghị thường biến mất và tài khoản có thể bị vô hiệu hóa vĩnh viễn; vẫn nên kiểm tra màn hình đăng nhập và hộp thư hỗ trợ xem còn đường xem xét nào không, đồng thời tải dữ liệu của bạn xuống nếu Meta còn cho phép, trước khi kết luận là hết cách.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao', 'facebook-dinh-chi-180-ngay-da-qua-han-con-lam-duoc-gi'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'meta-khong-gan-nhan-ai-mat-de-xuat-facebook-instagram-fanpage',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-22T07:05:00+07:00',
+    sourceLabel: 'Cập nhật chính thức của Meta ngày 02/12/2026 trên Meta Newsroom về gắn nhãn nội dung do AI tạo; chi tiết về ảnh như thật, nhãn “Trang do AI tạo” được Gadgets 360 đăng ngày 03/12/2026',
+    sourceUrl: 'https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/',
+    title: 'Meta siết gắn nhãn AI từ 02/12/2026: ảnh, video như thật không gắn nhãn sẽ mất đề xuất trên Facebook, Instagram, Fanpage đăng người AI phải đổi nhãn',
+    description: 'Ngày 02/12/2026, Meta cập nhật chính thức: nội dung AI như thật không gắn nhãn, và trong một số trường hợp cả hồ sơ đăng nội dung đó, sẽ không còn đủ điều kiện xuất hiện trong phần đề xuất trên Instagram và Facebook. Bài này ghi lại đúng thông báo của Meta, tách riêng phân tích của Crisis Shield về rủi ro cho Fanpage bán hàng dùng ảnh, video, người mẫu do AI tạo và cách rà soát trước khi mất đề xuất.',
+    excerpt: 'Không xóa bài, không khóa tài khoản: Meta đánh vào đề xuất. Ảnh AI trông như ảnh chụp thật mà không gắn nhãn thì người chưa theo dõi sẽ không còn thấy bài của bạn.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/meta-khong-gan-nhan-ai-mat-de-xuat-facebook-instagram-fanpage.svg',
+    keywords: ['meta gắn nhãn ai facebook instagram 02/12/2026', 'không gắn nhãn ai mất đề xuất fanpage', 'nhãn trang do ai tạo facebook', 'ảnh ai như thật phải gắn nhãn meta', 'fanpage mất đề xuất do nội dung ai'],
+    tags: ['Fanpage', 'Giả mạo thương hiệu'],
+    intro: [
+      'Ngày 02/12/2026, Meta cập nhật bài viết chính thức trên Meta Newsroom về cách gắn nhãn nội dung do AI tạo, với thay đổi có hiệu lực ngay từ hôm đó: nội dung AI như thật không gắn nhãn, và trong một số trường hợp cả hồ sơ đăng nội dung đó, sẽ bắt đầu bị loại khỏi phần đề xuất trên Instagram và Facebook. Khi Meta phát hiện nội dung AI chưa khai báo mà thuộc diện phải gắn nhãn, người đăng sẽ được thông báo rằng phạm vi tiếp cận của nội dung đang bị giới hạn.',
+      'Đây không phải thông báo khóa tài khoản hay xóa bài. Bài viết vẫn còn đó, người đã theo dõi vẫn có thể thấy, nhưng cánh cửa đưa bài tới người lạ — phần đề xuất trên Reels, Bảng feed, Khám phá — bị đóng lại cho tới khi người đăng tự khai báo nội dung do AI tạo hoặc yêu cầu xem xét lại nếu cho rằng Meta nhận diện nhầm. Bài viết dưới đây ghi lại đúng nội dung Meta công bố, rồi tách riêng phần phân tích của Crisis Shield cho chủ Fanpage, người bán hàng đang dùng ảnh, video AI.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Meta công bố ngày 02/12/2026',
+        bullets: [
+          'Meta cho biết mục tiêu là giúp người dùng nhận diện nội dung gốc trên Instagram và Facebook do AI tạo, gồm ảnh và video trông như thật cùng âm thanh nghe như thật, và khuyến khích người đăng tự khai báo khi dùng AI.',
+          'Từ ngày 02/12/2026, Meta bắt đầu khiến nội dung AI như thật không gắn nhãn — và trong một số trường hợp, hồ sơ đăng nội dung đó — không còn đủ điều kiện xuất hiện trong phần đề xuất trên Instagram và Facebook.',
+          'Khi Meta phát hiện nội dung AI chưa khai báo thuộc diện phải gắn nhãn, người đăng được thông báo phạm vi tiếp cận đang bị giới hạn; để đủ điều kiện đề xuất trở lại, người đăng tự khai báo nội dung do AI tạo hoặc yêu cầu xem xét lại nếu tin rằng Meta đã nhầm.',
+          'Meta cũng nói thẳng giới hạn của chính mình: không thể gắn nhãn mọi ảnh, video hay âm thanh do AI tạo, và hệ thống sẽ tiếp tục được cải thiện khi công cụ AI thay đổi. Thông báo không nêu con số bài viết hay tài khoản bị ảnh hưởng.',
+        ],
+      },
+      {
+        heading: 'Chi tiết áp dụng được báo chí ghi nhận từ thông báo của Meta',
+        bullets: [
+          'Ảnh AI trông như ảnh chụp thật nay thuộc diện phải khai báo, bên cạnh video như thật và âm thanh nghe như thật đã có từ trước; tiêu chí được nêu là nội dung có thể khiến người xem nhầm với ảnh, video hoặc bản ghi âm thật.',
+          'Nội dung chỉnh sửa nhẹ bằng AI hoặc có phong cách rõ ràng không giống thật, như hoạt hình, tranh vẽ, không bắt buộc gắn nhãn theo thông tin được ghi nhận.',
+          'Nhãn AI tự nó mang tính thông tin và không làm giảm phân phối; phần bị giới hạn là nội dung thuộc diện phải gắn nhãn mà không gắn. Người đăng lặp lại việc không gắn nhãn có thể khiến cả hồ sơ hoặc Trang mất điều kiện đề xuất.',
+          'Trên Facebook, nhãn cũ dành cho Trang đăng nội dung có người do AI tạo được đổi thành nhãn “Trang do AI tạo” (AI-generated Page); Trang tự gắn nhãn này không bị thay đổi phạm vi tiếp cận, Trang bị phát hiện mà không gắn có thể bị giới hạn đề xuất. Nhãn này chỉ áp dụng cho Trang, không áp dụng cho hồ sơ cá nhân kể cả khi bật Chế độ chuyên nghiệp.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao chủ Fanpage bán hàng cần rà soát ngay',
+        paragraphs: [
+          'Rủi ro lớn nhất không nằm ở một bài bị giới hạn, mà ở chỗ nhiều Fanpage không biết mình đang vi phạm. Ảnh sản phẩm dựng bằng AI trông như ảnh chụp thật, video người mẫu ảo giới thiệu hàng, giọng đọc AI nghe như người thật — đây là những định dạng bán hàng phổ biến nhất hiện nay và cũng đúng nhóm nội dung Meta đưa vào diện phải khai báo. Crisis Shield phân tích: nếu đội nội dung cứ đăng theo thói quen cũ, không bật nhãn AI, Fanpage có thể mất đề xuất dần dần mà không có một thông báo khóa nào để giật mình; biểu hiện chỉ là bài đăng không còn tới được người lạ, lượng khách mới giảm, trong khi người đã theo dõi vẫn thấy bài bình thường nên rất dễ kết luận nhầm là do thuật toán hay do mùa vụ.',
+          'Điểm thứ hai là ranh giới “chỉnh sửa nhẹ” và “như thật” do Meta đánh giá, không phải do người đăng tự quyết. Làm mờ nền, chỉnh màu, lọc da cho ảnh chụp thật khác hẳn việc tạo ra một người, một bối cảnh hay một sản phẩm không hề tồn tại nhưng trông như thật. Khi phân vân, gắn nhãn là lựa chọn rẻ hơn: theo thông tin Meta công bố, nhãn không làm giảm phân phối, còn không gắn mà bị phát hiện thì mất đề xuất và phải chờ khai báo bổ sung hoặc xem xét lại. Ngược lại, nếu Meta gắn nhầm cho ảnh chụp thật, kênh đúng là yêu cầu xem xét lại trong thông báo của Meta, không phải xóa bài rồi đăng lại hay nhờ dịch vụ lạ “gỡ nhãn”, “mở đề xuất” — những lời rao đó rất dễ biến thành bẫy chiếm quyền quản trị Fanpage.',
+          'Điểm thứ ba liên quan trực tiếp tới giả mạo thương hiệu. Khi nội dung AI như thật buộc phải có nhãn, người mua có thêm một dấu hiệu để phân biệt Fanpage chính hãng với trang giả mạo dùng ảnh, video AI dựng cảnh cửa hàng, người mẫu, khách hàng không có thật. Nhưng nhãn chỉ là một lớp tín hiệu, không thay thế việc kiểm tra tên Trang, lịch sử đăng bài, thông tin liên hệ và kênh chính thức mà thương hiệu công bố.',
+        ],
+      },
+      {
+        heading: 'Việc nên làm ngay trên Fanpage, tài khoản Instagram của bạn',
+        bullets: [
+          'Rà soát các bài gần đây có ảnh, video, giọng đọc do AI tạo trông hoặc nghe như thật; bài nào chưa gắn nhãn AI thì bổ sung khai báo theo hướng dẫn trong ứng dụng trước khi bị giới hạn đề xuất.',
+          'Thống nhất quy trình đăng bài: người đăng phải trả lời câu hỏi “nội dung này có thể bị nhầm là ảnh, video, âm thanh thật không” trước khi bấm đăng; nếu có, bật nhãn AI ngay từ đầu.',
+          'Fanpage thường xuyên đăng nội dung có người do AI tạo: kiểm tra và xác nhận nhãn “Trang do AI tạo” nếu thuộc diện áp dụng, thay vì chờ Meta phát hiện.',
+          'Kiểm tra trạng thái đề xuất của Trang, hồ sơ trong phần cài đặt/trạng thái tài khoản khi có thông báo giới hạn; ghi lại bài bị gắn cờ, thời điểm và kết quả khai báo bổ sung hoặc yêu cầu xem xét lại.',
+          'Không giao quyền quản trị Fanpage, BM cho bất kỳ dịch vụ nào hứa “mở đề xuất”, “gỡ nhãn AI” hay “khôi phục tương tác” bằng cách đăng nhập hộ; mọi thao tác khai báo và xem xét lại đều làm được trong tài khoản chính chủ.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thông báo ngày 02/12/2026 nói về điều kiện xuất hiện trong phần đề xuất của nội dung gốc trên Instagram và Facebook; Meta không công bố trong thông báo này ngưỡng số lần vi phạm cụ thể, thời gian giới hạn cho từng trường hợp hay số liệu tài khoản đã bị áp dụng. Vì vậy, không nên tin các bảng giá, cam kết “mở lại đề xuất trong 24 giờ” hay khẳng định chắc chắn về thuật toán từ bên thứ ba.',
+          'Crisis Shield không yêu cầu mật khẩu hay mã xác thực của bạn. Nếu Fanpage của bạn bị mất đề xuất kèm dấu hiệu bị chiếm quyền, bị đổi tên, bị giả mạo thương hiệu hoặc quản trị viên bị đình chỉ, chi phí đánh giá hồ sơ được báo riêng qua tin nhắn sau khi xem tình trạng hiện tại, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'bao-cao-noi-dung-sai-su-that-tren-facebook'],
+    serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ xử lý mất quyền quản trị Fanpage' },
+  },
+
+  {
     slug: 'lo-lot-150-tai-khoan-he-thong-trong-yeu-luu-mat-khau-trinh-duyet-ma-doc',
     kind: 'tin-tuc',
     publishedAt: '2026-12-22T02:05:00+07:00',
