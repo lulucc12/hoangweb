@@ -32,6 +32,83 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'trao-luu-dang-anh-can-cuoc-tiktok-cong-an-gia-lai-canh-bao-lo-du-lieu-ca-nhan',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-22T12:05:00+07:00',
+    sourceLabel: 'Cảnh báo của Công an phường Hoài Nhơn Nam, tỉnh Gia Lai, đăng trên Cổng thông tin điện tử Công an tỉnh Gia Lai; Người Đưa Tin đăng lại ngày 21/12/2026',
+    sourceUrl: 'https://www.nguoiduatin.vn/canh-bao-nguy-co-lo-lot-du-lieu-ca-nhan-tu-trao-luu-cong-khai-hinh-anh-can-cuoc-204261220150743863.htm',
+    title: 'Trào lưu đăng ảnh căn cước trên TikTok: công an Gia Lai cảnh báo che một phần số vẫn lộ dữ liệu để giả mạo danh tính',
+    description: 'Công an phường Hoài Nhơn Nam, tỉnh Gia Lai cảnh báo trào lưu đăng video khoe ảnh căn cước, so sánh ảnh giấy tờ qua các năm trên TikTok. Ngay cả khi che một phần số định danh, ảnh chân dung, họ tên, ngày sinh, quê quán và nơi cư trú còn lại vẫn đủ để kẻ xấu dựng hồ sơ giả mạo, lập tài khoản mạng xã hội giả và soạn kịch bản lừa đảo. Bài này ghi lại đúng cảnh báo chính thức, tách riêng phân tích của Crisis Shield và việc cần làm nếu bạn đã lỡ đăng.',
+    excerpt: 'Che vài số trên căn cước chưa đủ an toàn. Phần còn lại của tấm thẻ, ghép với thông tin công khai trên Facebook, TikTok, Zalo, vẫn dựng được một hồ sơ giả mạo khá đầy đủ về bạn.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/trao-luu-dang-anh-can-cuoc-tiktok-cong-an-gia-lai-canh-bao-lo-du-lieu-ca-nhan.svg',
+    keywords: ['trào lưu đăng ảnh căn cước tiktok', 'công an gia lai cảnh báo ảnh căn cước', 'đăng ảnh cccd lên mạng xã hội lộ dữ liệu', 'che số căn cước vẫn bị giả mạo danh tính', 'hình ảnh căn cước dữ liệu cá nhân nhạy cảm'],
+    tags: ['Dữ liệu cá nhân', 'Bị hack', 'Lừa đảo'],
+    intro: [
+      'Trên TikTok đang xuất hiện nhiều video khoe ảnh căn cước, so sánh hình ảnh trên giấy tờ tùy thân qua các năm hoặc dùng ảnh căn cước để tham gia các trào lưu dựng bằng mẫu có sẵn trên CapCut, kèm âm nhạc và hiệu ứng. Theo cảnh báo của Công an phường Hoài Nhơn Nam, tỉnh Gia Lai, đăng trên Cổng thông tin điện tử Công an tỉnh Gia Lai và được Người Đưa Tin đăng lại ngày 21/12/2026, nhiều video hiển thị họ tên, ngày sinh, quê quán, nơi cư trú, thậm chí một phần số định danh cá nhân, và một số nội dung thu hút hàng trăm nghìn lượt yêu thích, bình luận, chia sẻ.',
+      'Điểm đáng chú ý của cảnh báo này là cơ quan công an không nói chung chung “đừng đăng giấy tờ”, mà chỉ rõ cơ chế rủi ro: che một phần số căn cước vẫn chưa đủ, ảnh căn cước đơn lẻ cũng không tự động mở được tài khoản ngân hàng hay vay được tiền, và tự đăng ảnh căn cước của mình không mặc nhiên là vi phạm pháp luật. Bài viết dưới đây ghi lại đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield để bạn biết mình cần gỡ, khóa và kiểm tra những gì.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức trong cảnh báo của công an Gia Lai',
+        bullets: [
+          'Người tham gia trào lưu có thể vô tình công khai dữ liệu định danh cá nhân, tạo điều kiện cho đối tượng xấu thu thập, tổng hợp và khai thác thông tin.',
+          'Ngay cả khi đã che một phần số căn cước, ảnh chân dung, họ tên, ngày sinh và những dữ liệu còn lại vẫn có thể bị dùng để giả mạo danh tính, lập tài khoản mạng xã hội giả, mạo danh người quen hoặc dựng kịch bản lừa đảo.',
+          'Thông tin căn cước kết hợp với dữ liệu công khai trên Facebook, TikTok, Zalo có thể giúp đối tượng xây dựng hồ sơ chi tiết về một cá nhân, từ đó giả danh nhân viên ngân hàng, cơ quan nhà nước, đăng ký dịch vụ trực tuyến trái phép, lừa đảo, hoặc đe dọa, bôi nhọ bằng hình ảnh chỉnh sửa, cắt ghép. Xóa video sau khi đăng không bảo đảm các bản sao người khác đã lưu được xóa bỏ.',
+          'Cảnh báo cũng nêu giới hạn thật: ảnh căn cước đơn lẻ không đồng nghĩa đối tượng có thể tự động mở tài khoản ngân hàng, vay tiền hoặc chiếm quyền tài khoản định danh điện tử, vì nhiều dịch vụ còn có bước xác thực bổ sung; dữ liệu bị lộ làm tăng nguy cơ khi kết hợp với thông tin và thủ đoạn gian lận khác. Không thể chỉ căn cứ ảnh chụp màn hình để khẳng định mọi thông tin trong các video đều là dữ liệu thật, vì một số nội dung có thể dùng giấy tờ mô phỏng hoặc hình ảnh chỉnh sửa.',
+        ],
+      },
+      {
+        heading: 'Khung pháp lý được cảnh báo dẫn chiếu',
+        bullets: [
+          'Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15, có hiệu lực từ ngày 01/01/2026, bảo vệ dữ liệu cá nhân và nghiêm cấm hành vi xử lý trái phép, mua bán, chiếm đoạt hoặc cố ý làm lộ dữ liệu cá nhân.',
+          'Nghị định 356/2025/NĐ-CP, có hiệu lực từ ngày 01/01/2026, xác định hình ảnh thẻ căn cước, căn cước công dân và chứng minh nhân dân thuộc danh mục dữ liệu cá nhân nhạy cảm.',
+          'Tùy tính chất, mức độ và hậu quả, hành vi thu thập, sử dụng hoặc mua bán trái phép dữ liệu của người khác có thể bị xử lý hành chính hoặc hình sự.',
+          'Cần phân biệt: tự đăng tải hình ảnh căn cước của mình không mặc nhiên là hành vi vi phạm pháp luật, nhưng tiềm ẩn nguy cơ mất an toàn dữ liệu; việc người khác thu thập, khai thác hoặc sử dụng thông tin đó vào mục đích trái pháp luật mới có thể phát sinh trách nhiệm pháp lý.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Công an phường Hoài Nhơn Nam',
+        bullets: [
+          'Không công khai hình ảnh đầy đủ của căn cước, hộ chiếu và các giấy tờ chứa thông tin định danh lên mạng xã hội; không tham gia trào lưu yêu cầu cung cấp số định danh, ảnh giấy tờ hoặc mã QR cá nhân.',
+          'Khi cần chia sẻ giấy tờ cho mục đích hợp pháp, chỉ cung cấp qua kênh đáng tin cậy, giới hạn thông tin ở mức cần thiết và che những dữ liệu không liên quan.',
+          'Tuyệt đối không gửi ảnh hai mặt căn cước cho tài khoản lạ, không cung cấp mật khẩu, mã OTP hoặc thực hiện xác thực khuôn mặt theo yêu cầu của người không rõ danh tính.',
+          'Nếu đã đăng tải ảnh căn cước thật, gỡ bỏ nội dung để hạn chế tiếp tục phát tán, đồng thời kiểm tra các bài đăng liên quan và chế độ riêng tư của tài khoản.',
+          'Khi phát hiện hình ảnh, thông tin căn cước bị sử dụng trái phép, lưu giữ bằng chứng, báo cáo tài khoản vi phạm và trình báo cơ quan công an; nếu có giao dịch tài chính đáng ngờ hoặc dấu hiệu giả mạo danh tính, nhanh chóng liên hệ ngân hàng, tổ chức liên quan để kiểm tra và bảo vệ.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao “che vài số” vẫn là tự lộ hồ sơ',
+        paragraphs: [
+          'Crisis Shield phân tích: sai lầm phổ biến nhất là nghĩ dữ liệu chỉ nguy hiểm khi lộ đủ 12 số định danh. Thực tế, kẻ giả mạo hiếm khi cần một dữ liệu hoàn hảo; họ cần đủ mảnh ghép để câu chuyện nghe đáng tin. Họ tên, ngày sinh, quê quán, nơi cư trú và ảnh chân dung trên căn cước, ghép với số điện thoại, nơi làm việc, ảnh gia đình, lịch trình đã công khai trên Facebook, TikTok, Zalo, đủ để dựng tài khoản giả mạo giống bạn, nhắn tin cho người quen bằng đúng tên gọi và chi tiết đời sống, hoặc đóng vai nhân viên ngân hàng, cơ quan nhà nước đọc đúng thông tin của bạn để tạo niềm tin trước khi yêu cầu mã OTP, chuyển tiền hay xác thực khuôn mặt. Cảnh báo của công an Gia Lai cũng nhấn mạnh đúng điểm kết hợp dữ liệu này, và đó là lý do che một phần số mà vẫn để nguyên phần còn lại của tấm thẻ thì rủi ro giảm rất ít.',
+          'Điểm thứ hai là tính không thu hồi được. Một video trào lưu có thể bị người khác tải xuống, chụp màn hình trong vài giây đầu, trước khi bạn kịp xóa; mẫu dựng sẵn trên CapCut còn khiến ảnh giấy tờ xuất hiện rõ, thẳng, đủ sáng — đúng định dạng dễ trích xuất thông tin nhất. Vì vậy, việc gỡ bài chỉ là bước hạn chế phát tán tiếp, không phải nút hoàn tác. Sau khi gỡ, bạn vẫn cần coi phần dữ liệu đã lộ là đã nằm ngoài tầm kiểm soát và chuyển sang thế phòng thủ: khóa riêng tư, bật xác thực hai lớp, cảnh giác các cuộc gọi, tin nhắn đọc đúng họ tên, ngày sinh của mình — vì từ nay, việc người lạ biết đúng thông tin cá nhân không còn chứng minh họ là cơ quan thật nữa.',
+          'Điểm thứ ba liên quan trực tiếp tới tài khoản mạng xã hội và Fanpage. Ảnh chân dung rõ nét kèm họ tên, ngày sinh là nguyên liệu để lập tài khoản giả mạo bạn hoặc nhân viên của bạn, rồi nhắn cho khách hàng, bạn bè xin chuyển khoản, gửi link độc hoặc yêu cầu quyền quản trị. Nếu bạn là chủ Fanpage, quản trị viên BM, hãy coi việc nhân sự đăng ảnh giấy tờ theo trào lưu là một rủi ro vận hành thật, không phải chuyện cá nhân vô hại, và nhắc cả đội không tham gia các trào lưu yêu cầu ảnh giấy tờ, số định danh hay mã QR cá nhân.',
+        ],
+      },
+      {
+        heading: 'Việc nên làm ngay nếu bạn hoặc người thân đã đăng',
+        bullets: [
+          'Gỡ video, bài đăng chứa ảnh căn cước thật trên mọi nền tảng, kiểm tra cả mục lưu trữ, bản nháp, video đã tải lại trên tài khoản khác và yêu cầu gỡ nếu phát hiện bản sao.',
+          'Rà soát chế độ riêng tư của Facebook, TikTok, Zalo: giới hạn người xem ngày sinh, số điện thoại, danh sách bạn bè, nơi ở và các bài đăng cũ chứa giấy tờ, vé, lịch trình.',
+          'Bật xác thực hai lớp cho email, Facebook, TikTok, Zalo, ngân hàng; đổi mật khẩu nếu từng dùng ngày sinh, số định danh hoặc thông tin trên căn cước làm mật khẩu.',
+          'Cảnh báo người thân, khách hàng về khả năng xuất hiện tài khoản giả mạo dùng đúng họ tên, ảnh chân dung của bạn; thống nhất cách xác minh khi có tin nhắn vay tiền, chuyển khoản, gửi mã.',
+          'Lưu bằng chứng và báo cáo tài khoản giả mạo, nội dung dùng trái phép hình ảnh căn cước của bạn trên nền tảng; trình báo cơ quan công an và liên hệ ngân hàng ngay khi có giao dịch đáng ngờ.',
+          'Không gửi ảnh hai mặt căn cước, mật khẩu hay mã OTP cho bất kỳ dịch vụ nào hứa “xóa dữ liệu đã lộ”, “gỡ video khỏi mọi nơi” hay “khôi phục danh tính” bằng cách đăng nhập hộ; Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực của bạn.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của công an Gia Lai là khuyến cáo phòng ngừa trước một trào lưu đang diễn ra; cảnh báo không công bố số người đã bị thiệt hại từ trào lưu này, không khẳng định mọi video đều chứa giấy tờ thật và cũng nói rõ ảnh căn cước đơn lẻ không tự động mở được tài khoản ngân hàng, vay tiền hay chiếm quyền tài khoản định danh điện tử. Vì vậy, không nên hoảng loạn, nhưng cũng không nên coi việc đã che vài số là đã an toàn.',
+          'Nếu hình ảnh, thông tin căn cước của bạn đã bị dùng để lập tài khoản giả mạo, chiếm quyền Facebook, Fanpage hoặc lừa người quen chuyển tiền, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem bằng chứng, tình trạng tài khoản giả mạo và thiệt hại cụ thể, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, giả mạo danh tính' },
+  },
+  {
     slug: 'facebook-dinh-chi-180-ngay-tien-kiem-tien-thanh-toan-bi-giu',
     kind: 'huong-dan',
     publishedAt: '2026-12-22T09:45:00+07:00',
