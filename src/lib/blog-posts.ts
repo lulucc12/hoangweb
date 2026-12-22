@@ -32,6 +32,83 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'van-ban-gia-mao-thuong-tet-da-nang-con-dau-chu-ky-lan-truyen-mang-xa-hoi',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-23T03:05:00+07:00',
+    sourceLabel: 'Sở Tài chính TP Đà Nẵng khẳng định văn bản giả mạo, báo Thanh Niên đăng ngày 22/12/2026; đối chiếu Chuyên đề Công an TP Đà Nẵng và Tuổi Trẻ Online cùng ngày',
+    sourceUrl: 'https://thanhnien.vn/da-nang-dieu-tra-nguoi-phat-tan-van-ban-gia-mao-tien-thuong-tet-25-trieu-dong-nguoi-185261222153835952.htm',
+    title: 'Văn bản giả mạo thưởng Tết ở Đà Nẵng có đủ dấu đỏ, chữ ký lan truyền trên mạng xã hội: Sở Tài chính khẳng định không ban hành, công an điều tra người phát tán',
+    description: 'Sáng 22/12/2026, trên một số trang mạng xã hội xuất hiện văn bản mang số 18937/STC-NS, đề ngày 22/12/2026, được cho là của Sở Tài chính TP Đà Nẵng về mức chi thưởng Tết năm 2026 cho cán bộ, công chức, viên chức, với mức tối thiểu 12,5 triệu đồng/người và cao nhất hơn 25,3 triệu đồng/người. Văn bản trình bày đúng thể thức công văn hành chính, có chữ ký, con dấu và tên người ký. Chiều 22/12/2026, Giám đốc Sở Tài chính TP Đà Nẵng khẳng định đây là văn bản giả mạo, sở không tham mưu hay ban hành văn bản nào có nội dung nêu trên, đã đăng cảnh báo trên Cổng thông tin điện tử thành phố và đề nghị công an kiểm tra, xử lý người làm, phát tán văn bản giả. Bài này ghi lại đúng thông tin đã công bố, tách riêng phân tích của Crisis Shield về vì sao dấu đỏ, chữ ký trong ảnh chụp văn bản không chứng minh được văn bản thật.',
+    excerpt: 'Một văn bản thưởng Tết trình bày như công văn thật, đủ nơi nhận, chữ ký, dấu đỏ và bảng quy đổi chi tiết đã lan truyền trên mạng xã hội sáng 22/12/2026, trước khi Sở Tài chính TP Đà Nẵng khẳng định đó là văn bản giả mạo và đề nghị công an điều tra người phát tán.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/van-ban-gia-mao-thuong-tet-da-nang-con-dau-chu-ky-lan-truyen-mang-xa-hoi.svg',
+    keywords: ['văn bản giả mạo thưởng tết đà nẵng', 'sở tài chính đà nẵng văn bản giả 18937/stc-ns', 'công văn giả có dấu đỏ chữ ký mạng xã hội', 'kiểm chứng văn bản giả mạo cơ quan nhà nước', 'giả mạo văn bản thương hiệu tổ chức xử lý thế nào'],
+    tags: ['Giả mạo thương hiệu', 'Khủng hoảng truyền thông', 'Lừa đảo'],
+    intro: [
+      'Sáng 22/12/2026, một văn bản về mức chi thưởng Tết năm 2026 cho cán bộ, công chức, viên chức TP Đà Nẵng bắt đầu lan truyền trên một số trang mạng xã hội. Điều khiến nhiều người tin đây là văn bản thật không nằm ở nội dung thưởng Tết, mà ở hình thức: văn bản mang số hiệu, đề ngày cùng ngày, ghi nơi nhận là các sở, ban, ngành thuộc thành phố, trình bày đúng thể thức công văn hành chính, có chữ ký, con dấu đỏ và tên người ký.',
+      'Chiều cùng ngày 22/12/2026, bà Trần Thị Thanh Tâm, Giám đốc Sở Tài chính TP Đà Nẵng, khẳng định với báo chí đây là văn bản giả mạo: sở không tham mưu hay ban hành bất kỳ văn bản nào có nội dung nêu trên. Sở đã đăng thông tin cảnh báo trên Cổng thông tin điện tử TP Đà Nẵng, đồng thời phối hợp, đề nghị cơ quan công an kiểm tra, làm rõ và xử lý người làm, phát tán văn bản giả. Bài viết dưới đây ghi lại đúng diễn biến đã công bố ngày 22/12/2026, rồi tách riêng phần phân tích của Crisis Shield: vì sao nhìn thấy dấu đỏ, chữ ký trong một ảnh chụp văn bản vẫn chưa đủ để tin, và một tổ chức, doanh nghiệp bị giả mạo văn bản, thương hiệu cần làm gì trong những giờ đầu.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức đã công bố ngày 22/12/2026',
+        bullets: [
+          'Sáng 22/12/2026, trên một số trang mạng xã hội đăng tải văn bản số 18937/STC-NS, đề ngày 22/12/2026, được cho là của Sở Tài chính TP Đà Nẵng, về mức chi tiền thưởng Tết năm 2026 đối với cán bộ, công chức, viên chức trên địa bàn thành phố; nơi nhận ghi là các sở, ban, ngành thuộc TP Đà Nẵng.',
+          'Nội dung văn bản giả mạo nêu mức thưởng Tết tối thiểu 12,5 triệu đồng/người đối với cán bộ, công chức, viên chức có hệ số lương từ 2,34 trở xuống; hệ số lương cao hơn 2,34 thì tính tương ứng theo hệ số, hơn 5,34 triệu đồng cho mỗi hệ số lương; bảng quy đổi kèm theo nêu mức cao nhất hơn 25,3 triệu đồng/người đối với chuyên viên cao cấp.',
+          'Văn bản được trình bày theo thể thức công văn hành chính, thể hiện chữ ký, con dấu và tên người ký là Phó Giám đốc Sở Tài chính TP Đà Nẵng Nguyễn Thị Thanh Hương, khiến người tiếp nhận dễ nhầm tưởng đây là văn bản chính thức của cơ quan chức năng.',
+          'Chiều 22/12/2026, Giám đốc Sở Tài chính TP Đà Nẵng Trần Thị Thanh Tâm khẳng định đây là văn bản giả mạo; sở không tham mưu hay ban hành bất kỳ văn bản nào có nội dung nêu trên, và bác thông tin sở có văn bản gửi các sở, ban, ngành về chi tiền thưởng Tết năm 2026.',
+          'Sở Tài chính TP Đà Nẵng đã đăng tải thông tin cảnh báo trên Cổng thông tin điện tử thành phố để người dân, cán bộ, công chức, viên chức biết, tránh chia sẻ, lan truyền thông tin sai lệch; đồng thời phối hợp với cơ quan công an điều tra, làm rõ người phát tán, đề nghị Công an TP kiểm tra và xử lý nghiêm minh, kịp thời các trường hợp làm văn bản giả mạo, đăng tải thông tin thất thiệt.',
+          'Theo Tuổi Trẻ Online ngày 22/12/2026, trước đó Sở Tài chính Đà Nẵng cũng nhiều lần lên tiếng cảnh báo bị làm giả các văn bản liên quan đến đăng ký doanh nghiệp, thủ tục hành chính, thậm chí có tình trạng mạo danh cơ quan đăng ký kinh doanh để lừa đảo doanh nghiệp.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Sở Tài chính TP Đà Nẵng',
+        bullets: [
+          'Không lan truyền văn bản giả mạo nêu trên; người dân, cán bộ, công chức không nên chia sẻ thông tin chưa được kiểm chứng trên mạng xã hội.',
+          'Đối chiếu thông tin với cảnh báo chính thức đã đăng trên Cổng thông tin điện tử TP Đà Nẵng thay vì tin vào ảnh chụp văn bản đang lan truyền.',
+          'Việc làm, phát tán văn bản giả mạo và đăng tải thông tin thất thiệt đã được sở chuyển, đề nghị cơ quan công an kiểm tra, xử lý theo quy định.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: dấu đỏ, chữ ký trong ảnh không chứng minh văn bản thật',
+        paragraphs: [
+          'Crisis Shield phân tích: vụ việc này cho thấy điểm yếu lớn nhất khi kiểm chứng thông tin trên mạng xã hội là người đọc thường kiểm chứng hình thức thay vì kiểm chứng nguồn. Một ảnh chụp văn bản có đủ quốc hiệu, số hiệu, nơi nhận, trích yếu, chữ ký, dấu đỏ và bảng số liệu chi tiết chỉ chứng minh người làm ra nó biết mẫu công văn hành chính trông như thế nào; tất cả những yếu tố đó đều sao chép được từ bất kỳ văn bản thật nào từng công khai. Thứ không sao chép được là dấu vết phát hành: văn bản thật của một cơ quan, doanh nghiệp luôn để lại vết ở kênh chính thức của chính cơ quan đó — cổng thông tin điện tử, Fanpage chính thức, hệ thống văn bản đến của đơn vị nhận — trong khi văn bản giả mạo trong vụ này xuất hiện đầu tiên trên mạng xã hội và bị chính cơ quan mang tên trên văn bản phủ nhận ngay trong ngày.',
+          'Điểm thứ hai là nội dung được chọn để giả mạo thường là nội dung người nhận rất muốn tin và muốn chia sẻ ngay: thưởng Tết, hỗ trợ tiền, học bổng, hoàn tiền, trúng thưởng. Mức thưởng trong văn bản giả không quá cao đến mức vô lý, lại có bảng quy đổi theo hệ số lương nghe rất kỹ thuật, nên người đọc có cảm giác đây là thông tin nội bộ vừa rò ra và cần chuyển cho đồng nghiệp trước khi bị gỡ. Chính cảm giác “tin nội bộ, chia sẻ nhanh” đó làm bước kiểm chứng bị bỏ qua, và mỗi lượt chia sẻ của một người thật, trong một nhóm thật, lại làm văn bản giả trông đáng tin hơn với người nhận tiếp theo. Đây cũng là lý do cùng một thủ đoạn giả mạo văn bản, giả mạo thương hiệu có thể chuyển từ gây hoang mang sang lừa đảo tiền thật: Tuổi Trẻ Online ghi nhận Sở Tài chính Đà Nẵng trước đó đã nhiều lần cảnh báo bị làm giả văn bản đăng ký doanh nghiệp, thủ tục hành chính và mạo danh cơ quan đăng ký kinh doanh để lừa đảo doanh nghiệp — khi người nhận đã quen tin vào văn bản có dấu, bước tiếp theo của kẻ gian chỉ là kèm theo một đường link, một số tài khoản hoặc một yêu cầu nộp phí, cung cấp giấy tờ.',
+          'Điểm thứ ba nằm ở phía tổ chức bị giả mạo. Trong vụ này, Sở Tài chính TP Đà Nẵng phản ứng trong cùng ngày: khẳng định rõ văn bản giả, đăng cảnh báo trên cổng thông tin chính thức của thành phố và chuyển cơ quan công an xử lý. Tốc độ đó quan trọng vì văn bản giả lan truyền theo giờ; một lời phủ nhận đăng muộn vài ngày, hoặc chỉ đăng ở nơi ít người thấy, sẽ không đuổi kịp các bản chụp màn hình đã nằm trong nhóm chat, nhóm Facebook. Với doanh nghiệp, Fanpage, thương hiệu cũng vậy: khi bị giả mạo văn bản, thông báo, chương trình khuyến mãi hay tài khoản, việc cần làm không chỉ là báo cáo gỡ bài, mà là công bố phủ nhận ở đúng kênh chính thức khách hàng vẫn theo dõi, ghi rõ văn bản, chương trình, tài khoản nào là giả, kênh nào mới là thật, đồng thời giữ bằng chứng để báo cáo nền tảng và trình báo cơ quan chức năng khi có dấu hiệu lừa đảo.',
+        ],
+      },
+      {
+        heading: 'Kiểm chứng một văn bản, thông báo lan truyền trên mạng xã hội trong 3 bước',
+        bullets: [
+          'Tìm văn bản ở kênh chính thức của cơ quan, doanh nghiệp mang tên trên văn bản: cổng thông tin điện tử, website, Fanpage chính thức đã xác minh; văn bản thật về chế độ, tiền thưởng, thủ tục luôn có vết phát hành ở đó, văn bản chỉ tồn tại dưới dạng ảnh chụp trong nhóm chat thì chưa đủ căn cứ để tin.',
+          'Kiểm tra số hiệu, ngày tháng và người ký bằng cách đối chiếu với thông báo phủ nhận, cảnh báo của chính cơ quan đó; trong vụ này, chỉ cần đối chiếu Cổng thông tin điện tử TP Đà Nẵng ngày 22/12/2026 là thấy cảnh báo văn bản 18937/STC-NS là giả mạo.',
+          'Hỏi trực tiếp đơn vị liên quan qua số điện thoại, kênh liên hệ chính thức đã biết từ trước, không gọi số điện thoại, không bấm đường link in ngay trên văn bản đang lan truyền, vì kẻ giả mạo có thể in kèm số, link của chính chúng.',
+          'Không chia sẻ tiếp khi chưa kiểm chứng, kể cả chia sẻ kèm câu “chưa rõ thật giả”; mỗi lượt chia sẻ đều giúp văn bản giả đến thêm người và làm nó trông đáng tin hơn.',
+          'Nếu văn bản kèm yêu cầu chuyển tiền, nộp phí, cung cấp căn cước, mã OTP hoặc cài ứng dụng, dừng lại ngay: đó là dấu hiệu chuyển từ tin giả sang lừa đảo chiếm tài sản, chiếm tài khoản, cần lưu bằng chứng và trình báo cơ quan công an.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay nếu tổ chức, thương hiệu của bạn bị giả mạo văn bản, thông báo',
+        bullets: [
+          'Giữ bằng chứng trước khi bài bị xóa: ảnh chụp toàn bộ bài đăng, đường link, tên tài khoản, Fanpage đăng tải, thời gian đăng, số lượt chia sẻ, bình luận và các nhóm đã lan truyền; bằng chứng này dùng cho cả báo cáo nền tảng lẫn trình báo cơ quan chức năng.',
+          'Đăng phủ nhận ngay trên kênh chính thức khách hàng vẫn theo dõi, nêu rõ văn bản, chương trình, tài khoản giả mạo cụ thể, khẳng định tổ chức không ban hành, không tổ chức nội dung đó, và chỉ rõ kênh chính thức duy nhất để khách kiểm chứng.',
+          'Báo cáo bài đăng, tài khoản, Fanpage giả mạo trên đúng hạng mục giả mạo, lừa đảo, thông tin sai sự thật của nền tảng, kèm bằng chứng sở hữu thương hiệu, văn bản thật và thông báo phủ nhận đã đăng.',
+          'Cảnh báo trực tiếp tới khách hàng, đối tác dễ bị ảnh hưởng nhất qua kênh liên hệ quen thuộc, đặc biệt nếu văn bản giả kèm yêu cầu chuyển tiền, cung cấp giấy tờ hoặc mã xác thực.',
+          'Khi có dấu hiệu lừa đảo chiếm đoạt tài sản hoặc gây thiệt hại uy tín nghiêm trọng, trình báo cơ quan công an kèm bộ bằng chứng đã giữ, như cách Sở Tài chính TP Đà Nẵng đã đề nghị công an kiểm tra, xử lý trong vụ này.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Tính đến thông tin công bố ngày 22/12/2026, cơ quan chức năng mới xác định văn bản 18937/STC-NS là giả mạo và đang điều tra, làm rõ người làm, phát tán; chưa công bố danh tính người phát tán, động cơ, số lượt chia sẻ hay thiệt hại cụ thể, và chưa có kết luận xử lý cuối cùng. Bài viết này không suy đoán người đứng sau vụ việc, cũng không khẳng định mọi văn bản thưởng Tết, thông báo chế độ lan truyền trên mạng xã hội đều là giả; điều vụ việc chứng minh là một văn bản giả đủ dấu đỏ, chữ ký, bảng số liệu chi tiết vẫn lan truyền được trong một buổi sáng trước khi cơ quan mang tên trên văn bản kịp phủ nhận.',
+          'Nếu doanh nghiệp, Fanpage, thương hiệu của bạn đang bị giả mạo văn bản, thông báo, tài khoản hoặc bị lan truyền thông tin sai sự thật, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem bằng chứng lan truyền, kênh chính thức hiện có và mức độ ảnh hưởng tới khách hàng, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'bao-cao-noi-dung-sai-su-that-tren-facebook', 'khung-hoang-truyen-thong-24-gio-dau'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý bôi nhọ, thông tin sai sự thật và giả mạo thương hiệu' },
+  },
+  {
     slug: 'lua-ban-bm-facebook-260-trieu-khoi-to-hung-yen-mua-tai-khoan-quang-cao',
     kind: 'tin-tuc',
     publishedAt: '2026-12-22T22:05:00+07:00',
