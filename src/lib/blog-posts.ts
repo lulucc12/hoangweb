@@ -32,6 +32,86 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: 'lua-ban-bm-facebook-260-trieu-khoi-to-hung-yen-mua-tai-khoan-quang-cao',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-22T22:05:00+07:00',
+    sourceLabel: 'Thông tin từ Công an tỉnh Hưng Yên, báo Thanh Niên đăng ngày 22/12/2026',
+    sourceUrl: 'https://thanhnien.vn/nam-thanh-nien-lua-ban-tai-khoan-quang-cao-facebook-chiem-doat-hang-tram-trieu-dong-185261222180109162.htm',
+    title: 'Lừa bán BM Facebook giá 260 triệu đồng: khởi tố vụ mua tài khoản quảng cáo qua Telegram, nhận mật khẩu vẫn không đăng nhập được',
+    description: 'Ngày 22/12/2026, Cơ quan Cảnh sát điều tra Công an tỉnh Hưng Yên khởi tố vụ án, khởi tố bị can và bắt tạm giam một thanh niên 25 tuổi về tội lừa đảo chiếm đoạt tài sản, liên quan vụ rao bán tài khoản Business Manager (BM) chạy quảng cáo Facebook giá 260 triệu đồng qua Telegram. Người mua đã chuyển 30 triệu đồng qua ngân hàng và 8.860 USDT, nhận tên đăng nhập, mật khẩu nhưng không đăng nhập được, còn người bán xóa toàn bộ nội dung trò chuyện và cắt liên lạc. Bài này ghi lại đúng thông tin cơ quan điều tra công bố, tách riêng phân tích của Crisis Shield về vì sao nhận mật khẩu không đồng nghĩa sở hữu BM.',
+    excerpt: 'Người mua BM chuyển 30 triệu đồng và 8.860 USDT, nhận tên đăng nhập kèm mật khẩu nhưng không vào được tài khoản, còn đoạn chat Telegram bị xóa sạch. Công an Hưng Yên khuyến cáo không chuyển tiền khi chưa kiểm chứng đầy đủ, nhất là giao dịch tài khoản quảng cáo giá trị lớn.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/lua-ban-bm-facebook-260-trieu-khoi-to-hung-yen-mua-tai-khoan-quang-cao.svg',
+    keywords: ['lừa bán bm facebook 260 triệu', 'mua tài khoản quảng cáo facebook bị lừa', 'công an hưng yên khởi tố lừa bán business manager', 'mua bm qua telegram mất tiền', 'kiểm chứng bm trước khi chuyển tiền'],
+    tags: ['Lừa đảo', 'BM', 'Fanpage'],
+    intro: [
+      'Mua bán tài khoản Business Manager (BM) để chạy quảng cáo Facebook là giao dịch diễn ra hằng ngày trong giới bán hàng, agency và chạy quảng cáo thuê, nhưng vụ việc Công an tỉnh Hưng Yên công bố ngày 22/12/2026 cho thấy rủi ro nằm ngay ở bước tưởng như an toàn nhất: người mua đã nhận được tên đăng nhập và mật khẩu, vậy mà vẫn không đăng nhập được, còn toàn bộ nội dung trò chuyện trên Telegram bị xóa sạch.',
+      'Theo thông tin từ Công an tỉnh Hưng Yên do báo Thanh Niên đăng ngày 22/12/2026, Cơ quan Cảnh sát điều tra đã ra quyết định khởi tố vụ án hình sự, khởi tố bị can và áp dụng biện pháp bắt bị can để tạm giam đối với Dương Hùng Phương (25 tuổi) về tội “lừa đảo chiếm đoạt tài sản”. Đây là quyết định khởi tố trong quá trình điều tra, chưa phải bản án của tòa án. Bài viết dưới đây ghi lại đúng diễn biến cơ quan điều tra công bố, rồi tách riêng phần phân tích của Crisis Shield để doanh nghiệp, agency hiểu vì sao “nhận mật khẩu” không chứng minh được quyền sở hữu BM và cần kiểm chứng điều gì trước khi chuyển tiền.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức từ Công an tỉnh Hưng Yên',
+        bullets: [
+          'Ngày 12/11/2026, anh V.Đ.C dùng tài khoản Telegram liên hệ tài khoản “@donalnneta”, tên hiển thị “Donal 2026”, để trao đổi mua tài khoản Business Manager (BM) phục vụ chạy quảng cáo Facebook.',
+          'Người sử dụng tài khoản “Donal 2026” đưa ra mức giá 260 triệu đồng. Tin tưởng tài khoản BM có thể sử dụng được, anh V.Đ.C đồng ý mua và thực hiện 3 lần chuyển tiền: 1 lần chuyển 30 triệu đồng vào tài khoản ngân hàng và 2 lần chuyển tiền điện tử với tổng số 8.860 USDT (báo Thanh Niên ghi chú 1 USDT tương đương hơn 26.000 đồng).',
+          'Sau khi nhận đủ tiền, đối tượng gửi thông tin tài khoản quảng cáo BM Facebook gồm tên đăng nhập và mật khẩu, nhưng anh V.Đ.C không thể đăng nhập để sử dụng tài khoản.',
+          'Người bán đồng thời xóa toàn bộ nội dung trò chuyện trên Telegram và cắt đứt liên lạc.',
+          'Ngày 17/12/2026, anh V.Đ.C đến Công an xã Đông Hưng trình báo. Qua điều tra, Công an xã Đông Hưng xác định người sử dụng tài khoản Telegram “Donal 2026” là Dương Hùng Phương (25 tuổi, trú tại phường Bách Quang, tỉnh Thái Nguyên).',
+          'Tại cơ quan công an, Phương khai do cần tiền tiêu xài cá nhân nên đã lập tài khoản Facebook có tên “BM2k5 real” — tài khoản không có thật — đưa ra thông tin gian dối về việc bán tài khoản BM có thể sử dụng để chạy quảng cáo nhằm chiếm đoạt tiền của anh V.Đ.C.',
+          'Ngày 22/12/2026, Cơ quan Cảnh sát điều tra Công an tỉnh Hưng Yên khởi tố vụ án, khởi tố bị can và bắt tạm giam Dương Hùng Phương về tội “lừa đảo chiếm đoạt tài sản”.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Công an xã Đông Hưng',
+        bullets: [
+          'Nâng cao cảnh giác khi thực hiện các giao dịch mua bán trên không gian mạng, đặc biệt là mua bán tài khoản mạng xã hội, tài khoản quảng cáo.',
+          'Tìm hiểu kỹ thông tin người bán, xác minh tính xác thực của tài khoản và tuyệt đối thận trọng trước những giao dịch có giá trị lớn.',
+          'Không chuyển tiền khi chưa kiểm chứng đầy đủ thông tin, tránh để các đối tượng lợi dụng lòng tin để lừa đảo, chiếm đoạt tài sản.',
+          'Khi phát hiện dấu hiệu nghi vấn, kịp thời trình báo cơ quan công an để được tiếp nhận, xử lý theo quy định.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: nhận mật khẩu không đồng nghĩa sở hữu BM',
+        paragraphs: [
+          'Crisis Shield phân tích: điểm đáng chú ý nhất của vụ việc là người mua không mất tiền vì quên kiểm tra hàng, mà vì thứ được bàn giao — tên đăng nhập và mật khẩu — vốn không chứng minh được điều gì về quyền sở hữu BM. Trong vụ này, theo lời khai cơ quan điều tra công bố, tài khoản Facebook mang tên “BM2k5 real” là tài khoản không có thật, tức là ngay từ đầu đã không tồn tại tài sản quảng cáo nào để bàn giao. Nhưng kể cả trong các giao dịch mà BM có thật, mật khẩu đăng nhập của một tài khoản cá nhân cũng không cho người mua biết BM đó thuộc doanh nghiệp nào, ai đang giữ quyền quản trị cao nhất trong Business Settings, BM có đang bị hạn chế quảng cáo hay nợ thanh toán hay không, và người bán có còn giữ quyền gỡ người mua ra bất kỳ lúc nào hay không. Quyền lực thật trong BM nằm ở danh sách quản trị viên và quyền sở hữu doanh nghiệp trong cài đặt doanh nghiệp, không nằm ở mật khẩu của một tài khoản đăng nhập.',
+          'Điểm thứ hai là cách thanh toán làm tăng thiệt hại khi sự cố xảy ra. Trong vụ việc này, phần lớn số tiền — 8.860 USDT trong tổng giá 260 triệu đồng — được chuyển bằng tiền điện tử, chỉ 30 triệu đồng qua tài khoản ngân hàng. Chuyển khoản ngân hàng còn để lại thông tin chủ tài khoản nhận tiền để cơ quan chức năng xác minh; tiền điện tử chuyển cho một tài khoản Telegram không rõ danh tính thì việc truy vết, phong tỏa và thu hồi khó khăn hơn nhiều, nhất là khi người bán xóa sạch nội dung trò chuyện và cắt liên lạc ngay sau khi nhận đủ tiền. Việc xóa chat cũng là dấu hiệu cần nhớ: bên bán thật của một tài sản giá trị lớn không có lý do gì để xóa toàn bộ thỏa thuận, trong khi bên lừa đảo cần xóa bằng chứng về mức giá, cam kết và thông tin tài khoản đã gửi.',
+          'Điểm thứ ba là nhu cầu mua BM thường xuất phát từ việc BM của chính doanh nghiệp bị hạn chế quảng cáo, bị khóa hoặc chưa xác minh được doanh nghiệp, nên người mua đang vội và sẵn sàng trả giá cao cho một BM “chạy được ngay”. Chính sự vội đó làm bước kiểm chứng bị bỏ qua. Crisis Shield lưu ý hướng an toàn hơn là tự tạo BM thuộc doanh nghiệp của mình, xác minh doanh nghiệp bằng giấy tờ thật, và khi làm việc với agency thì cấp quyền đối tác, quyền nhân viên theo đúng vai trò thay vì mua đứt tài khoản của người khác; BM tự tạo có thể chậm hơn lúc đầu nhưng quyền sở hữu, lịch sử thanh toán và quyền quản trị nằm trong tay doanh nghiệp, không phụ thuộc vào một người bán ẩn danh trên Telegram.',
+        ],
+      },
+      {
+        heading: 'Kiểm chứng gì trước khi chuyển tiền mua BM, tài khoản quảng cáo',
+        bullets: [
+          'Yêu cầu người bán cho xem trực tiếp trong Business Settings: ID của BM, tên doanh nghiệp sở hữu, danh sách quản trị viên đang giữ quyền cao nhất, tình trạng hạn chế quảng cáo, phương thức thanh toán và lịch sử hóa đơn; ảnh chụp màn hình gửi qua chat không thay thế được việc xem trực tiếp.',
+          'Bàn giao đúng cách là thêm tài khoản thật của bạn làm quản trị viên BM và gỡ quyền của người bán trước mặt hai bên, không phải gửi tên đăng nhập, mật khẩu của một tài khoản lạ; nếu người bán chỉ chịu gửi mật khẩu, hãy coi như chưa bàn giao gì cả.',
+          'Xác minh danh tính người bán bằng thông tin kiểm chứng được ngoài Telegram, Zalo: họ tên, doanh nghiệp, địa chỉ, tài khoản ngân hàng nhận tiền đứng tên ai; lệch giữa người rao bán và chủ tài khoản nhận tiền là dấu hiệu dừng giao dịch.',
+          'Không thanh toán phần lớn giá trị bằng tiền điện tử cho người bán chưa xác minh danh tính; nếu buộc phải đặt cọc, chỉ đặt phần nhỏ, ghi rõ điều kiện hoàn cọc và giữ toàn bộ thỏa thuận, đoạn chat, biên lai ở nơi người bán không xóa được.',
+          'Tự hỏi vì sao BM này bán được với giá đó: BM đã xác minh doanh nghiệp, có lịch sử chi tiêu lớn mà bán rẻ bất thường, hoặc người bán thúc giục chuyển nhanh vì “có người khác sắp lấy”, đều là dấu hiệu cần chậm lại kiểm chứng.',
+          'Ưu tiên phương án tự tạo BM của doanh nghiệp và xử lý nguyên nhân BM cũ bị hạn chế, thay vì mua BM của người khác để chạy tiếp; BM mua về vẫn có thể bị chủ cũ lấy lại quyền hoặc bị Meta hạn chế theo lịch sử của chính BM đó.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay nếu đã chuyển tiền mua BM mà không dùng được',
+        bullets: [
+          'Lưu giữ toàn bộ bằng chứng trước khi bị xóa: ảnh chụp đoạn chat, tên tài khoản Telegram, Zalo của người bán, thông tin tài khoản BM đã nhận, biên lai chuyển khoản ngân hàng, mã giao dịch tiền điện tử, thời gian và số tiền từng lần chuyển.',
+          'Liên hệ ngân hàng của bạn báo giao dịch nghi ngờ lừa đảo, đề nghị hỗ trợ tra soát đối với khoản chuyển qua ngân hàng; với tiền điện tử, ghi lại địa chỉ ví nhận và mã giao dịch để cung cấp cho cơ quan công an.',
+          'Trình báo cơ quan Công an nơi gần nhất kèm bằng chứng đã lưu, đúng khuyến cáo của Công an xã Đông Hưng; trong vụ việc trên, người mua trình báo ngày 17/12/2026 và vụ án được khởi tố ngày 22/12/2026.',
+          'Nếu đã đăng nhập thử bằng tài khoản người bán gửi, đổi mật khẩu các tài khoản liên quan, kiểm tra thiết bị đăng nhập lạ và bật xác thực hai yếu tố cho Facebook, email của bạn, phòng trường hợp thông tin đăng nhập đó là bẫy chiếm tài khoản ngược.',
+          'Không trả thêm tiền cho bất kỳ dịch vụ nào hứa “lấy lại tiền mua BM”, “mở khóa BM đã mua” bằng cách yêu cầu mật khẩu, mã xác thực của bạn; Crisis Shield không bao giờ hỏi mật khẩu hay mã xác thực.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thông tin cơ quan điều tra công bố mới ở giai đoạn khởi tố vụ án, khởi tố bị can và bắt tạm giam để điều tra; Dương Hùng Phương chưa bị tòa án kết án, và bài viết này không kết luận thay cơ quan điều tra về toàn bộ vụ việc. Công an tỉnh Hưng Yên cũng chưa công bố có thêm người mua nào khác bị lừa theo cùng thủ đoạn hay không, số tiền có thu hồi được hay không, nên không thể suy ra mọi giao dịch mua bán BM đều là lừa đảo; điều vụ việc chứng minh là một tài khoản BM không có thật vẫn bán được với giá 260 triệu đồng khi người mua chuyển tiền trước lúc kiểm chứng quyền sở hữu thật.',
+          'Nếu BM, tài khoản quảng cáo của doanh nghiệp bạn đang bị hạn chế, bị khóa hoặc mất quyền quản trị khiến phải nghĩ tới việc mua BM của người khác, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem tình trạng BM, thông báo hạn chế của Meta và quyền quản trị hiện còn giữ được, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-quang-cao-bi-han-che-bm-bi-khoa', 'mat-quyen-quan-tri-fanpage-bm', 'xac-minh-doanh-nghiep-bm-that-bai'],
+    serviceLink: { href: '/services/mat-quyen-bm-tai-khoan-quang-cao', label: 'Xem dịch vụ xử lý mất quyền BM, tài khoản quảng cáo bị hạn chế' },
+  },
+  {
     slug: 'fanpage-tu-thien-gia-mao-dip-tet-cong-an-quang-ninh-canh-bao-quyen-gop',
     kind: 'tin-tuc',
     publishedAt: '2026-12-22T17:05:00+07:00',
