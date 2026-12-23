@@ -33,6 +33,257 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-23T21:50:00+07:00',
+    title: 'Cách gỡ video TikTok, YouTube đăng hình ảnh của mình không xin phép',
+    description: 'Video TikTok hoặc YouTube đăng hình ảnh, khuôn mặt, giọng nói của bạn khi chưa được đồng ý: phân biệt đường quyền riêng tư và bản quyền, các bước báo cáo chính thức trên từng nền tảng, ca nào gỡ được, ca nào không, và bảng giá công khai của Crisis Shield.',
+    excerpt: 'Hình ảnh của mình bị đăng lên TikTok, YouTube không xin phép không có nghĩa là hết cách. Điểm quyết định là chọn đúng đường: quyền riêng tư nếu đó là mặt, giọng, thông tin của bạn; bản quyền nếu video, ảnh gốc là của bạn.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/article-images/go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep.svg',
+    keywords: ['gỡ video tiktok đăng hình ảnh không xin phép', 'xóa video youtube đăng hình ảnh của mình', 'báo cáo vi phạm quyền riêng tư tiktok youtube', 'gỡ video đăng lại bản quyền tiktok', 'khiếu nại quyền riêng tư youtube'],
+    tags: ['Gỡ bài', 'TikTok', 'YouTube', 'Quyền riêng tư'],
+    intro: [
+      'Bị người khác đăng video có mặt mình lên TikTok, YouTube mà không hề xin phép là tình huống rất nhiều người gặp: video quay lén, ảnh chụp màn hình cuộc gọi, clip cắt từ livestream, hoặc video cũ của chính mình bị tải lại trên kênh lạ để câu view. Phản ứng đầu tiên thường là bấm báo cáo đại một mục, bị nền tảng từ chối, rồi nghĩ rằng không gỡ được nữa.',
+      'Thực tế, cả TikTok và YouTube đều có đường chính thức cho việc này, nhưng phải đi đúng cửa. Nếu nội dung lộ khuôn mặt, giọng nói, thông tin liên lạc của bạn, đó là khiếu nại quyền riêng tư. Nếu video, ảnh, nhạc gốc là sản phẩm của bạn bị đăng lại, đó là khiếu nại bản quyền. Chọn sai cửa là lý do phổ biến nhất khiến hồ sơ bị từ chối ngay vòng đầu.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Giữ bằng chứng trước khi báo cáo',
+        bullets: [
+          'Lưu đường link video gốc, tên kênh và mã tài khoản người đăng, thời điểm đăng, số lượt xem tại thời điểm bạn phát hiện.',
+          'Quay màn hình hoặc chụp lại đoạn video có hình ảnh của bạn, kèm phần mô tả, bình luận ghim nếu có thông tin cá nhân.',
+          'Chuẩn bị giấy tờ chứng minh bạn là người trong video khi nền tảng yêu cầu, và bằng chứng video, ảnh gốc thuộc về bạn nếu đi đường bản quyền (file gốc, link đăng đầu tiên, dữ liệu thời gian).',
+          'Không nhắn tin đe dọa người đăng trước khi giữ bằng chứng: họ có thể sửa, ẩn video và bạn mất căn cứ khiếu nại.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Chọn đúng đường — quyền riêng tư hay bản quyền',
+        bullets: [
+          'Quyền riêng tư: video lộ mặt, giọng, số điện thoại, địa chỉ, thông tin tài chính, y tế của bạn, hoặc hình ảnh nhạy cảm đăng không đồng thuận. Người khiếu nại phải là người bị lộ thông tin hoặc đại diện hợp pháp.',
+          'Bản quyền: video, ảnh, nhạc do bạn tạo bị đăng lại nguyên vẹn hoặc cắt ghép. Người khiếu nại phải là chủ sở hữu quyền hoặc được ủy quyền; khai gian bản quyền có thể bị phản khiếu nại và video được khôi phục.',
+          'Quấy rối, đe dọa, mạo danh kênh, deepfake mặt hoặc giọng: báo cáo theo đúng mục vi phạm tương ứng, kèm bằng chứng bạn là người thật bị mạo danh.',
+          'Hình ảnh nhạy cảm không đồng thuận: ngoài báo cáo từng nền tảng, có thể dùng StopNCII.org miễn phí để chặn lan truyền trên nhiều nền tảng cùng lúc.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Báo cáo trên TikTok theo đường chính thức',
+        bullets: [
+          'Trong ứng dụng: mở video, chọn Chia sẻ rồi Báo cáo, chọn đúng mục vi phạm (quyền riêng tư, quấy rối, mạo danh hoặc sở hữu trí tuệ) thay vì chọn mục chung chung.',
+          'Với ca lộ thông tin cá nhân hoặc đăng lại nội dung của bạn, gửi thêm form web về quyền riêng tư hoặc sở hữu trí tuệ của TikTok kèm link video và bằng chứng.',
+          'Lần duyệt đầu tiên thường là tự động và hay từ chối. Khi bị từ chối, kháng nghị kèm bằng chứng rõ hơn: chỉ rõ giây nào lộ mặt, thông tin nào là của bạn, tài liệu chứng minh.',
+          'Lưu lại mã hồ sơ, ảnh chụp thông báo kết quả để theo dõi và làm căn cứ cho vòng kháng nghị tiếp theo.',
+        ],
+      },
+      {
+        heading: 'Bước 4: Khiếu nại trên YouTube theo đường chính thức',
+        bullets: [
+          'Lộ thông tin cá nhân: dùng khiếu nại quyền riêng tư của YouTube, nêu rõ mốc thời gian trong video xuất hiện mặt, giọng hoặc thông tin của bạn.',
+          'Video, nhạc, ảnh của bạn bị đăng lại: gửi yêu cầu gỡ bỏ vì vi phạm bản quyền (DMCA) hoặc dùng công cụ quản lý bản quyền nếu kênh của bạn đủ điều kiện.',
+          'Lưu ý phản khiếu nại: người đăng có thể gửi counter-notification, và nếu bạn không có căn cứ bản quyền thật, video sẽ được khôi phục. Chỉ khai bản quyền khi nội dung gốc đúng là của bạn.',
+          'Mạo danh kênh, quấy rối, đe dọa: báo cáo theo mục tương ứng trong trình đơn của video hoặc kênh.',
+        ],
+      },
+      {
+        heading: 'Ca nào gỡ được, ca nào không',
+        bullets: [
+          'Gỡ được bằng đường chính thức: lộ thông tin cá nhân, hình ảnh nhạy cảm không đồng thuận, mạo danh, deepfake, đăng lại video, ảnh, nhạc của bạn, quấy rối và đe dọa có bằng chứng.',
+          'Khó hoặc không gỡ được: video phê bình, bình luận, phản ứng, tin tức sử dụng hình ảnh trong ngữ cảnh hợp lệ, nội dung thuộc diện sử dụng hợp lý (fair use). Nền tảng không gỡ chỉ vì bạn không thích video đó.',
+          'Crisis Shield chỉ nhận ca có căn cứ vi phạm chính sách hoặc pháp luật, và nói thẳng ngay từ bước kiểm tra nếu ca của bạn không có đường gỡ chính thức.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ gỡ video của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Bạn gửi link video qua Zalo 0877852153, Crisis Shield xem nội dung, phân loại gỡ được hay không, đi đường nào và báo giá cụ thể trước khi nhận.',
+          'Gỡ một video TikTok: 1.990.000–2.990.000đ tùy mức độ rõ vi phạm hay cần hồ sơ bằng chứng, kháng nghị. Gỡ một video YouTube: 2.490.000–3.490.000đ. Nếu video còn xuất hiện trên kết quả tìm kiếm Google và cần gỡ kết quả chứa thông tin cá nhân: 1.490.000đ/URL. Bài đăng Facebook cùng vụ việc: 1.990.000–2.990.000đ.',
+          'Điều kiện rõ ràng: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi video đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Hồ sơ được nộp trong 24 giờ kể từ khi đủ bằng chứng, cập nhật tiến độ mỗi 48 giờ, gồm tối đa 2 vòng kháng nghị trong gói.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Tôi tự báo cáo bị từ chối rồi, còn cách nào không? Còn. Từ chối vòng đầu thường do chọn sai mục hoặc bằng chứng chưa rõ. Kháng nghị đúng đường, kèm mốc thời gian và tài liệu chứng minh, là phần việc chính của dịch vụ.',
+          'Video đã bị cắt ghép, chèn chữ xúc phạm thì sao? Vẫn khiếu nại được theo quyền riêng tư, quấy rối hoặc bản quyền tùy nội dung gốc, miễn là bạn chứng minh được mình là người bị ảnh hưởng.',
+          'Bao lâu thì video bị gỡ? Thời gian do nền tảng duyệt, thường 3–14 ngày với TikTok và 3–21 ngày với YouTube. Crisis Shield không hứa mốc chắc chắn, cam kết nằm ở hồ sơ nộp đúng, kháng nghị khi bị từ chối và hoàn cọc nếu không gỡ được trong 30 ngày.',
+        ],
+      },
+    ],
+    related: ['go-bai-boc-phot-sai-su-that-facebook', 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'xu-ly-thong-tin-tieu-cuc-fb'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ bài, gỡ video vi phạm quyền riêng tư và bản quyền' },
+  },
+  {
+    slug: 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-23T21:47:00+07:00',
+    title: 'Bị lộ số điện thoại, CCCD trên mạng xã hội phải làm gì',
+    description: 'Số điện thoại, ảnh CCCD, địa chỉ nhà bị đăng công khai trên Facebook, TikTok, Zalo hoặc Google: việc cần làm trong giờ đầu, cách báo cáo gỡ bỏ theo đường chính thức từng nền tảng, cách gỡ kết quả tìm kiếm Google và bảng giá công khai của Crisis Shield.',
+    excerpt: 'Lộ số điện thoại còn đổi số được, lộ ảnh CCCD thì kẻ xấu có đủ dữ liệu để giả danh vay tiền, mở tài khoản, lừa người thân. Việc cần làm là gỡ bài chứa thông tin càng sớm càng tốt, đồng thời khóa các cửa bị lợi dụng.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/article-images/bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi.svg',
+    keywords: ['bị lộ số điện thoại trên mạng xã hội phải làm gì', 'lộ cccd trên facebook gỡ bài', 'xóa thông tin cá nhân trên google', 'báo cáo lộ thông tin cá nhân facebook tiktok', 'gỡ bài lộ số điện thoại cccd'],
+    tags: ['Gỡ bài', 'Quyền riêng tư', 'Lộ thông tin cá nhân'],
+    intro: [
+      'Số điện thoại, ảnh căn cước công dân, địa chỉ nhà bị đăng lên Facebook, TikTok, nhóm Zalo hoặc một trang web lạ là loại vi phạm gỡ được rõ ràng nhất bằng đường chính thức, vì mọi nền tảng lớn đều cấm đăng thông tin cá nhân của người khác khi chưa được đồng ý. Vấn đề là nhiều người hoảng loạn, báo cáo sai mục, hoặc chỉ nhắn tin xin người đăng gỡ rồi chờ, trong lúc thông tin tiếp tục bị chụp lại và lan sang nơi khác.',
+      'Bài này đi theo thứ tự việc cần làm: khóa rủi ro bị lợi dụng ngay, giữ bằng chứng, báo cáo gỡ bỏ đúng form từng nền tảng, gỡ cả kết quả tìm kiếm Google nếu thông tin đã bị lập chỉ mục, và theo dõi tái đăng.',
+    ],
+    sections: [
+      {
+        heading: 'Giờ đầu tiên: khóa các cửa dễ bị lợi dụng',
+        bullets: [
+          'Bật xác thực hai yếu tố cho Facebook, Zalo, email và ứng dụng ngân hàng; đổi mật khẩu nếu mật khẩu cũ có liên quan tới số điện thoại hoặc ngày sinh trên CCCD.',
+          'Cảnh báo người thân, bạn bè rằng số của bạn đang bị lộ, kẻ xấu có thể giả danh bạn vay tiền hoặc nhờ chuyển khoản.',
+          'Không nghe, không làm theo cuộc gọi tự xưng công an, ngân hàng, nhà mạng yêu cầu đọc mã OTP hay cài ứng dụng lạ — lộ CCCD là mồi cho đúng kịch bản lừa đảo này.',
+          'Nếu đã có dấu hiệu bị giả danh vay tiền, mở tài khoản: liên hệ ngân hàng, công ty tài chính liên quan và trình báo cơ quan công an nơi cư trú, giữ lại mọi tin nhắn, số tài khoản lạ.',
+        ],
+      },
+      {
+        heading: 'Giữ bằng chứng trước khi bài bị sửa hoặc xóa',
+        bullets: [
+          'Chụp màn hình bài đăng thấy rõ số điện thoại, ảnh CCCD, tên và mã tài khoản người đăng, thời gian đăng; lưu đường link gốc của bài, video, trang web.',
+          'Ghi lại các nơi thông tin đã lan tới: nhóm Facebook, bình luận, trang rao vặt, kết quả tìm kiếm Google khi gõ số điện thoại hoặc họ tên kèm số CCCD.',
+          'Không tự đăng lại ảnh CCCD của mình để chứng minh hay tranh cãi công khai — mỗi lần đăng lại là một lần thông tin lan thêm.',
+        ],
+      },
+      {
+        heading: 'Báo cáo gỡ bỏ trên Facebook, Instagram, TikTok, Zalo',
+        bullets: [
+          'Facebook, Instagram: bấm báo cáo bài viết, chọn mục vi phạm quyền riêng tư, chỉ rõ thông tin bị lộ là số điện thoại, giấy tờ tùy thân hay địa chỉ. Ca rõ ràng nên gửi thêm form quyền riêng tư của Meta kèm link bài và giấy tờ chứng minh bạn là chủ thông tin.',
+          'TikTok: báo cáo video theo mục lộ thông tin cá nhân (doxxing), đồng thời gửi form quyền riêng tư trên web nếu video chứa ảnh CCCD hoặc số điện thoại đọc thành tiếng.',
+          'Zalo: báo cáo tin nhắn, bài đăng trong ứng dụng theo mục quấy rối, lừa đảo hoặc lộ thông tin; bài trong nhóm kín cần thành viên hoặc quản trị viên nhóm hỗ trợ báo cáo, gỡ bài.',
+          'Bị từ chối vòng đầu không có nghĩa là hết đường: kháng nghị kèm ảnh chụp khoanh rõ vị trí thông tin bị lộ và tài liệu chứng minh danh tính thường đảo ngược được kết quả.',
+        ],
+      },
+      {
+        heading: 'Gỡ kết quả tìm kiếm Google chứa thông tin cá nhân',
+        paragraphs: [
+          'Google không xóa trang gốc, chỉ gỡ kết quả tìm kiếm; trang vẫn mở được bằng link trực tiếp. Nhưng gỡ kết quả là việc rất đáng làm, vì đa số người xấu tìm thấy số điện thoại, CCCD của bạn qua ô tìm kiếm chứ không qua link gốc.',
+          'Đường chính thức: dùng tính năng Kết quả về bạn (Results about you) cho thông tin liên lạc cá nhân như số điện thoại, địa chỉ nhà, email; dùng form gỡ bỏ của Google cho số giấy tờ tùy thân, tài khoản ngân hàng, chữ ký, hồ sơ y tế, thông tin đăng nhập và hình ảnh nhạy cảm không đồng thuận. Nội dung lỗi thời, trang đã xóa hoặc đã sửa cũng gỡ kết quả được.',
+          'Google không gỡ kết quả trỏ tới bài báo chí, trang cơ quan nhà nước, hồ sơ công khai hợp lệ. Với các trường hợp đó, hướng xử lý là làm việc với tòa soạn, cơ quan đăng tải nếu thông tin sai, hoặc SEO nội dung đúng lên trên.',
+        ],
+      },
+      {
+        heading: 'Ca nào gỡ được, ca nào không',
+        bullets: [
+          'Gỡ được: số điện thoại, địa chỉ nhà, ảnh CCCD, tài khoản ngân hàng, thông tin y tế đăng không đồng thuận; hình ảnh riêng tư, nhạy cảm; thông tin kèm đe dọa, quấy rối.',
+          'Không gỡ bằng đường này: thông tin bạn tự công khai cho mục đích kinh doanh như số hotline trên Fanpage, thông tin trong bài báo, văn bản cơ quan nhà nước đăng hợp lệ.',
+          'Crisis Shield chỉ nhận ca có căn cứ vi phạm chính sách nền tảng hoặc pháp luật, không nhận yêu cầu xóa thông tin đúng sự thật, bài báo chí hay hồ sơ công khai.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ gỡ bài lộ thông tin của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Gửi link bài chứa thông tin bị lộ qua Zalo 0877852153, Crisis Shield kiểm tra, nói thẳng gỡ được bằng đường nào, bao lâu, giá bao nhiêu trước khi bạn quyết định.',
+          'Gỡ một bài Facebook hoặc TikTok lộ thông tin cá nhân: 1.990.000–2.990.000đ. Gỡ một video YouTube: 2.490.000–3.490.000đ. Gỡ kết quả tìm kiếm Google chứa thông tin cá nhân: 1.490.000đ/URL. Từ bài thứ hai cùng một vụ việc giảm 30%.',
+          'Điều kiện: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi bài đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Thông tin, giấy tờ của khách được bảo mật, chỉ dùng cho hồ sơ khiếu nại và xóa sau khi xong việc theo thỏa thuận.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Người đăng đã xóa bài nhưng Google vẫn hiện số điện thoại của tôi? Đó là nội dung lỗi thời, gỡ kết quả tìm kiếm được qua form của Google kèm bằng chứng trang gốc đã xóa hoặc đã sửa.',
+          'Tôi không biết ai đăng thì có gỡ được không? Được. Khiếu nại quyền riêng tư dựa trên nội dung vi phạm và chứng minh bạn là chủ thông tin, không cần biết danh tính người đăng.',
+          'Gỡ xong họ đăng lại thì sao? Mỗi lần tái đăng là một hồ sơ mới, nhưng bằng chứng và mẫu hồ sơ cũ giúp xử lý nhanh hơn. Gói bảo vệ danh tiếng theo tháng của Crisis Shield giám sát tên, số điện thoại và xử lý tối đa 3 link mỗi tháng nếu bạn bị tái đăng nhiều lần.',
+        ],
+      },
+    ],
+    related: ['go-bai-boc-phot-sai-su-that-facebook', 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep', 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan', 'xu-ly-tin-don-google'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ bài lộ thông tin cá nhân, vu khống sai sự thật' },
+  },
+  {
+    slug: 'go-bai-boc-phot-sai-su-that-facebook',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-23T21:44:00+07:00',
+    title: 'Cách gỡ bài bóc phốt sai sự thật trên Facebook',
+    description: 'Bị đăng bài bóc phốt sai sự thật, vu khống trên Facebook: cách giữ bằng chứng, phân loại ca gỡ được bằng báo cáo, form quyền riêng tư, form vu khống của Meta, ca nào không gỡ được và bảng giá công khai của Crisis Shield.',
+    excerpt: 'Đừng report bừa. Bài bóc phốt gỡ được hay không phụ thuộc vào bài đó vi phạm điều gì: lộ thông tin cá nhân, quấy rối, mạo danh, hình ảnh không đồng thuận hay vu khống sai sự thật. Mỗi loại đi một cửa khác nhau.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '8 phút',
+    image: '/article-images/go-bai-boc-phot-sai-su-that-facebook.svg',
+    keywords: ['cách gỡ bài bóc phốt sai sự thật trên facebook', 'gỡ bài phốt facebook', 'xóa bài viết tiêu cực facebook', 'báo cáo bài vu khống facebook', 'dịch vụ gỡ bài facebook giá'],
+    tags: ['Gỡ bài', 'Bóc phốt', 'Facebook'],
+    intro: [
+      'Bị đăng bài bóc phốt sai sự thật trên Facebook, phản ứng phổ biến nhất là huy động bạn bè vào báo cáo hàng loạt, hoặc thuê dịch vụ hứa xóa mọi bài trong vài giờ. Cả hai cách đều sai: báo cáo spam bằng tài khoản ảo vi phạm chính sách của Meta và làm hồ sơ thật mất độ tin cậy, còn lời hứa xóa mọi bài là quảng cáo không đúng khả năng, vì người quyết định cuối cùng luôn là nền tảng theo chính sách của họ.',
+      'Đường đúng là phân loại bài bóc phốt vi phạm điều gì, rồi nộp hồ sơ đúng cửa kèm bằng chứng. Bài này hướng dẫn từng bước, nói rõ ca nào gỡ được, ca nào không, và công khai giá dịch vụ của Crisis Shield để bạn so sánh trước khi quyết định.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: Giữ bằng chứng trong giờ đầu',
+        bullets: [
+          'Chụp và quay màn hình toàn bộ bài đăng, bình luận, lượt chia sẻ; lưu đường link gốc, tên và mã tài khoản người đăng, thời điểm đăng.',
+          'Lưu tin nhắn liên quan nếu người đăng từng đe dọa, đòi tiền để gỡ bài — đây là bằng chứng quan trọng cho cả nền tảng và cơ quan chức năng.',
+          'Nội dung lan nhanh, gây thiệt hại lớn cho công việc, kinh doanh: cân nhắc lập vi bằng ghi nhận nội dung đang hiển thị, chắc chắn hơn ảnh chụp tự làm khi vụ việc đi xa.',
+          'Chưa giữ bằng chứng thì đừng nhắn tin yêu cầu gỡ vội: người đăng sửa hoặc xóa bài là bạn mất căn cứ khiếu nại.',
+        ],
+      },
+      {
+        heading: 'Bước 2: Phân loại bài bóc phốt vi phạm điều gì',
+        bullets: [
+          'Lộ thông tin cá nhân: số điện thoại, địa chỉ nhà, CCCD, tài khoản ngân hàng, thông tin y tế. Đây là ca gỡ rõ nhất, đi cửa quyền riêng tư.',
+          'Hình ảnh, video riêng tư hoặc nhạy cảm đăng không đồng thuận: cửa quyền riêng tư, ảnh nhạy cảm còn chặn lan truyền miễn phí qua StopNCII.org.',
+          'Quấy rối, đe dọa, thù ghét, bắt nạt: báo cáo theo Tiêu chuẩn cộng đồng của Meta, chọn đúng mục.',
+          'Mạo danh bạn hoặc doanh nghiệp của bạn: báo cáo mạo danh kèm giấy tờ chứng minh danh tính thật.',
+          'Đăng lại ảnh, video, nhạc của bạn: form bản quyền, người báo cáo phải là chủ quyền hoặc được ủy quyền.',
+          'Vu khống sai sự thật thuần túy, không kèm các vi phạm trên: cửa khó nhất, đi form vu khống của Meta kèm bằng chứng chứng minh nội dung sai.',
+        ],
+      },
+      {
+        heading: 'Bước 3: Nộp hồ sơ đúng cửa trên Facebook',
+        bullets: [
+          'Báo cáo trong ứng dụng: mở bài viết, chọn Báo cáo, chọn đúng loại vi phạm đã phân loại ở bước 2, mô tả ngắn gọn điểm vi phạm thay vì viết cảm xúc dài.',
+          'Ca lộ thông tin, hình ảnh riêng tư: gửi thêm form quyền riêng tư của Meta kèm link bài, vị trí thông tin bị lộ và giấy tờ chứng minh bạn là người bị ảnh hưởng.',
+          'Ca vu khống: form vu khống của Meta phải do người bị hại hoặc luật sư, đại diện hợp pháp gửi, kèm bằng chứng nội dung sai sự thật. Meta thường không tự phân xử đúng sai nếu không có căn cứ rõ hoặc kết luận của cơ quan chức năng, nên hồ sơ bằng chứng quyết định gần như toàn bộ kết quả.',
+          'Bị từ chối vòng đầu: kháng nghị kèm bằng chứng bổ sung, chỉ rõ câu chữ, hình ảnh nào vi phạm điều khoản nào. Lưu mã hồ sơ và thông báo kết quả cho từng vòng.',
+        ],
+      },
+      {
+        heading: 'Bước 4: Song song yêu cầu người đăng gỡ và cải chính',
+        paragraphs: [
+          'Một văn bản yêu cầu gỡ bỏ, cải chính gửi tới người đăng, nêu rõ nội dung nào sai sự thật, căn cứ pháp luật và thời hạn khắc phục, giải quyết được nhiều vụ việc mà không phải đi xa hơn. Giữ giọng bình tĩnh, đúng trọng tâm; không đe dọa, không xúc phạm ngược lại, không đưa tiền cho người dọa đăng bài khi chưa lưu chứng cứ.',
+          'Pháp luật Việt Nam bảo vệ danh dự, nhân phẩm, uy tín: hành vi cung cấp, chia sẻ thông tin sai sự thật, vu khống trên mạng xã hội có thể bị xử phạt hành chính và buộc gỡ bỏ nội dung, trường hợp nghiêm trọng bị xem xét trách nhiệm hình sự. Khi thiệt hại thật và người đăng không hợp tác, hướng pháp lý là lựa chọn nên có tư vấn riêng cho từng vụ việc.',
+        ],
+      },
+      {
+        heading: 'Ca nào gỡ được, ca nào không',
+        bullets: [
+          'Gỡ được bằng đường chính thức: lộ thông tin cá nhân, hình ảnh không đồng thuận, quấy rối, đe dọa, mạo danh, vi phạm bản quyền, vu khống sai sự thật có bằng chứng chứng minh được.',
+          'Chỉ giảm hiển thị được: ý kiến tiêu cực, đánh giá xấu không vi phạm chính sách. Hướng xử lý là phản hồi chính thức, nội dung tốt đẩy xuống, thương lượng người đăng tự gỡ.',
+          'Không nhận: bài đúng sự thật, tin báo chí, đánh giá trung thực, nội dung bạn không phải người bị hại và không có ủy quyền hợp pháp. Ai hứa xóa được cả những bài này là hứa điều nền tảng không cho phép.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ gỡ bài bóc phốt của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Gửi link bài qua Zalo 0877852153, Crisis Shield phân loại thẳng gỡ được hay không, đi đường nào, mất bao lâu, giá bao nhiêu. Ca không có căn cứ vi phạm sẽ được nói rõ là không nhận, không vẽ vời.',
+          'Gỡ một bài Facebook: 1.990.000đ với ca rõ vi phạm như lộ thông tin, mạo danh, bản quyền, hình ảnh nhạy cảm; 2.990.000đ với ca vu khống, quấy rối cần hồ sơ bằng chứng và kháng nghị. Cùng vụ việc trên TikTok: 1.990.000–2.990.000đ; video YouTube: 2.490.000–3.490.000đ; gỡ kết quả tìm kiếm Google chứa thông tin cá nhân: 1.490.000đ/URL. Từ bài thứ hai cùng vụ giảm 30%.',
+          'Điều kiện: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi bài đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Hồ sơ nộp trong 24 giờ kể từ khi đủ bằng chứng, cập nhật mỗi 48 giờ, tối đa 2 vòng kháng nghị trong gói. Cam kết của Crisis Shield là hoàn tiền khi không gỡ được, không phải hứa gỡ mọi bài.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm bài bóc phốt tệ hơn',
+        bullets: [
+          'Thuê báo cáo hàng loạt bằng tài khoản ảo: vi phạm chính sách Meta, có thể khiến tài khoản của bạn bị khóa và hồ sơ thật bị giảm độ tin cậy.',
+          'Đăng bài đáp trả xúc phạm ngược lại: chính bạn thành người vi phạm và vụ việc lan rộng hơn.',
+          'Đưa tiền cho người đe dọa đăng bài mà không lưu chứng cứ, không báo cơ quan chức năng khi có dấu hiệu cưỡng đoạt.',
+          'Khai gian trong form khiếu nại, bịa bằng chứng: hồ sơ bị bác, và bạn tự đặt mình vào rủi ro pháp lý.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Bao lâu bài bị gỡ? Thời gian do Meta duyệt, thường 3–14 ngày với ca có căn cứ rõ. Crisis Shield cam kết nộp hồ sơ trong 24 giờ, kháng nghị khi bị từ chối và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+          'Bài đăng trong nhóm kín thì sao? Vẫn báo cáo được nếu bạn là thành viên nhóm hoặc có link bài; quản trị viên nhóm cũng có thể gỡ bài và xử lý thành viên vi phạm nội quy.',
+          'Tôi là chủ shop bị bóc phốt sai sự thật, cần chuẩn bị gì? Link bài gốc, ảnh chụp có tên người đăng và thời gian, bằng chứng nội dung sai như hóa đơn, lịch sử giao dịch, tin nhắn với khách, và giấy tờ chứng minh bạn là chủ cơ sở nếu form yêu cầu.',
+        ],
+      },
+    ],
+    related: ['bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep', 'bi-boc-phot-xuyen-tac-giu-bang-chung', 'bao-cao-noi-dung-sai-su-that-tren-facebook'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ bài bóc phốt, vu khống sai sự thật' },
+  },
+
+  {
     slug: 'gia-danh-can-bo-bhxh-cap-the-bhyt-an-toan-khu-zalo-facebook-apk-tro-nang-can-tho',
     kind: 'tin-tuc',
     publishedAt: '2026-12-23T18:05:00+07:00',

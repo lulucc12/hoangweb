@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Bị lộ số điện thoại, CCCD trên mạng xã hội phải làm gì">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#04182e"/><stop offset=".6" stop-color="#0a2e52"/><stop offset="1" stop-color="#0e4a6e"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1070" cy="70" r="150" fill="#fbbf24" opacity=".16"/><circle cx="70" cy="625" r="110" fill="#ffffff" opacity=".06"/>
+<path d="M0 560 C320 470, 640 645, 1200 510 L1200 675 L0 675Z" fill="#020b16" opacity=".45"/>
+<g transform="translate(830 170)"><rect x="0" y="40" width="310" height="200" rx="24" fill="#0b2c4d" stroke="#fbbf24" stroke-width="6"/><circle cx="70" cy="120" r="34" fill="#fbbf24"/><path d="M28 205c8-30 76-30 84 0" fill="#fbbf24"/><rect x="130" y="85" width="145" height="16" rx="8" fill="#fef3c7"/><rect x="130" y="118" width="145" height="14" rx="7" fill="#fde68a"/><rect x="130" y="148" width="105" height="14" rx="7" fill="#fde68a"/><rect x="130" y="182" width="125" height="14" rx="7" fill="#f59e0b"/><g transform="translate(215 215)"><rect x="0" y="35" width="95" height="80" rx="14" fill="#fbbf24"/><path d="M18 35v-12a30 30 0 0 1 60 0v12" fill="none" stroke="#fbbf24" stroke-width="13"/><circle cx="48" cy="68" r="11" fill="#04182e"/><rect x="43" y="72" width="10" height="22" rx="5" fill="#04182e"/></g></g>
+<text x="70" y="205" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fbbf24" letter-spacing="3">CRISIS SHIELD</text>
+<text x="70" y="300" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff">LỘ SỐ ĐIỆN THOẠI, CCCD</text><text x="70" y="372" font-family="Arial, sans-serif" font-size="56" font-weight="800" fill="#ffffff">TRÊN MẠNG XÃ HỘI</text>
+<text x="70" y="452" font-family="Arial, sans-serif" font-size="29" fill="#cbd5e1">Việc cần làm ngay để gỡ và chặn lan truyền</text>
+<rect x="70" y="482" width="150" height="8" rx="4" fill="#fbbf24"/>
+</svg>
