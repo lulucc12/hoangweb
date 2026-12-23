@@ -33,6 +33,86 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'gia-danh-can-bo-bhxh-cap-the-bhyt-an-toan-khu-zalo-facebook-apk-tro-nang-can-tho',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-23T18:05:00+07:00',
+    sourceLabel: 'Cảnh báo của Công an TP Cần Thơ đăng trên Cổng thông tin điện tử Công an TP Cần Thơ, tháng 12/2026',
+    sourceUrl: 'https://congan.cantho.gov.vn/savefile/phong-chong-toi-pham/canh-giac-truoc-thu-doan-lua-dao-khi-khai-bao-thong-tin-ca-nhan-phuc-vu-cap-the-bao-hiem-y-te-tai-cac-xa-phuong-duoc-cong-nhan-an-toan-khu-12711.html',
+    title: 'Giả danh cán bộ BHXH cấp thẻ BHYT diện an toàn khu qua Zalo, Facebook: link dịch vụ công giả, tệp APK xin quyền trợ năng để chiếm điện thoại, đọc OTP',
+    description: 'Tháng 12/2026, Công an TP Cần Thơ cảnh báo thủ đoạn giả danh cán bộ cơ quan Bảo hiểm xã hội, UBND xã, phường hoặc Cảnh sát khu vực, gọi điện, nhắn tin qua Zalo, Facebook thông báo người dân thuộc diện cấp thẻ bảo hiểm y tế theo chính sách an toàn khu hoặc được hoàn trả tiền đóng BHYT năm 2026. Đối tượng nêu lý do hồ sơ định danh điện tử bị lỗi, chưa kích hoạt mã đối tượng an toàn khu trên VssID, thông tin chưa đồng bộ, tài khoản ngân hàng chưa khớp dữ liệu, rồi yêu cầu số căn cước, ảnh giấy tờ, thông tin ngân hàng; kết bạn Zalo gửi link giả mạo giao diện Cổng Dịch vụ công, cơ quan BHXH, yêu cầu quét mã QR, tải ứng dụng không rõ nguồn gốc dạng APK và cấp quyền trợ năng, quyền điều khiển thiết bị. Khi cài và cấp quyền, đối tượng có thể theo dõi màn hình, thu thập đăng nhập ngân hàng, đọc hoặc can thiệp tin nhắn OTP để chuyển tiền trái phép. Bài ghi đúng cảnh báo chính thức, tách riêng phân tích Crisis Shield về rủi ro kéo theo cho Facebook, Fanpage, BM khi điện thoại bị chiếm quyền.',
+    excerpt: 'Điểm dừng rẻ nhất nằm ở quyền trợ năng: cán bộ thật không hướng dẫn cài APK lạ, không xin quyền điều khiển điện thoại, không đòi OTP để cấp thẻ BHYT hay hoàn tiền. Ai thúc giục làm ngay trong ngày kẻo mất quyền lợi, người đó đang dùng chính sách an sinh làm mồi.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/gia-danh-can-bo-bhxh-cap-the-bhyt-an-toan-khu-zalo-facebook-apk-tro-nang-can-tho.svg',
+    keywords: ['giả danh cán bộ bhxh cấp thẻ bhyt an toàn khu lừa đảo', 'link dịch vụ công giả khai báo bhyt apk trợ năng', 'công an cần thơ cảnh báo lừa đảo thẻ bảo hiểm y tế', 'cài apk cấp quyền trợ năng chiếm điện thoại đọc otp', 'hoàn trả tiền đóng bhyt 2026 zalo facebook lừa đảo'],
+    tags: ['Lừa đảo', 'Bị hack', 'Giả mạo thương hiệu'],
+    intro: [
+      'Tháng 12/2026, Công an TP Cần Thơ đăng cảnh báo trên Cổng thông tin điện tử của đơn vị về thủ đoạn lợi dụng chính sách hỗ trợ cấp thẻ bảo hiểm y tế cho người dân thường trú tại các xã, phường được công nhận an toàn khu. Theo cơ quan công an, đối tượng giả danh cán bộ cơ quan nhà nước để thu thập thông tin cá nhân, cài mã độc, chiếm quyền kiểm soát điện thoại và tài khoản ngân hàng, từ đó lừa đảo chiếm đoạt tài sản.',
+      'Kịch bản không bắt đầu bằng yêu cầu chuyển tiền. Nó bắt đầu bằng một quyền lợi có thật trong đời sống — thẻ BHYT, tiền hoàn trả bảo hiểm — rồi thêm một lỗi thủ tục tưởng như nhỏ: hồ sơ chưa đồng bộ, chưa kích hoạt mã trên VssID, tài khoản ngân hàng chưa khớp dữ liệu. Người dân được dẫn từng bước từ cuộc gọi, tin nhắn Zalo, Facebook sang kết bạn Zalo, bấm link, quét QR, cài ứng dụng và cấp quyền trợ năng. Bài viết dưới đây ghi lại đúng thông tin Công an TP Cần Thơ đã công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao một chiếc điện thoại bị chiếm quyền lại kéo theo rủi ro cho Facebook, Fanpage, BM đang đăng nhập trên chính chiếc máy đó.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an TP Cần Thơ đã công bố',
+        bullets: [
+          'Đối tượng chủ động gọi điện hoặc nhắn tin qua Zalo, Facebook, tự xưng là cán bộ cơ quan Bảo hiểm xã hội, cán bộ UBND xã, phường hoặc Cảnh sát khu vực, thông báo người dân thuộc diện cấp thẻ BHYT theo chính sách an toàn khu hoặc được hoàn trả số tiền đã đóng BHYT trong năm 2026.',
+          'Để tạo lòng tin, đối tượng có thể cung cấp một số thông tin cá nhân của người dân, giới thiệu nắm rõ quy trình, thủ tục, rồi nêu lý do như hồ sơ định danh điện tử bị lỗi, chưa kích hoạt mã đối tượng an toàn khu trên hệ thống VssID, thông tin cá nhân chưa đồng bộ hoặc tài khoản ngân hàng chưa khớp với dữ liệu.',
+          'Từ đó, đối tượng yêu cầu cung cấp số căn cước công dân, hình ảnh giấy tờ tùy thân, số điện thoại, thông tin tài khoản ngân hàng hoặc thực hiện các thao tác xác minh trực tuyến.',
+          'Sau khi tạo được tin tưởng, đối tượng đề nghị kết bạn Zalo để hướng dẫn hoàn thiện hồ sơ từ xa; gửi đường link giả mạo có giao diện tương tự Cổng Dịch vụ công, cơ quan bảo hiểm xã hội, hoặc yêu cầu quét mã QR, tải và cài đặt ứng dụng không rõ nguồn gốc, thường là tệp đuôi APK.',
+          'Người dân được hướng dẫn cấp quyền trợ năng (Accessibility), quyền truy cập và điều khiển thiết bị với lý do hỗ trợ cập nhật, đồng bộ dữ liệu hoặc xác thực thông tin cá nhân. Theo Công an TP Cần Thơ, đây thực chất là thủ đoạn phát tán mã độc nhằm chiếm quyền kiểm soát điện thoại: đối tượng có thể theo dõi thao tác trên màn hình, thu thập thông tin đăng nhập ngân hàng, đọc hoặc can thiệp tin nhắn chứa mã OTP, từ đó thực hiện giao dịch chuyển tiền trái phép.',
+          'Một số trường hợp, đối tượng liên tục gọi điện thúc giục, đe dọa hồ sơ sẽ bị hủy, người dân không được hưởng chính sách hoặc mất quyền lợi nếu không thực hiện ngay trong ngày; tâm lý mong hưởng chính sách an sinh, nhất là ở người cao tuổi, người ít tiếp xúc công nghệ, khiến nạn nhân dễ mất cảnh giác.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức: việc thật đi qua kênh nào, việc giả đòi gì',
+        bullets: [
+          'Việc rà soát đối tượng thụ hưởng, lập danh sách cấp thẻ BHYT diện an toàn khu và tiếp nhận hồ sơ hoàn trả tiền đóng BHYT năm 2026 được triển khai theo quy trình của cơ quan có thẩm quyền, phối hợp giữa UBND cấp xã và cơ quan Bảo hiểm xã hội; thông tin thụ hưởng được thông báo qua chính quyền cơ sở, Ban nhân dân ấp, Trưởng khu vực và các kênh thông tin chính thức.',
+          'Lực lượng Công an và cơ quan Bảo hiểm xã hội không yêu cầu người dân cung cấp mật khẩu ngân hàng, mã OTP, thông tin sinh trắc học; không yêu cầu truy cập đường link lạ, cài đặt ứng dụng không rõ nguồn gốc hoặc chuyển tiền để được cấp thẻ, xác minh hồ sơ, cập nhật dữ liệu hay nhận tiền hoàn trả BHYT.',
+          'Không cung cấp hình ảnh căn cước, giấy tờ tùy thân, thông tin tài khoản ngân hàng, mật khẩu, mã OTP, dữ liệu sinh trắc học cho người không rõ danh tính; không chuyển tiền theo yêu cầu của người tự xưng là cán bộ để xác minh hoặc hoàn tất thủ tục.',
+          'Không truy cập đường link lạ, không quét mã QR không rõ nguồn gốc; không tải, cài đặt ứng dụng hoặc tệp do người lạ gửi qua điện thoại, Zalo, Facebook. Cần dùng VssID hoặc VNeID thì chỉ tải từ kho ứng dụng chính thức; không tùy tiện cấp quyền trợ năng, quyền điều khiển thiết bị hoặc chia sẻ màn hình điện thoại.',
+          'Khi có nhu cầu xác minh, liên hệ trực tiếp UBND xã, phường hoặc cơ quan bảo hiểm xã hội cơ sở. Công an TP Cần Thơ cũng nêu tổng đài chăm sóc khách hàng Bảo hiểm xã hội Việt Nam 19009068 và đường dây nóng Bảo hiểm xã hội TP Cần Thơ 02923.891.112 để kiểm tra, tra cứu thông tin.',
+          'Đã lỡ cung cấp thông tin, cài ứng dụng lạ hoặc phát hiện giao dịch bất thường: nhanh chóng liên hệ ngân hàng qua kênh chính thức để khóa, bảo vệ tài khoản, đồng thời trình báo cơ quan Công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: chiếm được điện thoại là chiếm luôn chìa khóa của Fanpage, BM',
+        paragraphs: [
+          'Crisis Shield phân tích: chi tiết nguy hiểm nhất trong cảnh báo không nằm ở đường link giả hay mã QR, mà ở bước cấp quyền trợ năng và quyền điều khiển thiết bị. Một ứng dụng lạ được cấp các quyền này không còn là một ứng dụng nữa; theo đúng mô tả của Công an TP Cần Thơ, nó có thể theo dõi thao tác trên màn hình, thu thập thông tin đăng nhập và đọc, can thiệp tin nhắn OTP. Với người dân thường, thiệt hại đầu tiên là tài khoản ngân hàng. Với chủ shop, người chạy quảng cáo, quản trị viên Fanpage, chiếc điện thoại đó thường đồng thời là nơi đăng nhập Facebook, Messenger, ứng dụng xác thực hai yếu tố, email giữ quyền BM và cả ứng dụng ngân hàng. Đối tượng không cần đoán mật khẩu Facebook nếu đã nhìn được màn hình và đọc được mã xác thực gửi về cùng một máy: lớp bảo vệ thứ hai sụp đổ vì nó nằm chung nhà với lớp thứ nhất.',
+          'Kịch bản BHYT cũng cho thấy một mẫu chung của lừa đảo chiếm tài khoản cuối năm: dùng một chính sách, một quyền lợi, một thủ tục có thật làm vỏ bọc, rồi chèn vào một lỗi đồng bộ dữ liệu và một hạn chót trong ngày. Người nhận không bị hỏi mật khẩu ngay; họ được yêu cầu làm những việc nghe như thủ tục — kết bạn Zalo với cán bộ, mở link dịch vụ công, cài ứng dụng hỗ trợ, bật quyền trợ năng để cán bộ thao tác giúp. Mỗi bước riêng lẻ đều nhỏ, nhưng cộng lại là trao quyền điều khiển điện thoại cho người lạ. Đây cũng là lý do việc đối tượng biết một vài thông tin cá nhân của nạn nhân không chứng minh được gì: thông tin đó có thể đến từ nhiều nguồn rò rỉ, và Công an TP Cần Thơ đã nêu rõ đối tượng dùng chính những thông tin này để tạo lòng tin.',
+          'Với chủ Fanpage, BM, bài học thực tế là tách điểm yếu duy nhất. Điện thoại của quản trị viên nên khóa màn hình chắc, không cài ứng dụng ngoài kho chính thức, không cấp quyền trợ năng cho ứng dụng lạ, và mọi yêu cầu cài đặt, chia sẻ màn hình, đọc mã OTP qua điện thoại, Zalo, Facebook đều phải dừng lại bất kể người yêu cầu xưng là cán bộ cơ quan nào. BM, Fanpage nên có ít nhất hai quản trị viên tin cậy trên hai thiết bị khác nhau để một chiếc điện thoại bị chiếm không đồng nghĩa mất toàn bộ tài sản quảng cáo; email giữ quyền quản trị bật xác thực hai yếu tố bằng ứng dụng xác thực, không phụ thuộc duy nhất vào tin nhắn SMS trên cùng một máy. Và khi người thân lớn tuổi trong nhà nhận cuộc gọi về thẻ BHYT, tiền hoàn trả, trợ cấp, việc kiểm chứng rẻ nhất vẫn là gọi lại UBND xã, phường hoặc cơ quan BHXH cơ sở qua số đã biết, đúng như khuyến cáo chính thức.',
+        ],
+      },
+      {
+        heading: 'Nhận diện thủ đoạn trong 4 điểm dừng',
+        bullets: [
+          'Cuộc gọi, tin nhắn Zalo, Facebook tự xưng cán bộ BHXH, UBND, Cảnh sát khu vực báo cấp thẻ BHYT, hoàn tiền BHYT nhưng yêu cầu kết bạn Zalo để hướng dẫn từ xa: dừng, tự liên hệ UBND xã, phường hoặc cơ quan BHXH cơ sở qua kênh chính thức.',
+          'Lý do hồ sơ lỗi, chưa kích hoạt mã an toàn khu trên VssID, dữ liệu chưa đồng bộ, tài khoản ngân hàng chưa khớp, kèm thúc giục làm ngay trong ngày kẻo hồ sơ bị hủy, mất quyền lợi: đây đúng là kịch bản Công an TP Cần Thơ mô tả, không phải quy trình thật.',
+          'Link có giao diện giống Cổng Dịch vụ công, cơ quan BHXH, mã QR lạ, hoặc yêu cầu tải tệp APK, cài ứng dụng ngoài kho chính thức: không bấm, không quét, không cài; VssID, VNeID chỉ tải từ kho ứng dụng chính thức.',
+          'Yêu cầu cấp quyền trợ năng, quyền điều khiển thiết bị, chia sẻ màn hình, đọc mã OTP, cung cấp mật khẩu ngân hàng, sinh trắc học: dừng ngay và ngắt liên lạc; cơ quan Công an và BHXH không yêu cầu những việc này.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay nếu đã bấm link, cài APK hoặc cấp quyền trợ năng',
+        bullets: [
+          'Ngắt kết nối mạng của điện thoại, gỡ ứng dụng lạ vừa cài, thu hồi quyền trợ năng, quyền điều khiển thiết bị đã cấp; nếu không chắc gỡ sạch, cân nhắc sao lưu dữ liệu quan trọng và khôi phục cài đặt gốc sau khi đã giữ bằng chứng.',
+          'Từ một thiết bị sạch khác, đổi mật khẩu ngân hàng, Facebook, email, Zalo; đăng xuất các phiên lạ, bật hoặc đặt lại xác thực hai yếu tố, kiểm tra lịch sử đăng nhập.',
+          'Liên hệ ngân hàng qua kênh chính thức để khóa, bảo vệ tài khoản và kiểm tra giao dịch bất thường, đúng khuyến cáo của Công an TP Cần Thơ.',
+          'Kiểm tra quyền quản trị Fanpage, BM, tài khoản quảng cáo xem có người lạ, thay đổi lạ nào không; thu hồi quyền ứng dụng lạ, cảnh báo bạn bè, khách hàng nếu tài khoản đã bị dùng để nhắn tin lừa đảo.',
+          'Giữ bằng chứng: số điện thoại gọi đến, tài khoản Zalo, Facebook, đường link, mã QR, tệp APK, thời gian thao tác, chứng từ giao dịch; trình báo cơ quan Công an gần nhất để được hỗ trợ xác minh.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an TP Cần Thơ là khuyến cáo phòng ngừa dựa trên phản ánh của quần chúng nhân dân: thông tin công bố mô tả phương thức, thủ đoạn và cách nhận diện, không công bố số nạn nhân, số tiền thiệt hại hay một vụ việc cụ thể tại Cần Thơ. Bài viết này không suy đoán đối tượng đứng sau, cũng không khẳng định mọi cuộc gọi, tin nhắn về thẻ BHYT, hoàn trả BHYT đều là lừa đảo; chính sách cấp thẻ BHYT diện an toàn khu và hoàn trả tiền đóng BHYT là việc thật, nhưng theo đúng cơ quan công an, việc thật đi qua UBND cấp xã, cơ quan BHXH và kênh thông tin chính thức — không đi qua link lạ, tệp APK và quyền trợ năng trên điện thoại của người dân.',
+          'Nếu Facebook, Fanpage, BM của bạn bị chiếm quyền sau khi điện thoại bị cài ứng dụng lạ, cấp quyền trợ năng hoặc lộ mã OTP, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem bằng chứng, tình trạng quyền quản trị hiện tại và kênh khôi phục chính thức còn dùng được, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['gia-danh-cong-an-huong-dan-vneid-zalo-link-dich-vu-cong-gia-gia-lai-mat-hon-15-ty', 'quang-cao-visa-facebook-file-apk-ma-doc-chiem-dien-thoai-ngan-hang', 'facebook-bi-hack-doi-email-so-dien-thoai'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền tài khoản' },
+  },
+
+  {
     slug: 'thu-moi-giang-sinh-tat-nien-ma-qr-dang-nhap-microsoft-gia-ma-doc-da-nang-canh-bao',
     kind: 'tin-tuc',
     publishedAt: '2026-12-23T13:05:00+07:00',
