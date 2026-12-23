@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="CCCD HẾT HẠN">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset="1" stop-color="#3730a3"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1050" cy="60" r="140" fill="#a5b4fc" opacity=".16"/><circle cx="80" cy="620" r="100" fill="#ffffff" opacity=".06"/>
+<path d="M0 545 C320 455, 640 635, 1200 495 L1200 675 L0 675Z" fill="#020b16" opacity=".4"/>
+<g transform="translate(790 130)"><rect x="10" y="70" width="330" height="205" rx="24" fill="none" stroke="#a5b4fc" stroke-width="15"/><circle cx="95" cy="145" r="34" fill="none" stroke="#ffffff" stroke-width="12"/><path d="M55 235c12-38 68-38 80 0" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/><path d="M165 125h140M165 175h110M165 225h80" stroke="#a5b4fc" stroke-width="13" stroke-linecap="round"/><path d="M250 300l70-70" stroke="#fca5a5" stroke-width="15" stroke-linecap="round"/></g>
+<text x="70" y="215" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#a5b4fc" letter-spacing="3">CRISIS SHIELD</text>
+<text x="70" y="300" font-family="Arial, sans-serif" font-size="58" font-weight="800" fill="#ffffff">CCCD HẾT HẠN</text>
+<text x="70" y="365" font-family="Arial, sans-serif" font-size="30" fill="#e2e8f0">Kháng nghị 180 ngày: chờ thẻ hay nộp giấy khác?</text>
+<rect x="70" y="415" width="150" height="8" rx="4" fill="#a5b4fc"/>
+</svg>

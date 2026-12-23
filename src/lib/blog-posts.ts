@@ -31,6 +31,292 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+
+  {
+    slug: 'facebook-dinh-chi-180-ngay-dang-chay-quang-cao-chien-dich-co-tiep-tuc-khong',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-23T09:45:00+07:00',
+    title: 'Facebook bị đình chỉ 180 ngày khi đang chạy quảng cáo: chiến dịch còn chạy, có bị trừ tiền tiếp không?',
+    description: 'Tài khoản cá nhân bị đình chỉ 180 ngày trong lúc Fanpage, BM và tài khoản quảng cáo đang chạy chiến dịch. Bài này tách rõ quyền của tài khoản cá nhân bị đình chỉ, trạng thái chiến dịch đang chạy, việc trừ tiền thẻ và những việc quản trị viên còn lại cần làm ngay để không mất ngân sách.',
+    excerpt: 'Đình chỉ tài khoản cá nhân không tự động tắt mọi chiến dịch của BM. Nếu bạn là quản trị viên duy nhất, quảng cáo có thể vẫn chạy và vẫn trừ tiền trong khi bạn không vào tắt được — đây là rủi ro cần xử lý trong ngày đầu tiên.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '7 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-dang-chay-quang-cao-chien-dich-co-tiep-tuc-khong.svg',
+    keywords: ['facebook đình chỉ 180 ngày đang chạy quảng cáo', 'tài khoản bị đình chỉ quảng cáo còn chạy không', 'bm còn chạy quảng cáo khi admin bị đình chỉ', 'tắt quảng cáo khi tài khoản facebook bị đình chỉ'],
+    tags: ['Đình chỉ 180 ngày', 'Fanpage / BM', 'Quảng cáo'],
+    intro: [
+      'Chủ shop, người chạy quảng cáo thuê và quản trị viên Fanpage thường phát hiện tài khoản cá nhân bị đình chỉ 180 ngày đúng lúc chiến dịch đang tiêu ngân sách. Câu hỏi đầu tiên không phải là kháng nghị thế nào, mà là: quảng cáo còn chạy không, thẻ còn bị trừ tiền không, và ai tắt được chiến dịch khi người giữ quyền không đăng nhập được nữa.',
+      'Bài này tách ba lớp khác nhau mà nhiều người gộp làm một: tài khoản cá nhân bị đình chỉ, quyền quản trị trên Fanpage/BM, và tài khoản quảng cáo đang chạy. Hiểu đúng ba lớp này giúp bạn quyết định việc nào làm ngay trong vài giờ đầu, việc nào chờ kết quả kháng nghị, và tránh lỗi tốn tiền nhất là để chiến dịch chạy tiếp mà không ai kiểm soát được.',
+    ],
+    sections: [
+      {
+        heading: 'Đình chỉ tài khoản cá nhân không đồng nghĩa tắt quảng cáo của BM',
+        bullets: [
+          'Đình chỉ 180 ngày áp lên tài khoản cá nhân: bạn không đăng nhập, không kháng nghị ngoài luồng được phép và không thao tác được trên các tài sản mà tài khoản đó giữ quyền.',
+          'Tài khoản quảng cáo thuộc BM là một tài sản riêng. Nếu BM còn quản trị viên khác đang hoạt động, chiến dịch thường vẫn chạy bình thường cho tới khi có người tắt hoặc ngân sách, lịch chạy kết thúc.',
+          'Nếu bạn là quản trị viên duy nhất của BM và Fanpage, chiến dịch đang chạy có thể tiếp tục phân phối và trừ tiền theo cài đặt cũ, trong khi bạn không vào xem, sửa hay tắt được.',
+          'Ngược lại, nếu Meta đồng thời hạn chế tài khoản quảng cáo hoặc BM vì lý do chính sách, chiến dịch sẽ dừng vì hạn chế đó, không phải vì đình chỉ cá nhân. Hai thông báo này cần đọc riêng, đừng suy ra từ nhau.',
+        ],
+      },
+      {
+        heading: 'Thẻ và số dư quảng cáo có bị trừ tiếp không?',
+        paragraphs: [
+          'Cơ chế thanh toán quảng cáo chạy theo chi tiêu thực tế của tài khoản quảng cáo. Khi chiến dịch còn phân phối, chi phí vẫn phát sinh và vẫn được ghi vào phương thức thanh toán đã gắn, bất kể tài khoản cá nhân của quản trị viên có đăng nhập được hay không. Đây là lý do nhiều chủ shop bị trừ tiền nhiều ngày sau khi tài khoản bị đình chỉ mà không hiểu vì sao.',
+          'Số dư trả trước đã nạp vào tài khoản quảng cáo cũng bị tiêu dần theo chiến dịch đang chạy. Số dư còn lại không tự hoàn về thẻ chỉ vì tài khoản cá nhân bị đình chỉ; việc hoàn, chuyển số dư phải theo chính sách thanh toán của Meta và thường cần quyền truy cập hợp lệ vào tài khoản quảng cáo.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm trong ngày đầu tiên',
+        bullets: [
+          'Xác định ngay BM và Fanpage còn quản trị viên nào khác đăng nhập được không. Nếu còn, nhờ người đó kiểm tra Trình quản lý quảng cáo, tắt hoặc giảm ngân sách các chiến dịch không còn kiểm soát được chất lượng, đồng thời chụp lại số liệu chi tiêu.',
+          'Nếu không còn quản trị viên nào, ghi lại thời điểm phát hiện đình chỉ, danh sách chiến dịch đang chạy, ngân sách ngày và phương thức thanh toán đang gắn để đối chiếu hóa đơn sau này.',
+          'Liên hệ ngân hàng hỏi về giao dịch quảng cáo phát sinh sau thời điểm mất quyền kiểm soát. Không tự ý báo gian lận cho các khoản chi tiêu thật của chính mình, vì tranh chấp sai có thể khiến tài khoản quảng cáo bị khóa thanh toán và khó khôi phục hơn.',
+          'Bắt đầu kháng nghị đình chỉ 180 ngày qua luồng chính thức ngay, vì thời gian chờ xét duyệt là thời gian chiến dịch vẫn có thể chạy mà bạn không kiểm soát được.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất tiền và mất cơ hội thường gặp',
+        bullets: [
+          'Chờ kháng nghị xong mới nghĩ tới quảng cáo, trong khi chiến dịch ngân sách lớn vẫn chạy nhiều ngày không ai tối ưu, tắt bài kém hiệu quả.',
+          'Nhờ người lạ đăng nhập bằng tài khoản của mình để tắt quảng cáo, đưa mật khẩu hoặc mã xác thực cho dịch vụ không rõ ràng — vừa mất tài khoản, vừa không chứng minh được quyền sở hữu BM.',
+          'Tạo tài khoản cá nhân mới rồi xin cấp quyền BM ngay khi tài khoản cũ đang đình chỉ, khiến hệ thống liên kết và hạn chế lan sang tài khoản mới.',
+          'Báo ngân hàng hủy mọi giao dịch Meta mà không phân biệt chi tiêu thật, dẫn tới nợ thanh toán và tài khoản quảng cáo bị vô hiệu hóa vì thanh toán.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết',
+        paragraphs: [
+          'Không ai ngoài Meta quyết định được thời gian xét duyệt kháng nghị đình chỉ 180 ngày, và không có cách hợp lệ nào để đăng nhập thay tài khoản đang đình chỉ nhằm tắt quảng cáo. Nếu bạn là quản trị viên duy nhất, khả năng can thiệp vào chiến dịch trong lúc chờ kháng nghị rất hạn chế; vì vậy việc phân quyền dự phòng cho BM, Fanpage phải làm trước khi sự cố xảy ra, không phải sau.',
+          'Crisis Shield không yêu cầu mật khẩu hay mã xác thực của khách. Mọi xử lý đều đi qua kênh chính thức của Meta và giấy tờ, bằng chứng quyền sở hữu mà chủ tài sản cung cấp được.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Quảng cáo còn chạy thì có nghĩa tài khoản sắp được mở lại không? Không. Chiến dịch chạy là trạng thái của tài khoản quảng cáo, không phải tín hiệu về kết quả kháng nghị cá nhân.',
+          'Tôi tắt thẻ ngân hàng thì sao? Việc khóa thẻ có thể dừng trừ tiền nhưng để lại khoản nợ chi tiêu đã phát sinh và nguy cơ tài khoản quảng cáo bị hạn chế thanh toán. Hãy cân nhắc với ngân hàng và ghi lại toàn bộ chi tiêu trước khi quyết định.',
+          'Sau khi kháng nghị thành công, chiến dịch có tự chạy lại không? Tùy trạng thái lúc đó: chiến dịch hết lịch, hết ngân sách hoặc đã bị tắt sẽ không tự khôi phục nguyên trạng. Cần kiểm tra lại từng chiến dịch khi lấy lại quyền.',
+        ],
+      },
+    ],
+    related: ['quan-tri-vien-duy-nhat-fanpage-bi-dinh-chi-180-ngay', 'tai-khoan-quang-cao-bi-han-che-bm-bi-khoa', 'facebook-dinh-chi-180-ngay-khang-nghi'],
+    serviceLink: { href: '/services/mat-quyen-bm-tai-khoan-quang-cao', label: 'Xem dịch vụ xử lý mất quyền BM, tài khoản quảng cáo bị hạn chế' },
+  },
+  {
+    slug: 'khang-nghi-facebook-180-ngay-cccd-het-han-dang-lam-lai',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-23T09:50:00+07:00',
+    title: 'Kháng nghị Facebook đình chỉ 180 ngày khi CCCD hết hạn hoặc đang làm lại: chờ thẻ mới hay nộp giấy tờ khác?',
+    description: 'CCCD hết hạn, đang chờ cấp lại hoặc chưa nhận thẻ mới đúng lúc Facebook đình chỉ 180 ngày và yêu cầu giấy tờ. Bài này giải thích rủi ro nộp giấy tờ hết hạn, giấy tờ thay thế có thể dùng, cách tính hạn 180 ngày để không chờ quá lâu và lỗi khiến hồ sơ bị từ chối.',
+    excerpt: 'Chờ CCCD mới quá lâu có thể ăn hết hạn kháng nghị 180 ngày, nhưng nộp giấy tờ hết hạn, mờ hoặc không khớp cũng dễ bị từ chối. Cần cân hai rủi ro này theo thời gian còn lại, không chờ vô định.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/khang-nghi-facebook-180-ngay-cccd-het-han-dang-lam-lai.svg',
+    keywords: ['kháng nghị facebook cccd hết hạn', 'facebook đình chỉ 180 ngày đang làm lại cccd', 'nộp giấy tờ hết hạn kháng nghị facebook', 'chưa có cccd mới kháng nghị tài khoản facebook'],
+    tags: ['Đình chỉ 180 ngày', 'Giấy tờ / xác minh', 'Kháng nghị'],
+    intro: [
+      'Không ít người bị Facebook đình chỉ 180 ngày đúng lúc căn cước công dân đã hết hạn, đang chờ cấp đổi hoặc đã nộp hồ sơ làm lại nhưng chưa nhận thẻ. Họ đứng giữa hai lựa chọn đều có rủi ro: nộp ngay giấy tờ hết hạn có thể bị hệ thống từ chối, còn chờ thẻ mới thì hạn kháng nghị 180 ngày vẫn trôi mỗi ngày.',
+      'Bài này giúp bạn quyết định theo thời gian còn lại và giấy tờ thay thế đang có trong tay, thay vì chờ vô định hoặc nộp bừa một ảnh giấy tờ không đạt. Nguyên tắc xuyên suốt vẫn là giấy tờ thật, thuộc về chính chủ tài khoản, khớp tên và ngày sinh trên hồ sơ.',
+    ],
+    sections: [
+      {
+        heading: 'Vì sao giấy tờ hết hạn dễ bị từ chối',
+        bullets: [
+          'Hệ thống xác minh của Meta đọc tên, ngày sinh, ảnh chân dung và tính còn hiệu lực của giấy tờ. Giấy tờ đã hết hạn có thể bị đánh giá là không còn giá trị xác minh, dù thông tin trên đó vẫn đúng là của bạn.',
+          'Ảnh chụp giấy tờ hết hạn thường đi kèm thẻ cũ đã mòn, mờ, mất góc hoặc số bị che, làm tăng khả năng bị từ chối vì chất lượng ảnh chứ không chỉ vì hạn.',
+          'Mỗi lần nộp hồ sơ không đạt đều tốn thời gian chờ xét duyệt. Nộp nhiều lần giấy tờ yếu có thể làm bạn mất dần cơ hội trong hạn 180 ngày.',
+        ],
+      },
+      {
+        heading: 'Giấy tờ thay thế có thể cân nhắc',
+        bullets: [
+          'Hộ chiếu còn hạn mang tên và ngày sinh khớp hồ sơ Facebook thường là lựa chọn thay thế mạnh nhất khi CCCD đang làm lại.',
+          'Giấy phép lái xe còn hạn, rõ ảnh và thông tin, có thể được hệ thống chấp nhận trong một số luồng xác minh danh tính.',
+          'Giấy hẹn trả kết quả cấp CCCD, xác nhận của cơ quan công an về việc đang làm lại thẻ không phải giấy tờ tùy thân có ảnh theo chuẩn xác minh của Meta; đừng kỳ vọng hệ thống tự hiểu và chấp nhận các giấy này thay thẻ.',
+          'Tuyệt đối không dùng giấy tờ của người thân, không sửa ảnh giấy tờ, không mua giấy tờ giả. Một hồ sơ gian dối có thể khiến tài khoản mất cơ hội kháng nghị vĩnh viễn.',
+        ],
+      },
+      {
+        heading: 'Tính thời gian: chờ thẻ mới bao lâu là quá lâu?',
+        paragraphs: [
+          'Hạn kháng nghị đình chỉ 180 ngày tính từ thời điểm Meta thông báo, không dừng lại vì bạn đang chờ giấy tờ. Nếu thẻ mới dự kiến nhận trong vài ngày và hạn còn dài, chờ thẻ còn hạn, chụp rõ nét thường cho hồ sơ sạch hơn. Nếu thời gian chờ không chắc chắn, đã trôi qua phần lớn hạn, hoặc cơ quan cấp thẻ hẹn kéo dài, bạn cần nộp bằng giấy tờ thay thế còn hạn tốt nhất đang có thay vì để hạn trôi hết.',
+          'Hãy ghi lại ngày bắt đầu đình chỉ, ngày hết hạn kháng nghị hiển thị trong thông báo và ngày hẹn nhận thẻ. Ba mốc này quyết định lựa chọn, không phải cảm giác chờ thêm vài hôm nữa cũng không sao.',
+        ],
+      },
+      {
+        heading: 'Cách nộp để tăng cơ hội được chấp nhận',
+        bullets: [
+          'Chụp giấy tờ trên nền phẳng, đủ sáng, không lóa, thấy trọn bốn góc, không che số, không dùng ảnh chụp màn hình hay ảnh đã qua chỉnh sửa.',
+          'Tên và ngày sinh trên giấy tờ phải khớp hồ sơ tài khoản. Nếu tài khoản dùng biệt danh hoặc khai sai ngày sinh, xử lý vấn đề khớp thông tin trước, đừng chỉ đổi giấy tờ.',
+          'Video selfie, nếu được yêu cầu, quay bằng chính khuôn mặt chủ tài khoản, đủ sáng, làm đúng động tác hệ thống hướng dẫn.',
+          'Giữ lại ảnh giấy tờ đã nộp, thời gian nộp và thông báo phản hồi để đối chiếu nếu cần bổ sung.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật',
+        paragraphs: [
+          'Meta không công bố danh sách giấy tờ Việt Nam được chấp nhận cho từng luồng kháng nghị, và kết quả có thể khác nhau theo loại đình chỉ, lịch sử tài khoản và chất lượng hồ sơ. Không ai cam kết được giấy tờ thay thế chắc chắn qua, cũng như không ai rút ngắn được thời gian cấp CCCD hay thời gian Meta xét duyệt.',
+          'Crisis Shield không yêu cầu mật khẩu, mã xác thực và không nhận làm giấy tờ giả dưới bất kỳ hình thức nào. Giá dịch vụ, nếu cần hỗ trợ, báo riêng qua tin nhắn sau khi xem tình trạng thật của tài khoản.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'CCCD hết hạn nhưng tên, ngày sinh vẫn đúng thì nộp có sao không? Vẫn có rủi ro bị từ chối vì giấy tờ không còn hiệu lực. Nếu có hộ chiếu hoặc giấy phép lái xe còn hạn khớp thông tin, ưu tiên giấy còn hạn.',
+          'Đang làm lại CCCD, chỉ có giấy hẹn thì làm gì? Kiểm tra hạn kháng nghị còn bao lâu. Còn dài và sắp nhận thẻ thì chờ thẻ thật; hạn sắp hết thì nộp giấy tờ thay thế còn hạn tốt nhất đang có, đừng để quá hạn.',
+          'Nộp một lần bị từ chối rồi còn nộp lại được không? Tùy luồng và số lần hệ thống cho phép. Vì vậy lần nộp đầu nên dùng giấy tờ tốt nhất, tránh nộp thử bằng giấy tờ yếu.',
+        ],
+      },
+    ],
+    related: ['khang-nghi-facebook-180-ngay-bang-ho-chieu-gplx-thay-cccd', 'giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook', 'anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'facebook-dinh-chi-180-ngay-messenger-con-dung-duoc-khong',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-23T09:55:00+07:00',
+    title: 'Facebook bị đình chỉ 180 ngày, Messenger còn dùng được không? Bạn bè còn thấy trang cá nhân không?',
+    description: 'Khi Facebook bị đình chỉ 180 ngày, Messenger, trang cá nhân, bài viết và tin nhắn cũ hiển thị thế nào với bạn bè và khách hàng. Bài này giải thích trạng thái hiển thị thường gặp, việc không nên tạo tài khoản mới để nhắn thay và cách giữ liên lạc với khách trong lúc chờ kháng nghị.',
+    excerpt: 'Đình chỉ 180 ngày thường khóa cả quyền dùng Messenger bằng tài khoản đó và làm trang cá nhân biến mất khỏi tìm kiếm của người khác. Hiểu đúng trạng thái này giúp bạn không hoảng loạn tạo tài khoản mới làm hỏng kháng nghị.',
+    category: 'Đình chỉ / khóa tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-messenger-con-dung-duoc-khong.svg',
+    keywords: ['facebook đình chỉ 180 ngày messenger còn dùng được không', 'tài khoản facebook bị đình chỉ bạn bè còn thấy không', 'messenger bị đình chỉ 180 ngày', 'trang cá nhân biến mất khi facebook đình chỉ'],
+    tags: ['Đình chỉ 180 ngày', 'Messenger', 'Kháng nghị'],
+    intro: [
+      'Người bán hàng, chủ Fanpage và người làm việc qua Messenger thường hỏi ngay khi nhận thông báo đình chỉ 180 ngày: Messenger còn nhắn được không, khách còn thấy trang cá nhân và tin nhắn cũ không, có nên tạo tài khoản mới để liên lạc tạm không. Đây là những câu hỏi thực tế vì chậm liên lạc vài ngày có thể mất đơn hàng và mất khách.',
+      'Bài này mô tả trạng thái hiển thị thường gặp khi tài khoản bị đình chỉ, phân biệt điều bạn nhìn thấy khi cố đăng nhập với điều bạn bè, khách hàng nhìn thấy từ bên ngoài, và cách giữ liên lạc an toàn trong lúc chờ kháng nghị mà không tự làm hại hồ sơ.',
+    ],
+    sections: [
+      {
+        heading: 'Messenger bằng tài khoản bị đình chỉ',
+        bullets: [
+          'Messenger gắn với tài khoản Facebook bị đình chỉ thường không đăng nhập, không gửi và không nhận tin nhắn mới được trong thời gian đình chỉ.',
+          'Ứng dụng Messenger có thể vẫn hiện danh sách hội thoại cũ trên máy một thời gian do dữ liệu đã tải, nhưng đó không phải quyền sử dụng thật; gửi tin sẽ lỗi hoặc yêu cầu đăng nhập lại.',
+          'Đừng cố đăng nhập lặp lại trên nhiều thiết bị, đổi mạng liên tục để tìm cách vào Messenger. Việc này không mở lại tài khoản và có thể làm hồ sơ bảo mật xấu thêm.',
+        ],
+      },
+      {
+        heading: 'Bạn bè và khách hàng nhìn thấy gì?',
+        bullets: [
+          'Trang cá nhân của tài khoản bị đình chỉ thường không còn xuất hiện trong tìm kiếm, bạn bè bấm vào tên có thể thấy trang không khả dụng hoặc nội dung không hiển thị.',
+          'Hội thoại cũ phía người đối diện thường vẫn còn trong hộp thư của họ, nhưng tên và ảnh đại diện có thể hiển thị dạng người dùng Facebook, không bấm vào trang cá nhân được.',
+          'Bài viết, bình luận, lượt thích gắn với tài khoản bị đình chỉ có thể bị ẩn khỏi hiển thị công khai trong thời gian đình chỉ. Khi tài khoản được khôi phục, phần lớn nội dung thường hiển thị lại, nhưng không ai cam kết khôi phục nguyên vẹn mọi thứ.',
+          'Fanpage mà tài khoản này quản trị không biến mất theo tài khoản cá nhân, miễn là Fanpage còn quản trị viên khác hoặc vẫn đang hoạt động bình thường.',
+        ],
+      },
+      {
+        heading: 'Giữ liên lạc với khách trong lúc chờ kháng nghị',
+        bullets: [
+          'Dùng kênh chính thức khác của chính bạn hoặc doanh nghiệp: số điện thoại, Zalo, email, Fanpage còn quản trị viên, website. Thông báo ngắn gọn tài khoản đang bị đình chỉ, đang kháng nghị qua kênh chính thức và kênh liên lạc tạm thời.',
+          'Không tạo tài khoản Facebook mới trùng tên để nhắn cho khách rồi xin lại quyền Fanpage, BM trong lúc tài khoản cũ đang đình chỉ. Tài khoản mới có thể bị liên kết, hạn chế và làm phức tạp hồ sơ kháng nghị.',
+          'Không nhờ người lạ, dịch vụ không rõ ràng đăng nhập hộ để đọc tin nhắn khách. Crisis Shield và bất kỳ đơn vị uy tín nào cũng không cần mật khẩu, mã xác thực của bạn.',
+          'Lưu lại danh sách khách, đơn hàng đang chờ từ nguồn ngoài Facebook nếu có, để chủ động liên lạc thay vì phụ thuộc hộp thư bị khóa.',
+        ],
+      },
+      {
+        heading: 'Lỗi thường gặp làm mất cơ hội',
+        bullets: [
+          'Tạo nhiều tài khoản mới liên tiếp để nhắn tin thay, khiến hệ thống đánh dấu hành vi né tránh đình chỉ.',
+          'Tin lời hứa mở Messenger riêng trong vài giờ bằng cách đưa mật khẩu, mã xác thực, rồi mất luôn quyền kiểm soát tài khoản và Fanpage.',
+          'Bỏ quên hạn kháng nghị 180 ngày vì mải xử lý liên lạc tạm thời. Liên lạc tạm chỉ là giải pháp ngắn hạn, kháng nghị đúng hạn mới quyết định tài khoản có trở lại hay không.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật',
+        paragraphs: [
+          'Trạng thái hiển thị có thể khác nhau theo loại đình chỉ, độ tuổi tài khoản và chính sách Meta tại thời điểm đó. Không có cách hợp lệ nào để dùng Messenger của tài khoản đang đình chỉ trước khi Meta xét duyệt xong, và không ai cam kết được ngày tài khoản trở lại.',
+          'Nếu tài khoản chứa đơn hàng, dữ liệu khách hàng quan trọng, hãy chuẩn bị phương án liên lạc dự phòng ngay và bắt đầu kháng nghị sớm thay vì chờ tới gần hết hạn.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Khách nhắn vào Messenger cũ thì tin có tới khi tài khoản mở lại không? Tin nhắn gửi trong thời gian đình chỉ có thể không được giao hoặc không hiển thị đầy đủ sau khôi phục. Đừng hứa với khách rằng mọi tin sẽ còn nguyên.',
+          'Bạn bè không thấy trang cá nhân có phải tài khoản đã bị xóa vĩnh viễn không? Không nhất thiết. Đình chỉ 180 ngày cũng làm trang cá nhân biến mất khỏi hiển thị, khác với xóa vĩnh viễn. Cần đọc đúng thông báo và hạn kháng nghị.',
+          'Dùng Instagram cùng Trung tâm tài khoản để nhắn thay được không? Nếu Instagram cũng bị đình chỉ theo liên kết, bạn cũng không dùng được. Kiểm tra trạng thái từng tài khoản trước khi thông báo kênh liên lạc tạm cho khách.',
+        ],
+      },
+    ],
+    related: ['instagram-bi-dinh-chi-theo-facebook-180-ngay-accounts-center', 'tao-tai-khoan-facebook-moi-khi-dang-dinh-chi-180-ngay-co-bi-khoa-tiep-khong', 'facebook-dinh-chi-180-ngay-du-lieu-anh-tin-nhan-co-mat-khong'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'gia-danh-cong-an-huong-dan-vneid-zalo-link-dich-vu-cong-gia-gia-lai-mat-hon-15-ty',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-23T08:05:00+07:00',
+    sourceLabel: 'Thông tin từ Công an tỉnh Gia Lai, CafeF đăng ngày 22/12/2026; đối chiếu bản đăng cùng nội dung trên Kenh14 ngày 22/12/2026',
+    sourceUrl: 'https://cafef.vn/dang-tich-hop-giay-to-vao-vneid-phat-hien-tai-khoan-tu-dong-chuyen-khoan-303-trieu-dong-nguoi-phu-nu-o-gia-lai-bao-cong-an-188261222163436085.chn',
+    title: 'Giả danh công an hướng dẫn tích hợp giấy tờ VNeID, kết bạn Zalo gửi link dịch vụ công giả: hai vụ ở Gia Lai mất hơn 1,5 tỷ đồng',
+    description: 'Công an tỉnh Gia Lai cảnh báo thủ đoạn giả danh cán bộ công an gọi điện hướng dẫn làm thủ tục hành chính, tích hợp giấy tờ trên VNeID rồi dẫn dụ truy cập đường link giả mạo để chiếm đoạt tài sản. Ngày 12/12/2026, một phụ nữ ở xã Hòa Hội bị hướng dẫn tích hợp giấy tờ cho con, vào link giả để kiểm tra nợ xấu, bị chiếm đoạt tiền trong tài khoản và thực hiện các khoản vay trái phép, tổng 303 triệu đồng. Ngày 15/12/2026, một phụ nữ ở xã Vạn Đức bị hướng dẫn lấy mã hồ sơ điện tử cho con, kết bạn Zalo, vào link giả mạo dịch vụ công, rồi bị yêu cầu tất toán sổ tiết kiệm, chuyển tiền vào tài khoản tạm gửi của Kho bạc Nhà nước, mất 1,286 tỷ đồng. Bài này ghi lại đúng thông tin công an đã công bố, tách riêng phân tích của Crisis Shield về chuỗi dấu hiệu từ cuộc gọi, Zalo đến link giả và yêu cầu chuyển tiền.',
+    excerpt: 'Hai vụ việc trong ba ngày ở Gia Lai cùng bắt đầu bằng cuộc gọi giả danh công an hướng dẫn thủ tục cho con trên VNeID, rồi chuyển sang Zalo, link dịch vụ công giả và yêu cầu chuyển tiền; tổng số tiền bị chiếm đoạt hơn 1,5 tỷ đồng.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/gia-danh-cong-an-huong-dan-vneid-zalo-link-dich-vu-cong-gia-gia-lai-mat-hon-15-ty.svg',
+    keywords: ['giả danh công an hướng dẫn vneid lừa đảo gia lai', 'link dịch vụ công giả mạo zalo chiếm tài khoản', 'tích hợp giấy tờ vneid bị mất tiền 303 triệu', 'công an không yêu cầu chuyển tiền làm hồ sơ điện tử', 'bị lừa qua zalo link giả mạo xử lý thế nào'],
+    tags: ['Lừa đảo', 'Bị hack', 'Giả mạo thương hiệu'],
+    intro: [
+      'Công an tỉnh Gia Lai vừa phát cảnh báo về thủ đoạn giả danh cán bộ công an gọi điện hướng dẫn người dân làm thủ tục hành chính, tích hợp giấy tờ trên ứng dụng VNeID, sau đó dẫn dụ truy cập đường link giả mạo để chiếm đoạt tài sản. Theo công an, thủ đoạn này đã được cảnh báo nhiều lần nhưng vẫn có người mất cảnh giác, làm theo hướng dẫn của đối tượng và chịu thiệt hại nặng.',
+      'Hai vụ việc điển hình được công bố đều xảy ra trong tháng 12/2026 và đều bắt đầu từ một nhu cầu thật của phụ huynh: làm giấy tờ, hồ sơ cho con. Một vụ mất 303 triệu đồng sau khi vào link giả để kiểm tra nợ xấu; vụ còn lại mất 1,286 tỷ đồng sau khi kết bạn Zalo, vào link giả mạo dịch vụ công và bị yêu cầu tất toán sổ tiết kiệm, chuyển tiền vào tài khoản được giới thiệu là tài khoản tạm gửi của Kho bạc Nhà nước. Bài viết dưới đây ghi lại đúng thông tin Công an tỉnh Gia Lai đã công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao chuỗi cuộc gọi — Zalo — link giả — chuyển tiền lại nguy hiểm hơn từng dấu hiệu riêng lẻ, và điểm nào trong chuỗi đó là lúc phải dừng lại ngay.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an tỉnh Gia Lai đã công bố',
+        bullets: [
+          'Ngày 12/12/2026, chị K.B, trú xã Hòa Hội, tỉnh Gia Lai, bị đối tượng giả danh cán bộ công an hướng dẫn tích hợp giấy tờ cho con trên VNeID và truy cập đường link giả mạo để kiểm tra nợ xấu; qua đó đối tượng chiếm đoạt tiền trong tài khoản và thực hiện các khoản vay trái phép, tổng số tiền bị chiếm đoạt là 303 triệu đồng.',
+          'Ngày 15/12/2026, chị M.L, trú xã Vạn Đức, tỉnh Gia Lai, bị đối tượng giả danh cán bộ công an hướng dẫn lấy mã hồ sơ điện tử cho con, kết bạn Zalo, truy cập đường link giả mạo dịch vụ công, sau đó bị yêu cầu tất toán sổ tiết kiệm và chuyển tiền với lý do gửi vào tài khoản tạm gửi của Kho bạc Nhà nước; chị M.L bị chiếm đoạt 1,286 tỷ đồng.',
+          'Chỉ trong hai vụ việc, tổng số tiền bị chiếm đoạt và liên quan lên đến hơn 1,5 tỷ đồng, theo Công an tỉnh Gia Lai.',
+          'Công an tỉnh Gia Lai nhấn mạnh: cơ quan công an không yêu cầu người dân chuyển tiền để làm hồ sơ điện tử, xác minh thông tin hay thực hiện thủ tục hành chính.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Phòng Cảnh sát hình sự Công an tỉnh Gia Lai',
+        bullets: [
+          'Không tin các cuộc gọi tự xưng cán bộ công an yêu cầu cung cấp thông tin cá nhân, tài khoản ngân hàng hoặc hướng dẫn truy cập đường link lạ.',
+          'Không cài đặt ứng dụng không rõ nguồn gốc, không cung cấp mã OTP, mật khẩu ngân hàng, không xác thực khuôn mặt hoặc cấp quyền điều khiển điện thoại cho người lạ.',
+          'Tuyệt đối không chuyển tiền, tất toán sổ tiết kiệm theo yêu cầu của bất kỳ cá nhân nào với lý do xác minh, chứng minh tài sản hoặc hoàn thiện hồ sơ điện tử.',
+          'Khi cần thực hiện thủ tục hành chính, trực tiếp liên hệ công an xã, phường hoặc cơ quan chức năng để được hướng dẫn qua kênh chính thống.',
+          'Khi phát hiện dấu hiệu bị lừa đảo, nhanh chóng liên hệ ngân hàng để khóa tài khoản, ngăn chặn giao dịch và trình báo cơ quan công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: nguy hiểm nằm ở chuỗi, không nằm ở một dấu hiệu',
+        paragraphs: [
+          'Crisis Shield phân tích: hai vụ việc ở Gia Lai cho thấy thủ đoạn này không dựa vào một trang web giả thật giống hay một cuộc gọi thật khéo, mà dựa vào một chuỗi bước nhỏ, mỗi bước đều nghe hợp lý nếu tách riêng. Bước một là một cuộc gọi đúng lúc người dân đang có nhu cầu thật: tích hợp giấy tờ cho con, lấy mã hồ sơ điện tử cho con — việc phụ huynh nào cũng có thể đang phải làm, nên cuộc gọi không bị coi là lạ ngay từ đầu. Bước hai là chuyển kênh sang Zalo kết bạn: từ một số điện thoại lạ, đối tượng trở thành một liên hệ có tên, có ảnh đại diện, nhắn tin được, gửi link được, và quan trọng hơn là tạo cảm giác đây là cán bộ đang trực tiếp hỗ trợ mình. Bước ba là đường link giả mạo dịch vụ công hoặc kiểm tra nợ xấu: khi người dân đã tin hai bước đầu, link chỉ còn là bước kỹ thuật để hoàn thành thủ tục, và mọi thông tin nhập vào đó — thông tin cá nhân, tài khoản, mã xác thực — đều đi thẳng tới đối tượng. Bước bốn mới là tiền: hoặc tiền bị chiếm đoạt và khoản vay trái phép được thực hiện bằng thông tin đã lấy, như vụ 303 triệu đồng, hoặc nạn nhân bị dẫn tới yêu cầu tất toán sổ tiết kiệm, chuyển vào tài khoản tạm gửi nghe rất hành chính, như vụ 1,286 tỷ đồng.',
+          'Điểm cần nhìn rõ là ở bước bốn, yêu cầu chuyển tiền được bọc trong ngôn ngữ thủ tục: tạm gửi Kho bạc Nhà nước, xác minh, chứng minh tài sản, hoàn thiện hồ sơ. Chính Công an tỉnh Gia Lai đã chốt nguyên tắc kiểm chứng đơn giản nhất cho điểm này: cơ quan công an không yêu cầu người dân chuyển tiền để làm hồ sơ điện tử, xác minh thông tin hay thực hiện thủ tục hành chính. Nghĩa là bất kể các bước trước nghe thuyết phục đến đâu, chỉ cần xuất hiện yêu cầu chuyển tiền, tất toán tiết kiệm, cung cấp OTP, mật khẩu ngân hàng, xác thực khuôn mặt theo hướng dẫn của người lạ qua điện thoại, Zalo, thì đó là điểm dừng tuyệt đối, không cần kiểm chứng thêm người gọi có phải công an thật hay không. Tương tự, một thủ tục hành chính thật không bao giờ cần người dân cài ứng dụng lạ, cấp quyền điều khiển điện thoại hay đăng nhập qua link gửi trong tin nhắn Zalo; kênh chính thống là trực tiếp tại công an xã, phường, cơ quan chức năng hoặc ứng dụng, cổng dịch vụ công người dân tự mở từ nguồn chính thức.',
+          'Với chủ Fanpage, doanh nghiệp, bài học không chỉ nằm ở tài khoản ngân hàng cá nhân. Cùng một chuỗi giả danh — chuyển kênh nhắn tin — link giả — yêu cầu thao tác trên tài khoản đang được dùng để chiếm Facebook, Fanpage, BM: giả danh nhân viên hỗ trợ, gửi link xác minh, yêu cầu đăng nhập, nhập mã xác thực, rồi chiếm phiên đăng nhập và quyền quản trị. Người giữ quyền quản trị Fanpage, tài khoản quảng cáo mà quen làm theo hướng dẫn qua tin nhắn, bấm link xác minh gửi kèm, thì rủi ro không dừng ở một tài khoản cá nhân mà lan sang ngân sách quảng cáo, dữ liệu khách hàng và uy tín thương hiệu. Nguyên tắc phòng thủ vì vậy giống hệt khuyến cáo của công an trong vụ này: không đăng nhập qua link người khác gửi, không đưa mã xác thực cho bất kỳ ai, và mọi yêu cầu thao tác gấp trên tài khoản đều phải kiểm chứng qua kênh chính thức tự mở, không qua kênh người liên hệ đưa sẵn.',
+        ],
+      },
+      {
+        heading: 'Nhận diện chuỗi lừa đảo giả danh cơ quan chức năng trong 4 điểm dừng',
+        bullets: [
+          'Cuộc gọi tự xưng công an, cơ quan chức năng hướng dẫn thủ tục cho con, cho gia đình và yêu cầu làm ngay qua điện thoại: dừng, ghi lại số gọi đến, tự liên hệ công an xã, phường qua số đã biết để hỏi lại.',
+          'Đối tượng đề nghị kết bạn Zalo, nhắn tin riêng để gửi link, gửi file hướng dẫn: đây là bước chuyển kênh để tránh bị kiểm chứng; cơ quan chức năng hướng dẫn thủ tục qua kênh chính thống, không qua tài khoản Zalo cá nhân của người lạ.',
+          'Link dịch vụ công, kiểm tra nợ xấu, xác minh hồ sơ được gửi trong tin nhắn: không bấm, không đăng nhập, không nhập thông tin cá nhân, tài khoản, mã OTP; tự mở ứng dụng, cổng dịch vụ công chính thức nếu thật sự cần tra cứu.',
+          'Yêu cầu chuyển tiền, tất toán sổ tiết kiệm, gửi tiền tạm gửi, chứng minh tài sản, cung cấp OTP, mật khẩu, xác thực khuôn mặt, cài ứng dụng lạ, cấp quyền điều khiển điện thoại: dừng tuyệt đối, đây là dấu hiệu lừa đảo chiếm đoạt tài sản, chiếm tài khoản theo đúng cảnh báo của Công an tỉnh Gia Lai.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay nếu đã bấm link, cung cấp thông tin hoặc chuyển tiền',
+        bullets: [
+          'Liên hệ ngay ngân hàng để khóa tài khoản, thẻ, ngăn chặn giao dịch và kiểm tra các khoản vay, giao dịch trái phép có thể đã phát sinh bằng thông tin của mình, như nguy cơ trong vụ mất 303 triệu đồng.',
+          'Đổi mật khẩu ngân hàng, email, Facebook, Zalo từ một thiết bị sạch; đăng xuất các phiên lạ, bật xác thực hai yếu tố và thu hồi quyền ứng dụng lạ đã cài, quyền điều khiển điện thoại đã cấp nếu có.',
+          'Giữ toàn bộ bằng chứng: số điện thoại gọi đến, tài khoản Zalo, đường link giả mạo, tin nhắn, biên lai chuyển tiền, thời gian từng bước; không xóa cuộc trò chuyện dù đối tượng đã chặn liên lạc.',
+          'Trình báo cơ quan công an gần nhất kèm bộ bằng chứng; tốc độ trình báo và yêu cầu ngân hàng ngăn chặn giao dịch ảnh hưởng trực tiếp tới khả năng giữ lại tiền.',
+          'Cảnh báo ngay người thân, đồng nghiệp, nhân viên giữ quyền quản trị Fanpage, BM về đúng chuỗi thủ đoạn vừa gặp, vì đối tượng thường gọi tiếp người trong cùng khu vực, cùng nhóm phụ huynh, cùng doanh nghiệp.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thông tin công bố hiện chỉ gồm hai vụ việc điển hình ngày 12/12/2026 và 15/12/2026 tại Gia Lai, số tiền bị chiếm đoạt và khuyến cáo của Phòng Cảnh sát hình sự Công an tỉnh; chưa công bố danh tính đối tượng, số nạn nhân khác, khả năng thu hồi tiền hay kết quả điều tra cuối cùng. Bài viết này không suy đoán người đứng sau hai vụ việc, cũng không khẳng định mọi cuộc gọi hướng dẫn thủ tục đều là lừa đảo; điều hai vụ việc chứng minh là một chuỗi giả danh công an, kết bạn Zalo, link giả mạo dịch vụ công và yêu cầu chuyển tiền đã lấy đi hơn 1,5 tỷ đồng chỉ trong ba ngày, dù thủ đoạn từng được cảnh báo nhiều lần.',
+          'Nếu tài khoản Facebook, Fanpage, BM của bạn bị chiếm quyền sau khi bấm link giả mạo, cung cấp mã xác thực hoặc làm theo hướng dẫn của người giả danh hỗ trợ, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem bằng chứng, tình trạng quyền quản trị hiện tại và kênh khôi phục chính thức còn dùng được, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền tài khoản' },
+  },
   {
     slug: 'van-ban-gia-mao-thuong-tet-da-nang-con-dau-chu-ky-lan-truyen-mang-xa-hoi',
     kind: 'tin-tuc',
