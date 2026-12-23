@@ -33,6 +33,87 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'gia-mao-fanpage-zalo-co-so-luu-tru-festival-hoa-da-lat-tet-phu-thuy-canh-bao',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-23T23:05:00+07:00',
+    sourceLabel: 'Cảnh báo của Công an phường Phú Thủy đăng trên vietnam.vn ngày 23/12/2026',
+    sourceUrl: 'https://www.vietnam.vn/canh-giac-thu-doan-gia-mao-trang-mang-xa-hoi-cua-cac-co-so-kinh-doanh-dich-vu-luu-tru-de-lua-dao-chiem-doat-tai-san',
+    title: 'Giả mạo Fanpage, Zalo cơ sở lưu trú trước Festival Hoa Đà Lạt và Tết: sao chép logo, ảnh phòng, giảm giá sâu để dụ đặt cọc, xin OTP',
+    description: 'Ngày 23/12/2026, Công an phường Phú Thủy cảnh báo thủ đoạn sao chép hình ảnh, thông tin, thương hiệu của nhà hàng, khách sạn, cơ sở lưu trú để lập trang Facebook, tài khoản Zalo giả mạo trước thềm Festival Hoa Đà Lạt lần thứ XI năm 2026, Tết Dương lịch, Tết Nguyên đán Đinh Mùi và lễ hội đầu xuân 2027. Trang giả đăng khuyến mãi, giảm giá sâu, gói du lịch giá rẻ, tạo tâm lý khan hiếm phòng, thúc giục chuyển tiền đặt cọc giữ chỗ; sau khi nhận tiền thì chặn liên lạc, xóa tài khoản, đòi chuyển thêm, hoặc gửi đường dẫn giả mạo yêu cầu thông tin tài khoản ngân hàng, mật khẩu, mã OTP. Bài ghi đúng cảnh báo chính thức, tách riêng phân tích Crisis Shield cho khách đặt phòng và cho chủ cơ sở bị mạo danh thương hiệu.',
+    excerpt: 'Ảnh phòng là ảnh thật, logo là logo thật — chỉ có trang nhận tiền đặt cọc là giả. Trước khi chuyển cọc giữ phòng mùa lễ hội, hãy rời khỏi trang đó và kiểm chứng qua kênh chính thức đã biết từ trước.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/gia-mao-fanpage-zalo-co-so-luu-tru-festival-hoa-da-lat-tet-phu-thuy-canh-bao.svg',
+    keywords: ['giả mạo fanpage khách sạn cơ sở lưu trú lừa đặt cọc', 'trang facebook zalo giả mạo nhà hàng khách sạn festival hoa đà lạt', 'công an phường phú thủy cảnh báo giả mạo trang mạng xã hội lưu trú', 'đặt phòng tết giảm giá sâu chuyển cọc lừa đảo otp', 'chủ khách sạn bị mạo danh fanpage phải làm gì'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage'],
+    intro: [
+      'Ngày 23/12/2026, Công an phường Phú Thủy đăng cảnh báo về thủ đoạn giả mạo trang mạng xã hội của các cơ sở kinh doanh dịch vụ lưu trú để lừa đảo chiếm đoạt tài sản. Thời điểm được cơ quan công an nêu rõ: trước thềm Festival Hoa Đà Lạt lần thứ XI năm 2026, Tết Dương lịch, Tết Nguyên đán Đinh Mùi và các lễ hội đầu xuân năm 2027 — giai đoạn nhu cầu đặt phòng lưu trú, ăn uống và dịch vụ du lịch dự kiến tăng.',
+      'Điểm khiến thủ đoạn này khó nhận diện không nằm ở kỹ thuật cao siêu, mà ở nguyên liệu thật: đối tượng sao chép hình ảnh, thông tin, thương hiệu của nhà hàng, khách sạn, cơ sở lưu trú đang hoạt động thật để lập trang giả. Khách nhìn thấy đúng tên, đúng logo, đúng ảnh phòng nên dễ tin rằng mình đang nói chuyện với cơ sở thật. Bài viết dưới đây ghi lại đúng cảnh báo chính thức của Công an phường Phú Thủy, rồi tách riêng phần phân tích của Crisis Shield cho hai phía: khách sắp chuyển tiền đặt cọc và chủ cơ sở đang bị mạo danh.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an phường Phú Thủy đã công bố',
+        bullets: [
+          'Đối tượng sử dụng tên gọi, logo, hình ảnh phòng nghỉ, dịch vụ của những cơ sở kinh doanh có uy tín để tạo lập các trang Facebook, tài khoản Zalo giả mạo với hình thức khá giống các kênh thông tin chính thức.',
+          'Để thu hút khách, trang giả thường đăng chương trình khuyến mãi, giảm giá sâu, các gói dịch vụ du lịch giá rẻ, đồng thời tạo tâm lý khan hiếm phòng nghỉ, thúc giục khách hàng nhanh chóng chuyển tiền đặt cọc để giữ chỗ.',
+          'Sau khi nhận được tiền, đối tượng chặn liên lạc, xóa tài khoản hoặc tiếp tục đưa ra nhiều lý do để yêu cầu nạn nhân chuyển thêm tiền.',
+          'Một số trường hợp, đối tượng còn gửi đường dẫn giả mạo, yêu cầu khách hàng cung cấp thông tin tài khoản ngân hàng, mật khẩu, mã xác thực OTP nhằm chiếm đoạt tài sản.',
+          'Việc sử dụng hình ảnh, thông tin thật của các cơ sở kinh doanh đang hoạt động trên địa bàn phường Phú Thủy khiến người dân và du khách gặp khó khăn trong việc phân biệt thật, giả; tâm lý muốn nhanh chóng đặt được phòng với giá ưu đãi trong mùa cao điểm khiến khách dễ bỏ qua bước xác minh trước khi giao dịch.',
+          'Thủ đoạn này không chỉ gây thiệt hại tài sản cho người dân, du khách mà còn ảnh hưởng đến uy tín và hoạt động kinh doanh của các cơ sở bị mạo danh.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức cho khách đặt phòng và cho cơ sở kinh doanh',
+        bullets: [
+          'Với người dân và du khách: kiểm tra kỹ thông tin của cơ sở kinh doanh trước khi giao dịch; chủ động liên hệ qua số điện thoại, trang thông tin điện tử hoặc các kênh liên hệ chính thức đã được xác minh.',
+          'Không vội vàng chuyển tiền đặt cọc trước những lời mời chào giảm giá bất thường, yêu cầu thanh toán gấp.',
+          'Tuyệt đối không cung cấp mật khẩu, mã OTP, thông tin tài khoản ngân hàng hoặc truy cập các đường dẫn không rõ nguồn gốc theo yêu cầu của người lạ.',
+          'Với cơ sở kinh doanh dịch vụ lưu trú, nhà hàng, khách sạn: chủ động bảo vệ tài khoản mạng xã hội chính thức, thường xuyên rà soát, phát hiện các trang giả mạo sử dụng tên gọi, hình ảnh, thương hiệu của mình.',
+          'Cơ sở cần công khai các kênh liên hệ chính thức, kịp thời cảnh báo và hướng dẫn khách hàng xác minh thông tin trước khi giao dịch.',
+          'Khi phát hiện dấu hiệu lừa đảo, người dân và cơ sở kinh doanh cần lưu giữ thông tin tài khoản, hình ảnh, đường dẫn, nội dung trao đổi, chứng từ giao dịch và kịp thời trình báo cơ quan Công an để được hỗ trợ, xử lý theo quy định.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: trang giả đáng tin vì mọi thứ trên đó đều là thật, trừ người nhận tiền',
+        paragraphs: [
+          'Crisis Shield phân tích: đây là dạng giả mạo thương hiệu mà việc nhìn kỹ ảnh, logo gần như không giúp ích, vì đối tượng không cần dựng nội dung giả — họ sao chép nguyên vẹn nội dung thật của cơ sở đang hoạt động. Ba thứ duy nhất là giả nằm ngoài khung hình khách thường kiểm tra: quyền sở hữu trang, số điện thoại, tài khoản Zalo đang nhắn tin và tài khoản ngân hàng nhận tiền đặt cọc. Vì vậy bước kiểm chứng đúng không phải là soi trang đó kỹ hơn, mà là rời khỏi trang đó: tự tìm số điện thoại, trang thông tin chính thức của cơ sở từ nguồn đã biết trước hoặc kênh đã xác minh, gọi lại để hỏi đúng một câu — trang, số Zalo và tài khoản nhận cọc này có phải của cơ sở không. Nếu câu trả lời chỉ đến từ chính trang đang yêu cầu chuyển tiền, đó chưa phải kiểm chứng.',
+          'Cảnh báo của Công an phường Phú Thủy cũng chỉ rõ hai đòn tâm lý đi kèm mùa cao điểm: giảm giá sâu và khan hiếm phòng. Hai yếu tố này cộng lại tạo ra cảm giác chậm một chút là mất phòng giá tốt, khiến khách tự rút ngắn bước xác minh. Với khách, dấu hiệu cần dừng không phải là giá rẻ tự nó, mà là tổ hợp giá rẻ bất thường cộng yêu cầu chuyển cọc gấp cộng kênh liên hệ mới xuất hiện. Và khi câu chuyện chuyển từ đặt cọc sang đường dẫn lạ, mật khẩu, mã OTP thì đó không còn là giao dịch đặt phòng nữa: không cơ sở lưu trú nào cần mật khẩu hay mã OTP ngân hàng của khách để giữ một phòng nghỉ.',
+          'Với chủ cơ sở, thiệt hại đến theo hai lớp. Lớp thứ nhất là khách mất tiền rồi quay lại trách cơ sở thật, đánh giá xấu, lan truyền trong cộng đồng du lịch đúng mùa cao điểm. Lớp thứ hai là trang giả tiếp tục chạy quảng cáo, nhắn tin cho khách cũ trong khi cơ sở thật không biết nó tồn tại. Khuyến cáo chính thức về việc thường xuyên rà soát trang giả và công khai kênh liên hệ chính thức vì vậy không phải việc hình thức: danh sách kênh chính thức duy nhất — một Fanpage, một số Zalo, một tài khoản nhận cọc mang tên cơ sở hoặc chủ cơ sở — cần được ghim cố định trên trang thật, trên biển hiệu, hóa đơn và mọi kênh khách thường nhìn thấy, kèm câu cảnh báo ngắn rằng cơ sở không nhận cọc qua tài khoản cá nhân lạ. Khi phát hiện trang giả, bằng chứng cần giữ ngay là đường link, mã trang, ảnh chụp bài đăng, tin nhắn dụ chuyển tiền và thông tin tài khoản nhận cọc, trước khi trang bị xóa hoặc đổi tên; đó là căn cứ để báo cáo mạo danh trên nền tảng và trình báo công an.',
+        ],
+      },
+      {
+        heading: 'Nhận diện thủ đoạn trong 4 điểm dừng',
+        bullets: [
+          'Trang Facebook, tài khoản Zalo mang tên, logo, ảnh phòng của cơ sở thật nhưng mới lập, ít lịch sử, số điện thoại và tài khoản nhận cọc không khớp thông tin chính thức đã công khai: dừng, tự liên hệ cơ sở qua kênh đã xác minh từ trước, không hỏi ngược lại chính trang đó.',
+          'Khuyến mãi giảm giá sâu, gói du lịch giá rẻ bất thường kèm thúc giục chuyển cọc ngay để giữ phòng, báo sắp hết phòng trong mùa Festival, Tết: đúng tổ hợp Công an phường Phú Thủy mô tả, không chuyển tiền khi chưa kiểm chứng độc lập.',
+          'Sau khi chuyển cọc, bên nhận tiền đưa thêm lý do yêu cầu chuyển thêm, hoặc chặn liên lạc, xóa tài khoản: giữ toàn bộ nội dung trao đổi, chứng từ giao dịch và trình báo cơ quan Công an, đồng thời liên hệ ngân hàng qua kênh chính thức.',
+          'Đường dẫn lạ yêu cầu cung cấp thông tin tài khoản ngân hàng, mật khẩu, mã OTP với lý do xác nhận đặt phòng, hoàn cọc hay giữ ưu đãi: dừng ngay, không bấm, không cung cấp; cơ sở lưu trú thật không cần các thông tin này.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay cho khách đã chuyển cọc và chủ cơ sở bị mạo danh',
+        bullets: [
+          'Khách đã chuyển tiền: giữ chứng từ giao dịch, thông tin tài khoản nhận tiền, đường link trang, tài khoản Zalo, nội dung trao đổi; liên hệ ngân hàng qua kênh chính thức để được hướng dẫn tra soát, và trình báo cơ quan Công an nơi gần nhất.',
+          'Khách đã cung cấp mật khẩu, mã OTP hoặc bấm đường dẫn lạ: từ thiết bị sạch, đổi mật khẩu ngân hàng, Facebook, email, Zalo; đăng xuất phiên lạ, bật hoặc đặt lại xác thực hai yếu tố, kiểm tra lịch sử đăng nhập và giao dịch bất thường.',
+          'Chủ cơ sở phát hiện trang giả: chụp và lưu đường link, mã trang, bài đăng, tin nhắn, tài khoản nhận cọc trước khi báo cáo; báo cáo mạo danh qua kênh chính thức của Facebook, Zalo kèm giấy tờ chứng minh thương hiệu, quyền sở hữu cơ sở.',
+          'Chủ cơ sở đăng cảnh báo trên kênh chính thức, ghim danh sách kênh liên hệ và tài khoản nhận cọc duy nhất, thông báo cho khách đã đặt phòng qua kênh thật; rà soát định kỳ tên cơ sở trên Facebook, Zalo trong suốt mùa cao điểm.',
+          'Cả hai phía không tự chuyển thêm tiền, không cung cấp thêm thông tin để chuộc lại khoản cọc hay gỡ trang giả theo yêu cầu của đối tượng; việc xử lý đi qua ngân hàng, nền tảng và cơ quan Công an.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an phường Phú Thủy là khuyến cáo phòng ngừa trước mùa cao điểm: thông tin công bố mô tả phương thức, thủ đoạn và cách nhận diện trên địa bàn phường, không công bố số nạn nhân, số tiền thiệt hại hay một vụ việc cụ thể đã khởi tố. Bài viết này không suy đoán đối tượng đứng sau, cũng không khẳng định mọi trang khuyến mãi đặt phòng mùa Festival, Tết đều là giả; cơ sở thật vẫn có chương trình ưu đãi, nhưng theo đúng khuyến cáo chính thức, giao dịch an toàn đi qua kênh liên hệ chính thức đã xác minh và không bao giờ cần mật khẩu, mã OTP ngân hàng của khách.',
+          'Nếu cơ sở của bạn bị lập Fanpage, tài khoản Zalo giả mạo thương hiệu để lừa khách đặt cọc, hoặc tài khoản quản trị bị chiếm quyền, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem bằng chứng trang giả, giấy tờ thương hiệu và kênh báo cáo chính thức còn dùng được, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, bảo vệ thương hiệu' },
+  },
+
+
+  {
     slug: 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep',
     kind: 'huong-dan',
     publishedAt: '2026-12-23T21:50:00+07:00',
