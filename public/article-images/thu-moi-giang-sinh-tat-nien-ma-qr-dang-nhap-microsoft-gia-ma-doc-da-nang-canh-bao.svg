@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Thiệp Giáng sinh thư mời tất niên mã QR đăng nhập Microsoft giả mã độc Công an Đà Nẵng cảnh báo">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/><stop offset=".55" stop-color="#7f1d1d"/><stop offset="1" stop-color="#14532d"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<circle cx="110" cy="90" r="150" fill="#facc15" opacity=".14"/><circle cx="1100" cy="600" r="190" fill="#22c55e" opacity=".14"/>
+<rect x="370" y="28" width="460" height="52" rx="26" fill="#fef9c3"/>
+<text x="600" y="63" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="900" fill="#713f12">ĐÀ NẴNG · 22/12/2026</text>
+<text x="600" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="900" fill="#ffffff">THƯ MỜI GIẢ · MÃ QR · MÃ ĐỘC</text>
+<text x="600" y="184" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#fecaca">3 thủ đoạn lừa đảo dịp Giáng sinh, tất niên</text>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<rect x="60" y="225" width="330" height="255" rx="24" fill="#ffffff" opacity=".97"/>
+<g fill="#111827"><rect x="165" y="248" width="120" height="120"/><rect x="180" y="263" width="90" height="90" fill="#fff"/><rect x="195" y="278" width="60" height="60"/><rect x="215" y="298" width="20" height="20" fill="#fff"/></g>
+<text x="225" y="415" font-size="24" font-weight="900" fill="#991b1b">QR ĐĂNG NHẬP GIẢ</text>
+<text x="225" y="448" font-size="19" fill="#475569">trang Microsoft giả mạo</text>
+<line x1="150" y1="240" x2="300" y2="375" stroke="#dc2626" stroke-width="12" stroke-linecap="round"/>
+<rect x="435" y="225" width="330" height="255" rx="24" fill="#ffffff" opacity=".97"/>
+<rect x="545" y="258" width="110" height="90" rx="10" fill="#dc2626"/><rect x="590" y="258" width="20" height="90" fill="#facc15"/><rect x="535" y="240" width="130" height="28" rx="8" fill="#991b1b"/>
+<text x="600" y="415" font-size="24" font-weight="900" fill="#991b1b">QUÀ TẶNG GIẢ</text>
+<text x="600" y="448" font-size="19" fill="#475569">chia sẻ Messenger, WhatsApp</text>
+<rect x="810" y="225" width="330" height="255" rx="24" fill="#ffffff" opacity=".97"/>
+<rect x="905" y="252" width="140" height="105" rx="12" fill="#14532d"/><path d="M905 265 L975 320 L1045 265" stroke="#facc15" stroke-width="9" fill="none"/>
+<text x="975" y="415" font-size="24" font-weight="900" fill="#14532d">THIỆP CHỨA MÃ ĐỘC</text>
+<text x="975" y="448" font-size="19" fill="#475569">điều khiển máy từ xa</text>
+<rect x="210" y="525" width="780" height="92" rx="20" fill="#111827" opacity=".92"/>
+<text x="600" y="563" font-size="25" font-weight="900" fill="#facc15">KHÔNG QUÉT QR ĐĂNG NHẬP KHI CHƯA XÁC THỰC NGUỒN GỬI</text>
+<text x="600" y="596" font-size="20" fill="#e5e7eb">Không mở tệp lạ .vhdx · .iso · .img · .js · .vbs · .lnk</text>
+</g>
+</svg>

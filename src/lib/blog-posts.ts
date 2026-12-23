@@ -33,6 +33,83 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'thu-moi-giang-sinh-tat-nien-ma-qr-dang-nhap-microsoft-gia-ma-doc-da-nang-canh-bao',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-23T13:05:00+07:00',
+    sourceLabel: 'Thông tin từ Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao Công an TP Đà Nẵng ngày 22/12/2026, Báo Công An Đà Nẵng đăng; đối chiếu bản đăng trên Lao Động ngày 23/12/2026',
+    sourceUrl: 'https://cadn.com.vn/print/nguoi-dan-canh-giac-thu-doan-phat-tan-ma-doc-bang-chieu-tro-thiep-giang-sinh-qua-tang-cuoi-nam-post362865.html',
+    title: 'Thiệp Giáng sinh, thư mời tất niên kèm mã QR đăng nhập Microsoft giả và tệp mã độc: Công an Đà Nẵng cảnh báo 3 thủ đoạn cuối năm',
+    description: 'Ngày 22/12/2026, Phòng An ninh mạng Công an TP Đà Nẵng cảnh báo các đối tượng lợi dụng thiệp Giáng sinh, thư mời dự tiệc cuối năm và thông báo quà tặng để phát tán đường dẫn, tệp tin độc hại. Ba thủ đoạn phổ biến gồm: thư mời giả mạo kèm tệp PDF hoặc lời mời lịch Outlook chứa mã QR dẫn tới trang đăng nhập Microsoft giả mạo, có thể dùng logo doanh nghiệp và điền sẵn email công việc để đánh cắp mật khẩu; giả danh siêu thị, thương hiệu bán lẻ tặng thẻ quà, yêu cầu khảo sát và chia sẻ qua Messenger, WhatsApp để phát tán tiếp; và trang tải thiệp chúc mừng giả mạo dụ người dùng Windows tải tệp mã độc, có thể cài phần mềm điều khiển máy tính từ xa. Công an lưu ý các thủ đoạn này có thể biến tướng thành thư mời tất niên, thông báo thưởng Tết, tin nhắn lì xì, vòng quay may mắn bằng tiếng Việt. Bài này ghi lại đúng cảnh báo chính thức, tách riêng phân tích của Crisis Shield về rủi ro với tài khoản công việc, Fanpage và BM khi mật khẩu hoặc máy tính bị chiếm quyền.',
+    excerpt: 'Một mã QR trong thư mời dự tiệc có thể dẫn tới trang đăng nhập Microsoft giả mạo đã điền sẵn email công việc; một thiệp chúc mừng tải về có thể cài phần mềm điều khiển máy từ xa. Công an Đà Nẵng chốt điểm dừng: không quét mã QR đăng nhập khi chưa xác thực nguồn gửi, không mở tệp lạ .vhdx, .iso, .img, .js, .vbs, .lnk.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/thu-moi-giang-sinh-tat-nien-ma-qr-dang-nhap-microsoft-gia-ma-doc-da-nang-canh-bao.svg',
+    keywords: ['thiệp giáng sinh mã độc công an đà nẵng cảnh báo', 'thư mời tất niên mã qr đăng nhập microsoft giả mạo', 'giả danh siêu thị tặng quà messenger whatsapp lừa đảo', 'tải thiệp chúc mừng chứa mã độc điều khiển máy tính', 'thông báo thưởng tết lì xì vòng quay may mắn lừa đảo'],
+    tags: ['Lừa đảo', 'Bị hack', 'Giả mạo thương hiệu'],
+    intro: [
+      'Ngày 22/12/2026, Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao Công an TP Đà Nẵng cho biết các đối tượng xấu đang gia tăng phát tán đường dẫn, tệp tin độc hại nhằm đánh cắp mật khẩu, chiếm quyền kiểm soát máy tính của người dùng, lợi dụng nhu cầu gửi thư mời, thiệp chúc mừng và thông báo quà tặng dịp cuối năm. Cảnh báo được Báo Công An Đà Nẵng đăng cùng ngày và Lao Động đăng lại ngày 23/12/2026.',
+      'Điểm đáng chú ý là cả ba thủ đoạn đều khoác áo một việc bình thường của mùa lễ: nhận thư mời dự tiệc, nhận quà tri ân của siêu thị, tải thiệp chúc mừng gửi bạn bè. Người nhận không bị yêu cầu chuyển tiền ngay, mà bị dẫn tới một thao tác quen thuộc hơn nhiều — quét mã QR để đăng nhập, chia sẻ thông tin qua Messenger, WhatsApp để nhận thưởng, hoặc tải một tệp thiệp về máy. Bài viết dưới đây ghi lại đúng thông tin Công an TP Đà Nẵng đã công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao mất mật khẩu tài khoản công việc hoặc mất quyền điều khiển máy tính lại kéo theo rủi ro cho Facebook, Fanpage, BM, và điểm nào là lúc phải dừng lại ngay.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an TP Đà Nẵng đã công bố ngày 22/12/2026',
+        bullets: [
+          'Thủ đoạn thứ nhất — giả mạo thư mời dự tiệc: đối tượng gửi tệp PDF hoặc lời mời lịch Outlook kèm mã QR dẫn đến trang đăng nhập Microsoft giả mạo. Trang web có thể sử dụng logo doanh nghiệp, điền sẵn email công việc của người nhận, từ đó dẫn dụ người dùng cung cấp mật khẩu tài khoản để chiếm quyền.',
+          'Thủ đoạn thứ hai — giả danh siêu thị, thương hiệu bán lẻ tặng quà: người dùng được mời tham gia khảo sát, thông báo trúng thẻ quà tặng nhưng phải chia sẻ thông tin qua WhatsApp hoặc Messenger mới được nhận thưởng. Đây là cách dụ người dùng tương tác, tiếp tục phát tán nội dung lừa đảo đến nhiều người khác.',
+          'Thủ đoạn thứ ba — trang tải thiệp chúc mừng giả mạo: đối tượng tạo các trang tải thiệp giả, hướng dẫn người dùng Windows tải về tệp chứa mã độc. Khi được mở hoặc thực thi, mã độc có thể cài đặt phần mềm điều khiển máy tính từ xa, tạo điều kiện cho đối tượng kiểm soát thiết bị và khai thác thông tin cá nhân.',
+          'Theo cơ quan công an, các thủ đoạn này không chỉ xuất hiện dưới hình thức thiệp Giáng sinh mà còn có thể biến tướng thành thư mời tất niên, thông báo thưởng Tết, tin nhắn lì xì, vòng quay may mắn bằng tiếng Việt để tiếp cận người dùng trong nước.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Phòng An ninh mạng Công an TP Đà Nẵng',
+        bullets: [
+          'Cảnh giác với thư mời, thiệp chúc mừng được gửi từ địa chỉ lạ hoặc có nội dung chung chung; không tùy tiện truy cập đường dẫn, mở tệp đính kèm trong thư chúc mừng, thông báo trúng thưởng từ nguồn không rõ ràng.',
+          'Khi còn phân vân, chủ động liên hệ người gửi qua kênh khác để xác minh thông tin trước khi bấm link, quét mã hay mở tệp.',
+          'Tuyệt đối không quét mã QR trong email để đăng nhập tài khoản công việc khi chưa xác thực được nguồn gửi.',
+          'Không mở các tệp tin không rõ nguồn gốc có đuôi .vhdx, .iso, .img, .js, .vbs, .lnk; không cấp quyền chạy các chương trình, phần mềm không đáng tin cậy.',
+          'Chủ động kiểm tra, xác minh trước khi truy cập đường dẫn hoặc tải tệp đính kèm; ý thức tự bảo vệ thông tin cá nhân, tài khoản và thiết bị là giải pháp quan trọng để phòng ngừa mất an toàn thông tin.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: mất một mật khẩu, mất cả chuỗi tài khoản phía sau',
+        paragraphs: [
+          'Crisis Shield phân tích: thủ đoạn mã QR trong thư mời nguy hiểm ở chỗ nó đổi thiết bị và đổi ngữ cảnh kiểm chứng. Email đến trên máy tính, nhưng mã QR buộc người nhận cầm điện thoại lên quét; trên màn hình điện thoại nhỏ, địa chỉ trang đăng nhập giả mạo khó nhìn kỹ hơn, logo doanh nghiệp và email công việc đã điền sẵn lại tạo cảm giác đây đúng là trang nội bộ của công ty. Người dùng chỉ còn một việc tưởng như thủ tục — nhập mật khẩu để xem thư mời — và mật khẩu đó chính là thứ đối tượng cần. Một tài khoản Microsoft công việc bị chiếm không dừng ở hộp thư: nó thường là chìa khóa đặt lại mật khẩu của nhiều dịch vụ khác, là nơi chứa lịch, tài liệu, danh bạ đồng nghiệp để đối tượng gửi tiếp thư mời giả mạo từ một địa chỉ thật, và với nhiều doanh nghiệp nhỏ, email công việc cũng là email giữ quyền quản trị Fanpage, BM, tài khoản quảng cáo. Chiếm được email, đối tượng có đường đặt lại mật khẩu Facebook, gỡ xác thực hai yếu tố qua các luồng khôi phục, hoặc đơn giản là đọc mã, đọc thông báo bảo mật gửi về hộp thư để đi trước chủ tài khoản một bước.',
+          'Thủ đoạn thứ hai và thứ ba tấn công theo hai hướng khác nhưng cùng một logic mùa lễ. Giả danh siêu thị tặng thẻ quà, yêu cầu chia sẻ qua Messenger, WhatsApp biến chính người dùng thành kênh phát tán: nội dung lừa đảo đến với bạn bè từ một tài khoản thật, một người quen thật, nên lớp cảnh giác đầu tiên bị vô hiệu. Còn thiệp chúc mừng chứa mã độc nhắm thẳng vào máy tính — nơi nhiều chủ shop, người chạy quảng cáo đang đăng nhập sẵn Facebook, BM, tài khoản quảng cáo, ngân hàng. Phần mềm điều khiển từ xa cài được lên máy đó có thể khai thác thông tin cá nhân và, theo phân tích của Crisis Shield, đe dọa trực tiếp các phiên đăng nhập đang mở, vì đối tượng không cần mật khẩu nếu đã ngồi được vào đúng chiếc máy đang giữ phiên. Cả ba thủ đoạn đều không cần người dùng ham tiền; chúng chỉ cần người dùng đang bận, đang vui mùa lễ và làm một thao tác quen thuộc mà không xác thực nguồn gửi — đúng điểm Công an Đà Nẵng nhấn mạnh.',
+          'Với chủ Fanpage, BM, bài học thực tế là tách quyền quản trị khỏi một điểm yếu duy nhất. Email giữ quyền quản trị nên bật xác thực hai yếu tố và không dùng chung mật khẩu với bất kỳ dịch vụ nào; máy tính dùng để quản trị Fanpage, chạy quảng cáo không nên là máy tải thiệp, mở tệp đính kèm lạ, cài phần mềm không rõ nguồn gốc. BM nên có ít nhất hai quản trị viên tin cậy để một tài khoản bị chiếm không đồng nghĩa mất toàn bộ tài sản quảng cáo, và mọi thư mời, thông báo thưởng, quà tặng yêu cầu đăng nhập, quét mã, chia sẻ để nhận thưởng đều phải được xác minh qua kênh khác — gọi điện, nhắn tin trực tiếp cho người gửi qua kênh đã biết — trước khi thao tác, đúng như khuyến cáo chính thức.',
+        ],
+      },
+      {
+        heading: 'Nhận diện 3 thủ đoạn trong 4 điểm dừng',
+        bullets: [
+          'Thư mời dự tiệc, tất niên kèm mã QR yêu cầu quét để đăng nhập tài khoản công việc: dừng, không quét; liên hệ người gửi qua kênh khác để xác minh, và tự mở trang đăng nhập chính thức nếu thật sự cần đăng nhập.',
+          'Trang đăng nhập có logo doanh nghiệp, điền sẵn email của bạn nhưng đến từ mã QR, đường link trong email lạ: logo và email điền sẵn không chứng minh trang thật; đây đúng là dấu hiệu Công an Đà Nẵng mô tả.',
+          'Thông báo trúng thẻ quà tặng, quà tri ân của siêu thị, thương hiệu nhưng phải khảo sát, chia sẻ qua Messenger, WhatsApp mới được nhận: không chia sẻ, không nhập thông tin; kiểm tra chương trình trên kênh chính thức của thương hiệu.',
+          'Trang tải thiệp chúc mừng yêu cầu tải tệp về máy, nhất là tệp đuôi .vhdx, .iso, .img, .js, .vbs, .lnk hoặc yêu cầu cấp quyền chạy phần mềm: không tải, không mở, không cấp quyền.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay nếu đã quét mã, nhập mật khẩu hoặc mở tệp lạ',
+        bullets: [
+          'Đổi mật khẩu tài khoản công việc và mọi tài khoản dùng chung mật khẩu đó từ một thiết bị sạch; đăng xuất các phiên lạ, bật xác thực hai yếu tố, kiểm tra quy tắc chuyển tiếp thư và thiết bị đã đăng nhập trong hộp thư.',
+          'Nếu đã mở tệp thiệp lạ trên máy tính: ngắt mạng máy đó, không đăng nhập thêm tài khoản quan trọng trên máy, quét mã độc bằng phần mềm bảo mật tin cậy và cân nhắc cài lại hệ điều hành nếu có dấu hiệu bị điều khiển từ xa.',
+          'Đổi mật khẩu Facebook, email giữ quyền Fanpage, BM từ thiết bị sạch; kiểm tra quản trị viên Fanpage, BM, tài khoản quảng cáo xem có người lạ, thay đổi lạ nào không; thu hồi quyền ứng dụng lạ.',
+          'Giữ bằng chứng: email, tệp PDF, lời mời lịch, mã QR, đường link, tệp đã tải, thời gian thao tác; cảnh báo đồng nghiệp, bạn bè trong danh sách đã bị chia sẻ nội dung lừa đảo để họ không bấm tiếp.',
+          'Báo bộ phận IT của doanh nghiệp nếu tài khoản công việc bị liên quan, và trình báo cơ quan công an nếu có thiệt hại tài sản hoặc bị chiếm quyền tài khoản, thiết bị.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an TP Đà Nẵng là khuyến cáo phòng ngừa dịp cuối năm: thông tin công bố mô tả ba thủ đoạn phổ biến và cách nhận diện, không công bố số nạn nhân, số tiền thiệt hại hay một vụ việc cụ thể tại Đà Nẵng. Bài viết này không suy đoán đối tượng đứng sau, cũng không khẳng định mọi thư mời, thiệp chúc mừng, chương trình tặng quà dịp lễ đều là lừa đảo; điều cảnh báo chứng minh là các hình thức quen thuộc của mùa Giáng sinh, tất niên, thưởng Tết đang bị dùng làm vỏ bọc để đánh cắp mật khẩu và cài mã độc, và điểm kiểm chứng rẻ nhất vẫn là xác thực nguồn gửi qua kênh khác trước khi quét mã, bấm link hay mở tệp.',
+          'Nếu Facebook, Fanpage, BM của bạn bị chiếm quyền sau khi nhập mật khẩu vào trang giả mạo, chia sẻ link lừa đảo hoặc mở tệp mã độc trên máy quản trị, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem bằng chứng, tình trạng quyền quản trị hiện tại và kênh khôi phục chính thức còn dùng được, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'link-tra-cuu-thuong-tet-zalo-messenger-gia-mao-nhan-su-chiem-tai-khoan'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền tài khoản' },
+  },
+
+  {
     slug: 'facebook-dinh-chi-180-ngay-dang-chay-quang-cao-chien-dich-co-tiep-tuc-khong',
     kind: 'huong-dan',
     publishedAt: '2026-12-23T09:45:00+07:00',
