@@ -33,6 +33,85 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'meta-canh-bao-cap-nhat-iphone-ipad-ma-doc-ios-cu-facebook-instagram',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-24T04:05:00+07:00',
+    sourceLabel: 'Trang trợ giúp chính thức của Meta về lời nhắc cập nhật iPhone, iPad, tháng 12/2026',
+    sourceUrl: 'https://www.meta.com/help/policies/2409034689909420/',
+    title: 'Meta cảnh báo cập nhật iPhone, iPad chạy phần mềm cũ: mã độc có thể lây qua trang web, cập nhật Facebook hay Instagram không khắc phục được',
+    description: 'Tháng 12/2026, Meta đăng trang trợ giúp chính thức cho biết đội ngũ bảo mật của hãng đã phát hiện phần mềm độc hại được dùng để lây nhiễm iPhone, iPad chạy phiên bản phần mềm cũ, và Meta có thể nhắc người dùng cập nhật thiết bị lên phiên bản mới nhất, kể cả yêu cầu cập nhật trước khi đăng nhập lại. Theo Meta, việc lây nhiễm có thể xảy ra chỉ vì truy cập một trang web đã bị cài mã độc, không cần tải ứng dụng hay bấm vào nội dung nào; khi thiết bị bị xâm nhập, kẻ tấn công có thể chiếm quyền bất kỳ ứng dụng nào trên máy. Meta nhấn mạnh đây không phải lỗ hổng của ứng dụng Meta nên cập nhật Facebook hay Instagram không khắc phục được, phải cập nhật hệ điều hành của thiết bị. Bài ghi đúng thông tin chính thức, tách riêng phân tích Crisis Shield về cách phân biệt lời nhắc thật với màn hình giả mạo ăn theo và việc cần rà soát sau khi cập nhật.',
+    excerpt: 'Thấy Facebook, Instagram nhắc cập nhật iPhone thì đừng vội kết luận là lừa đảo, cũng đừng bấm theo đường dẫn lạ: đóng ứng dụng, tự mở Cài đặt của máy và cập nhật hệ điều hành tại đó.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/meta-canh-bao-cap-nhat-iphone-ipad-ma-doc-ios-cu-facebook-instagram.svg',
+    keywords: ['meta cảnh báo cập nhật iphone facebook instagram thật hay giả', 'facebook nhắc cập nhật ios mã độc iphone cũ', 'cập nhật iphone trước khi đăng nhập lại facebook', 'mã độc lây qua trang web iphone ipad phần mềm cũ', 'bảo mật tài khoản facebook sau khi cập nhật ios'],
+    tags: ['Bị hack', 'Chính sách Meta', 'Bảo mật tài khoản'],
+    intro: [
+      'Tháng 12/2026, Meta đăng trang trợ giúp chính thức giải thích về lời nhắc cập nhật phần mềm iPhone, iPad mà người dùng có thể thấy khi dùng các ứng dụng của hãng. Theo Meta, đội ngũ bảo mật của hãng đã phát hiện phần mềm độc hại đang được dùng để lây nhiễm những iPhone, iPad chạy phiên bản phần mềm cũ, và để bảo vệ người dùng, Meta có thể nhắc cập nhật thiết bị iOS lên phiên bản mới nhất.',
+      'Điểm dễ gây hiểu lầm nằm ở chỗ thông báo xuất hiện trong Facebook hay Instagram nhưng nguyên nhân không nằm ở hai ứng dụng đó. Meta nói rõ đây không phải lỗ hổng trên ứng dụng của hãng, vì vậy cập nhật riêng Facebook hoặc Instagram sẽ không khắc phục được rủi ro. Bài viết dưới đây ghi lại đúng thông tin Meta đã công bố, rồi tách riêng phần phân tích của Crisis Shield: cập nhật đúng chỗ nào, nhận diện màn hình giả mạo ăn theo ra sao và sau khi cập nhật cần rà soát thêm gì để tài khoản, Fanpage, BM trên chính chiếc máy đó được an toàn.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Meta đã công bố tháng 12/2026',
+        bullets: [
+          'Đội ngũ bảo mật của Meta phát hiện phần mềm độc hại được dùng để lây nhiễm iPhone, iPad dễ bị tổn thương đang chạy phiên bản phần mềm cũ; Meta có thể nhắc người dùng cập nhật thiết bị iOS lên phiên bản mới nhất để bảo vệ tài khoản.',
+          'Việc lây nhiễm có thể xảy ra chỉ vì truy cập một trang web đã bị cài mã độc, không cần tải ứng dụng và không cần bấm vào bất cứ nội dung nào.',
+          'Khi điện thoại bị xâm nhập, kẻ tấn công có thể chiếm quyền kiểm soát bất kỳ ứng dụng nào trên thiết bị đó.',
+          'Đây không phải lỗ hổng trên ứng dụng của Meta; cập nhật ứng dụng Facebook hay Instagram không khắc phục được vấn đề, người dùng phải cập nhật phần mềm của thiết bị.',
+          'Người dùng có thể bị yêu cầu cập nhật iPhone, iPad để tiếp tục sử dụng ứng dụng Meta, hoặc cập nhật trước khi đăng nhập lại được; sau khi cập nhật, mở lại ứng dụng Meta và thử đăng nhập, nếu được yêu cầu bảo vệ tài khoản thì làm theo các bước hiển thị trên màn hình.',
+          'Phần mềm lỗi thời có thể khiến điện thoại, máy tính bảng gặp rủi ro; cập nhật giúp giữ an toàn cho thiết bị, tài khoản Meta và mọi thứ trong đó, vì bản cập nhật phần mềm chứa các bản vá bảo mật quan trọng.',
+        ],
+      },
+      {
+        heading: 'Hướng dẫn chính thức của Meta: cập nhật trong Cài đặt của máy',
+        bullets: [
+          'Trên iPhone hoặc iPad, mở Cài đặt, chạm Cài đặt chung, rồi chạm Cập nhật phần mềm; bản cập nhật mới nhất dành cho thiết bị sẽ hiện ra để cài đặt, làm theo hướng dẫn trên màn hình để tải và cài.',
+          'Nếu không đủ dung lượng để cập nhật, vào Cài đặt, chọn Cài đặt chung, rồi chọn Dung lượng iPhone hoặc Dung lượng iPad để xem mục nào đang chiếm chỗ; giải phóng dung lượng xong quay lại Cập nhật phần mềm và thử lại.',
+          'Nếu vẫn không đủ dung lượng hoặc không thấy bản cập nhật nào, Meta dẫn người dùng tới trang hỗ trợ cập nhật iPhone, iPad của Apple, gồm cả cách cập nhật bằng máy tính.',
+          'Sau khi cập nhật, mở ứng dụng đang dùng và thử đăng nhập lại; nếu được yêu cầu bảo vệ tài khoản, hoàn thành các bước trên màn hình trước khi đăng nhập. Nếu vẫn không đăng nhập được và cho rằng tài khoản đã bị hack, Meta hướng dẫn khôi phục tài khoản Facebook hoặc Instagram theo quy trình của hãng.',
+          'Công cụ giữ an toàn tài khoản Meta khuyến nghị: luôn cập nhật phần mềm thiết bị và chỉ tải ứng dụng từ App Store; rà soát nơi đang đăng nhập trên Facebook, Instagram và đăng xuất khỏi mọi phiên không nhận ra; để tăng cường bảo mật, thêm khóa mật khẩu (passkey) hoặc bật xác thực hai yếu tố cho Facebook, Instagram trong Trung tâm tài khoản hoặc Tài khoản Meta.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: lời nhắc thật dẫn vào Cài đặt, màn hình giả đòi thứ khác',
+        paragraphs: [
+          'Crisis Shield phân tích: giá trị lớn nhất của trang trợ giúp chính thức là nó cho người dùng một điểm tựa để tự kiểm chứng thay vì đoán mò trước một màn hình lạ. Lời nhắc thật theo mô tả của Meta chỉ làm một việc: yêu cầu cập nhật phần mềm thiết bị, và đường đi của nó kết thúc trong mục Cài đặt của chính chiếc máy. Vì vậy cách xử lý an toàn nhất không phụ thuộc vào việc màn hình trước mắt là thật hay giả: đóng ứng dụng, tự mở Cài đặt, vào Cài đặt chung, chọn Cập nhật phần mềm và cài bản mới nhất máy đề xuất. Nếu máy báo đã ở phiên bản mới nhất dành cho thiết bị, người dùng không cần làm thêm gì với lời nhắc đó. Ngược lại, bất kỳ màn hình, tin nhắn hay trang web nào nhân danh cảnh báo này mà đòi nhập mật khẩu Facebook, mã OTP, thông tin thẻ, cài ứng dụng ngoài App Store, cài hồ sơ cấu hình lạ hoặc cho người khác điều khiển máy từ xa đều đi ngược đúng hướng dẫn chính thức: cập nhật hệ điều hành không cần bất kỳ thứ nào trong số đó.',
+          'Điểm thứ hai cần hiểu đúng là phạm vi rủi ro. Meta nói khi thiết bị bị xâm nhập, kẻ tấn công có thể chiếm quyền bất kỳ ứng dụng nào trên máy. Với người dùng cá nhân, đó là Facebook, Instagram, email, ứng dụng ngân hàng đang đăng nhập sẵn. Với chủ shop, quản trị viên Fanpage, người giữ BM, một chiếc iPhone cũ chưa cập nhật có thể là điểm vào duy nhất của cả hệ thống bán hàng: phiên đăng nhập còn hiệu lực, mã xác thực hai yếu tố nhận trên cùng máy, email khôi phục cũng mở trên cùng máy. Cập nhật hệ điều hành đóng lỗ hổng của thiết bị, nhưng không tự đăng xuất phiên lạ đã tồn tại và không tự đổi mật khẩu đã lộ. Vì vậy sau khi cập nhật, bước rà soát nơi đang đăng nhập, đăng xuất phiên không nhận ra và bật xác thực hai yếu tố hoặc passkey mà Meta khuyến nghị không phải việc làm thêm cho yên tâm, mà là nửa còn lại của cùng một việc bảo vệ tài khoản.',
+          'Cũng cần tránh hai phản ứng cực đoan ngược nhau. Một là coi mọi lời nhắc cập nhật là lừa đảo rồi bỏ qua, để máy cũ tiếp tục chạy phần mềm có lỗ hổng đã bị khai thác theo cảnh báo của Meta. Hai là hoảng sợ làm theo bất kỳ ai tự xưng hỗ trợ kỹ thuật gọi tới đề nghị cập nhật hộ, kiểm tra hộ. Trang chính thức của Meta không nêu kênh hỗ trợ qua cuộc gọi hay tin nhắn yêu cầu điều khiển máy; toàn bộ quy trình nằm trong Cài đặt của thiết bị và các bước bảo vệ tài khoản hiển thị trong ứng dụng. Ai chen vào giữa quy trình đó và đòi mật khẩu, mã xác thực đều cần bị dừng lại, bất kể họ tự xưng là ai.',
+        ],
+      },
+      {
+        heading: 'Nhận diện trong 4 điểm dừng',
+        bullets: [
+          'Lời nhắc hiện trong Facebook, Instagram yêu cầu cập nhật iPhone, iPad và chỉ dẫn vào Cài đặt: không bấm theo đường dẫn lạ, tự mở Cài đặt, chọn Cài đặt chung, chọn Cập nhật phần mềm và cài bản mới nhất dành cho máy.',
+          'Màn hình bật lên khi đang lướt trang web lạ, hoặc đường dẫn cập nhật gửi qua Messenger, Zalo, tin nhắn: đóng trang, không bấm nút nào trên đó, tự kiểm tra cập nhật trong Cài đặt; báo cho người gửi vì tài khoản của họ có thể đã bị chiếm quyền.',
+          'Yêu cầu nhập mật khẩu Facebook, Instagram, mã OTP, thông tin thẻ hoặc tài khoản ngân hàng với lý do xác minh trước khi cập nhật: dừng ngay, đây không nằm trong hướng dẫn chính thức của Meta.',
+          'Yêu cầu cài ứng dụng ngoài App Store, cài hồ sơ cấu hình lạ hoặc cho điều khiển máy từ xa để cập nhật hộ, gỡ mã độc hộ: từ chối; Meta khuyến nghị chỉ tải ứng dụng từ App Store và cập nhật phần mềm thiết bị trong Cài đặt.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay, nhất là máy đang giữ Fanpage, BM',
+        bullets: [
+          'Cập nhật hệ điều hành cho mọi iPhone, iPad đang đăng nhập tài khoản quản trị Fanpage, BM, tài khoản quảng cáo, email khôi phục, kể cả máy phụ ít dùng nhưng vẫn còn phiên đăng nhập.',
+          'Sau khi cập nhật, rà soát nơi đang đăng nhập trên Facebook và Instagram, đăng xuất mọi phiên, thiết bị không nhận ra; kiểm tra email, số điện thoại liên kết có bị đổi hay không.',
+          'Bật xác thực hai yếu tố bằng ứng dụng xác thực hoặc thêm passkey trong Trung tâm tài khoản như Meta khuyến nghị; lưu mã khôi phục ở nơi an toàn, không chụp màn hình lưu chung trong thư viện ảnh.',
+          'Nếu thấy bài đăng lạ, tin nhắn lạ, thay đổi quyền quản trị Fanpage, BM hoặc không đăng nhập lại được sau cập nhật, xử lý theo hướng tài khoản bị xâm nhập ngay: đổi mật khẩu từ thiết bị sạch, thu hồi phiên lạ, kiểm tra danh sách quản trị viên và người có quyền trong BM.',
+          'Không đưa mật khẩu, mã OTP cho bất kỳ cá nhân hay dịch vụ nào tự xưng hỗ trợ cập nhật, gỡ mã độc hay lấy lại tài khoản; quy trình chính thức không cần các thông tin này.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Trang trợ giúp của Meta ghi mốc tháng 12/2026 và mô tả cơ chế rủi ro ở mức tổng quát: phần mềm độc hại lây nhiễm thiết bị chạy phần mềm cũ, có thể chỉ qua việc truy cập trang web đã bị cài mã. Meta không công bố trong trang này số thiết bị, số tài khoản bị ảnh hưởng, danh sách phiên bản cụ thể hay tên mã độc, và bài viết này không bổ sung các chi tiết đó từ suy đoán. Điều chắc chắn rút ra được từ nguồn chính thức chỉ gồm ba điểm: lời nhắc cập nhật là thật, phải cập nhật hệ điều hành của thiết bị chứ không phải ứng dụng, và sau cập nhật cần rà soát phiên đăng nhập, bật lớp bảo vệ tài khoản.',
+          'Nếu sau khi cập nhật bạn vẫn không đăng nhập được, phát hiện phiên lạ, mất quyền quản trị Fanpage, BM hoặc tài khoản có dấu hiệu bị chiếm quyền, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem tình trạng tài khoản, thiết bị và kênh khôi phục chính thức còn dùng được, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-doi-email-so-dien-thoai', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'mat-quyen-quan-tri-fanpage-bm'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'gia-mao-fanpage-zalo-co-so-luu-tru-festival-hoa-da-lat-tet-phu-thuy-canh-bao',
     kind: 'tin-tuc',
     publishedAt: '2026-12-23T23:05:00+07:00',
