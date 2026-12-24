@@ -33,6 +33,71 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'nam-ung-dung-muse-gia-mao-app-store-chiem-phien-facebook-fanpage-bm',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-25T00:05:00+07:00',
+    sourceLabel: 'CafeBiz đăng ngày 24/12/2026 lúc 11:38, dẫn Malwarebytes và phát hiện của nhà nghiên cứu bảo mật Hussein Saleh về 5 ứng dụng giả mạo Muse trên App Store dùng chung hạ tầng để thu thập phiên đăng nhập Facebook; báo cáo gốc của Hussein Saleh công bố ngày 17/12/2026',
+    sourceUrl: 'https://cafebiz.vn/5-ung-dung-danh-cap-tai-khoan-facebook-nguoi-dung-can-go-bo-ngay-176261224111510656.chn',
+    title: '5 ứng dụng Muse giả mạo trên App Store chiếm phiên Facebook dù đã bật 2FA: chủ Fanpage, BM cần kiểm tra gì ngay?',
+    description: 'Ngày 24/12/2026, CafeBiz dẫn Malwarebytes cho biết nhà nghiên cứu bảo mật Hussein Saleh phát hiện 5 ứng dụng giả mạo Muse trên App Store, dùng chung một hạ tầng kỹ thuật để thu thập thông tin đăng nhập Facebook, và Apple sau đó đã gỡ bỏ toàn bộ các ứng dụng này. Điểm nguy hiểm không nằm ở mật khẩu bị đoán hay mã xác thực hai yếu tố bị bẻ: ứng dụng hoạt động như công cụ AI bình thường khi Apple kiểm duyệt, sau khi được phê duyệt mới đổi hành vi từ xa, mở trang đăng nhập Facebook thật trong trình duyệt tích hợp của chính nó, rồi chuyển phiên đăng nhập đã hoàn tất xác thực về máy chủ do kẻ tấn công kiểm soát. Bài ghi đúng thông tin đã công bố, tách riêng phân tích Crisis Shield về rủi ro với Fanpage, tài khoản quảng cáo và BM, cùng thứ tự xử lý nếu đã cài hoặc đã đăng nhập qua ứng dụng lạ.',
+    excerpt: 'Trang đăng nhập là thật, mật khẩu là thật, mã 2FA cũng là thật. Thứ bị lấy đi là phiên đăng nhập được tạo ra sau khi mọi bước xác thực đã xong — nên xóa ứng dụng và đổi mật khẩu thôi vẫn chưa đủ.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/nam-ung-dung-muse-gia-mao-app-store-chiem-phien-facebook-fanpage-bm.svg',
+    keywords: ['ứng dụng muse giả mạo app store chiếm tài khoản facebook', 'đăng nhập facebook qua ứng dụng lạ bị mất phiên đăng nhập', 'bật xác thực hai yếu tố vẫn bị hack facebook', 'ứng dụng giả mạo meta chiếm fanpage tài khoản quảng cáo bm', 'kiểm tra nhà phát hành meta platforms inc app store'],
+    tags: ['Giả mạo thương hiệu', 'Bị hack', 'Fanpage', 'BM', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 24/12/2026, CafeBiz đăng tin về 5 ứng dụng giả mạo Muse trên App Store có thể chiếm quyền tài khoản Facebook kể cả khi người dùng đã bật xác thực hai yếu tố, dẫn thông tin từ Malwarebytes và phát hiện của nhà nghiên cứu bảo mật Hussein Saleh. Theo nguồn này, các ứng dụng dùng chung một hạ tầng kỹ thuật để thu thập thông tin đăng nhập, và Apple sau đó đã gỡ bỏ toàn bộ chúng khỏi nền tảng. Báo cáo gốc của Hussein Saleh về đợt ứng dụng này được công bố ngày 17/12/2026.',
+      'Bài viết dưới đây ghi lại đúng những gì đã được công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao một ứng dụng nằm trên kho chính thức, dùng logo quen thuộc và mở đúng trang đăng nhập Facebook thật vẫn có thể lấy mất tài khoản, vì sao chủ Fanpage và BM chịu rủi ro lớn hơn người dùng cá nhân thông thường, và nếu đã cài một ứng dụng tương tự thì cần đăng xuất phiên, đổi mật khẩu, rà soát quyền quản trị theo thứ tự nào.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: 5 ứng dụng giả mạo, một hạ tầng chung, Apple đã gỡ bỏ',
+        bullets: [
+          'Theo CafeBiz ngày 24/12/2026 dẫn Malwarebytes, nhà nghiên cứu bảo mật Hussein Saleh phát hiện 5 ứng dụng giả mạo Muse trên App Store, sử dụng chung một hạ tầng kỹ thuật để thu thập thông tin đăng nhập người dùng; Apple sau đó đã gỡ bỏ toàn bộ các ứng dụng này khỏi nền tảng.',
+          'Danh sách 5 ứng dụng được nêu tên gồm: Muse Agent - Advertisers, Agen AI - Profit Tracker, Business Manager Pilot AI, Muse: AI Agent - AI Assistant và Muse Ai Prompt Helper: Agent.',
+          'Khi tìm kiếm các từ khóa “Muse”, “Facebook” hoặc “ads manager” trên App Store, những ứng dụng này có thể xuất hiện ở vị trí đầu tiên nhờ quảng cáo trả phí. Chúng sử dụng logo và hình ảnh nhận diện tương tự Muse chính thức, dù không được Meta phát hành.',
+          'Trong quá trình Apple kiểm duyệt, các ứng dụng hoạt động như công cụ AI thông thường. Sau khi được phê duyệt và đưa lên cửa hàng, nhà phát triển có thể thay đổi hành vi ứng dụng từ xa, bổ sung nút “Log in with Facebook” (Đăng nhập bằng Facebook).',
+          'Khi người dùng nhấn nút này, ứng dụng mở một trang đăng nhập Facebook thật bên trong trình duyệt tích hợp của chính ứng dụng. Sau khi người dùng nhập thông tin và hoàn tất xác thực hai yếu tố, phiên đăng nhập được chuyển đến máy chủ do kẻ tấn công kiểm soát, cho phép truy cập tài khoản mà không cần nhập lại mật khẩu hay mã 2FA.',
+          'Nhà nghiên cứu giải thích: xác thực hai yếu tố không ngăn được kiểu tấn công này vì quá trình xác thực đã hoàn tất trước khi phiên đăng nhập bị đánh cắp; đây cũng là lý do chỉ thay đổi mật khẩu có thể chưa đủ.',
+          'Hậu quả không dừng ở tài khoản cá nhân: kẻ tấn công có thể tiếp cận các Trang Facebook, tài khoản quảng cáo và ngân sách quảng cáo, cùng những tài khoản Instagram, WhatsApp được liên kết thông qua Trung tâm tài khoản Meta.',
+          'Muse chính thức được phát hành bởi Meta Platforms, Inc. Việc một ứng dụng xuất hiện trên App Store hoặc sử dụng logo quen thuộc không đồng nghĩa ứng dụng đó được phát hành hay xác nhận bởi thương hiệu tương ứng.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: 2FA không bị bẻ khóa, nó bị đi vòng qua điểm cuối',
+        paragraphs: [
+          'Crisis Shield phân tích: nhiều người nghe “bật 2FA vẫn mất tài khoản” rồi kết luận xác thực hai yếu tố vô dụng. Kết luận đó sai và nguy hiểm. Trong thủ đoạn này, không ai đoán được mật khẩu của bạn và không ai bẻ được mã xác thực của bạn. Bạn tự đăng nhập thành công trên trang Facebook thật, và thứ bị lấy là phiên đăng nhập — bằng chứng “người này đã xác thực xong” mà trình duyệt giữ lại để bạn không phải đăng nhập lại mỗi lần mở ứng dụng. Ai nắm phiên đó thì hệ thống coi như đã đăng nhập hợp lệ. Vì vậy 2FA vẫn phải bật, nhưng nó chỉ bảo vệ cửa đăng nhập; nó không bảo vệ được phiên đã tạo ra nếu bạn đăng nhập bên trong một ứng dụng do kẻ gian kiểm soát.',
+          'Ba lớp tin cậy giả chồng lên nhau khiến thủ đoạn này hiệu quả. Lớp thứ nhất là kho ứng dụng chính thức: người dùng mặc định cho rằng đã lên App Store thì đã được kiểm duyệt an toàn, trong khi ứng dụng đổi hành vi từ xa sau khi được duyệt. Lớp thứ hai là vị trí đầu tiên trong kết quả tìm kiếm nhờ quảng cáo trả phí: vị trí cao nhất không phải bằng chứng chính chủ, nó chỉ là vị trí được mua. Lớp thứ ba là trang đăng nhập thật: người dùng kiểm tra địa chỉ, thấy đúng Facebook, nhập mật khẩu và mã 2FA một cách yên tâm — nhưng cửa sổ trình duyệt đó thuộc về ứng dụng giả, nên phiên tạo ra trong đó cũng nằm trong tay ứng dụng giả. Điểm kiểm tra duy nhất còn đứng vững là tên nhà phát hành: ứng dụng Meta thật do Meta Platforms, Inc. phát hành; logo, tên gọi và vị trí quảng cáo đều sao chép hoặc mua được, dòng nhà phát hành thì không.',
+          'Với chủ Fanpage, chủ shop và người quản trị BM, thiệt hại nhân lên theo quyền mà tài khoản cá nhân đang nắm. Một phiên đăng nhập bị chiếm không chỉ đọc được tin nhắn cá nhân: nó có thể đổi quyền quản trị Trang, thêm người lạ vào BM, chạy quảng cáo bằng ngân sách của bạn, đổi thông tin thanh toán, hoặc dùng chính Fanpage uy tín của bạn để đăng nội dung lừa đảo tiếp theo. Đó cũng là lý do các ứng dụng giả trong đợt này mang tên gắn với nhà quảng cáo và quản lý doanh nghiệp: đối tượng nhắm tới không phải tài khoản trống, mà tài khoản đang giữ Trang, tài khoản quảng cáo và ngân sách. Khi rà soát sau sự cố, kiểm tra mỗi tài khoản cá nhân là chưa đủ; phải kiểm tra toàn bộ tài sản mà tài khoản đó chạm tới được.',
+        ],
+      },
+      {
+        heading: 'Nếu đã cài ứng dụng lạ hoặc đã đăng nhập Facebook trong ứng dụng: thứ tự xử lý',
+        bullets: [
+          'Xóa ngay ứng dụng đáng ngờ khỏi thiết bị, không mở lại và không bấm thêm liên kết nào từ ứng dụng đó. Lưu ý: Apple gỡ ứng dụng khỏi App Store không tự xóa bản đã cài trên điện thoại của bạn.',
+          'Dùng một thiết bị đáng tin cậy khác, mở trực tiếp ứng dụng Facebook chính thức hoặc facebook.com, vào Trung tâm tài khoản, chọn Mật khẩu và bảo mật, vào mục Nơi bạn đăng nhập và đăng xuất các phiên hoạt động khác, đặc biệt là phiên không nhận diện được thiết bị, vị trí. Đây là bước cắt phiên đã bị lấy; bỏ qua bước này thì đổi mật khẩu vẫn có thể chưa đủ.',
+          'Đổi mật khẩu Facebook ngay sau khi đăng xuất các phiên lạ, đồng thời kiểm tra email, số điện thoại liên kết trong Trung tâm tài khoản xem có bị thêm địa chỉ lạ hay không; rà soát cả Instagram, WhatsApp liên kết.',
+          'Chủ Fanpage, BM kiểm tra thêm: danh sách người có quyền quản trị Trang và BM, tài khoản quảng cáo, phương thức thanh toán, chiến dịch đang chạy và lịch sử thay đổi gần đây. Gỡ ngay người, tài sản lạ; tạm dừng chiến dịch bất thường và liên hệ ngân hàng, nhà phát hành thẻ nếu thấy giao dịch quảng cáo không phải của mình.',
+          'Nếu không còn truy cập được tài khoản, dùng trang khôi phục chính thức facebook.com/hacked và làm theo quy trình của Meta; không trả tiền cho dịch vụ hứa lấy lại tài khoản chắc chắn, không đưa mật khẩu, mã OTP cho người tự xưng hỗ trợ.',
+          'Từ nay, trước khi cài bất kỳ ứng dụng mang tên Meta, Facebook, Muse, Ads Manager hay Business Suite: đọc dòng nhà phát hành ngay dưới tên ứng dụng, chỉ cài khi ghi Meta Platforms, Inc.; cảnh giác với kết quả đầu tiên có nhãn quảng cáo; không đăng nhập Facebook bên trong ứng dụng AI, công cụ quảng cáo của bên thứ ba khi chưa xác minh được nhà phát hành.',
+          'Giới hạn quyền truy cập ở mức cần thiết khi thiết lập ứng dụng mới, tránh liên kết phương thức thanh toán hoặc ứng dụng ngân hàng với công cụ chưa được xác minh, và gỡ bỏ tác nhân AI có nguồn gốc không rõ ràng hoặc yêu cầu quyền vượt quá chức năng của nó.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thông tin trong bài dựa trên CafeBiz ngày 24/12/2026 dẫn Malwarebytes và báo cáo của nhà nghiên cứu Hussein Saleh công bố ngày 17/12/2026; đây là phát hiện của nhà nghiên cứu bảo mật độc lập được báo chí dẫn lại, không phải thông cáo chính thức của Meta về đợt ứng dụng này, và các nguồn đã công bố không nêu số nạn nhân hay tổng thiệt hại, nên bài viết không bổ sung con số đó. Việc Apple đã gỡ 5 ứng dụng khỏi App Store cũng không đồng nghĩa phiên đăng nhập đã bị lấy trước đó tự hết hiệu lực, và không bảo đảm thủ đoạn tương tự không quay lại dưới tên ứng dụng khác — chính vì vậy bước đăng xuất các phiên lạ và kiểm tra nhà phát hành vẫn cần làm dù ứng dụng đã bị gỡ.',
+          'Nếu tài khoản Facebook của bạn đã bị chiếm, Fanpage bị đổi quyền quản trị, BM hoặc tài khoản quảng cáo bị thêm người lạ, Crisis Shield kiểm tra miễn phí trước và chỉ xử lý qua kênh chính thức của Meta, không hứa lấy lại mọi tài khoản và không yêu cầu bạn đưa mật khẩu hay mã OTP qua tin nhắn. Trường hợp tiền quảng cáo đã bị trừ bất thường, hãy liên hệ ngân hàng, nhà phát hành thẻ song song với việc cắt phiên đăng nhập, vì phần giao dịch thuộc thẩm quyền của ngân hàng chứ không nằm trong tay bất kỳ dịch vụ khôi phục nào.',
+        ],
+      },
+    ],
+    related: ['ung-dung-meta-ads-manager-gia-mao-app-store-danh-cap-phien-dang-nhap', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/mat-quyen-bm-tai-khoan-quang-cao', label: 'Xem dịch vụ xử lý mất quyền BM, tài khoản quảng cáo' },
+  },
+
+
+  {
     slug: 'quang-cao-hack-zalo-doc-trom-tin-nhan-chong-thu-thap-anh-rieng-tu-tong-tien-da-nang',
     kind: 'tin-tuc',
     publishedAt: '2026-12-24T19:05:00+07:00',
