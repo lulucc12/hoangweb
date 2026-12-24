@@ -15,7 +15,18 @@ export type ServiceBlogLink = {
   note: string;
 };
 
+export type ServicePricingRow = {
+  item: string;
+  price: string;
+  note: string;
+};
+
 export type ServicePage = {
+  pricing?: ServicePricingRow[];
+  pricingNote?: string;
+  images?: { src: string; alt: string; caption: string }[];
+  publishedAt?: string;
+  tags?: string[];
   slug: string;
   path: string;
   cardTitle: string;
@@ -581,9 +592,18 @@ export const servicePages: ServicePage[] = [
       {
         question: 'Chi phí gỡ bài bóc phốt tính thế nào?',
         answer:
-          'Giá được báo riêng qua tin nhắn sau khi đánh giá số lượng nội dung, mức độ lan truyền, bằng chứng đối chứng bạn có và nội dung thuộc dạng vi phạm nào. Không có giá chung cho mọi trường hợp và không cam kết kết quả thay nền tảng.',
+          'Giá công khai: kiểm tra ca miễn phí; gỡ bài Facebook hoặc TikTok 1.990.000–2.990.000đ/bài; gỡ video YouTube 2.490.000–3.490.000đ/video; gỡ kết quả tìm kiếm Google chứa thông tin cá nhân 1.490.000đ/link. Cọc 50% khi nhận ca, không gỡ được trong 30 ngày hoàn cọc 100%. Mức cụ thể trong khung giá phụ thuộc dạng vi phạm và hồ sơ bằng chứng, được chốt rõ trước khi nhận ca.',
       },
     ],
+    pricing: [
+      { item: 'Kiểm tra và phân loại ca', price: 'Miễn phí', note: 'Gửi link bài viết qua Zalo 0877 852 153, chúng tôi phân loại gỡ được hay không, đi đường nào, trước khi bạn quyết định.' },
+      { item: 'Gỡ bài Facebook', price: '1.990.000–2.990.000đ/bài', note: 'Ca rõ vi phạm như lộ thông tin, mạo danh, bản quyền ở mức thấp; ca vu khống, quấy rối cần hồ sơ bằng chứng và kháng nghị ở mức cao.' },
+      { item: 'Gỡ bài / video TikTok', price: '1.990.000–2.990.000đ/video', note: 'Áp dụng cho nội dung lộ thông tin cá nhân, hình ảnh không đồng thuận, mạo danh, vi phạm bản quyền.' },
+      { item: 'Gỡ video YouTube', price: '2.490.000–3.490.000đ/video', note: 'Hồ sơ bản quyền, quyền riêng tư hoặc vu khống kèm bằng chứng đối chứng.' },
+      { item: 'Gỡ kết quả tìm kiếm Google', price: '1.490.000đ/link', note: 'Chỉ gỡ kết quả tìm kiếm chứa thông tin cá nhân thuộc diện Google chấp nhận, không xóa trang gốc.' },
+    ],
+    pricingNote:
+      'Điều kiện chung: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi bài đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày, hoàn cọc 100%. Chỉ nhận ca có căn cứ vi phạm chính sách nền tảng hoặc pháp luật; không nhận gỡ bài đúng sự thật, bài báo chí đúng sự thật hay đánh giá trung thực. Từ bài thứ hai trong cùng vụ việc giảm 30%.',
     blogLinks: [
       {
         slug: 'bi-boc-phot-xuyen-tac-giu-bang-chung',
@@ -602,6 +622,180 @@ export const servicePages: ServicePage[] = [
       },
     ],
   },
+  {
+    slug: 'dich-vu-go-bai-viet',
+    path: '/dich-vu-go-bai-viet',
+    cardTitle: 'Dịch vụ gỡ bài viết Facebook, TikTok, YouTube, Google',
+    cardDescription:
+      'Dịch vụ gỡ bài viết bóc phốt sai sự thật, lộ thông tin cá nhân, mạo danh, vi phạm bản quyền trên Facebook, TikTok, YouTube và kết quả tìm kiếm Google. Kiểm tra ca miễn phí, giá công khai, hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+    eyebrow: 'Dịch vụ gỡ bài viết · Facebook · TikTok · YouTube · Google',
+    h1: 'Dịch vụ gỡ bài viết trên Facebook, TikTok, YouTube và Google',
+    metaTitle: 'Dịch vụ gỡ bài viết Facebook, TikTok, YouTube, Google — giá công khai',
+    metaDescription:
+      'Dịch vụ gỡ bài viết bóc phốt sai sự thật, lộ số điện thoại CCCD, mạo danh, đăng hình ảnh không xin phép. Kiểm tra ca miễn phí, giá 1,49–3,49 triệu, cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Chỉ nhận ca có căn cứ hợp lệ.',
+    keywords: [
+      'dịch vụ gỡ bài viết',
+      'dịch vụ gỡ bài facebook',
+      'gỡ bài viết bóc phốt',
+      'dịch vụ xóa bài viết',
+      'gỡ bài tiktok youtube',
+      'gỡ kết quả tìm kiếm google',
+      'chi phí gỡ bài viết',
+    ],
+    publishedAt: '2026-12-25T01:00:00+07:00',
+    tags: ['Gỡ bài viết', 'Bóc phốt', 'Lộ thông tin cá nhân', 'Mạo danh', 'Bản quyền'],
+    directAnswer: [
+      'Dịch vụ gỡ bài viết của Crisis Shield xử lý các bài đăng, video và kết quả tìm kiếm vi phạm chính sách nền tảng: bóc phốt sai sự thật, lộ số điện thoại, CCCD, địa chỉ, đăng hình ảnh riêng tư không đồng thuận, mạo danh cá nhân hoặc thương hiệu, sao chép nội dung vi phạm bản quyền, quấy rối và đe dọa. Chúng tôi kiểm tra ca miễn phí trước, phân loại rõ gỡ được bằng đường nào, báo giá công khai theo bảng giá dưới đây và chỉ nhận ca khi có căn cứ vi phạm hợp lệ.',
+      'Cam kết của chúng tôi nằm ở tiền cọc, không nằm ở lời hứa gỡ mọi bài: cọc 50% khi nhận ca, phần còn lại chỉ thu khi bài đã gỡ và bạn xác nhận, không gỡ được trong 30 ngày hoàn cọc 100%. Quyết định gỡ cuối cùng thuộc về Facebook, TikTok, YouTube hoặc Google; không đơn vị nào gỡ thay nền tảng được. Chúng tôi không bao giờ hỏi mật khẩu hay mã xác thực của bạn, không dùng báo cáo bẩn hàng loạt, không mạo danh và không đe dọa người đăng.',
+    ],
+    situationsIntro:
+      'Không phải bài viết tiêu cực nào cũng gỡ được. Trước khi nhận ca, chúng tôi phân loại nội dung của bạn thuộc dạng nào dưới đây, vì mỗi dạng đi một cửa khiếu nại khác nhau và tỉ lệ thành công khác nhau rõ rệt. Ca không có căn cứ vi phạm sẽ được nói rõ là không nhận, thay vì nhận tiền rồi chờ may rủi.',
+    situations: [
+      {
+        caseName: 'Bài bóc phốt, vu khống sai sự thật trên Facebook',
+        signs: 'Bài đăng nêu đích danh bạn hoặc doanh nghiệp với thông tin bịa đặt, cắt ghép, không có bằng chứng, lan trong nhóm, Fanpage hoặc trang cá nhân.',
+        direction: 'Giữ bằng chứng ngay, lập bảng đối chứng từng luận điểm sai với tài liệu thật, khiếu nại đúng hạng mục thông tin sai lệch, quấy rối hoặc xâm phạm riêng tư của Meta kèm hồ sơ.',
+      },
+      {
+        caseName: 'Lộ số điện thoại, CCCD, địa chỉ, tài khoản ngân hàng',
+        signs: 'Thông tin cá nhân bị đăng công khai trên Facebook, TikTok, nhóm Zalo, website hoặc hiện trong kết quả tìm kiếm Google.',
+        direction: 'Đây là ca gỡ rõ nhất vì mọi nền tảng lớn đều cấm đăng thông tin cá nhân của người khác khi chưa đồng ý. Đi cửa quyền riêng tư của từng nền tảng, đồng thời gỡ kết quả tìm kiếm Google nếu thông tin đã bị lập chỉ mục.',
+      },
+      {
+        caseName: 'Đăng hình ảnh, video riêng tư không xin phép',
+        signs: 'Ảnh, video của bạn, con bạn hoặc nhân viên bị đăng lên TikTok, YouTube, Facebook không đồng thuận, kèm nội dung bôi nhọ hoặc câu tương tác.',
+        direction: 'Khiếu nại quyền riêng tư và bản quyền hình ảnh; với ảnh nhạy cảm không đồng thuận còn có kênh chặn lan truyền miễn phí. Cần chứng minh bạn là người trong ảnh hoặc chủ sở hữu nội dung.',
+      },
+      {
+        caseName: 'Tài khoản giả mạo bạn hoặc thương hiệu của bạn',
+        signs: 'Tài khoản, Fanpage dùng tên, ảnh, logo của bạn để vay tiền, bán hàng, đăng nội dung sai lệch hoặc lừa khách hàng.',
+        direction: 'Khiếu nại giả mạo danh tính và thương hiệu bằng giấy tờ tùy thân, giấy phép kinh doanh, đăng ký nhãn hiệu và bằng chứng kênh chính thức. Song song cảnh báo người thân, khách hàng trên kênh thật.',
+      },
+      {
+        caseName: 'Sao chép bài viết, video, nội dung của bạn',
+        signs: 'Bài viết, video, hình ảnh do bạn sáng tạo bị đăng lại nguyên vẹn trên Facebook, TikTok, YouTube, website khác để kiếm tiền hoặc câu tương tác.',
+        direction: 'Gửi thông báo vi phạm bản quyền đúng mẫu từng nền tảng, kèm bằng chứng sở hữu và thời điểm đăng gốc. Đây là cửa xử lý có quy trình rõ ràng nhất trong các dạng gỡ bài.',
+      },
+      {
+        caseName: 'Đánh giá xấu, review ảo, bình luận quấy rối',
+        signs: 'Đánh giá một sao hàng loạt không phải khách thật, bình luận xúc phạm, đe dọa, tung thông tin cá nhân dưới bài đăng của bạn.',
+        direction: 'Báo cáo theo chính sách đánh giá và quấy rối của từng nền tảng, kèm dấu hiệu bất thường về tài khoản, thời gian và nội dung. Đánh giá tiêu cực nhưng là trải nghiệm thật thì không gỡ được và chúng tôi sẽ nói rõ.',
+      },
+    ],
+    stepsIntro:
+      'Quy trình gỡ bài viết đi hoàn toàn qua kênh chính thức của nền tảng: báo cáo trong ứng dụng, biểu mẫu quyền riêng tư, biểu mẫu bản quyền và kháng nghị khi bị từ chối. Không hack, không báo cáo spam hàng loạt, không dùng tài khoản ảo, vì những cách đó vừa không bền vừa có thể khiến chính tài khoản của bạn bị khóa.',
+    steps: [
+      'Kiểm tra ca miễn phí: bạn gửi link bài viết, video hoặc kết quả tìm kiếm qua Zalo 0877 852 153. Chúng tôi phân loại dạng vi phạm, nói rõ gỡ được hay không, đi đường nào, giá bao nhiêu và mất khoảng bao lâu, trước khi bạn quyết định.',
+      'Giữ bằng chứng trong giờ đầu: lưu link gốc, chụp màn hình thấy rõ nội dung, tên tài khoản đăng, thời gian đăng; ghi lại các nơi nội dung đã lan tới. Bài có thể bị sửa hoặc xóa bất cứ lúc nào, và mọi hồ sơ đều cần chứng cứ này.',
+      'Lập hồ sơ đối chứng: từng thông tin sai trong bài đặt cạnh bằng chứng thật như hóa đơn, hợp đồng, tin nhắn gốc, giấy tờ doanh nghiệp, đăng ký nhãn hiệu hoặc bằng chứng sở hữu nội dung.',
+      'Nộp hồ sơ đúng cửa trong 24 giờ kể từ khi đủ bằng chứng: báo cáo đúng hạng mục vi phạm trong ứng dụng, đồng thời gửi biểu mẫu quyền riêng tư hoặc bản quyền của nền tảng khi ca thuộc diện đó.',
+      'Theo dõi và cập nhật mỗi 48 giờ. Nếu nền tảng từ chối vòng đầu, chúng tôi đọc lý do từ chối, bổ sung đúng điểm còn thiếu và kháng nghị, tối đa hai vòng kháng nghị trong gói dịch vụ.',
+      'Nghiệm thu và thanh toán phần còn lại chỉ khi bài đã gỡ và bạn xác nhận. Nếu sau 30 ngày không gỡ được, hoàn cọc 100% theo cam kết. Đồng thời hướng dẫn bạn theo dõi tái đăng và bảo vệ thông tin để tránh bị đăng lại.',
+    ],
+    documents: [
+      'Đường dẫn gốc của từng bài viết, video, bình luận hoặc kết quả tìm kiếm cần gỡ.',
+      'Ảnh chụp màn hình nội dung vi phạm, thấy rõ tên tài khoản đăng và thời gian đăng.',
+      'Bằng chứng đối chứng cho thông tin sai: tài liệu, hóa đơn, hợp đồng, tin nhắn gốc, hình ảnh gốc.',
+      'Giấy tờ chứng minh bạn là chủ thông tin bị lộ hoặc người trong hình ảnh, chỉ gửi qua biểu mẫu chính thức của nền tảng.',
+      'Giấy phép kinh doanh, đăng ký nhãn hiệu nếu nội dung mạo danh thương hiệu hoặc bôi nhọ doanh nghiệp.',
+      'Bằng chứng sở hữu nội dung nếu khiếu nại bản quyền: file gốc, link đăng đầu tiên, thời điểm sáng tạo.',
+      'Các báo cáo bạn đã tự gửi trước đây và phản hồi của nền tảng nếu có, để tránh nộp trùng hồ sơ mâu thuẫn.',
+    ],
+    mistakes: [
+      'Huy động bạn bè vào báo cáo hàng loạt sai hạng mục hoặc thuê dịch vụ hứa xóa mọi bài trong vài giờ. Nền tảng xét nội dung theo chính sách của họ, số lượng báo cáo sai không thay được hồ sơ đúng.',
+      'Vào bình luận đôi co, đe dọa người đăng, hoặc đăng bài đáp trả chứa thông tin riêng tư của người khác. Việc này làm bài lan mạnh hơn và biến bạn thành người vi phạm chính sách.',
+      'Không giữ bằng chứng trước khi báo cáo. Bài bị sửa, bị xóa hoặc đổi nội dung là mất căn cứ khiếu nại và cả căn cứ làm việc pháp lý về sau.',
+      'Đưa mật khẩu, mã xác thực cho dịch vụ gỡ bài lạ. Không bước nào trong quy trình chính thức cần mật khẩu của bạn; ai hỏi hai thứ này đều là dấu hiệu rủi ro.',
+      'Tin cam kết gỡ 100% mọi bài, kể cả bài báo chí đúng sự thật và đánh giá trung thực. Nội dung hợp pháp, không vi phạm chính sách thì nền tảng không gỡ, và nhận tiền cho ca như vậy là không trung thực.',
+      'Chỉ gỡ bài gốc mà quên các bản chụp lại, đăng lại và kết quả tìm kiếm Google. Nội dung thường lan sang nhiều nơi; cần rà soát toàn bộ dấu vết của cùng vụ việc.',
+    ],
+    faqs: [
+      {
+        question: 'Dịch vụ gỡ bài viết giá bao nhiêu?',
+        answer:
+          'Giá công khai: kiểm tra ca miễn phí; gỡ bài Facebook hoặc TikTok 1.990.000–2.990.000đ/bài; gỡ video YouTube 2.490.000–3.490.000đ/video; gỡ kết quả tìm kiếm Google chứa thông tin cá nhân 1.490.000đ/link. Từ bài thứ hai trong cùng vụ việc giảm 30%. Mức cụ thể trong khung giá được chốt rõ sau khi kiểm tra ca, trước khi nhận tiền cọc.',
+      },
+      {
+        question: 'Không gỡ được thì sao, có hoàn tiền không?',
+        answer:
+          'Có. Bạn cọc 50% khi nhận ca, 50% còn lại chỉ thu khi bài đã gỡ và bạn xác nhận. Nếu sau 30 ngày bài không được gỡ, chúng tôi hoàn cọc 100%. Đây là cam kết bằng tiền thật, thay cho lời hứa gỡ mọi bài mà không ai kiểm chứng được.',
+      },
+      {
+        question: 'Bao lâu thì bài viết được gỡ?',
+        answer:
+          'Thời gian xét duyệt do nền tảng quyết định, thường 3–14 ngày với ca có căn cứ rõ như lộ thông tin cá nhân, mạo danh, bản quyền. Ca vu khống cần đối chứng và kháng nghị có thể lâu hơn. Chúng tôi cam kết nộp hồ sơ trong 24 giờ kể từ khi đủ bằng chứng và cập nhật tiến độ mỗi 48 giờ.',
+      },
+      {
+        question: 'Bài viết đúng sự thật hoặc bài báo chí thì có gỡ được không?',
+        answer:
+          'Không, và chúng tôi không nhận những ca này. Nền tảng chỉ gỡ nội dung vi phạm chính sách của họ hoặc pháp luật: thông tin sai sự thật có bằng chứng, lộ thông tin cá nhân, hình ảnh không đồng thuận, mạo danh, bản quyền, quấy rối, đe dọa. Bài đúng sự thật, review trung thực, tin tức báo chí đúng sự thật không thuộc diện gỡ, nhận tiền cho ca như vậy là không trung thực với khách.',
+      },
+      {
+        question: 'Gỡ kết quả Google có xóa được trang gốc không?',
+        answer:
+          'Không. Google chỉ gỡ kết quả tìm kiếm chứa thông tin cá nhân thuộc diện họ chấp nhận, trang gốc vẫn mở được bằng link trực tiếp. Nhưng gỡ kết quả tìm kiếm rất đáng làm vì đa số người xấu tìm thấy số điện thoại, CCCD của bạn qua ô tìm kiếm. Muốn xóa tận gốc phải xử lý thêm tại nền tảng hoặc website đăng nội dung.',
+      },
+      {
+        question: 'Tôi có phải đưa mật khẩu tài khoản không?',
+        answer:
+          'Không bao giờ. Mọi bước báo cáo, khiếu nại và kháng nghị đều qua kênh chính thức của nền tảng và không cần mật khẩu hay mã xác thực của bạn. Thông tin, giấy tờ bạn cung cấp chỉ dùng cho hồ sơ khiếu nại, được bảo mật và xóa sau khi xong việc theo thỏa thuận.',
+      },
+      {
+        question: 'Người đăng là tài khoản ẩn danh, không biết là ai thì gỡ được không?',
+        answer:
+          'Được, vì khiếu nại gửi tới nền tảng về nội dung vi phạm, không cần biết danh tính người đăng. Điều cần là bằng chứng nội dung vi phạm chính sách và bằng chứng đối chứng của bạn. Xác định danh tính người đăng để xử lý pháp lý là hướng riêng, khó hơn và cần tư vấn pháp lý.',
+      },
+      {
+        question: 'Bài đã gỡ rồi bị đăng lại thì sao?',
+        answer:
+          'Tái đăng là tình huống thường gặp. Trong thời gian xử lý, chúng tôi hướng dẫn bạn theo dõi các bản đăng lại cùng vụ việc; bài đăng lại cùng nội dung vi phạm thường xử lý nhanh hơn vì đã có hồ sơ và kết quả xét duyệt trước đó. Từ bài thứ hai trong cùng vụ việc, phí giảm 30%.',
+      },
+    ],
+    pricing: [
+      { item: 'Kiểm tra và phân loại ca', price: 'Miễn phí', note: 'Gửi link bài viết qua Zalo 0877 852 153, chúng tôi phân loại gỡ được hay không, đi đường nào, trước khi bạn quyết định.' },
+      { item: 'Gỡ bài Facebook', price: '1.990.000–2.990.000đ/bài', note: 'Ca rõ vi phạm như lộ thông tin, mạo danh, bản quyền ở mức thấp; ca vu khống, quấy rối cần hồ sơ bằng chứng và kháng nghị ở mức cao.' },
+      { item: 'Gỡ bài / video TikTok', price: '1.990.000–2.990.000đ/video', note: 'Áp dụng cho nội dung lộ thông tin cá nhân, hình ảnh không đồng thuận, mạo danh, vi phạm bản quyền.' },
+      { item: 'Gỡ video YouTube', price: '2.490.000–3.490.000đ/video', note: 'Hồ sơ bản quyền, quyền riêng tư hoặc vu khống kèm bằng chứng đối chứng.' },
+      { item: 'Gỡ kết quả tìm kiếm Google', price: '1.490.000đ/link', note: 'Chỉ gỡ kết quả tìm kiếm chứa thông tin cá nhân thuộc diện Google chấp nhận, không xóa trang gốc.' },
+    ],
+    pricingNote:
+      'Điều kiện chung: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi bài đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày, hoàn cọc 100%. Chỉ nhận ca có căn cứ vi phạm chính sách nền tảng hoặc pháp luật; không nhận gỡ bài đúng sự thật, bài báo chí đúng sự thật hay đánh giá trung thực. Từ bài thứ hai trong cùng vụ việc giảm 30%.',
+    images: [
+      { src: '/dich-vu-go-bai-viet/kiem-tra-ca-mien-phi.svg', alt: 'Kiểm tra ca gỡ bài viết miễn phí qua Zalo', caption: 'Kiểm tra và phân loại ca miễn phí trước khi nhận' },
+      { src: '/dich-vu-go-bai-viet/go-bai-facebook.svg', alt: 'Gỡ bài viết bóc phốt trên Facebook', caption: 'Gỡ bài Facebook bóc phốt, lộ thông tin, mạo danh' },
+      { src: '/dich-vu-go-bai-viet/go-bai-tiktok.svg', alt: 'Gỡ video TikTok đăng hình ảnh không xin phép', caption: 'Gỡ bài, video TikTok vi phạm riêng tư và bản quyền' },
+      { src: '/dich-vu-go-bai-viet/go-video-youtube.svg', alt: 'Gỡ video YouTube vi phạm bản quyền và quyền riêng tư', caption: 'Gỡ video YouTube kèm hồ sơ đối chứng' },
+      { src: '/dich-vu-go-bai-viet/go-ket-qua-google.svg', alt: 'Gỡ kết quả tìm kiếm Google chứa thông tin cá nhân', caption: 'Gỡ kết quả Google lộ số điện thoại, CCCD' },
+      { src: '/dich-vu-go-bai-viet/giu-bang-chung.svg', alt: 'Giữ bằng chứng bài viết vi phạm trước khi khiếu nại', caption: 'Giữ link gốc, ảnh chụp và thời gian đăng' },
+      { src: '/dich-vu-go-bai-viet/ho-so-khieu-nai.svg', alt: 'Lập hồ sơ khiếu nại gỡ bài đúng hạng mục chính sách', caption: 'Hồ sơ đúng cửa, đúng hạng mục vi phạm' },
+      { src: '/dich-vu-go-bai-viet/khang-nghi.svg', alt: 'Kháng nghị khi nền tảng từ chối gỡ bài', caption: 'Kháng nghị bổ sung đúng điểm còn thiếu' },
+      { src: '/dich-vu-go-bai-viet/cam-ket-hoan-coc.svg', alt: 'Cam kết hoàn cọc nếu không gỡ được bài viết trong 30 ngày', caption: 'Hoàn cọc 100% nếu không gỡ được trong 30 ngày' },
+      { src: '/dich-vu-go-bai-viet/bao-mat-khach-hang.svg', alt: 'Bảo mật thông tin khách hàng, không hỏi mật khẩu', caption: 'Không hỏi mật khẩu hay mã xác thực' },
+    ],
+    blogLinks: [
+      {
+        slug: 'go-bai-boc-phot-sai-su-that-facebook',
+        title: 'Cách gỡ bài bóc phốt sai sự thật trên Facebook',
+        note: 'Hướng dẫn từng bước phân loại vi phạm và nộp hồ sơ đúng cửa.',
+      },
+      {
+        slug: 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi',
+        title: 'Bị lộ số điện thoại, CCCD trên mạng xã hội phải làm gì?',
+        note: 'Thứ tự việc cần làm trong giờ đầu tiên khi thông tin cá nhân bị lộ.',
+      },
+      {
+        slug: 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep',
+        title: 'Gỡ video TikTok, YouTube đăng hình ảnh không xin phép',
+        note: 'Cửa quyền riêng tư và bản quyền cho video đăng lại hình ảnh của bạn.',
+      },
+      {
+        slug: 'bi-boc-phot-xuyen-tac-giu-bang-chung',
+        title: 'Bị bóc phốt, xuyên tạc trên Facebook: giữ bằng chứng, lập vi bằng và khiếu nại thế nào?',
+        note: 'Cách giữ bằng chứng trước khi khiếu nại hoặc làm việc pháp lý.',
+      },
+    ],
+  },
+
 ];
 
 export function getServicePage(slug: string): ServicePage {

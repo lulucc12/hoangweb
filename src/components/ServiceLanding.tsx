@@ -15,6 +15,7 @@ import {
   TriangleAlert,
 } from 'lucide-react';
 import BlogTags from '@/components/BlogTags';
+import ConsultationRequestForm from '@/components/ConsultationRequestForm';
 import CitationAssets180 from '@/components/CitationAssets180';
 import Disclaimer from '@/components/Disclaimer';
 import { ContactActionLink } from '@/components/ContactActionLink';
@@ -39,6 +40,18 @@ function jsonLd(page: ServicePage) {
         url: siteUrl,
         telephone: '+84877852153',
       },
+      ...(page.pricing
+        ? {
+            offers: page.pricing.map((row) => ({
+              '@type': 'Offer',
+              name: row.item,
+              description: `${row.price}. ${row.note}`,
+              priceCurrency: 'VND',
+              availability: 'https://schema.org/InStock',
+              url,
+            })),
+          }
+        : {}),
     },
     {
       '@type': 'FAQPage',
@@ -153,11 +166,24 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
             </p>
           ))}
 
+{page.publishedAt ? (
+            <p className="mt-2 text-sm font-medium text-primary-200">
+              Cập nhật: <time dateTime={page.publishedAt}>{formatPublishedAt(page.publishedAt)}</time> (giờ Việt Nam)
+            </p>
+          ) : null}
+          {page.tags ? (
+            <div className="mt-4">
+              <BlogTags tags={page.tags} label="Thẻ dịch vụ" />
+            </div>
+          ) : null}
+
           <div className="mt-8">
             <ContactButtons source={`Service page: ${page.slug}`} />
             <p className="mt-4 flex items-start gap-2 text-sm leading-6 text-primary-200">
               <KeyRound className="mt-0.5 h-4 w-4 shrink-0 text-gold-300" aria-hidden="true" />
-              Cam kết: không bao giờ hỏi mật khẩu hay mã xác thực của bạn. Giá báo riêng qua tin nhắn sau khi đánh giá tình trạng cụ thể.
+{page.pricing
+                ? 'Cam kết: không bao giờ hỏi mật khẩu hay mã xác thực của bạn. Kiểm tra ca miễn phí, giá công khai theo bảng giá dưới đây, hoàn cọc 100% nếu không gỡ được trong 30 ngày.'
+                : 'Cam kết: không bao giờ hỏi mật khẩu hay mã xác thực của bạn. Giá báo riêng qua tin nhắn sau khi đánh giá tình trạng cụ thể.'}
             </p>
           </div>
         </div>
@@ -183,14 +209,88 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
             </div>
             <div className="card-luxe rounded-2xl border border-neutral-200 p-6">
               <Banknote className="icon-glow mb-4 h-11 w-11 rounded-xl bg-primary-900 p-2.5 text-gold-300" aria-hidden="true" />
-              <h2 className="mb-2 text-lg font-bold text-primary-900">Giá báo riêng sau đánh giá</h2>
-              <p className="text-base leading-7 text-neutral-700">
-                Mỗi trường hợp khác nhau về tình trạng, bằng chứng và khối lượng hồ sơ. Giá được báo riêng qua tin nhắn sau khi đánh giá, không báo một giá chung.
-              </p>
+{page.pricing ? (
+                <>
+                  <h2 className="mb-2 text-lg font-bold text-primary-900">Giá công khai, hoàn cọc 100%</h2>
+                  <p className="text-base leading-7 text-neutral-700">
+                    Kiểm tra ca miễn phí, bảng giá công khai ngay trên trang này. Cọc 50% khi nhận ca, không gỡ được trong 30 ngày hoàn cọc 100%.
+                  </p>
+                </>
+              ) : (
+                <>
+                  <h2 className="mb-2 text-lg font-bold text-primary-900">Giá báo riêng sau đánh giá</h2>
+                  <p className="text-base leading-7 text-neutral-700">
+                    Mỗi trường hợp khác nhau về tình trạng, bằng chứng và khối lượng hồ sơ. Giá được báo riêng qua tin nhắn sau khi đánh giá, không báo một giá chung.
+                  </p>
+                </>
+              )}
             </div>
           </div>
         </div>
       </section>
+
+
+      {page.pricing ? (
+        <section className="bg-white py-12 md:py-16" aria-labelledby="bang-gia">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <h2 id="bang-gia" className="heading-luxe mb-4 text-3xl font-bold text-primary-900">Bảng giá công khai</h2>
+            <p className="mb-8 max-w-3xl leading-8 text-neutral-600">
+              Giá chốt rõ sau bước kiểm tra ca miễn phí, trước khi nhận tiền cọc. Chỉ nhận ca có căn cứ vi phạm chính sách nền tảng hoặc pháp luật.
+            </p>
+            <div className="overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-subtle">
+              <div className="hidden grid-cols-[1.1fr_1fr_1.6fr] gap-4 bg-primary-900 px-6 py-4 text-sm font-bold text-white md:grid">
+                <span>Hạng mục</span>
+                <span>Giá</span>
+                <span>Ghi chú</span>
+              </div>
+              {page.pricing.map((row, index) => (
+                <div
+                  key={row.item}
+                  className={`grid gap-2 px-5 py-5 md:grid-cols-[1.1fr_1fr_1.6fr] md:gap-4 md:px-6 ${index > 0 ? 'border-t border-neutral-200' : ''} ${index % 2 === 1 ? 'bg-neutral-50' : 'bg-white'}`}
+                >
+                  <h3 className="text-base font-bold leading-7 text-primary-900">{row.item}</h3>
+                  <p className="text-base font-bold leading-7 text-gold-600">{row.price}</p>
+                  <p className="text-base leading-7 text-neutral-700">{row.note}</p>
+                </div>
+              ))}
+            </div>
+            {page.pricingNote ? <p className="mt-6 leading-8 text-neutral-600">{page.pricingNote}</p> : null}
+            <div className="mt-6">
+              <ContactButtons source={`Service page pricing: ${page.slug}`} dark={false} />
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {page.images ? (
+        <section className="py-12 md:py-16" aria-labelledby="hinh-anh-dich-vu">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <h2 id="hinh-anh-dich-vu" className="heading-luxe mb-8 text-3xl font-bold text-primary-900">Quy trình gỡ bài viết qua hình ảnh</h2>
+            <div className="grid gap-5 sm:grid-cols-2">
+              {page.images.map((image) => (
+                <figure key={image.src} className="card-luxe overflow-hidden rounded-2xl border border-neutral-200 bg-white">
+                  <img src={image.src} alt={image.alt} width={1200} height={675} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" />
+                  <figcaption className="px-5 py-4 text-sm font-medium leading-6 text-neutral-700">{image.caption}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      ) : null}
+
+      {page.pricing ? (
+        <section className="bg-white py-12 md:py-16" aria-labelledby="kiem-tra-ca">
+          <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
+            <h2 id="kiem-tra-ca" className="heading-luxe mb-4 text-3xl font-bold text-primary-900">Gửi link bài viết, kiểm tra ca miễn phí</h2>
+            <p className="mb-8 max-w-3xl leading-8 text-neutral-600">
+              Điền họ tên, số Zalo và dán link bài viết, video hoặc kết quả tìm kiếm cần gỡ vào ô mô tả. Chúng tôi phân loại căn cứ gỡ và báo giá cụ thể trước khi bạn quyết định. Không gửi mật khẩu hay mã xác thực.
+            </p>
+            <div className="rounded-3xl border border-neutral-200 bg-neutral-50 p-4 sm:p-6">
+              <ConsultationRequestForm source={`Trang dich vu go bai viet: ${page.slug}`} className="max-w-none mx-0" />
+            </div>
+          </div>
+        </section>
+      ) : null}
 
       {/* Phân biệt tình huống */}
       <section className="py-12 md:py-16">
@@ -420,7 +520,7 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
         <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
           <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-gold-400/40 bg-white/10 px-3 py-1.5 text-sm font-semibold text-gold-300">
             <BadgeCheck className="h-4 w-4" aria-hidden="true" />
-            Đánh giá tình trạng trước, báo giá riêng qua tin nhắn
+            {page.pricing ? 'Kiểm tra ca miễn phí, giá công khai, hoàn cọc 100% nếu không gỡ được trong 30 ngày' : 'Đánh giá tình trạng trước, báo giá riêng qua tin nhắn'}
           </div>
           <h2 className="mb-4 max-w-3xl text-3xl font-bold leading-tight text-white md:text-4xl">
             Gửi ảnh chụp thông báo bạn đang thấy, chúng tôi giúp phân loại đúng tình huống

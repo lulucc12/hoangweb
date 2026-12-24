@@ -747,7 +747,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     related: ['go-bai-boc-phot-sai-su-that-facebook', 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'xu-ly-thong-tin-tieu-cuc-fb'],
-    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ bài, gỡ video vi phạm quyền riêng tư và bản quyền' },
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết, gỡ video vi phạm quyền riêng tư và bản quyền' },
   },
   {
     slug: 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi',
@@ -826,7 +826,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     related: ['go-bai-boc-phot-sai-su-that-facebook', 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep', 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan', 'xu-ly-tin-don-google'],
-    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ bài lộ thông tin cá nhân, vu khống sai sự thật' },
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết lộ thông tin cá nhân, vu khống sai sự thật' },
   },
   {
     slug: 'go-bai-boc-phot-sai-su-that-facebook',
@@ -916,7 +916,7 @@ export const blogPosts: BlogPost[] = [
       },
     ],
     related: ['bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep', 'bi-boc-phot-xuyen-tac-giu-bang-chung', 'bao-cao-noi-dung-sai-su-that-tren-facebook'],
-    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ bài bóc phốt, vu khống sai sự thật' },
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết bóc phốt, vu khống sai sự thật' },
   },
 
   {

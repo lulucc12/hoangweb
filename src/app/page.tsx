@@ -30,6 +30,12 @@ const caseCards = [
     href: '/services/khoi-phuc-facebook-bi-hack',
   },
   {
+    title: 'Dịch vụ gỡ bài viết bóc phốt, lộ thông tin',
+    subtitle: 'Kiểm tra ca miễn phí, giá công khai, hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+    image: '/dich-vu-go-bai-viet/go-bai-facebook.svg',
+    href: '/dich-vu-go-bai-viet',
+  },
+  {
     title: 'Nội dung bị gỡ nhầm',
     subtitle: 'Hỗ trợ khiếu nại với nền tảng để phục hồi bài viết và uy tín.',
     image: '/card-content-removed.png',
