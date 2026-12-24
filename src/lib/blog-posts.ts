@@ -33,6 +33,293 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-24T09:52:00+07:00',
+    title: 'Bị đăng ảnh nhạy cảm, ảnh riêng tư không đồng ý trên Facebook, TikTok: cách gỡ khẩn cấp và chặn lan truyền',
+    description: 'Ảnh, video riêng tư hoặc nhạy cảm bị đăng không đồng ý trên Facebook, TikTok, Instagram: cách báo cáo đúng cửa để gỡ nhanh, chặn bản sao lan truyền miễn phí qua StopNCII.org, giữ bằng chứng khi bị đe dọa tống tiền và giới hạn thật của từng đường.',
+    excerpt: 'Đây là ca gỡ được rõ nhất trong mọi loại nội dung: nền tảng cấm đăng ảnh riêng tư, nhạy cảm không đồng thuận. Việc cần làm trong giờ đầu là báo cáo đúng cửa và chặn bản sao, không phải nhắn tin van xin người đăng.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/article-images/bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok.svg',
+    keywords: ['bị đăng ảnh nhạy cảm không đồng ý phải làm gì', 'gỡ ảnh riêng tư trên facebook', 'xóa video nhạy cảm tiktok không đồng thuận', 'stopncii chặn ảnh nhạy cảm lan truyền', 'bị đe dọa tung ảnh riêng tư tống tiền'],
+    tags: ['Gỡ bài', 'Quyền riêng tư', 'Facebook', 'TikTok'],
+    intro: [
+      'Bị người khác đăng ảnh, video riêng tư hoặc nhạy cảm mà không có sự đồng ý của bạn là tình huống cần xử lý theo giờ, không theo ngày: mỗi lượt chia sẻ, tải xuống đều làm việc thu hồi khó hơn. Tin tốt là đây thuộc nhóm vi phạm rõ nhất trong chính sách của Meta, TikTok và YouTube, nên hồ sơ báo cáo đúng cửa thường được xử lý nhanh hơn hẳn các ca vu khống, bóc phốt thông thường.',
+      'Bài này hướng dẫn ba việc song song: báo cáo gỡ trên từng nền tảng, chặn bản sao lan truyền sang nền tảng khác bằng công cụ miễn phí, và giữ bằng chứng nếu kèm theo đe dọa, tống tiền. Không cần trả tiền cho người đăng, không cần thuê báo cáo hàng loạt.',
+    ],
+    sections: [
+      {
+        heading: 'Giờ đầu tiên: giữ bằng chứng nhưng đừng phát tán thêm',
+        bullets: [
+          'Chụp màn hình và quay màn hình bài đăng kèm tên tài khoản, đường link, thời gian đăng, số lượt chia sẻ. Lưu file gốc, không chỉnh sửa.',
+          'Lưu toàn bộ tin nhắn đe dọa, đòi tiền, hẹn gặp kèm điều kiện gỡ bài. Đây là bằng chứng cho cả nền tảng lẫn cơ quan chức năng.',
+          'Không gửi ảnh, video đó cho thêm người khác để nhờ xem giúp, kể cả trong nhóm kín: mỗi lần gửi là thêm một bản sao ngoài kiểm soát.',
+          'Không chuyển tiền cho người đe dọa tung ảnh. Trả tiền hiếm khi kết thúc vụ việc, thường chỉ mở đầu cho lần đòi tiếp theo, và bạn mất luôn căn cứ xử lý nếu chưa lưu chứng cứ.',
+        ],
+      },
+      {
+        heading: 'Báo cáo gỡ trên Facebook, Instagram, TikTok, YouTube',
+        bullets: [
+          'Facebook, Instagram: mở bài đăng, chọn Báo cáo, chọn mục liên quan ảnh khỏa thân, hoạt động tình dục hoặc quyền riêng tư tùy giao diện hiển thị. Meta cấm chia sẻ ảnh, video thân mật của người khác khi không có đồng thuận và có form riêng cho nội dung riêng tư bị đăng không phép.',
+          'TikTok: nhấn giữ video hoặc chọn Chia sẻ rồi Báo cáo, chọn mục an toàn, quấy rối hoặc nội dung nhạy cảm không đồng thuận. Ghi rõ trong mô tả: bạn là người trong video và không đồng ý đăng.',
+          'YouTube: báo cáo video theo chính sách quyền riêng tư, kèm thời điểm xuất hiện hình ảnh của bạn trong video để đội duyệt tìm đúng đoạn.',
+          'Bài đã bị gỡ nhưng bản sao xuất hiện lại ở tài khoản khác: báo cáo từng link mới, dẫn kèm mã hồ sơ hoặc thông báo gỡ của lần trước để nền tảng thấy đây là nội dung tái đăng.',
+        ],
+      },
+      {
+        heading: 'Chặn lan truyền miễn phí qua StopNCII.org',
+        paragraphs: [
+          'StopNCII.org là công cụ miễn phí do tổ chức SWGfL vận hành cùng các nền tảng lớn như Facebook, Instagram, TikTok. Bạn tạo dấu vân tay số (hash) của ảnh, video ngay trên thiết bị của mình; ảnh gốc không bị tải lên máy chủ. Các nền tảng tham gia dùng dấu vân tay đó để phát hiện và chặn bản sao khi có người cố đăng.',
+          'Công cụ này hiệu quả nhất khi dùng sớm, kể cả khi ảnh mới bị đe dọa tung chứ chưa xuất hiện công khai. Giới hạn thật: chỉ chặn được trên các nền tảng tham gia chương trình, không xóa được file đã nằm trong máy người khác, và không thay thế báo cáo gỡ từng bài đang hiển thị.',
+        ],
+      },
+      {
+        heading: 'Khi kèm đe dọa, tống tiền hoặc người đăng là người quen',
+        bullets: [
+          'Đe dọa tung ảnh để đòi tiền, ép quan hệ, ép quay lại: lưu chứng cứ rồi trình báo cơ quan công an nơi cư trú. Đây là hành vi có dấu hiệu cưỡng đoạt tài sản, không còn là tranh chấp riêng tư thông thường.',
+          'Người đăng là người yêu cũ, bạn bè, đồng nghiệp: vẫn đi đường báo cáo nền tảng trước. Nhắn tin yêu cầu gỡ chỉ nên làm sau khi đã giữ bằng chứng, bằng văn bản ngắn gọn, không tranh cãi dài.',
+          'Ảnh của người dưới 18 tuổi: báo cáo ngay theo mục an toàn trẻ em của nền tảng và trình báo cơ quan chức năng; các nền tảng xử lý nhóm này ở mức ưu tiên cao nhất.',
+          'Pháp luật Việt Nam bảo vệ bí mật đời tư, danh dự, nhân phẩm; đăng tải hình ảnh riêng tư của người khác không đồng ý có thể bị xử phạt hành chính, buộc gỡ bỏ, trường hợp nghiêm trọng bị xem xét trách nhiệm hình sự. Vụ việc cụ thể nên có tư vấn pháp lý riêng.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ hỗ trợ gỡ ảnh riêng tư của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Gửi link bài qua Zalo 0877852153, Crisis Shield xác nhận đường gỡ, thời gian dự kiến và giá trước khi bạn quyết định. Bạn không phải gửi ảnh nhạy cảm gốc cho Crisis Shield; chỉ cần link bài đăng và thông tin chứng minh bạn là người bị ảnh hưởng khi nền tảng yêu cầu.',
+          'Gỡ một bài Facebook hoặc TikTok thuộc nhóm này: 1.990.000đ; video YouTube: 2.490.000–3.490.000đ tùy độ phức tạp; gỡ kết quả tìm kiếm Google dẫn tới nội dung: 1.490.000đ/URL. Từ bài thứ hai cùng vụ giảm 30%.',
+          'Điều kiện: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi bài đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Hồ sơ nộp trong 24 giờ kể từ khi đủ thông tin, cập nhật mỗi 48 giờ. Crisis Shield chỉ đi đường báo cáo chính thức, không hack tài khoản người đăng, không báo cáo spam.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Ảnh đã bị tải xuống và gửi qua Zalo, Messenger thì sao? Nội dung trong tin nhắn riêng tư vẫn báo cáo được trong ứng dụng; đồng thời dùng StopNCII.org để chặn đăng công khai lại trên các nền tảng tham gia.',
+          'Người đăng dùng tài khoản ảo, không biết là ai, có gỡ được không? Được. Báo cáo gỡ xét nội dung vi phạm, không cần biết danh tính người đăng. Danh tính chỉ cần khi bạn muốn xử lý pháp lý tiếp.',
+          'Bao lâu thì gỡ xong? Ca ảnh riêng tư không đồng thuận thường được nền tảng ưu tiên, nhiều ca xử lý trong 24–72 giờ, nhưng thời gian cuối cùng do nền tảng quyết định. Crisis Shield cam kết nộp hồ sơ trong 24 giờ và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+        ],
+      },
+    ],
+    related: ['go-bai-boc-phot-sai-su-that-facebook', 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep', 'bi-boc-phot-xuyen-tac-giu-bang-chung'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ bài, gỡ ảnh riêng tư đăng không đồng ý' },
+  },
+
+  {
+    slug: 'xoa-thong-tin-ca-nhan-khoi-ket-qua-tim-kiem-google-so-dien-thoai-cccd',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-24T09:56:00+07:00',
+    title: 'Cách xóa số điện thoại, CCCD, địa chỉ khỏi kết quả tìm kiếm Google',
+    description: 'Thông tin cá nhân như số điện thoại, số CCCD, địa chỉ nhà, tài khoản ngân hàng xuất hiện khi tìm tên trên Google: phân biệt gỡ kết quả tìm kiếm với xóa trang gốc, điều kiện Google chấp nhận, cách nộp yêu cầu và giới hạn thật.',
+    excerpt: 'Google không phải nơi đăng thông tin của bạn, Google chỉ lập chỉ mục trang của người khác. Muốn sạch hẳn phải xử lý hai lớp: gỡ kết quả tìm kiếm và gỡ nội dung ở trang gốc.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/article-images/xoa-thong-tin-ca-nhan-khoi-ket-qua-tim-kiem-google-so-dien-thoai-cccd.svg',
+    keywords: ['xóa thông tin cá nhân khỏi google', 'gỡ số điện thoại khỏi kết quả tìm kiếm google', 'xóa cccd trên google', 'yêu cầu google gỡ thông tin cá nhân', 'dịch vụ gỡ kết quả google giá'],
+    tags: ['Gỡ bài', 'Google', 'Quyền riêng tư'],
+    intro: [
+      'Tìm tên mình trên Google thấy hiện số điện thoại, số CCCD, địa chỉ nhà, ảnh giấy tờ từ một trang web lạ, một diễn đàn cũ hoặc bài đăng mạng xã hội: đây là tình huống ngày càng phổ biến và là cửa ngõ cho lừa đảo, quấy rối, giả danh vay tiền. Nhiều người gửi yêu cầu cho Google rồi thất vọng vì bị từ chối, hoặc gỡ được kết quả nhưng vài tuần sau thông tin lại hiện ở trang khác.',
+      'Nguyên nhân nằm ở chỗ chưa phân biệt hai lớp: kết quả tìm kiếm của Google và trang gốc chứa thông tin. Bài này hướng dẫn xử lý cả hai lớp theo đúng điều kiện Google công bố, nói rõ ca nào Google gỡ, ca nào không.',
+    ],
+    sections: [
+      {
+        heading: 'Hiểu đúng: gỡ kết quả tìm kiếm khác xóa trang gốc',
+        bullets: [
+          'Gỡ kết quả tìm kiếm: Google ngừng hiển thị đường link đó khi tìm theo tên hoặc từ khóa liên quan. Trang gốc vẫn tồn tại, ai có link trực tiếp vẫn mở được.',
+          'Xóa trang gốc: chủ trang web, diễn đàn, nền tảng mạng xã hội gỡ nội dung. Khi trang gốc mất, kết quả Google tự biến mất sau khi Google quét lại.',
+          'Làm bền vững là làm cả hai: nộp yêu cầu Google để cắt hiển thị nhanh, đồng thời khiếu nại trang gốc để xóa tận nơi chứa thông tin.',
+          'Ảnh chụp màn hình kết quả tìm kiếm, đường link trang gốc và vị trí thông tin xuất hiện là bộ hồ sơ cần giữ ngay từ đầu cho cả hai lớp.',
+        ],
+      },
+      {
+        heading: 'Thông tin nào Google chấp nhận gỡ',
+        bullets: [
+          'Nhóm gỡ rõ: số điện thoại, địa chỉ email cá nhân, địa chỉ nhà, số CCCD, hộ chiếu, giấy phép lái xe, tài khoản ngân hàng, thẻ tín dụng, thông tin y tế, chữ ký, ảnh giấy tờ tùy thân.',
+          'Ảnh, video riêng tư hoặc nhạy cảm đăng không đồng thuận và nội dung khiêu dâm giả mạo bằng AI (deepfake) cũng có cửa yêu cầu riêng của Google.',
+          'Nhóm thường bị từ chối: thông tin bạn tự công khai trên trang của chính mình, thông tin thuộc hồ sơ công khai của cơ quan nhà nước, nội dung báo chí, thông tin doanh nghiệp công khai như số hotline, địa chỉ cửa hàng.',
+          'Đánh giá xấu, bài viết tiêu cực nhưng không chứa thông tin cá nhân thuộc nhóm trên: Google không gỡ theo cửa quyền riêng tư. Hướng xử lý là khiếu nại trang gốc hoặc giảm hiển thị bằng nội dung tốt.',
+        ],
+      },
+      {
+        heading: 'Các bước nộp yêu cầu cho Google',
+        bullets: [
+          'Bước 1: lập danh sách từng URL chứa thông tin, ghi rõ thông tin nào xuất hiện ở đâu trong trang. Mỗi yêu cầu nên gắn với URL cụ thể, không gửi chung chung tên của bạn.',
+          'Bước 2: vào biểu mẫu yêu cầu gỡ thông tin cá nhân của Google, chọn đúng loại thông tin, dán URL, mô tả vị trí thông tin và xác nhận bạn là người bị ảnh hưởng hoặc đại diện hợp pháp.',
+          'Bước 3: theo dõi email phản hồi. Google có thể yêu cầu bổ sung bằng chứng hoặc từ chối kèm lý do; bị từ chối thì đọc kỹ lý do để sửa hồ sơ, thay vì gửi lại y nguyên.',
+          'Bước 4: song song gửi yêu cầu gỡ tới trang gốc: biểu mẫu liên hệ, email quản trị, hoặc báo cáo quyền riêng tư nếu là Facebook, TikTok, YouTube. Trang gốc gỡ xong mà kết quả cũ còn hiển thị thì dùng công cụ làm mới nội dung đã lỗi thời của Google.',
+        ],
+      },
+      {
+        heading: 'Lỗi khiến yêu cầu bị từ chối hoặc thông tin quay lại',
+        bullets: [
+          'Chỉ gỡ Google, bỏ qua trang gốc: trang gốc còn đó, kết quả có thể quay lại hoặc lan sang trang sao chép khác.',
+          'Gửi yêu cầu cho thông tin không thuộc nhóm Google gỡ, như bài báo, đánh giá tiêu cực: bị từ chối và mất thời gian trong lúc thông tin thật cần gỡ vẫn hiển thị.',
+          'Khai không khớp: URL không chứa thông tin như mô tả, hoặc người gửi không chứng minh được liên quan tới thông tin. Hồ sơ phải khớp từng chi tiết.',
+          'Đăng lại thông tin của chính mình ở nơi khác trong lúc đang gỡ: số điện thoại, ảnh giấy tờ vẫn công khai trên trang cá nhân thì gỡ ở Google không còn ý nghĩa.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ gỡ kết quả Google của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Gửi các URL qua Zalo 0877852153, Crisis Shield kiểm tra từng link thuộc nhóm Google gỡ được hay phải xử lý trang gốc trước, báo thẳng ca nào không có căn cứ để bạn khỏi tốn tiền.',
+          'Gỡ một URL khỏi kết quả tìm kiếm Google chứa thông tin cá nhân: 1.490.000đ/URL, từ URL thứ hai cùng vụ giảm 30%. Nếu cần gỡ cả bài gốc trên Facebook, TikTok: 1.990.000–2.990.000đ/bài; video YouTube: 2.490.000–3.490.000đ.',
+          'Điều kiện: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi kết quả đã gỡ và bạn kiểm tra xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Hồ sơ nộp trong 24 giờ kể từ khi đủ thông tin, cập nhật mỗi 48 giờ.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Gỡ xong người khác còn tìm thấy thông tin không? Kết quả bị gỡ sẽ không hiển thị trong tìm kiếm Google theo các truy vấn liên quan. Trang gốc nếu chưa xóa vẫn mở được bằng link trực tiếp, nên luôn xử lý cả trang gốc.',
+          'Thông tin nằm trên trang web nước ngoài, không liên lạc được chủ trang? Vẫn nộp yêu cầu Google được vì Google xét loại thông tin, không phụ thuộc chủ trang hợp tác hay không.',
+          'Bao lâu Google phản hồi? Thường từ vài ngày tới vài tuần tùy loại thông tin và độ rõ của hồ sơ. Crisis Shield cam kết nộp hồ sơ trong 24 giờ, kháng nghị khi bị từ chối và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+        ],
+      },
+    ],
+    related: ['bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'go-bai-boc-phot-sai-su-that-facebook', 'xu-ly-tin-don-google', 'bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ thông tin cá nhân khỏi Google' },
+  },
+
+  {
+    slug: 'meta-verified-co-mo-khoa-facebook-dinh-chi-180-ngay-duoc-khong',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-24T10:00:00+07:00',
+    title: 'Đăng ký Meta Verified có mở khóa Facebook bị đình chỉ 180 ngày được không?',
+    description: 'Nhiều người được khuyên mua Meta Verified để chat với nhân viên Meta mở khóa tài khoản đình chỉ 180 ngày. Sự thật: Meta Verified là gói thuê bao xác minh danh tính và hỗ trợ, không phải vé ưu tiên hủy quyết định đình chỉ. Cách dùng kênh hỗ trợ đúng và lỗi mất tiền oan.',
+    excerpt: 'Meta Verified cho bạn kênh chat hỗ trợ thật, nhưng nhân viên hỗ trợ không hủy được quyết định đình chỉ thay cho quy trình kháng nghị. Mua gói với kỳ vọng sai là mất tiền mà tài khoản vẫn khóa.',
+    category: 'Khôi phục tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/meta-verified-co-mo-khoa-facebook-dinh-chi-180-ngay-duoc-khong.svg',
+    keywords: ['meta verified mở khóa facebook 180 ngày', 'mua tích xanh có mở khóa tài khoản bị đình chỉ không', 'chat hỗ trợ meta verified khôi phục tài khoản', 'facebook đình chỉ 180 ngày kháng nghị ở đâu', 'dịch vụ mở khóa facebook 180 ngày'],
+    tags: ['Đình chỉ 180 ngày', 'Meta Verified', 'Kháng nghị'],
+    intro: [
+      'Tài khoản Facebook bị đình chỉ 180 ngày, vào các hội nhóm hỏi cách mở, câu trả lời xuất hiện nhiều nhất là: mua Meta Verified rồi chat với nhân viên Meta nhờ mở. Lời khuyên này nửa đúng nửa sai, và phần sai khiến không ít người mất tiền thuê bao nhiều tháng mà tài khoản vẫn nguyên trạng thái đình chỉ.',
+      'Bài này tách rõ Meta Verified làm được gì, không làm được gì với ca đình chỉ 180 ngày, khi nào kênh hỗ trợ của gói này thật sự có ích, và đường kháng nghị chính thức vẫn phải đi song song ra sao.',
+    ],
+    sections: [
+      {
+        heading: 'Meta Verified là gì, và không phải là gì',
+        bullets: [
+          'Meta Verified là gói thuê bao trả phí hằng tháng gồm huy hiệu xác minh, bảo vệ chống mạo danh, một số tính năng độc quyền và quyền tiếp cận hỗ trợ của Meta, tùy gói và khu vực.',
+          'Gói này không phải bảo hiểm tài khoản: đăng ký Meta Verified không ngăn tài khoản bị đình chỉ khi vi phạm, và không tự động hủy quyết định đình chỉ đã ban hành.',
+          'Nhân viên hỗ trợ qua kênh Meta Verified có thể hướng dẫn, kiểm tra trạng thái, chuyển hồ sơ tới bộ phận liên quan trong một số trường hợp, nhưng quyết định đình chỉ thuộc quy trình xét duyệt, kháng nghị của Meta.',
+          'Tài khoản đang bị đình chỉ thường không đăng nhập được để đăng ký gói trên chính tài khoản đó. Mua gói trên tài khoản khác rồi nhờ hỗ trợ cho tài khoản bị khóa là cách nhiều người thử, kết quả phụ thuộc từng ca và không có cam kết nào từ Meta.',
+        ],
+      },
+      {
+        heading: 'Khi nào kênh hỗ trợ Meta Verified có ích thật',
+        bullets: [
+          'Tài khoản bị hack, bị chiếm quyền, cần hướng dẫn khôi phục và bảo vệ chống mạo danh sau khi lấy lại: kênh hỗ trợ giúp đi đúng quy trình, tránh link giả mạo.',
+          'Fanpage, tài khoản kinh doanh bị mạo danh, cần báo cáo và xác minh chủ sở hữu: huy hiệu xác minh và kênh hỗ trợ rút ngắn thời gian xử lý.',
+          'Vấn đề kỹ thuật, thanh toán quảng cáo, tính năng bị lỗi mà biểu mẫu tự động không giải quyết được: chat với người thật hiệu quả hơn gửi form lặp lại.',
+          'Ca đình chỉ 180 ngày đã kháng nghị đúng quy trình nhưng trạng thái treo bất thường, thông báo mâu thuẫn nhau: kênh hỗ trợ có thể giúp kiểm tra và ghi nhận vụ việc, dù không thay thế quyết định xét duyệt.',
+        ],
+      },
+      {
+        heading: 'Đường chính thức cho ca đình chỉ 180 ngày vẫn là kháng nghị',
+        bullets: [
+          'Đăng nhập theo hướng dẫn trên màn hình đình chỉ, hoàn thành các bước xác minh Meta yêu cầu như giấy tờ tùy thân, video selfie, xác nhận thông tin tài khoản, trong thời hạn 180 ngày.',
+          'Giấy tờ phải khớp tên, ngày sinh trên tài khoản; ảnh giấy tờ rõ bốn góc, không mờ, không cắt; video selfie quay đúng người, đủ sáng. Đây là điểm quyết định phần lớn ca thành hay bại.',
+          'Đã gửi kháng nghị thì chờ kết quả trong mục trạng thái tài khoản, không gửi lặp nhiều lần, không đăng nhập lung tung trên thiết bị, mạng lạ làm hồ sơ bị đánh dấu bất thường.',
+          'Kháng nghị bị từ chối hoặc quá hạn 180 ngày: đọc kỹ thông báo cuối cùng để biết còn cửa nào không, thay vì mua thêm gói thuê bao với kỳ vọng nhân viên hỗ trợ sẽ lật quyết định.',
+        ],
+      },
+      {
+        heading: 'Lỗi mất tiền oan quanh Meta Verified và mở khóa',
+        bullets: [
+          'Thuê dịch vụ hứa mua Meta Verified hộ rồi mở khóa chắc chắn trong vài giờ: không ai ngoài Meta quyết định được, lời hứa chắc chắn là dấu hiệu lừa đảo.',
+          'Đăng nhập tài khoản vào trang web lạ tự xưng cổng hỗ trợ Meta Verified, cổng kháng nghị ưu tiên: đây là cách mất luôn tài khoản và thông tin thanh toán.',
+          'Mua gói trên tài khoản phụ, chat hỗ trợ nhiều lần cùng một nội dung sau khi đã có quyết định từ chối cuối cùng: tốn phí thuê bao mà trạng thái không đổi.',
+          'Bỏ qua thời hạn kháng nghị 180 ngày vì chờ kênh hỗ trợ trả lời: hết hạn là mất cửa chính thức, không gói thuê bao nào khôi phục lại thời hạn đó.',
+        ],
+      },
+      {
+        heading: 'Crisis Shield hỗ trợ ca đình chỉ 180 ngày thế nào',
+        paragraphs: [
+          'Kiểm tra tình trạng ca: miễn phí qua Zalo 0877852153. Gửi ảnh chụp màn hình thông báo đình chỉ (che thông tin nhạy cảm), Crisis Shield phân loại ca còn kháng nghị được không, giấy tờ của bạn có khớp không, bước nào dễ bị từ chối nhất. Giá dịch vụ báo riêng qua tin nhắn theo từng ca, không thu tiền khi ca đã hết cửa chính thức.',
+          'Crisis Shield không yêu cầu mật khẩu, mã xác thực của bạn, không đăng nhập hộ, không hứa mở khóa 100%. Việc làm được là chuẩn bị hồ sơ kháng nghị đúng ngay từ đầu, vì mỗi lần bị từ chối đều làm ca sau khó hơn.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Tôi đã có Meta Verified rồi mới bị đình chỉ, có được ưu tiên xét kháng nghị không? Meta không công bố ưu tiên xét duyệt đình chỉ theo gói thuê bao. Bạn vẫn kháng nghị theo quy trình chung, kênh hỗ trợ chỉ giúp kiểm tra trạng thái và hướng dẫn.',
+          'Nhờ người có Meta Verified chat hỗ trợ mở khóa hộ được không? Nhân viên hỗ trợ thường chỉ xử lý vấn đề của chính tài khoản thuê bao. Nhờ hộ dễ bị từ chối và lộ thông tin tài khoản của bạn cho người lạ.',
+          'Vậy có nên mua Meta Verified không? Nên nếu bạn cần huy hiệu xác minh, chống mạo danh và kênh hỗ trợ cho công việc, kinh doanh. Không nên mua chỉ với mục đích mở khóa đình chỉ 180 ngày.',
+        ],
+      },
+    ],
+    related: ['khoi-phuc-tai-khoan-facebook-bi-khoa', 'facebook-dinh-chi-180-ngay-khang-nghi', 'khang-nghi-facebook-bi-tu-choi-con-duong-nao', 'giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị đình chỉ 180 ngày' },
+  },
+
+  {
+    slug: 'an-do-trieu-tap-meta-giai-trinh-544-trieu-noi-dung-bi-han-che-facebook-instagram',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-24T09:05:00+07:00',
+    sourceLabel: 'ThePrint ngày 22/12/2026 và The Tribune ngày 23/12/2026, dẫn thông báo của Bộ Điện tử và Công nghệ thông tin Ấn Độ (MeitY) cùng số liệu minh bạch của Meta',
+    sourceUrl: 'https://theprint.in/tech/meta-gets-the-message-meity-issues-summons-over-5-44-mn-facebook-instagram-takedowns/3133514/',
+    title: 'Ấn Độ triệu tập Meta giải trình 5,44 triệu nội dung bị hạn chế trên Facebook, Instagram: con số tăng hơn 130 lần trong sáu tháng nói lên điều gì?',
+    description: 'Ngày 22/12/2026, Bộ Điện tử và Công nghệ thông tin Ấn Độ (MeitY) thông báo đã triệu tập đại diện Meta để giải trình việc gỡ và chặn bài viết trên Facebook, Instagram, theo ThePrint và The Tribune. Số liệu minh bạch của Meta cho thấy khoảng 5,44 triệu mục nội dung bị hạn quyền truy cập tại Ấn Độ trong nửa đầu năm 2026 theo luật Ấn Độ, so với 41.357 mục trong sáu tháng trước đó. Meta dẫn nghĩa vụ theo quy định Công nghệ thông tin sửa đổi, gồm việc chặn cả các bản sao giống hệt của nội dung đã bị gỡ; trong khi đó phần lớn con số không gắn với lệnh của một cơ quan cụ thể nào được nêu tên. Bài ghi đúng thông tin đã công bố, tách riêng phân tích Crisis Shield về bài học cho người dùng Việt Nam khi bài viết, Fanpage bị gỡ hoặc hạn chế hàng loạt bởi hệ thống tự động.',
+    excerpt: '5,44 triệu không đồng nghĩa 5,44 triệu bài sai: đó là số mục bị hạn chế theo luật Ấn Độ trong sáu tháng, phần lớn không gắn với lệnh của một cơ quan được nêu tên. Khi hệ thống tự động quét bản sao, một quyết định gỡ có thể nhân lên rất nhanh.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/an-do-trieu-tap-meta-giai-trinh-544-trieu-noi-dung-bi-han-che-facebook-instagram.svg',
+    keywords: ['meta gỡ bài facebook hàng loạt kháng nghị', 'facebook gỡ bài viết vi phạm tiêu chuẩn cộng đồng oan', 'instagram bị gỡ bài hạn chế nội dung', 'meta minh bạch gỡ nội dung 5,44 triệu ấn độ', 'fanpage bị gỡ bài hàng loạt phải làm gì'],
+    tags: ['Chính sách Meta', 'Gỡ bài', 'Kháng nghị'],
+    intro: [
+      'Ngày 22/12/2026, Bộ Điện tử và Công nghệ thông tin Ấn Độ (MeitY) thông báo trên mạng xã hội rằng cơ quan này đã ghi nhận việc gỡ và chặn các bài viết của Meta trên Instagram và Facebook, đồng thời triệu tập đại diện Meta tới giải trình về các quyết định gỡ, chặn đó. ThePrint đăng tin cùng ngày 22/12/2026, The Tribune đăng ngày 23/12/2026; cả hai đều dẫn số liệu minh bạch do chính Meta công bố.',
+      'Con số khiến vụ việc được chú ý nằm ở tốc độ tăng: khoảng 5,44 triệu mục nội dung bị hạn chế quyền truy cập tại Ấn Độ trong sáu tháng đầu năm 2026, so với 41.357 mục trong sáu tháng liền trước, tức tăng hơn 130 lần. Bài viết dưới đây ghi lại đúng thông tin các nguồn đã công bố, phân biệt rõ đâu là số liệu của Meta, đâu là lập luận của cơ quan quản lý Ấn Độ, rồi tách riêng phần phân tích của Crisis Shield: người dùng và chủ Fanpage tại Việt Nam rút ra được gì khi bài viết bị gỡ, bị hạn chế mà thông báo nhận được rất ngắn.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: triệu tập ngày 22/12/2026, số liệu nửa đầu năm 2026',
+        bullets: [
+          'MeitY thông báo đã ghi nhận việc gỡ, chặn bài viết trên Instagram và Facebook và triệu tập đại diện Meta để giải trình, theo ThePrint ngày 22/12/2026 và The Tribune ngày 23/12/2026. Các nguồn không nêu cụ thể những bài viết, tài khoản nào là nguyên nhân trực tiếp của lần triệu tập này.',
+          'Theo số liệu minh bạch của Meta được hai tờ báo dẫn lại, từ tháng 1 đến tháng 6/2026 Meta đã hạn chế khoảng 5,44 triệu mục nội dung tại Ấn Độ theo luật Ấn Độ, so với 41.357 mục trong sáu tháng trước đó và khoảng 28.000 mục cùng kỳ năm trước. ThePrint cho biết chỉ Indonesia ghi nhận con số cao hơn Ấn Độ trong kỳ này.',
+          'Các nhóm nội dung bị hạn chế được The Tribune liệt kê gồm nội dung liên quan trò chơi trực tuyến, nội dung tạo bằng công nghệ tổng hợp mô tả nhân vật nổi bật, nội dung đe dọa chủ quyền và toàn vẹn lãnh thổ Ấn Độ, quấy rối trên cơ sở giới và nội dung kích động thù địch giữa các nhóm.',
+          'Meta dẫn nghĩa vụ theo quy định Công nghệ thông tin (IT Rules) sửa đổi của Ấn Độ để giải thích việc tăng mạnh: quy định sửa đổi được ban hành ngày 10/2/2026, có hiệu lực ngày 20/2/2026, rút thời hạn xử lý yêu cầu gỡ nội dung của chính phủ từ 36 giờ xuống 3 giờ, đồng thời yêu cầu nền tảng dùng công cụ tìm và chặn các bản sao của nội dung đã bị gỡ theo quy định.',
+          'Phần gắn với một cơ quan cụ thể chỉ chiếm tỷ lệ nhỏ: Meta ghi nhận hơn 7.500 mục theo yêu cầu của MeitY và Bộ Thông tin và Phát thanh theo Điều 69A Luật Công nghệ thông tin, hơn 16.000 mục theo cơ quan thực thi pháp luật và tòa án, theo ThePrint. Một quan chức MeitY từng nói với Hindustan Times ngày 30/10/2026 rằng bộ không gửi các yêu cầu gỡ này và đề nghị hỏi Meta.',
+          'Ngày 30/11/2026, MeitY đã yêu cầu các nền tảng thông báo cho người dùng khi nội dung bị gỡ theo chỉ đạo của chính phủ. Trước đó, ngày 10/10/2026, bộ cũng có văn bản yêu cầu Meta rà soát nội dung được đề xuất và không hạn chế thảo luận khi không cần thiết.',
+        ],
+      },
+      {
+        heading: 'Vì sao một quyết định gỡ có thể nhân thành hàng loạt',
+        paragraphs: [
+          'Điểm kỹ thuật quan trọng nhất trong vụ việc không nằm ở con số 5,44 triệu, mà ở cơ chế chặn bản sao. Theo ThePrint, quy định sửa đổi buộc nền tảng hạn chế nội dung mà không cần chờ yêu cầu riêng cho từng mục, bao gồm cả các bản sao giống hệt của nội dung đã bị chặn trước đó; trước tháng 2/2026, nền tảng chỉ phải nỗ lực làm việc này. Khi một nội dung gốc bị xác định phải gỡ, hệ thống tự động quét toàn bộ nền tảng để tìm và chặn mọi bản sao, nên một quyết định ban đầu đúng hay sai đều được nhân lên theo cùng một hướng, với tốc độ máy chứ không phải tốc độ con người xem xét từng bài.',
+          'Crisis Shield phân tích: đây cũng là cơ chế người dùng Việt Nam thường gặp dưới dạng khác, dù khung pháp lý không giống Ấn Độ. Một video, hình ảnh hoặc đoạn văn bản bị hệ thống gắn cờ, các bài đăng lại cùng nội dung trên Fanpage khác, nhóm khác, thậm chí bài chia sẻ lại của chính chủ tài khoản đều có thể bị xử lý nối tiếp. Chủ Fanpage thường chỉ nhìn thấy kết quả cuối cùng là nhiều bài biến mất cùng lúc, thông báo ngắn, không rõ bài gốc nào là điểm bắt đầu. Hiểu cơ chế bản sao giúp đặt đúng câu hỏi khi kháng nghị: không chỉ hỏi vì sao bài này bị gỡ, mà hỏi quyết định gốc dựa trên nội dung nào, thuộc nhóm vi phạm nào và các bài còn lại bị xử lý vì giống bài gốc hay vì lỗi riêng.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: ba bài học cho người dùng Việt Nam',
+        paragraphs: [
+          'Bài học thứ nhất là phân biệt ba loại quyết định thường bị trộn làm một. Nội dung bị gỡ vì vi phạm tiêu chuẩn cộng đồng của Meta, nội dung bị hạn chế theo yêu cầu pháp lý tại một quốc gia và tài khoản bị đình chỉ, vô hiệu hóa là ba việc khác nhau, đi theo ba kênh khiếu nại khác nhau. Vụ việc tại Ấn Độ thuộc nhóm thứ hai ở quy mô lớn, nhưng tranh cãi quanh nó lại cho thấy ngay cả cơ quan quản lý cũng yêu cầu nền tảng giải thích rõ căn cứ, thông báo cho người dùng và có cơ chế khiếu nại. Người dùng Việt Nam khi nhận thông báo gỡ bài cần đọc kỹ thông báo ghi căn cứ nào, phạm vi hạn chế ở đâu, còn nút yêu cầu xem xét lại hay không, thay vì gửi kháng nghị chung chung cho mọi trường hợp.',
+          'Bài học thứ hai là hồ sơ chứng cứ quyết định chất lượng kháng nghị. Khi hệ thống tự động xử lý hàng loạt, phía người dùng càng cần giữ lại bản gốc nội dung, thời gian đăng, ngữ cảnh đăng, giấy phép hoặc quyền sử dụng hình ảnh, video, âm thanh nếu có, cùng ảnh chụp thông báo của Meta. ThePrint ghi nhận Meta từng phản đối một đơn kiện tại Ấn Độ với lý do bên kiện chưa dùng cơ chế khiếu nại theo quy định; dù bối cảnh pháp lý khác Việt Nam, nguyên tắc chung vẫn đúng: đi qua kênh khiếu nại chính thức trước, trình bày có chứng cứ, mới tạo được hồ sơ để xét lại. Kháng nghị chỉ ghi bài tôi không vi phạm, không kèm nội dung gốc và ngữ cảnh, gần như không cho người xét duyệt thêm thông tin nào ngoài quyết định của hệ thống.',
+          'Bài học thứ ba là không suy diễn từ quy mô. Con số 5,44 triệu cho thấy mức độ tự động hóa và phạm vi áp dụng quy định tại Ấn Độ, không chứng minh mọi mục bị hạn chế đều sai, cũng không chứng minh mọi mục đều đúng. Tương tự, một Fanpage bị gỡ nhiều bài cùng lúc không tự nó chứng minh bị đối thủ chơi xấu hay bị Meta nhắm vào; trước hết cần kiểm tra xem các bài có dùng chung một video, hình ảnh, đường dẫn hay đoạn văn bản đã bị gắn cờ hay không. Loại trừ được nguyên nhân bản sao rồi mới tính tới các nguyên nhân khác, thứ tự này giúp tránh tốn tiền vào những dịch vụ hứa hẹn xử lý mà không hề nhìn vào nội dung gốc.',
+        ],
+      },
+      {
+        heading: 'Khi bài viết, Fanpage bị gỡ hoặc hạn chế: việc cần làm',
+        bullets: [
+          'Chụp và lưu toàn bộ thông báo của Meta: tên bài, thời gian, căn cứ vi phạm được ghi, phạm vi hạn chế và hạn gửi yêu cầu xem xét lại nếu có; lưu cả bản gốc nội dung trước khi chỉnh sửa hay đăng lại.',
+          'Kiểm tra các bài bị xử lý có dùng chung video, hình ảnh, âm thanh, đường dẫn hoặc đoạn văn bản nào không; nếu có, xác định bài gốc đăng sớm nhất và tập trung kháng nghị vào quyết định gốc trước.',
+          'Gửi yêu cầu xem xét lại qua đúng kênh hiển thị trong thông báo hoặc trong phần trạng thái tài khoản, trạng thái Fanpage; trình bày ngắn gọn ngữ cảnh, quyền sử dụng nội dung và đính kèm chứng cứ khi kênh cho phép.',
+          'Không đăng lại nguyên văn nội dung đang tranh chấp lên nhiều Fanpage, nhóm trong lúc chờ xét lại, vì bản sao mới có thể bị hệ thống chặn tiếp và làm hồ sơ tài khoản xấu thêm.',
+          'Nếu bị đình chỉ 180 ngày, vô hiệu hóa tài khoản hoặc mất quyền quản trị Fanpage, BM đi kèm, xử lý theo đúng từng nhóm việc thay vì gộp chung một kháng nghị; mỗi nhóm có kênh và giấy tờ riêng.',
+          'Cảnh giác với dịch vụ hứa khôi phục bài, mở hạn chế trong vài giờ bằng cách đòi mật khẩu, mã xác thực hai yếu tố hoặc quyền quản trị Fanpage; kênh chính thức của Meta không yêu cầu các thông tin này qua tin nhắn cá nhân.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Vụ việc này diễn ra tại Ấn Độ, theo khung quy định Công nghệ thông tin của Ấn Độ; bài viết không khẳng định quy định tương tự đang áp dụng tại Việt Nam và không dùng con số của Ấn Độ để kết luận về bất kỳ tài khoản, Fanpage cụ thể nào tại Việt Nam. Tính đến các nguồn đã công bố ngày 22 và 23/12/2026, MeitY chưa nêu cụ thể bài viết hay tài khoản nào dẫn tới lần triệu tập, Meta chưa công bố phản hồi chính thức riêng về lần triệu tập này trong các nguồn được dẫn, và kết quả buổi giải trình chưa được công bố. Điều rút ra được một cách chắc chắn chỉ gồm cơ chế: khi nền tảng buộc phải chặn cả bản sao bằng hệ thống tự động, quy mô xử lý tăng rất nhanh và yêu cầu minh bạch, thông báo, khiếu nại trở thành điểm tranh cãi chính.',
+          'Nếu bài viết, Fanpage của bạn bị gỡ, bị hạn chế hàng loạt, tài khoản bị đình chỉ 180 ngày hoặc vô hiệu hóa, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem thông báo của Meta, nội dung gốc và kênh khiếu nại chính thức còn dùng được, rõ ràng trước khi bắt đầu. Crisis Shield chỉ làm việc qua kênh báo cáo, kháng nghị chính thức, không hứa khôi phục mọi nội dung và không nhận trường hợp nội dung thật sự vi phạm pháp luật hoặc tiêu chuẩn cộng đồng.',
+        ],
+      },
+    ],
+    related: ['khang-nghi-facebook-bi-tu-choi-con-duong-nao', 'bao-cao-noi-dung-sai-su-that-tren-facebook', 'khoi-phuc-tai-khoan-facebook-bi-khoa'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook bị vô hiệu hóa, đình chỉ' },
+  },
+
+  {
     slug: 'meta-canh-bao-cap-nhat-iphone-ipad-ma-doc-ios-cu-facebook-instagram',
     kind: 'tin-tuc',
     publishedAt: '2026-12-24T04:05:00+07:00',

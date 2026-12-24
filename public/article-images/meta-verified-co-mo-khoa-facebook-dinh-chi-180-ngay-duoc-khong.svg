@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Meta Verified có mở khóa 180 ngày không">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1033"/><stop offset=".6" stop-color="#3b1d6e"/><stop offset="1" stop-color="#6d28d9"/></linearGradient><pattern id="p" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern></defs>
+<rect width="1200" height="675" fill="url(#g)"/><rect width="1200" height="675" fill="url(#p)"/>
+<circle cx="1090" cy="80" r="150" fill="#fbbf24" opacity=".18"/>
+<g transform="translate(880 150)"><path d="M120 0 L210 40 V130 C210 220 165 285 120 310 C75 285 30 220 30 130 V40 Z" fill="#2a1454" stroke="#fbbf24" stroke-width="7"/><path d="M78 150 L110 182 L168 112" fill="none" stroke="#fbbf24" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><text x="120" y="368" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="800" fill="#fde68a">180 NGÀY?</text></g>
+<text x="70" y="200" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#fbbf24" letter-spacing="3">CRISIS SHIELD</text>
+<text x="70" y="292" font-family="Arial, sans-serif" font-size="50" font-weight="800" fill="#ffffff">META VERIFIED CÓ MỞ</text><text x="70" y="362" font-family="Arial, sans-serif" font-size="50" font-weight="800" fill="#ffffff">KHÓA 180 NGÀY KHÔNG?</text>
+<text x="70" y="442" font-family="Arial, sans-serif" font-size="29" fill="#ede9fe">Sự thật về kênh hỗ trợ trả phí của Meta</text>
+<rect x="70" y="472" width="150" height="8" rx="4" fill="#fbbf24"/>
+</svg>
