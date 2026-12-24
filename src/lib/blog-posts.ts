@@ -33,6 +33,68 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'doi-tien-moi-tien-le-nguyen-coc-facebook-zalo-tiktok-cong-an-dong-nai-canh-bao',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-24T14:05:00+07:00',
+    sourceLabel: 'Báo Đầu tư đăng lại cảnh báo của Công an TP. Đồng Nai, từ Công an phường Trảng Bom, về dịch vụ đổi tiền mới, tiền lẻ nguyên cọc, nguyên seri trên Facebook, Zalo, TikTok',
+    sourceUrl: 'https://baodautu.vn/dong-nai-canh-bao-moi-chao-dich-vu-doi-tien-moi-tien-le-nguyen-coc-nguyen-seri-de-lua-dao-d763600.html',
+    title: '“Đổi tiền mới, tiền lẻ nguyên cọc, nguyên seri” trên Facebook, Zalo, TikTok: công an Đồng Nai cảnh báo cọc 20–50%, tiền giả và link ngân hàng giả xin OTP',
+    description: 'Công an TP. Đồng Nai, từ Công an phường Trảng Bom, cảnh báo các tài khoản trên Facebook, Zalo, TikTok quảng cáo đổi tiền mới, tiền lẻ nguyên cọc, nguyên seri với phí rẻ, nói là đổi trực tiếp từ ngân hàng. Theo cảnh báo được Báo Đầu tư đăng lại, người mua thường bị yêu cầu chuyển trước 20% đến 50% tiền đặt cọc hoặc toàn bộ tiền đổi kèm phí vào tài khoản cá nhân để giữ tiền, lên đơn, rồi bị chặn liên lạc; giao dịch trực tiếp hoặc gửi chuyển phát thì bị từ chối kiểm tra, nhận phải tiền giả, tiền âm phủ, giấy vụn hoặc cọc chỉ có vài tờ thật ở hai mặt ngoài; nguy hiểm hơn là đường link giả mạo ngân hàng, đơn vị vận chuyển yêu cầu đăng nhập và cung cấp mã OTP để chiếm tài khoản, rút tiền. Bài ghi đúng cảnh báo đã công bố, tách riêng phân tích Crisis Shield về vì sao nhu cầu tiền lì xì dịp Tết làm người mua tự bỏ qua bước kiểm chứng, và việc cần làm nếu đã chuyển cọc hoặc đã nhập OTP.',
+    excerpt: 'Ba cái bẫy trong một quảng cáo: chuyển cọc vào tài khoản cá nhân rồi bị chặn, nhận cọc tiền không được kiểm tra, và link giả ngân hàng xin OTP. Nhu cầu tiền mới dịp Tết không làm giao dịch này thành hợp lệ.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/doi-tien-moi-tien-le-nguyen-coc-facebook-zalo-tiktok-cong-an-dong-nai-canh-bao.svg',
+    keywords: ['đổi tiền mới tiền lẻ trên facebook có lừa đảo không', 'đổi tiền nguyên cọc nguyên seri đặt cọc 20 50 phần trăm', 'link ngân hàng giả xin otp đổi tiền tết', 'mua tiền lẻ lì xì trên zalo tiktok bị lừa', 'báo cáo tài khoản giả mạo ngân hàng facebook'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bị hack', 'Bảo mật tài khoản'],
+    intro: [
+      'Cuối năm, nhu cầu đổi tiền mới, tiền lẻ để mừng tuổi, lì xì tăng cao, và đó là lúc các quảng cáo “đổi tiền mới, tiền lẻ nguyên cọc, nguyên seri” xuất hiện dày trên Facebook, Zalo, TikTok với lời mời phí rẻ, đổi trực tiếp từ ngân hàng. Công an TP. Đồng Nai vừa phát cảnh báo từ Công an phường Trảng Bom về thủ đoạn này, được Báo Đầu tư đăng lại: phía sau quảng cáo không phải một dịch vụ đổi tiền, mà là ba cách chiếm đoạt khác nhau tùy người mua đi theo nhánh nào.',
+      'Bài viết dưới đây ghi lại đúng nội dung cảnh báo đã công bố, gồm mức cọc 20% đến 50%, cách giấu tiền giả trong cọc và đường link giả mạo ngân hàng xin mã OTP, rồi tách riêng phần phân tích của Crisis Shield: vì sao một giao dịch ai cũng biết là “không chính thức” vẫn khiến người mua tự chuyển tiền trước, và nếu đã chuyển cọc hoặc đã nhập OTP thì thứ tự xử lý nào còn cứu được phần nào.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: ba nhánh của cùng một quảng cáo đổi tiền',
+        bullets: [
+          'Theo cảnh báo của Công an TP. Đồng Nai từ Công an phường Trảng Bom, các đối tượng lợi dụng dịp cuối năm và cận Tết Nguyên đán, khi nhu cầu đổi tiền mới, tiền lẻ tăng cao, để đẩy mạnh quảng cáo dịch vụ “đổi tiền mới, tiền lẻ nguyên cọc, nguyên seri” trên Facebook, Zalo, TikTok với lời mời chào phí rẻ, đổi trực tiếp từ ngân hàng nhằm chiếm đoạt tài sản.',
+          'Nhánh thứ nhất là đặt cọc: người mua thường bị yêu cầu chuyển trước 20% đến 50% tiền đặt cọc, hoặc toàn bộ tiền đổi kèm phí dịch vụ, vào tài khoản cá nhân để “giữ tiền”, “lên đơn”, sau đó đối tượng chặn liên lạc và chiếm đoạt số tiền đã chuyển.',
+          'Nhánh thứ hai là giao hàng không cho kiểm tra: trong trường hợp giao dịch trực tiếp hoặc gửi chuyển phát, kẻ gian từ chối cho kiểm tra hàng trước, khiến người mua nhận phải tiền giả, tiền âm phủ, giấy vụn, hoặc cọc tiền chỉ có vài tờ tiền thật ở hai mặt ngoài.',
+          'Nhánh thứ ba nguy hiểm nhất là chiếm tài khoản: đối tượng gửi đường link giả mạo ngân hàng, đơn vị vận chuyển, yêu cầu nạn nhân đăng nhập và cung cấp mã OTP để đánh cắp thông tin, chiếm quyền kiểm soát tài khoản và rút sạch tiền.',
+          'Về pháp lý, cơ quan công an dẫn Điều 12 và Điều 13 Thông tư 25/2013/TT-NHNN ngày 02/12/2013 của Ngân hàng Nhà nước Việt Nam: chỉ Ngân hàng Nhà nước chi nhánh tỉnh, thành phố trực thuộc Trung ương, Sở Giao dịch Ngân hàng Nhà nước, tổ chức tín dụng, chi nhánh ngân hàng nước ngoài và Kho bạc Nhà nước mới được phép thu, đổi tiền không đủ tiêu chuẩn lưu thông; mọi hoạt động đổi tiền có thu phí của tổ chức, cá nhân khác đều trái quy định. Việc đổi tiền không đúng quy định bị phạt tiền từ 20.000.000 đồng đến 40.000.000 đồng đối với cá nhân và gấp hai lần đối với tổ chức, theo cảnh báo; người dân vô tình nhận và đưa tiền giả vào lưu thông cũng có thể đối mặt hậu quả pháp lý nghiêm trọng.',
+          'Khuyến cáo chính thức: tuyệt đối không đổi tiền mới, tiền lẻ qua mạng xã hội hoặc các cá nhân, tổ chức không có chức năng kinh doanh tiền tệ; không chuyển tiền đặt cọc cho người lạ; bảo mật tuyệt đối thông tin cá nhân, mật khẩu ngân hàng, mã OTP; khi có nhu cầu đổi tiền mặt nên đến trực tiếp các ngân hàng thương mại, chi nhánh tổ chức tín dụng hợp pháp; khi phát hiện tài khoản, hội nhóm nghi vấn lừa đảo hoặc gặp sự cố, lưu giữ đầy đủ chứng cứ như tin nhắn, số tài khoản, số điện thoại liên hệ và báo ngay cho cơ quan công an nơi gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao người mua tự bỏ bước kiểm chứng',
+        paragraphs: [
+          'Điểm khác của thủ đoạn này so với lừa đảo giả mạo thông thường là người mua biết trước giao dịch không đi qua ngân hàng. Quảng cáo nói “đổi trực tiếp từ ngân hàng” nhưng tài khoản nhận cọc là tài khoản cá nhân, hàng gửi qua chuyển phát không cho kiểm tra, và người mua vẫn chấp nhận vì nhu cầu rất cụ thể: tiền mới, nguyên cọc, nguyên seri để lì xì, đi lễ, mừng tuổi, đúng mệnh giá mong muốn, trong khi đến ngân hàng thì chưa chắc đổi được đúng loại tiền đó. Crisis Shield phân tích: khi nhu cầu không được kênh chính thức đáp ứng trọn vẹn, người mua tự hạ tiêu chuẩn kiểm chứng xuống, và kẻ gian chỉ cần đáp ứng đúng phần nhu cầu đó trên quảng cáo, không cần chứng minh mình là ai.',
+          'Ba nhánh trong cảnh báo tương ứng với ba mức thiệt hại tăng dần, và mức nặng nhất không nằm ở số tiền đổi. Mất cọc 20% đến 50% là thiệt hại nhìn thấy ngay. Nhận cọc tiền giả, tiền âm phủ còn kéo theo rủi ro pháp lý nếu vô tình đưa vào lưu thông, đúng như cảnh báo đã nêu. Nhưng nhánh link giả ngân hàng xin OTP mới là nhánh có thể lấy đi toàn bộ số dư, vì OTP là chìa khóa xác nhận giao dịch: một khi đã nhập OTP vào trang giả, kẻ gian không còn cần biết bạn muốn đổi bao nhiêu tiền nữa. Thứ tự nguy hiểm này ngược với cảm giác của người mua, vì bước “xác nhận qua link ngân hàng, đơn vị vận chuyển” thường được hiểu là bước an toàn, chính quy nhất trong cả giao dịch.',
+          'Một điểm nữa cần nói thẳng: vì hoạt động đổi tiền có thu phí ngoài các tổ chức được phép là trái quy định theo cảnh báo của cơ quan công an, người mua bị lừa trong giao dịch này thường ngại trình báo, sợ mình cũng sai. Sự ngại ngần đó chính là khoảng trống kẻ gian dựa vào để chặn liên lạc và tiếp tục quảng cáo với người khác. Trình báo việc bị chiếm đoạt, kèm chứng cứ tin nhắn, số tài khoản nhận tiền, không đồng nghĩa tự nhận mọi hệ quả pháp lý; cơ quan công an là nơi xác định trách nhiệm của từng bên. Im lặng thì chắc chắn mất tiền và tài khoản quảng cáo vẫn còn nguyên để lừa tiếp.',
+        ],
+      },
+      {
+        heading: 'Nhận diện và việc cần làm, theo đúng thứ tự thiệt hại',
+        bullets: [
+          'Dừng ngay nếu quảng cáo đổi tiền yêu cầu chuyển cọc vào tài khoản cá nhân, hứa nguyên cọc nguyên seri với phí rẻ bất thường, hoặc nói đổi trực tiếp từ ngân hàng nhưng không có địa chỉ giao dịch tại ngân hàng nào để kiểm chứng.',
+          'Không bấm đường link “ngân hàng”, “đơn vị vận chuyển” được gửi qua tin nhắn để xác nhận đơn, thanh toán phí hay nhận tiền; ngân hàng không yêu cầu nhập mật khẩu và mã OTP qua link gửi từ tài khoản mạng xã hội. Cần kiểm tra giao dịch thì mở ứng dụng ngân hàng chính thức hoặc gọi số tổng đài in trên thẻ.',
+          'Nếu đã nhập mật khẩu, mã OTP vào link lạ: gọi ngay tổng đài ngân hàng để khóa giao dịch trực tuyến, đổi mật khẩu từ thiết bị sạch, kiểm tra lịch sử giao dịch và các thiết bị, phiên đăng nhập lạ; việc này tính bằng phút, làm trước mọi việc khác.',
+          'Nếu đã chuyển cọc: lưu toàn bộ tin nhắn, đường link quảng cáo, tên tài khoản, số điện thoại, số tài khoản nhận tiền, chứng từ chuyển khoản; liên hệ ngân hàng của mình đề nghị hỗ trợ tra soát, đồng thời trình báo cơ quan công an nơi gần nhất. Không chuyển thêm bất kỳ khoản “phí giải phóng”, “phí xác minh” nào để được hoàn cọc.',
+          'Nếu đã nhận cọc tiền nghi giả: không tiêu, không đưa vào lưu thông, không tự xử lý bằng cách đổi lại cho người khác; giữ nguyên hiện trạng, chụp lại bao bì, vận đơn, tin nhắn và mang tới ngân hàng hoặc cơ quan công an để kiểm tra, trình báo.',
+          'Báo cáo tài khoản, bài quảng cáo đổi tiền giả mạo ngân hàng trên Facebook, Zalo, TikTok theo đúng mục giả mạo, lừa đảo, kèm ảnh chụp quảng cáo và tin nhắn yêu cầu cọc, OTP; báo cáo sớm giúp nền tảng gỡ tài khoản trước khi có thêm người chuyển tiền dịp giáp Tết.',
+          'Có nhu cầu tiền mới, tiền lẻ thật: đến trực tiếp ngân hàng thương mại, chi nhánh tổ chức tín dụng hợp pháp như khuyến cáo của cơ quan công an, chấp nhận mệnh giá và số lượng ngân hàng có thể đáp ứng, thay vì trả phí cho một tài khoản mạng xã hội không kiểm chứng được.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an TP. Đồng Nai là cảnh báo phòng ngừa về một thủ đoạn đang được đẩy mạnh dịp cuối năm; nguồn đã công bố không nêu số nạn nhân, tổng số tiền thiệt hại, danh tính đối tượng hay danh sách tài khoản, hội nhóm cụ thể, và bài viết không bổ sung các con số đó. Mức phạt 20.000.000 đến 40.000.000 đồng và căn cứ Thông tư 25/2013/TT-NHNN được ghi lại đúng như cảnh báo dẫn; trường hợp cụ thể của từng người, gồm việc đã chuyển cọc, đã nhận tiền nghi giả hay đã nhập OTP, cần cơ quan công an và ngân hàng xác định trên chứng cứ thật, không kết luận thay qua một bài viết.',
+          'Nếu tài khoản Facebook, Zalo của bạn bị chiếm quyền sau khi bấm link giả, Fanpage bị dùng để chạy quảng cáo lừa đảo, hoặc thương hiệu, ngân hàng, doanh nghiệp của bạn bị giả mạo để bán hàng, đổi tiền, kêu gọi chuyển khoản, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem thông báo của nền tảng, chứng cứ giả mạo và kênh báo cáo chính thức còn dùng được, rõ ràng trước khi bắt đầu. Crisis Shield chỉ làm việc qua kênh báo cáo, kháng nghị chính thức của nền tảng, không hứa gỡ mọi nội dung và không thay cơ quan công an xử lý phần chiếm đoạt tài sản.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok',
     kind: 'huong-dan',
     publishedAt: '2026-12-24T09:52:00+07:00',
