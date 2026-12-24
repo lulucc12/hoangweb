@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2b0a2e"/>
+  <circle cx="1080" cy="60" r="200" fill="#3d1242"/>
+  <circle cx="60" cy="590" r="160" fill="#1e0621"/>
+  <text x="70" y="105" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#f0a6c8" letter-spacing="3">CRISIS SHIELD · TIN TỨC BẢO MẬT</text>
+  <text x="70" y="185" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#ffffff">Quảng cáo “hack Zalo”</text>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#ffffff">đọc trộm tin nhắn chồng</text>
+  <text x="70" y="330" font-family="Arial, sans-serif" font-size="33" fill="#e8cfe4">Thu thập ảnh riêng tư của người thuê · đe dọa phát tán · tống tiền</text>
+  <rect x="70" y="385" width="560" height="64" rx="32" fill="#b03060"/>
+  <text x="350" y="427" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#ffffff">CÔNG AN ĐÀ NẴNG CẢNH BÁO</text>
+  <text x="70" y="540" font-family="Arial, sans-serif" font-size="27" fill="#c99bc0">Không gửi ảnh riêng tư, OTP cho người lạ</text>
+  <!-- chat bubbles with eye crossed -->
+  <g>
+    <rect x="770" y="250" width="330" height="120" rx="28" fill="#ffffff"/>
+    <polygon points="830,370 800,425 885,370" fill="#ffffff"/>
+    <circle cx="835" cy="310" r="14" fill="#7a2a5e"/>
+    <circle cx="895" cy="310" r="14" fill="#7a2a5e"/>
+    <circle cx="955" cy="310" r="14" fill="#7a2a5e"/>
+    <rect x="720" y="430" width="270" height="95" rx="24" fill="#f0a6c8"/>
+    <polygon points="950,525 985,575 900,525" fill="#f0a6c8"/>
+    <text x="855" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#4a0e33">GỬI ẢNH RIÊNG TƯ?</text>
+  </g>
+  <!-- crossed eye badge -->
+  <circle cx="1055" cy="185" r="64" fill="#ffd166"/>
+  <ellipse cx="1055" cy="185" rx="42" ry="26" fill="none" stroke="#4a0e33" stroke-width="7"/>
+  <circle cx="1055" cy="185" r="13" fill="#4a0e33"/>
+  <line x1="1012" y1="228" x2="1098" y2="142" stroke="#b03060" stroke-width="11" stroke-linecap="round"/>
+  <rect x="700" y="90" width="300" height="56" rx="28" fill="#ffffff"/>
+  <text x="850" y="127" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#b03060">KHÔNG CHUYỂN TIỀN CHUỘC ẢNH</text>
+</svg>

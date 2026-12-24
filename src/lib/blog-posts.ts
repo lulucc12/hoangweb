@@ -33,6 +33,68 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'quang-cao-hack-zalo-doc-trom-tin-nhan-chong-thu-thap-anh-rieng-tu-tong-tien-da-nang',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-24T19:05:00+07:00',
+    sourceLabel: 'VTV.vn đăng ngày 24/12/2026, dẫn khuyến cáo của Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao Công an thành phố Đà Nẵng về quảng cáo “hack Zalo”, “đọc trộm tin nhắn của chồng từ xa” thu thập thông tin, hình ảnh riêng tư rồi đe dọa phát tán để tống tiền',
+    sourceUrl: 'https://vtv.vn/quang-cao-hack-zalo-de-lua-tien-thu-thap-thong-tin-rieng-tu-roi-tong-tien-100261223210703664.htm',
+    title: 'Quảng cáo “hack Zalo”, “đọc trộm tin nhắn của chồng từ xa”: công an Đà Nẵng cảnh báo người thuê bị thu thập ảnh riêng tư rồi bị đe dọa phát tán để tống tiền',
+    description: 'Ngày 24/12/2026, VTV.vn dẫn khuyến cáo của Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao Công an thành phố Đà Nẵng về các quảng cáo dịch vụ “hack Zalo”, “đọc trộm tin nhắn của chồng từ xa” trên mạng xã hội. Theo cảnh báo, đối tượng lợi dụng tâm lý nghi ngờ, ghen tuông, yêu cầu người liên hệ chuyển tiền đặt cọc, thanh toán phí dịch vụ, đồng thời dụ cung cấp thông tin cá nhân, hình ảnh riêng tư hoặc dữ liệu nhạy cảm; sau khi thu thập được, chúng đe dọa phát tán lên mạng xã hội hoặc gửi cho người thân, bạn bè để buộc nạn nhân chuyển tiền chuộc lại sự riêng tư. Bài ghi đúng cảnh báo đã công bố, tách riêng phân tích Crisis Shield về vì sao người thuê dịch vụ theo dõi trái phép tự biến mình thành nạn nhân tống tiền, và thứ tự xử lý nếu đã gửi ảnh riêng tư hoặc đang bị đe dọa.',
+    excerpt: 'Người thuê tưởng mình đang mua quyền xem tin nhắn của người khác. Thứ đối tượng thật sự thu thập lại là tiền cọc, thông tin cá nhân và ảnh riêng tư của chính người thuê — rồi dùng chính những thứ đó để tống tiền ngược.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/quang-cao-hack-zalo-doc-trom-tin-nhan-chong-thu-thap-anh-rieng-tu-tong-tien-da-nang.svg',
+    keywords: ['quảng cáo hack zalo đọc trộm tin nhắn chồng có lừa đảo không', 'thuê hack zalo bị đe dọa phát tán ảnh riêng tư tống tiền', 'bị tống tiền bằng ảnh riêng tư phải làm gì', 'dịch vụ theo dõi tin nhắn zalo trái phép công an đà nẵng cảnh báo', 'gỡ ảnh nhạy cảm bị đăng không đồng ý facebook tiktok'],
+    tags: ['Lừa đảo', 'Quyền riêng tư', 'Gỡ bài', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 24/12/2026, VTV.vn đăng cảnh báo về các quảng cáo dịch vụ “hack Zalo”, “đọc trộm tin nhắn của chồng từ xa” xuất hiện trên mạng xã hội, dẫn khuyến cáo của Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao Công an thành phố Đà Nẵng. Điểm cần chú ý trong cảnh báo này không chỉ là tiền cọc bị chiếm đoạt, mà là bước thứ hai: đối tượng dụ người thuê cung cấp thông tin cá nhân, hình ảnh riêng tư, dữ liệu nhạy cảm, rồi quay lại đe dọa phát tán chính những dữ liệu đó để tống tiền.',
+      'Bài viết dưới đây ghi lại đúng nội dung cảnh báo đã công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao một người đi thuê dịch vụ theo dõi trái phép lại là nạn nhân lý tưởng cho tống tiền, vì sao chuyển tiền “chuộc lại sự riêng tư” thường không kết thúc vụ việc, và nếu đã gửi ảnh riêng tư hoặc đang bị đe dọa thì cần giữ chứng cứ, báo cáo gỡ và trình báo theo thứ tự nào.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: từ quảng cáo “hack Zalo” đến đe dọa phát tán ảnh riêng tư',
+        bullets: [
+          'Theo VTV.vn ngày 24/12/2026, thời gian gần đây trên mạng xã hội xuất hiện tình trạng các đối tượng đăng quảng cáo dịch vụ “hack Zalo”, “đọc trộm tin nhắn của chồng từ xa”, lợi dụng tâm lý nghi ngờ, ghen tuông trong đời sống hôn nhân để lừa đảo, chiếm đoạt tài sản và thực hiện hành vi tống tiền.',
+          'Thủ đoạn bắt đầu bằng quảng cáo khả năng xâm nhập trái phép tài khoản Zalo, theo dõi tin nhắn và hoạt động cá nhân của người khác. Khi có người liên hệ, đối tượng yêu cầu chuyển tiền đặt cọc, thanh toán phí dịch vụ, đồng thời dụ dỗ cung cấp thông tin cá nhân, hình ảnh riêng tư hoặc dữ liệu nhạy cảm.',
+          'Sau khi thu thập được những thông tin này, đối tượng lập tức trở mặt, đe dọa phát tán lên mạng xã hội hoặc gửi cho người thân, bạn bè nhằm uy hiếp tinh thần, buộc nạn nhân chuyển tiền để chuộc lại sự riêng tư.',
+          'Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao Công an thành phố Đà Nẵng khuyến cáo người dân tuyệt đối không tin tưởng, không thuê các dịch vụ bẻ khóa, theo dõi tài khoản trái phép trên mạng xã hội; việc sử dụng các dịch vụ này không chỉ tiềm ẩn nguy cơ bị lừa đảo, chiếm đoạt tài sản mà còn có thể dẫn đến những rủi ro pháp lý.',
+          'Khuyến cáo chính thức: tuyệt đối không cung cấp mã OTP, mật khẩu, thông tin cá nhân, hình ảnh riêng tư cho người lạ; không chuyển tiền theo yêu cầu của các đối tượng có hành vi đe dọa, tống tiền; khi phát hiện dấu hiệu bị lừa đảo hoặc đe dọa phát tán thông tin cá nhân, cần bình tĩnh lưu giữ chứng cứ, không tiếp tục chuyển tiền và nhanh chóng trình báo cơ quan Công an để được hướng dẫn, hỗ trợ xử lý.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: người thuê tự trao cho kẻ gian cả tiền lẫn đòn bẩy',
+        paragraphs: [
+          'Khác với lừa đảo giả mạo ngân hàng hay cơ quan nhà nước, ở thủ đoạn này nạn nhân chủ động tìm đến đối tượng và thường muốn giấu việc mình đã liên hệ. Crisis Shield phân tích: chính sự muốn giấu đó là đòn bẩy tống tiền. Đối tượng không cần chứng minh mình hack được Zalo của ai; chúng chỉ cần nắm được thông tin cá nhân, hình ảnh riêng tư và bằng chứng nạn nhân từng thuê dịch vụ theo dõi trái phép, rồi đe dọa gửi cho người thân, bạn bè. Nỗi sợ bị lộ chuyện thuê người theo dõi bạn đời khiến nạn nhân dễ chuyển tiền hơn cả nỗi sợ mất số tiền cọc ban đầu.',
+          'Bước dụ cung cấp “thông tin cá nhân, hình ảnh riêng tư hoặc dữ liệu nhạy cảm” thường được ngụy trang thành bước xác minh, chứng minh danh tính hoặc điều kiện để bắt đầu dịch vụ. Nhưng một dịch vụ xâm nhập trái phép tài khoản người khác không có quy trình xác minh hợp lệ nào để người thuê phải gửi ảnh riêng tư của chính mình. Khi ảnh đã gửi đi, người thuê không còn kiểm soát được bản sao: đối tượng có thể lưu, gửi lại, đăng lên hoặc dùng làm bằng chứng đe dọa nhiều lần. Chuyển tiền một lần không xóa được dữ liệu trong tay đối tượng, và cũng không tạo ra cam kết nào có thể kiểm chứng là chúng sẽ dừng lại.',
+          'Một điểm nữa cần nói thẳng: thuê dịch vụ bẻ khóa, theo dõi tài khoản trái phép có thể kéo theo rủi ro pháp lý cho chính người thuê, đúng như khuyến cáo của Công an thành phố Đà Nẵng đã nêu. Điều đó không có nghĩa nạn nhân bị tống tiền phải im lặng chịu đựng. Hành vi đe dọa phát tán thông tin, hình ảnh riêng tư để buộc chuyển tiền là hành vi cần được trình báo, và cơ quan công an là nơi xác định trách nhiệm của từng bên trên chứng cứ thật. Im lặng và chuyển tiền chỉ giữ cho đối tượng còn nguyên dữ liệu để đòi tiếp, đồng thời làm mất dấu vết giao dịch, tài khoản nhận tiền theo thời gian.',
+        ],
+      },
+      {
+        heading: 'Nếu đã liên hệ, đã gửi ảnh hoặc đang bị đe dọa: thứ tự việc cần làm',
+        bullets: [
+          'Dừng chuyển tiền ngay, kể cả khi đối tượng hứa “xóa hết ảnh”, “không gửi cho người thân” sau lần chuyển này. Không có cách kiểm chứng việc xóa, và mỗi lần chuyển tiền đều cho đối tượng biết đe dọa có tác dụng.',
+          'Lưu giữ chứng cứ trước khi chặn liên lạc: chụp và quay màn hình quảng cáo, tin nhắn yêu cầu cọc, yêu cầu gửi ảnh, lời đe dọa, tên tài khoản, số điện thoại, đường link, số tài khoản nhận tiền và chứng từ chuyển khoản. Lưu file gốc, không chỉnh sửa, không xóa đoạn hội thoại vì xấu hổ.',
+          'Không gửi thêm bất kỳ ảnh, video, giấy tờ hay mã OTP nào để “xác minh” hay “chuộc lại” dữ liệu. Mọi yêu cầu gửi thêm đều làm tăng số bản sao ngoài kiểm soát.',
+          'Trình báo cơ quan công an nơi gần nhất kèm toàn bộ chứng cứ đã lưu, đúng khuyến cáo của Công an thành phố Đà Nẵng. Nếu đã chuyển tiền, liên hệ thêm ngân hàng của mình để đề nghị hỗ trợ tra soát giao dịch.',
+          'Nếu ảnh, video riêng tư đã bị đăng lên Facebook, TikTok, Instagram hoặc bị gửi cho người khác: báo cáo gỡ theo đúng mục nội dung riêng tư, nhạy cảm không đồng thuận trên từng nền tảng, kèm đường link bài đăng; đồng thời cân nhắc công cụ chặn bản sao lan truyền như StopNCII.org đối với ảnh, video nhạy cảm của người trưởng thành, theo hướng dẫn chi tiết trong bài liên quan của Crisis Shield.',
+          'Đổi mật khẩu và bật xác thực hai yếu tố cho Zalo, Facebook, email nếu đã từng cung cấp mật khẩu, mã OTP hoặc bấm link, cài tệp do đối tượng gửi; kiểm tra các phiên đăng nhập lạ và thu hồi quyền truy cập không nhận diện được.',
+          'Báo cáo tài khoản, bài quảng cáo “hack Zalo”, “đọc trộm tin nhắn” trên nền tảng theo mục lừa đảo, xâm phạm quyền riêng tư, kèm ảnh chụp quảng cáo và tin nhắn đe dọa, để nền tảng gỡ tài khoản trước khi có thêm người thuê bị thu thập dữ liệu.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo được VTV.vn đăng ngày 24/12/2026 là khuyến cáo phòng ngừa của Phòng An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao Công an thành phố Đà Nẵng; nguồn đã công bố không nêu số nạn nhân, tổng số tiền thiệt hại, danh tính đối tượng hay danh sách tài khoản quảng cáo cụ thể, và bài viết không bổ sung các con số đó. Cảnh báo cũng không khẳng định mọi công cụ quản lý thiết bị hợp lệ đều là lừa đảo; ranh giới nằm ở việc xâm nhập, theo dõi tài khoản của người khác không có sự đồng ý và việc thu thập dữ liệu riêng tư của người thuê để đe dọa.',
+          'Nếu ảnh, video riêng tư của bạn đã bị đăng không đồng ý, bị dùng để lập vi bằng bóc phốt, hoặc thương hiệu, cá nhân của bạn bị giả mạo, bôi nhọ trên Facebook, TikTok, YouTube, Google, Crisis Shield kiểm tra miễn phí trước, báo giá công khai theo gói gỡ bài đã công bố và chỉ làm qua kênh báo cáo, kháng nghị chính thức của nền tảng, không hứa gỡ mọi nội dung và không thay cơ quan công an xử lý phần tống tiền, chiếm đoạt tài sản. Trường hợp đang bị đe dọa trực tiếp, việc trình báo công an và giữ chứng cứ vẫn là bước đi trước mọi dịch vụ gỡ bài.',
+        ],
+      },
+    ],
+    related: ['bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok', 'dich-vu-hack-zalo-facebook-phan-mem-nghe-len-lua-dao-lo-du-lieu', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ gỡ bài, xử lý nội dung bôi nhọ, xâm phạm riêng tư' },
+  },
+
+
+  {
     slug: 'doi-tien-moi-tien-le-nguyen-coc-facebook-zalo-tiktok-cong-an-dong-nai-canh-bao',
     kind: 'tin-tuc',
     publishedAt: '2026-12-24T14:05:00+07:00',
