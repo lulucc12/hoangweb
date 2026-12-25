@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fef9ec"/>
+  <circle cx="1140" cy="40" r="200" fill="#d1fae5"/>
+  <circle cx="20" cy="620" r="180" fill="#fef3c7"/>
+  <text x="64" y="88" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#047857" letter-spacing="3">CRISIS SHIELD · TIN TỨC BẢO MẬT</text>
+  <text x="64" y="168" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#1f2937">Tin đồn lan trong nhóm</text>
+  <text x="64" y="238" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#1f2937">phụ huynh, học sinh</text>
+  <text x="64" y="308" font-family="Arial, sans-serif" font-size="33" fill="#065f46">Công an TP.HCM khẳng định: sai sự thật</text>
+  <rect x="64" y="356" width="640" height="66" rx="33" fill="#b45309"/>
+  <text x="384" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">ĐỪNG CHIA SẺ KHI CHƯA KIỂM CHỨNG</text>
+  <text x="64" y="502" font-family="Arial, sans-serif" font-size="30" fill="#374151">Nhiều “dị bản”: 10 người, 20 người, 21 người…</text>
+  <text x="64" y="552" font-family="Arial, sans-serif" font-size="26" fill="#6b7280">Chỉ tin kênh chính thống của cơ quan chức năng</text>
+  <g>
+    <rect x="800" y="92" width="320" height="120" rx="24" fill="#ffffff" stroke="#a7f3d0" stroke-width="3"/>
+    <text x="832" y="142" font-family="Arial, sans-serif" font-size="27" fill="#374151">Nghe nói có nhóm</text>
+    <text x="832" y="182" font-family="Arial, sans-serif" font-size="27" fill="#374151">20 người tấn công…</text>
+    <rect x="760" y="238" width="320" height="120" rx="24" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="3"/>
+    <text x="792" y="288" font-family="Arial, sans-serif" font-size="27" fill="#374151">Chia sẻ gấp cho</text>
+    <text x="792" y="328" font-family="Arial, sans-serif" font-size="27" fill="#374151">nhóm phụ huynh!</text>
+    <line x1="770" y1="110" x2="1110" y2="345" stroke="#dc2626" stroke-width="14" stroke-linecap="round"/>
+    <circle cx="940" cy="470" r="72" fill="#047857"/>
+    <path d="M905 470 l26 26 l48 -54" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="940" y="582" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#065f46">KIỂM CHỨNG TRƯỚC</text>
+  </g>
+</svg>

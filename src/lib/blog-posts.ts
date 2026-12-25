@@ -33,6 +33,67 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'tin-don-nhom-nguoi-nhiem-h-tan-cong-nguoi-di-duong-sai-su-that-cong-an-tphcm',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-25T20:05:00+07:00',
+    sourceLabel: 'Kenh14 đăng ngày 25/12/2026 lúc 16:54, VietnamNet đăng cùng ngày lúc 16:28 và Techz đăng lúc 17:05, cùng dẫn khẳng định của công an một số phường tại TP.HCM như Phú Mỹ, Vũng Tàu rằng thông tin lan truyền trên mạng xã hội về một nhóm người “nhiễm H” xâm hại, tấn công người đi đường là sai sự thật, và Công an TP.HCM đang truy tìm nguồn phát tán',
+    sourceUrl: 'https://kenh14.vn/cong-an-len-tieng-ve-tin-nhom-nguoi-nhiem-h-tan-cong-nguoi-di-duong-215261225162809229.chn',
+    title: 'Tin đồn “nhóm người nhiễm H tấn công người đi đường” lan vào nhóm phụ huynh, học sinh: công an TP.HCM khẳng định sai sự thật, đang truy tìm nguồn phát tán',
+    description: 'Ngày 25/12/2026, Kenh14, VietnamNet và Techz cùng đăng khẳng định của công an một số phường tại TP.HCM như Phú Mỹ, Vũng Tàu: thông tin lan truyền trên mạng xã hội về một nhóm người “nhiễm H” xâm hại phụ nữ, tấn công người đi đường là sai sự thật, trên địa bàn không xảy ra vụ việc như nội dung lan truyền, và Công an TP.HCM đang truy tìm nguồn phát tán cùng các trường hợp đăng tải, chia sẻ. Bài ghi đúng thông tin đã công bố, tách riêng phân tích Crisis Shield về vì sao tin đồn nhiều “dị bản” vẫn lan nhanh trong nhóm kín, và quản trị viên nhóm, chủ Fanpage cần làm gì khi tin chưa kiểm chứng xuất hiện trong cộng đồng của mình.',
+    excerpt: 'Tin đồn không có một phiên bản cố định: lúc 10 người, lúc 20 người, lúc 21 người ở Hóc Môn, lúc lại nói công an đã bắt 3–4 người. Chính sự không thống nhất đó là dấu hiệu đầu tiên cho thấy đây không phải thông báo chính thức.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/tin-don-nhom-nguoi-nhiem-h-tan-cong-nguoi-di-duong-sai-su-that-cong-an-tphcm.svg',
+    keywords: ['tin đồn nhóm người nhiễm h tấn công sai sự thật', 'công an tphcm bác bỏ tin đồn mạng xã hội 25/12/2026', 'chia sẻ tin chưa kiểm chứng nhóm phụ huynh học sinh', 'gỡ bài tin sai sự thật facebook', 'quản trị viên nhóm facebook xử lý tin đồn'],
+    tags: ['Khủng hoảng truyền thông', 'Bóc phốt', 'Nhóm Facebook'],
+    intro: [
+      'Chiều 25/12/2026, Kenh14 đăng lúc 16:54, VietnamNet đăng lúc 16:28 và Techz đăng lúc 17:05 cùng một nội dung: công an một số phường tại TP.HCM như Phú Mỹ, Vũng Tàu khẳng định thông tin đang lan truyền trên mạng xã hội về một nhóm người “nhiễm H” xâm hại phụ nữ, tấn công và gây thương tích cho người đi đường là sai sự thật. Theo các nguồn này, qua kiểm tra, rà soát, trên địa bàn các phường không xảy ra vụ việc như nội dung lan truyền, và Công an TP.HCM đang truy tìm nguồn phát tán thông tin sai sự thật cùng những trường hợp đăng tải, chia sẻ để xử lý nghiêm theo quy định.',
+      'Bài viết dưới đây ghi lại đúng thông tin đã công bố và khuyến cáo của cơ quan công an, rồi tách riêng phần phân tích của Crisis Shield: vì sao một tin đồn có nhiều “dị bản” mâu thuẫn nhau vẫn lan nhanh, đặc biệt khi nó được chia sẻ vào các nhóm phụ huynh, học sinh; người nhận tin cần kiểm chứng theo thứ tự nào trước khi chia sẻ; và quản trị viên nhóm, chủ Fanpage cần xử lý ra sao khi tin chưa kiểm chứng xuất hiện trong cộng đồng do mình quản lý.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: nhiều “dị bản”, không có vụ việc như nội dung lan truyền',
+        bullets: [
+          'Theo Kenh14, VietnamNet và Techz ngày 25/12/2026, những ngày qua mạng xã hội lan truyền thông tin cho rằng xuất hiện một nhóm đối tượng bị “nhiễm H” ở một số địa phương như phường Vũng Tàu, phường Phú Mỹ, có hành vi xâm hại phụ nữ và tấn công, gây thương tích cho người đi đường.',
+          'Các thông tin lan truyền không thống nhất với nhau: có “dị bản” nói nhóm đối tượng có 10 người, có bản nói 20 người, có bản nói Công an TP.HCM đã bắt được 3–4 đối tượng, và có bản khác cho rằng nhóm 21 người xuất hiện tại Hóc Môn (cũ).',
+          'Những thông tin này được chia sẻ nhiều trên các nền tảng mạng xã hội, gây hoang mang trong người dân, ảnh hưởng đến an ninh trật tự xã hội; đáng chú ý, nội dung bịa đặt, sai sự thật còn được chia sẻ vào các nhóm của phụ huynh, học sinh.',
+          'Công an một số địa phương ở TP.HCM như phường Phú Mỹ, phường Vũng Tàu khẳng định các thông tin trên là sai sự thật. Qua công tác kiểm tra, rà soát, đến thời điểm công bố, trên địa bàn phường không xảy ra vụ việc như nội dung thông tin đang lan truyền trên mạng xã hội.',
+          'Hiện Công an TP.HCM đang truy tìm nguồn phát tán thông tin sai sự thật cũng như những trường hợp đăng tải, chia sẻ để xử lý nghiêm theo quy định. Các nguồn đăng tải không nêu tên tài khoản, số người đã bị xử lý hay mức xử lý cụ thể, và bài viết không bổ sung các chi tiết đó.',
+          'Khuyến cáo của cơ quan công an: người dân cần bình tĩnh, không hoang mang; không đăng tải, bình luận, chia sẻ thông tin chưa được kiểm chứng; chủ động tiếp nhận thông tin từ các kênh chính thống của cơ quan chức năng; khi phát hiện vụ việc có dấu hiệu vi phạm pháp luật, kịp thời thông báo cho cơ quan công an để kiểm tra, xử lý theo quy định.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: tin đồn thắng thế nhờ nỗi sợ và nhóm kín, không nhờ bằng chứng',
+        paragraphs: [
+          'Crisis Shield phân tích: điểm đáng chú ý nhất trong vụ việc này là tin đồn tự mâu thuẫn ngay trong chính nó. Một thông báo chính thức về một vụ việc cụ thể không thể vừa nói nhóm có 10 người, vừa nói 20 người, vừa nói 21 người ở một địa bàn khác, vừa nói đã bắt 3–4 người mà không có văn bản, hình ảnh hay kênh công bố nào đứng sau. Với tin đồn, sự mâu thuẫn đó lại không làm nó yếu đi, vì mỗi người chia sẻ thường chỉ nhìn thấy một phiên bản duy nhất trong nhóm của mình và tưởng đó là cảnh báo dành riêng cho khu vực của mình. Địa danh cụ thể như tên phường, tên khu vực cũ khiến tin đồn nghe như tin địa phương do người quen gửi, trong khi thực chất không ai trong chuỗi chia sẻ kiểm chứng được nguồn đầu tiên.',
+          'Kênh lan truyền thứ hai cần nhìn thẳng là nhóm kín, đặc biệt nhóm phụ huynh, học sinh mà cơ quan công an đã nêu. Trong nhóm kín, tin nhắn đến từ một phụ huynh quen mặt, một giáo viên hay một quản trị viên được tin tưởng sẵn, nên người nhận hạ thấp cảnh giác kiểm chứng: họ tin người gửi thay vì tin nội dung. Nội dung lại đánh đúng nỗi sợ bảo vệ con em, phụ nữ đi đường, nên phản xạ “chia sẻ để cảnh báo nhau” chạy nhanh hơn phản xạ “kiểm tra xem có thật không”. Đây cũng là lý do tin đồn dạng này nguy hiểm hơn một bài đăng công khai: nó lan trong không gian ít bị phản biện, ít bị báo cáo lên nền tảng, và ảnh chụp màn hình từ nhóm này lại trở thành “bằng chứng” khi được chuyển sang nhóm khác.',
+          'Một lớp rủi ro nữa ít được nhắc tới: tin đồn gắn nhãn bệnh tật cho một nhóm người vô danh có thể biến thành kỳ thị và vu khống nhắm vào người thật. Khi tin đồn lan đủ rộng, bất kỳ ai bị chụp ảnh, bị chỉ mặt trong khu vực được nhắc tên cũng có thể bị cộng đồng gán cho vai “đối tượng” trong tin đồn, dù không có căn cứ nào. Với chủ Fanpage, quản trị viên nhóm, việc để một bài đăng như vậy tồn tại kèm ảnh, tên hoặc thông tin nhận diện của người thật không chỉ là chuyện lan truyền tin sai; nó có thể trở thành bài bóc phốt, vu khống sai sự thật nhắm vào cá nhân cụ thể, và khi đó người bị hại có quyền yêu cầu gỡ bỏ, cải chính và trình báo cơ quan chức năng. Ngược lại, người chia sẻ với ý tốt “cảnh báo mọi người” vẫn nằm trong nhóm đối tượng mà Công an TP.HCM cho biết đang truy tìm để xử lý theo quy định, vì pháp luật nhìn vào hành vi đăng tải, chia sẻ thông tin sai sự thật chứ không chỉ nhìn vào ý định.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm: khi nhận tin, khi quản lý nhóm và khi đã lỡ chia sẻ',
+        bullets: [
+          'Khi nhận được tin cảnh báo dạng này trong nhóm chat, nhóm phụ huynh hay trên Fanpage: dừng lại trước khi chia sẻ. Kiểm tra ba điểm: tin có nêu nguồn chính thức cụ thể không, các con số và địa danh có thống nhất không, và kênh chính thống của công an địa phương, báo chí chính thống có đăng cùng nội dung không. Tin chỉ có ảnh chụp màn hình, không link gốc, số liệu mỗi nơi một khác là tin chưa đủ điều kiện để chia sẻ.',
+          'Không đăng tải, bình luận khẳng định hay chia sẻ tiếp thông tin chưa kiểm chứng, kể cả kèm câu “chưa rõ thật giả nhưng cứ cảnh giác”. Câu đệm đó không biến tin sai thành tin an toàn; nó vẫn đưa nội dung sai sự thật tới thêm nhiều người và vẫn là hành vi chia sẻ mà cơ quan công an đang truy tìm trong vụ việc này.',
+          'Nếu bạn là quản trị viên nhóm Facebook, Zalo hoặc chủ Fanpage: gỡ hoặc ẩn bài đăng tin đồn trong nhóm, ghim thông báo đính chính dẫn nguồn chính thức nếu tin đã lan trong cộng đồng của bạn, và nhắc quy tắc nhóm về việc không đăng tin chưa kiểm chứng. Đính chính cần nêu rõ nội dung nào sai, cơ quan nào đã khẳng định, ngày công bố, thay vì chỉ viết “tin giả, đừng tin” chung chung.',
+          'Nếu bài đăng kèm ảnh, tên, số điện thoại hoặc thông tin nhận diện của người thật bị gán tội danh trong tin đồn: lưu giữ link gốc, ảnh chụp có tên tài khoản đăng và thời gian, báo cáo bài viết lên nền tảng đúng hạng mục thông tin sai sự thật, quấy rối hoặc vu khống, đồng thời yêu cầu quản trị viên nhóm gỡ bài. Đây là trường hợp gỡ bài có căn cứ rõ, khác với việc yêu cầu gỡ một ý kiến cá nhân không vi phạm chính sách.',
+          'Nếu bạn đã lỡ chia sẻ tin đồn: tự gỡ bài, gỡ tin nhắn đã chuyển tiếp ở nơi còn gỡ được, và đăng đính chính ngắn trong cùng nhóm, cùng trang nơi bạn đã chia sẻ, dẫn khẳng định chính thức của cơ quan công an. Tự sửa sai công khai trong cùng kênh đã lan truyền hiệu quả hơn nhiều so với lặng lẽ xóa rồi để ảnh chụp màn hình tiếp tục đi tiếp.',
+          'Khi phát hiện vụ việc thật có dấu hiệu vi phạm pháp luật, thay vì đăng lên mạng xã hội trước, hãy thông báo cho cơ quan công an gần nhất để kiểm tra, xử lý theo đúng khuyến cáo đã công bố. Thông tin về an ninh trật tự chỉ đáng tin khi đến từ kênh chính thống của cơ quan chức năng hoặc báo chí chính thống dẫn nguồn rõ ràng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Khẳng định trong bài là của công an một số phường tại TP.HCM như Phú Mỹ, Vũng Tàu, được Kenh14, VietnamNet và Techz đăng ngày 25/12/2026, với phạm vi rõ ràng: trên địa bàn các phường đó, đến thời điểm công bố, không xảy ra vụ việc như nội dung lan truyền. Bài viết không mở rộng khẳng định này thành kết luận cho mọi địa bàn khác, và không nêu danh tính người phát tán, số trường hợp đã bị xử lý hay mức xử lý vì các nguồn chưa công bố. Nếu cơ quan chức năng công bố thêm kết quả truy tìm, xử lý, đó sẽ là thông tin mới cần cập nhật riêng, không suy đoán trước.',
+          'Một giới hạn nữa cần nói thẳng: gỡ bài tin sai sự thật trên nền tảng không tự động xóa được mọi ảnh chụp màn hình đã lan trong các nhóm kín, và không thay thế được đính chính trong chính cộng đồng nơi tin đã lan. Nếu bạn, gia đình hoặc thương hiệu của bạn bị gán vào một tin đồn sai sự thật kèm thông tin nhận diện cụ thể, Crisis Shield kiểm tra miễn phí trước, phân loại đúng cửa xử lý gồm báo cáo nền tảng, yêu cầu quản trị viên gỡ bài và hồ sơ vu khống kèm bằng chứng đối chứng, chỉ đi đường chính thức, không dùng báo cáo spam hay tài khoản ảo. Việc truy tìm, xử lý người phát tán thông tin sai sự thật thuộc về cơ quan công an.',
+        ],
+      },
+    ],
+    related: ['go-bai-boc-phot-sai-su-that-facebook', 'go-bai-boc-phot-trong-nhom-facebook-kin-nhom-rieng-tu', 'xu-ly-thong-tin-tieu-cuc-fb'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết sai sự thật, vu khống, bóc phốt' },
+  },
+
+  {
     slug: 'website-gia-mao-cong-dich-vu-cong-quet-cccd-camera-qr-ngan-hang',
     kind: 'tin-tuc',
     publishedAt: '2026-12-25T15:05:00+07:00',
