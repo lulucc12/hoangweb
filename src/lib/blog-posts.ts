@@ -31,6 +31,67 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  {
+    slug: 'tin-nhan-gia-danh-facebook-doa-xoa-trang-ca-nhan-link-xac-minh-chiem-tai-khoan-can-tho',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-25T05:05:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử Công an thành phố Cần Thơ đăng khuyến cáo của Công an phường Thới Long về thủ đoạn giả danh nền tảng mạng xã hội; trang nguồn không hiển thị ngày đăng trong bản đọc, Crisis Shield ghi nhận và phân tích ngày 25/12/2026',
+    sourceUrl: 'https://congan.cantho.gov.vn/savefile/phong-chong-toi-pham/cong-an-phuong-thoi-long-khuyen-cao-nguoi-dan-canh-giac-voi-cac-thu-doan-gia-danh-nen-tang-mang-xa-hoi-12588.html',
+    title: 'Tin nhắn giả danh Facebook dọa xóa trang cá nhân, gửi link “xác minh giữ tài khoản”: công an Cần Thơ cảnh báo bẫy lấy mật khẩu, OTP',
+    description: 'Công an phường Thới Long, thành phố Cần Thơ khuyến cáo về thủ đoạn giả danh Facebook và các nền tảng mạng xã hội: tài khoản lạ gửi tin nhắn hoặc email thông báo tài khoản vi phạm, có nguy cơ bị khóa hoặc xóa trang cá nhân, rồi yêu cầu xác minh danh tính, xác nhận quyền sở hữu qua đường link đính kèm. Link đó dẫn tới website giả mạo có giao diện giống nền tảng thật để thu thập tên đăng nhập, mật khẩu, mã OTP và dữ liệu cá nhân; từ đó đối tượng chiếm quyền tài khoản, mạo danh chủ tài khoản nhắn vay tiền, gửi link độc hại cho người thân, bạn bè. Bài ghi đúng khuyến cáo đã công bố, tách riêng phân tích Crisis Shield về cách phân biệt thông báo thật của Meta với tin nhắn dọa xóa, và thứ tự xử lý nếu đã bấm link hoặc đã nhập mật khẩu, OTP.',
+    excerpt: 'Thông báo dọa xóa trang cá nhân đến từ một tài khoản lạ, kèm link “xác minh ngay” — đó không phải cách Meta thông báo. Thứ đối tượng cần không phải bạn giữ được tài khoản, mà là mật khẩu và mã OTP bạn tự nhập vào trang giả.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/tin-nhan-gia-danh-facebook-doa-xoa-trang-ca-nhan-link-xac-minh-chiem-tai-khoan-can-tho.svg',
+    keywords: ['tin nhắn giả danh facebook dọa xóa trang cá nhân', 'link xác minh giữ tài khoản facebook có lừa đảo không', 'thông báo tài khoản facebook vi phạm bị khóa xóa thật hay giả', 'nhập mật khẩu otp vào link lạ facebook phải làm gì', 'công an cần thơ cảnh báo giả danh nền tảng mạng xã hội'],
+    tags: ['Giả mạo thương hiệu', 'Bị hack', 'Lừa đảo', 'Bảo mật tài khoản'],
+    intro: [
+      'Cổng thông tin điện tử Công an thành phố Cần Thơ đăng khuyến cáo của Công an phường Thới Long về thủ đoạn giả danh nền tảng mạng xã hội, sau khi đơn vị này tiếp nhận yêu cầu hỗ trợ của một người dân trên địa bàn thường xuyên nhận được tin nhắn từ các tài khoản lạ, kèm thông báo tài khoản Facebook có nguy cơ bị xóa trang cá nhân. Người dân này mới tiếp cận Facebook, chưa có nhiều kinh nghiệm phân biệt thông tin chính thống với tin nhắn giả mạo, nên đã chủ động đến công an phường để được hướng dẫn nhận diện dấu hiệu lừa đảo và cách bảo vệ tài khoản. Trang nguồn không hiển thị ngày đăng trong bản đọc; Crisis Shield ghi nhận và phân tích khuyến cáo này ngày 25/12/2026.',
+      'Bài viết dưới đây ghi lại đúng nội dung khuyến cáo đã công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao một tin nhắn dọa xóa tài khoản lại hiệu quả hơn nhiều thủ đoạn khác, dấu hiệu nào cho thấy thông báo “vi phạm, sắp bị khóa” là giả, và nếu đã bấm vào link hoặc đã nhập mật khẩu, mã OTP thì cần cắt quyền truy cập, đổi mật khẩu, cảnh báo người thân theo thứ tự nào.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: dọa khóa, dọa xóa rồi gửi link “xác minh”',
+        bullets: [
+          'Theo Công an phường Thới Long, đối tượng lợi dụng tâm lý lo lắng của người dùng trước các cảnh báo về tình trạng tài khoản: chúng gửi tin nhắn hoặc email thông báo tài khoản vi phạm, có nguy cơ bị khóa hoặc xóa, đồng thời yêu cầu người dùng xác minh danh tính, xác nhận quyền sở hữu tài khoản thông qua các đường link đính kèm.',
+          'Đường link đó thực chất dẫn đến website giả mạo, được thiết kế với giao diện tương tự các nền tảng mạng xã hội nhằm đánh lừa người dùng đăng nhập và cung cấp thông tin bảo mật.',
+          'Khi người dùng làm theo hướng dẫn, các thông tin như tên đăng nhập, mật khẩu, mã OTP và dữ liệu cá nhân có thể bị đối tượng thu thập, đánh cắp.',
+          'Từ những thông tin này, đối tượng có thể chiếm quyền kiểm soát tài khoản, mạo danh chủ tài khoản để nhắn tin vay tiền, gửi đường link độc hại hoặc tiếp tục thực hiện hành vi lừa đảo đối với người thân, bạn bè.',
+          'Khuyến cáo phòng ngừa của Công an phường Thới Long gồm: không hoang mang, vội vàng làm theo các thông báo yêu cầu xác minh tài khoản, giữ lại trang cá nhân; tuyệt đối không vào đường link lạ gửi qua tin nhắn, email hoặc bình luận, không cung cấp mật khẩu, mã OTP và thông tin cá nhân cho bất kỳ ai; bật xác thực hai yếu tố, thường xuyên kiểm tra lịch sử đăng nhập và bảo mật tài khoản; khi phát hiện tài khoản có dấu hiệu bị chiếm quyền hoặc nhận được thông tin nghi vấn lừa đảo, kịp thời thông báo cho cơ quan công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: nỗi sợ mất tài khoản là thứ đối tượng bán cho bạn',
+        paragraphs: [
+          'Crisis Shield phân tích: thủ đoạn này không cần hứa thưởng, không cần hứa lãi. Nó bán cho bạn một nỗi sợ có hạn chót: tài khoản sắp bị xóa, trang cá nhân sắp biến mất, bạn bè, ảnh, khách hàng tích lũy nhiều năm sắp mất trắng nếu không “xác minh ngay”. Khi người dùng đang hoảng, câu hỏi “tin nhắn này đến từ ai” bị thay bằng câu hỏi “làm sao giữ lại tài khoản”, và đường link đính kèm trở thành lối thoát duy nhất được đưa sẵn. Đó là lý do khuyến cáo của công an đặt việc “không hoang mang, vội vàng” lên đầu tiên: chỉ cần dừng lại vài phút, phần lớn dấu hiệu giả sẽ tự lộ ra.',
+          'Dấu hiệu phân biệt nằm ở kênh đến, không nằm ở nội dung dọa. Thông báo thật về tình trạng tài khoản của Meta nằm trong chính ứng dụng Facebook, Instagram, trong mục trạng thái tài khoản và Trung tâm tài khoản mà bạn tự mở; nó không đến từ một tài khoản lạ nhắn tin riêng, không nằm trong bình luận dưới bài viết, và không yêu cầu bạn rời ứng dụng để đăng nhập lại qua một đường link lạ. Ngược lại, tin nhắn giả gần như luôn có đủ ba yếu tố: người gửi không phải kênh chính thức, nội dung dọa khóa hoặc xóa kèm áp lực thời gian, và một đường link yêu cầu đăng nhập, nhập mật khẩu hoặc mã OTP để “giữ lại” tài khoản. Thiếu một trong ba yếu tố thì còn phải kiểm tra; đủ cả ba thì gần như chắc chắn là bẫy. Giao diện trang đích giống Facebook đến đâu cũng không có giá trị chứng minh, vì sao chép giao diện là phần dễ nhất của thủ đoạn; thứ không sao chép được là việc bạn tự mở ứng dụng chính thức và thấy trạng thái tài khoản của mình ở đó.',
+          'Với người bán hàng, chủ Fanpage và người quản trị BM, một tài khoản cá nhân bị chiếm qua link giả còn kéo theo tài sản phía sau: quyền quản trị Trang, tài khoản quảng cáo, danh sách khách hàng trong Messenger. Đối tượng sau khi chiếm tài khoản thường không đổi mật khẩu ngay để bạn phát hiện, mà âm thầm nhắn vay tiền người thân, gửi link độc hại cho bạn bè, hoặc thêm quyền quản trị lạ vào Fanpage. Vì vậy, khi một người trong đội nhận tin nhắn dọa xóa tài khoản, việc cần làm không chỉ là xóa tin nhắn đó, mà là nhắc cả đội: không ai xác minh tài khoản qua link được gửi đến, mọi kiểm tra trạng thái đều tự mở ứng dụng chính thức.',
+        ],
+      },
+      {
+        heading: 'Nhận được tin nhắn dọa xóa tài khoản, hoặc đã nhập mật khẩu, OTP: thứ tự xử lý',
+        bullets: [
+          'Chưa bấm link: không bấm, không trả lời, chụp màn hình giữ lại nội dung và tài khoản gửi, rồi báo cáo tin nhắn đó là lừa đảo hoặc giả mạo ngay trong ứng dụng và chặn tài khoản gửi. Tự mở ứng dụng Facebook chính thức, vào Trung tâm tài khoản kiểm tra trạng thái tài khoản; nếu ứng dụng không hiển thị cảnh báo nào, tin nhắn kia không có giá trị.',
+          'Đã bấm link nhưng chưa nhập gì: đóng trang đó ngay, không tải thêm tệp, không cài ứng dụng nào được trang gợi ý. Mở ứng dụng chính thức kiểm tra lịch sử đăng nhập; nếu không có phiên lạ, đổi mật khẩu để phòng xa và bật xác thực hai yếu tố nếu chưa bật.',
+          'Đã nhập mật khẩu hoặc mã OTP: coi như tài khoản đã bị lộ thông tin đăng nhập. Dùng thiết bị đáng tin cậy, mở trực tiếp ứng dụng Facebook chính thức hoặc facebook.com, đổi mật khẩu ngay, vào Trung tâm tài khoản, mục Mật khẩu và bảo mật, kiểm tra Nơi bạn đăng nhập và đăng xuất các phiên không nhận diện được. Kiểm tra thêm email, số điện thoại liên kết xem có bị thêm địa chỉ lạ hay không.',
+          'Cảnh báo ngay cho người thân, bạn bè và khách hàng quen: tài khoản có thể bị mạo danh nhắn vay tiền, gửi link lạ. Một tin nhắn cảnh báo sớm qua kênh khác, chẳng hạn gọi điện trực tiếp, thường ngăn được thiệt hại lớn hơn nhiều so với việc chỉ tập trung lấy lại tài khoản.',
+          'Chủ Fanpage, BM kiểm tra thêm danh sách người có quyền quản trị Trang, BM, tài khoản quảng cáo và phương thức thanh toán; gỡ ngay người lạ, tạm dừng chiến dịch bất thường và liên hệ ngân hàng nếu thấy giao dịch quảng cáo không phải của mình.',
+          'Nếu không còn truy cập được tài khoản, dùng trang khôi phục chính thức facebook.com/hacked và làm theo quy trình của Meta. Không trả tiền cho dịch vụ hứa lấy lại tài khoản chắc chắn, không đưa mật khẩu, mã OTP cho người tự xưng là hỗ trợ Facebook, vì chính yêu cầu đó là dấu hiệu của thủ đoạn vừa nêu.',
+          'Khi phát hiện dấu hiệu bị chiếm quyền hoặc nghi vấn lừa đảo, lưu giữ hình ảnh, tin nhắn, đường link và thông báo cho cơ quan công an gần nhất để được hỗ trợ, đúng như khuyến cáo của Công an phường Thới Long.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Khuyến cáo trong bài là của Công an phường Thới Long, thành phố Cần Thơ, đăng trên cổng thông tin điện tử của Công an thành phố; trang nguồn không hiển thị ngày đăng trong bản đọc nên bài viết không gán một ngày đăng cụ thể cho nguồn, chỉ ghi rõ ngày Crisis Shield ghi nhận và phân tích là 25/12/2026. Nguồn cũng không nêu số nạn nhân hay thiệt hại tiền bạc trong vụ việc cụ thể được nhắc tới, nên bài viết không bổ sung con số đó. Người dân trong vụ việc đã chủ động đến công an phường hỏi trước khi làm theo tin nhắn; khuyến cáo không khẳng định tài khoản của bà đã bị chiếm hay đã mất tiền.',
+          'Một giới hạn nữa cần nói thẳng: bật xác thực hai yếu tố là cần thiết nhưng không cứu được trường hợp bạn tự nhập mã OTP vào trang giả, vì khi đó bạn đang trao đúng mã mà đối tượng cần. Lớp bảo vệ quyết định trong thủ đoạn này là thói quen không xác minh tài khoản qua đường link được gửi đến, bất kể tin nhắn dọa khóa, dọa xóa hay hứa giữ lại trang cá nhân. Nếu tài khoản của bạn đã bị chiếm, Fanpage bị đổi quyền quản trị hoặc BM bị thêm người lạ, Crisis Shield kiểm tra miễn phí trước và chỉ xử lý qua kênh chính thức của Meta, không hứa lấy lại mọi tài khoản và không yêu cầu bạn đưa mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack' },
+  },
+
 
   {
     slug: 'nam-ung-dung-muse-gia-mao-app-store-chiem-phien-facebook-fanpage-bm',
