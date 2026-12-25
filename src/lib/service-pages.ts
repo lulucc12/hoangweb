@@ -582,7 +582,7 @@ export const servicePages: ServicePage[] = [
       {
         question: 'Bao lâu thì bài bóc phốt được gỡ?',
         answer:
-          'Thời gian xét duyệt do nền tảng quyết định và khác nhau theo từng trường hợp; chúng tôi không cam kết một mốc thời gian cụ thể. Hồ sơ đúng hạng mục, bằng chứng rõ ràng ngay từ đầu giúp tránh vòng từ chối — bổ sung kéo dài.',
+          'Ca khẩn, căn cứ rõ thường xử lý trong 30 phút đến vài giờ; ca khó cần đối chứng, kháng nghị mất vài ngày. Thời gian cuối cùng do nền tảng quyết định. Hồ sơ đúng hạng mục, bằng chứng rõ ràng ngay từ đầu giúp tránh vòng từ chối — bổ sung kéo dài.',
       },
       {
         question: 'Tôi có phải đưa mật khẩu tài khoản để bên hỗ trợ báo cáo hộ không?',
@@ -723,7 +723,7 @@ export const servicePages: ServicePage[] = [
       {
         question: 'Bao lâu thì bài viết được gỡ?',
         answer:
-          'Thời gian xét duyệt do nền tảng quyết định, thường 3–14 ngày với ca có căn cứ rõ như lộ thông tin cá nhân, mạo danh, bản quyền. Ca vu khống cần đối chứng và kháng nghị có thể lâu hơn. Chúng tôi cam kết nộp hồ sơ trong 24 giờ kể từ khi đủ bằng chứng và cập nhật tiến độ mỗi 48 giờ.',
+          'Ca khẩn, căn cứ rõ như lộ thông tin cá nhân, mạo danh, bản quyền thường xử lý trong 30 phút đến vài giờ. Ca khó như vu khống cần đối chứng và kháng nghị mất vài ngày. Thời gian cuối cùng do nền tảng quyết định; chúng tôi cam kết hồ sơ nộp đúng cửa, cập nhật tiến độ rõ ràng và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
       },
       {
         question: 'Bài viết đúng sự thật hoặc bài báo chí thì có gỡ được không?',

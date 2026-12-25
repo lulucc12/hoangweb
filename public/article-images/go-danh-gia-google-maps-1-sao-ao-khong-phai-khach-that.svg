@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#3a2a05"/>
+  <circle cx="1120" cy="40" r="210" fill="#fbbf24" opacity="0.35"/>
+  <circle cx="40" cy="610" r="170" fill="#fbbf24" opacity="0.25"/>
+  <text x="70" y="100" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fbbf24" letter-spacing="3">CRISIS SHIELD · GỠ ĐÁNH GIÁ ẢO</text>
+  <text x="70" y="182" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ffffff">Gỡ đánh giá Google Maps</text>
+  <text x="70" y="254" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ffffff">1 sao ảo, không phải khách thật</text>
+  <text x="70" y="520" font-family="Arial, sans-serif" font-size="32" fill="#e5e7eb">Báo cáo đúng chính sách Google</text>
+  <text x="70" y="575" font-family="Arial, sans-serif" font-size="28" fill="#fbbf24">Kiểm tra ca miễn phí · Zalo 0877 852 153</text>
+</svg>

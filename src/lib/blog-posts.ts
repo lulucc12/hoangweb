@@ -31,6 +31,223 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+
+  {
+    slug: 'go-bai-boc-phot-trong-nhom-facebook-kin-nhom-rieng-tu',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-25T09:52:00+07:00',
+    title: 'Gỡ bài bóc phốt trong nhóm Facebook kín, nhóm riêng tư: link không mở được thì báo cáo bằng cách nào?',
+    description: 'Bài bóc phốt sai sự thật đăng trong nhóm Facebook riêng tư, người ngoài không mở được link: cách giữ bằng chứng từ thành viên nhóm, báo cáo cho quản trị viên và báo cáo lên Meta đúng hạng mục, lỗi làm mất cơ hội và giá dịch vụ công khai.',
+    excerpt: 'Nhóm kín không có nghĩa là Meta không xử lý được. Bài trong nhóm riêng tư vẫn chịu cùng tiêu chuẩn cộng đồng; khó khăn thật nằm ở bằng chứng, vì người bị bóc phốt thường không phải thành viên và không mở được link.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/article-images/go-bai-boc-phot-trong-nhom-facebook-kin-nhom-rieng-tu.svg',
+    keywords: ['gỡ bài bóc phốt trong nhóm facebook kín', 'bài đăng trong nhóm riêng tư facebook báo cáo thế nào', 'bị bóc phốt trong nhóm kín không mở được link', 'xóa bài trong group facebook riêng tư', 'quản trị viên nhóm không gỡ bài bóc phốt'],
+    tags: ['Gỡ bài', 'Facebook', 'Bóc phốt', 'Nhóm kín'],
+    intro: [
+      'Bị bóc phốt sai sự thật trong một nhóm Facebook riêng tư là tình huống khó chịu hơn bài đăng công khai ở đúng một điểm: bạn thường không phải thành viên nhóm, bấm vào link chỉ thấy trang yêu cầu tham gia, trong khi hàng nghìn thành viên trong nhóm vẫn đọc, bình luận và chụp màn hình lan ra ngoài. Nhiều người kết luận "nhóm kín thì không gỡ được" rồi bỏ qua, hoặc nhờ người quen vào nhóm đôi co làm bài nóng thêm.',
+      'Thực tế, quyền riêng tư của nhóm chỉ giới hạn ai xem được nội dung, không miễn trừ nội dung khỏi tiêu chuẩn cộng đồng của Meta. Bài vu khống, lộ số điện thoại, CCCD, hình ảnh riêng tư, quấy rối trong nhóm riêng tư vẫn báo cáo và gỡ được như bài công khai. Bài này hướng dẫn cách lấy bằng chứng khi không mở được link, hai cửa xử lý song song (quản trị viên nhóm và Meta), và những lỗi khiến hồ sơ bị từ chối.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: lấy bằng chứng khi bạn không phải thành viên nhóm',
+        bullets: [
+          'Nhờ một thành viên nhóm đáng tin cậy chụp màn hình và quay màn hình bài đăng: thấy rõ tên nhóm, tên người đăng, thời gian, toàn bộ nội dung và bình luận chính. Quay màn hình từ lúc mở nhóm vào bài viết có giá trị hơn ảnh chụp rời, vì chứng minh bài thật sự nằm trong nhóm đó.',
+          'Lưu link bài viết dạng facebook.com/groups/.../posts/... kể cả khi bạn mở ra chỉ thấy trang chặn. Link này là mã định danh để Meta tìm đúng bài; không có link, hồ sơ yếu đi rõ rệt.',
+          'Ghi lại tên nhóm, số thành viên, chế độ riêng tư và danh sách quản trị viên, người kiểm duyệt nếu xem được từ trang giới thiệu nhóm. Thông tin này dùng cho cửa quản trị viên ở bước sau.',
+          'Lưu các bản chụp màn hình đã lan ra ngoài nhóm: bài đăng lại trên trang cá nhân, TikTok, Zalo. Mỗi bản lan truyền là một đầu mối gỡ riêng, xử lý cùng vụ sẽ nhanh hơn xử lý lẻ từng nơi.',
+          'Không tạo tài khoản giả để lẻn vào nhóm lấy bằng chứng nếu nhóm yêu cầu trả lời câu hỏi, cam kết quy tắc: tài khoản giả dễ bị phát hiện, bị chặn, và bằng chứng lấy theo cách mạo danh làm hồ sơ mất uy tín khi đối chất.',
+        ],
+      },
+      {
+        heading: 'Bước 2: hai cửa xử lý song song — quản trị viên và Meta',
+        bullets: [
+          'Cửa quản trị viên: nhắn cho quản trị viên, người kiểm duyệt của nhóm bằng văn bản ngắn, lịch sự, kèm bằng chứng đối chứng chứng minh nội dung sai sự thật hoặc lộ thông tin cá nhân, đề nghị gỡ bài theo quy tắc nhóm. Nhiều nhóm có quy tắc cấm bóc phốt, cấm đăng thông tin cá nhân; dẫn đúng quy tắc đó hiệu quả hơn tranh luận đúng sai.',
+          'Quản trị viên không phản hồi, hoặc chính quản trị viên là người đăng: chuyển trọng tâm sang cửa Meta, đồng thời ghi lại việc đã liên hệ mà không được xử lý. Đây là chi tiết có ích khi kháng nghị.',
+          'Cửa Meta: thành viên nhóm mở bài, chọn Báo cáo bài viết cho quản trị viên hoặc Báo cáo với Facebook tùy giao diện, chọn đúng hạng mục: thông tin sai lệch, quấy rối, xâm phạm quyền riêng tư nếu có số điện thoại, CCCD, địa chỉ, hình ảnh riêng tư. Người bị hại không phải thành viên vẫn gửi được biểu mẫu quyền riêng tư của Meta kèm link bài và bằng chứng.',
+          'Mô tả báo cáo cần cụ thể: câu nào trong bài sai, bằng chứng thật là gì, thông tin cá nhân nào bị lộ. Báo cáo chỉ ghi "bài này bóc phốt tôi" mà không đối chứng thường bị xếp vào tranh chấp cá nhân và bị từ chối.',
+          'Meta từ chối vòng đầu: đọc lý do, bổ sung đúng điểm còn thiếu (thường là bằng chứng đối chứng hoặc chứng minh bạn là người bị nêu trong bài) rồi kháng nghị. Không gửi lại nguyên văn hồ sơ cũ nhiều lần.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội gỡ bài trong nhóm kín',
+        bullets: [
+          'Vào nhóm bằng tài khoản thật rồi bình luận đôi co, đe dọa người đăng: bài được đẩy lên đầu nhóm, thêm người chụp màn hình, và chính bạn có thể bị báo cáo ngược nếu lời lẽ vượt giới hạn.',
+          'Huy động bạn bè xin vào nhóm để báo cáo hàng loạt sai hạng mục. Meta xét nội dung theo chính sách; số lượng báo cáo sai không thay được hồ sơ đối chứng đúng, còn làm nhóm siết duyệt thành viên, khó lấy bằng chứng về sau.',
+          'Chỉ gỡ bài trong nhóm mà quên bản chụp màn hình đã lan ra ngoài và kết quả tìm kiếm Google. Người tìm tên bạn trên Google thường thấy bản lan truyền công khai, không thấy bài trong nhóm kín.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa "vào nhóm xóa bài trong vài giờ". Không cửa chính thức nào cần mật khẩu của bạn; yêu cầu đó là dấu hiệu rủi ro.',
+          'Chờ đợi quá lâu mới xử lý: bài trong nhóm đông thành viên lan bằng chụp màn hình rất nhanh, bằng chứng gốc cũng có thể bị người đăng sửa hoặc xóa, làm mất căn cứ khiếu nại.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Meta chỉ gỡ nội dung vi phạm tiêu chuẩn cộng đồng hoặc pháp luật: vu khống có bằng chứng đối chứng, lộ thông tin cá nhân, hình ảnh không đồng thuận, quấy rối, đe dọa. Bài phản ánh trải nghiệm thật, ý kiến cá nhân không kèm thông tin sai lệch thì không gỡ được bằng đường báo cáo, kể cả khi nó làm bạn khó chịu. Quản trị viên nhóm cũng có quyền giữ bài theo quy tắc nhóm của họ; cửa Meta là cửa quyết định cuối cùng về vi phạm chính sách.',
+          'Gỡ bài trong nhóm không tự xóa được các bản chụp màn hình trong máy thành viên, cũng không ngăn tuyệt đối việc đăng lại ở nhóm khác. Cách bền là xử lý đồng thời bài gốc, các bản lan truyền công khai và kết quả tìm kiếm, đồng thời theo dõi tái đăng trong thời gian đầu sau khi gỡ.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ gỡ bài trong nhóm kín của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Gửi link bài, ảnh chụp màn hình qua Zalo 0877852153, Crisis Shield xác nhận gỡ được bằng cửa nào, thời gian dự kiến và giá trước khi bạn quyết định. Không cần gửi mật khẩu hay mã xác thực.',
+          'Gỡ một bài Facebook thuộc nhóm này: 1.990.000–2.990.000đ tùy căn cứ và độ phức tạp hồ sơ; gỡ kết quả tìm kiếm Google chứa thông tin cá nhân: 1.490.000đ/link. Từ bài thứ hai trong cùng vụ việc giảm 30%. Ca khẩn, căn cứ rõ thường xử lý trong 30 phút đến vài giờ; ca khó cần đối chứng, kháng nghị mất vài ngày.',
+          'Điều kiện: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi bài đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Crisis Shield chỉ đi đường báo cáo, khiếu nại chính thức, không hack tài khoản quản trị viên, không báo cáo spam hàng loạt.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Tôi không phải thành viên, không mở được link thì Meta có tìm được bài không? Có, nếu bạn cung cấp đúng link bài viết và bằng chứng chụp từ thành viên. Link chứa mã nhóm và mã bài, Meta tra cứu được nội dung kể cả khi nhóm riêng tư.',
+          'Quản trị viên là người đăng bài bóc phốt thì sao? Bỏ qua cửa quản trị viên, đi thẳng cửa Meta bằng biểu mẫu quyền riêng tư, thông tin sai lệch kèm hồ sơ đối chứng; đồng thời xử lý các bản lan truyền ngoài nhóm.',
+          'Bao lâu thì bài trong nhóm kín được gỡ? Ca khẩn, căn cứ rõ như lộ số điện thoại, CCCD, ảnh riêng tư thường xử lý trong 30 phút đến vài giờ; ca vu khống cần đối chứng và kháng nghị mất vài ngày. Thời gian cuối cùng do Meta quyết định; cam kết của Crisis Shield là hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+        ],
+      },
+    ],
+    related: ['go-bai-boc-phot-sai-su-that-facebook', 'bi-boc-phot-xuyen-tac-giu-bang-chung', 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'lap-vi-bang-noi-dung-boc-phot-facebook'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết bóc phốt, kể cả trong nhóm kín' },
+  },
+  {
+    slug: 'go-danh-gia-google-maps-1-sao-ao-khong-phai-khach-that',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-25T09:56:00+07:00',
+    title: 'Gỡ đánh giá Google Maps 1 sao ảo, không phải khách thật: báo cáo đúng chính sách và kháng nghị khi bị từ chối',
+    description: 'Quán, cửa hàng, doanh nghiệp bị đánh giá 1 sao ảo trên Google Maps từ tài khoản không phải khách thật, đối thủ hoặc loạt đánh giá bất thường: dấu hiệu nhận biết, cách báo cáo và kháng nghị đúng chính sách Google, lỗi làm hồ sơ bị từ chối và giới hạn thật.',
+    excerpt: 'Chủ doanh nghiệp không tự xóa được đánh giá trên Google Maps, kể cả đánh giá của chính mình viết. Nhưng đánh giá ảo, xung đột lợi ích, spam thì báo cáo gỡ được — nếu hồ sơ chứng minh đúng loại vi phạm.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/article-images/go-danh-gia-google-maps-1-sao-ao-khong-phai-khach-that.svg',
+    keywords: ['gỡ đánh giá google maps 1 sao ảo', 'xóa review xấu google maps cho quán', 'đánh giá ảo google không phải khách thật báo cáo', 'kháng nghị google từ chối gỡ đánh giá', 'đối thủ đánh giá 1 sao google maps phải làm gì'],
+    tags: ['Gỡ bài', 'Google Maps', 'Đánh giá ảo', 'Doanh nghiệp'],
+    intro: [
+      'Một loạt đánh giá 1 sao xuất hiện trong vài giờ, tài khoản mới tạo, không có nội dung hoặc nội dung giống hệt nhau, người viết chưa từng đến quán: đó là dạng tấn công uy tín phổ biến với quán ăn, spa, cửa hàng, phòng khám trên Google Maps. Điểm trung bình tụt xuống kéo theo lượng khách tìm đường, gọi điện giảm rõ rệt, trong khi chủ doanh nghiệp không có nút xóa đánh giá.',
+      'Google không cho chủ doanh nghiệp tự xóa đánh giá, nhưng chính sách nội dung của Google cấm đánh giá giả, đánh giá xung đột lợi ích (đối thủ, nhân viên cũ trả đũa), spam và nội dung không liên quan. Bài này hướng dẫn nhận biết đánh giá gỡ được, cách báo cáo và kháng nghị khi bị từ chối, cùng giới hạn thật: đánh giá tiêu cực từ khách thật, dù bạn thấy không công bằng, thì không gỡ được.',
+    ],
+    sections: [
+      {
+        heading: 'Dấu hiệu đánh giá ảo gỡ được theo chính sách Google',
+        bullets: [
+          'Tài khoản mới tạo, chỉ đánh giá đúng doanh nghiệp của bạn, hoặc đánh giá hàng loạt doanh nghiệp không liên quan trong thời gian ngắn.',
+          'Nội dung trống, chỉ có sao, hoặc sao chép giống hệt nhau giữa nhiều tài khoản; nhắc tới dịch vụ, sản phẩm mà doanh nghiệp của bạn không hề cung cấp.',
+          'Đánh giá từ đối thủ cạnh tranh, nhân viên cũ, người có xung đột lợi ích rõ ràng: chính sách Google cấm đánh giá xung đột lợi ích, kể cả đánh giá 5 sao tự viết cho mình.',
+          'Loạt đánh giá 1 sao dồn dập trong vài giờ sau một tranh chấp, sự kiện bên ngoài, không tương ứng lượng khách thật.',
+          'Nội dung chứa thông tin cá nhân của nhân viên, lời lẽ quấy rối, đe dọa, hoặc quảng cáo, chèn số điện thoại, link bán hàng.',
+          'Ngược lại, khách thật phàn nàn về phục vụ, giá, chờ lâu, dù lời lẽ gay gắt, vẫn là đánh giá hợp lệ. Báo cáo gỡ nhóm này gần như chắc chắn bị từ chối và làm yếu hồ sơ cho các đánh giá ảo thật.',
+        ],
+      },
+      {
+        heading: 'Cách báo cáo và kháng nghị đúng trình tự',
+        bullets: [
+          'Giữ bằng chứng trước: chụp màn hình từng đánh giá kèm tên tài khoản, thời gian, nội dung; ghi lại điểm trung bình và tổng số đánh giá trước, sau đợt tấn công. Đánh giá có thể bị sửa hoặc xóa bất cứ lúc nào.',
+          'Báo cáo từng đánh giá trong Google Maps hoặc trong trình quản lý Hồ sơ doanh nghiệp: chọn đúng lý do vi phạm (spam, xung đột lợi ích, nội dung không liên quan, quấy rối) thay vì chọn đại một lý do cho mọi đánh giá.',
+          'Với loạt đánh giá bất thường, dùng thêm biểu mẫu báo cáo đánh giá giả của Google dành cho doanh nghiệp, mô tả mẫu hình bất thường: khung giờ, số lượng, đặc điểm tài khoản, vì sao những người này không thể là khách thật.',
+          'Bị từ chối: kháng nghị một lần bằng hồ sơ bổ sung, tập trung vào bằng chứng mới: lịch sử tài khoản người đánh giá, đối chiếu dịch vụ bị nhắc tới với dịch vụ thật, mốc thời gian doanh nghiệp đóng cửa, nghỉ lễ. Gửi lại nguyên văn nhiều lần không làm thay đổi kết quả.',
+          'Song song, phản hồi công khai từng đánh giá ảo bằng giọng điềm tĩnh, ngắn: cảm ơn góp ý, nêu doanh nghiệp không tìm thấy hồ sơ khách hàng tương ứng, mời liên hệ trực tiếp để kiểm tra. Phản hồi này dành cho khách tương lai đọc, không phải để tranh cãi với tài khoản ảo.',
+          'Khuyến khích khách thật đánh giá bằng trải nghiệm thật: mã QR tại quầy, lời mời sau khi phục vụ. Không mua đánh giá 5 sao, không tặng quà đổi đánh giá tốt: đó cũng là vi phạm chính sách và có thể khiến toàn bộ đánh giá bị ẩn, hồ sơ doanh nghiệp bị hạn chế.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội gỡ đánh giá ảo',
+        bullets: [
+          'Báo cáo mọi đánh giá xấu, kể cả của khách thật, trong cùng một đợt: đội duyệt thấy hồ sơ thiếu chọn lọc và từ chối cả loạt.',
+          'Thuê dịch vụ hứa xóa mọi đánh giá 1 sao trong vài giờ, hoặc mua đánh giá 5 sao bù điểm: cả hai đều vi phạm chính sách Google, rủi ro hồ sơ doanh nghiệp bị treo, mất luôn kênh khách tìm đến.',
+          'Đôi co, mỉa mai trong phản hồi công khai, hoặc đăng thông tin cá nhân của người đánh giá lên trang doanh nghiệp: biến mình thành bên vi phạm.',
+          'Không lưu bằng chứng trước khi báo cáo: đánh giá bị sửa nội dung, đổi tên tài khoản là mất căn cứ kháng nghị.',
+          'Chỉ chăm chăm gỡ đánh giá mà bỏ qua nguyên nhân thật nếu trong loạt 1 sao có lẫn phàn nàn đúng của khách thật: xử lý vận hành song song mới giữ được điểm lâu dài.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Quyết định gỡ thuộc về Google. Đánh giá ảo có mẫu hình rõ thường được xử lý nhanh; đánh giá đơn lẻ, nội dung giống phàn nàn thật thì khó chứng minh là giả và có thể bị giữ lại dù bạn chắc chắn người viết chưa từng đến. Không đơn vị nào xóa được đánh giá thay Google, và cam kết xóa mọi đánh giá xấu là dấu hiệu không trung thực.',
+          'Gỡ được loạt đánh giá ảo cũng không tự khôi phục điểm ngay lập tức trong mọi trường hợp, và đối thủ có thể tấn công lại. Doanh nghiệp cần theo dõi đánh giá mới trong vài tuần đầu, báo cáo sớm từng đợt bất thường khi bằng chứng còn rõ.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ hỗ trợ gỡ đánh giá ảo của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Gửi link hồ sơ Google Maps và các đánh giá nghi ảo qua Zalo 0877852153, Crisis Shield phân loại đánh giá nào có căn cứ gỡ, đánh giá nào là khách thật nên giữ và phản hồi, báo giá trước khi bạn quyết định.',
+          'Hồ sơ gỡ đánh giá ảo thuộc nhóm gỡ nội dung vi phạm chính sách nền tảng, giá theo bảng giá công khai của dịch vụ gỡ bài viết tùy số lượng đánh giá và độ phức tạp; từ đầu mối thứ hai trong cùng vụ việc giảm 30%. Ca khẩn, mẫu hình ảo rõ thường xử lý trong 30 phút đến vài giờ ở bước hồ sơ; ca khó cần kháng nghị mất vài ngày.',
+          'Điều kiện: cọc 50% khi nhận ca, 50% còn lại chỉ thu khi nội dung đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Crisis Shield chỉ đi đường báo cáo, kháng nghị chính thức của Google, không mua đánh giá, không báo cáo bẩn.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Đánh giá 1 sao không có nội dung, chỉ có sao, có gỡ được không? Chỉ trống nội dung chưa đủ căn cứ; cần thêm dấu hiệu tài khoản ảo, xung đột lợi ích hoặc mẫu hình hàng loạt. Hồ sơ càng chứng minh rõ người viết không phải khách thật, khả năng gỡ càng cao.',
+          'Nhân viên cũ nghỉ việc rồi đánh giá 1 sao trả đũa thì sao? Đây là xung đột lợi ích theo chính sách Google, thuộc diện báo cáo được. Cần bằng chứng quan hệ lao động và mốc thời gian nghỉ việc, đánh giá.',
+          'Bao lâu thì đánh giá ảo được gỡ? Ca khẩn, mẫu hình rõ thường xử lý trong 30 phút đến vài giờ ở bước hồ sơ và báo cáo; ca khó phải kháng nghị mất vài ngày. Quyết định cuối cùng do Google; cam kết của Crisis Shield là hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+        ],
+      },
+    ],
+    related: ['go-review-xau-danh-gia-ao', 'go-bai-boc-phot-sai-su-that-facebook', 'khung-hoang-truyen-thong-24-gio-dau', 'bao-ve-uy-tin-ca-nhan'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết, gỡ đánh giá ảo vi phạm chính sách' },
+  },
+  {
+    slug: 'facebook-dinh-chi-180-ngay-tai-du-lieu-xuong-xoa-tai-khoan-duoc-khong',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-25T10:00:00+07:00',
+    title: 'Facebook bị đình chỉ 180 ngày có tải dữ liệu xuống, xóa tài khoản được không? Đừng làm mất cơ hội kháng nghị',
+    description: 'Tài khoản Facebook bị đình chỉ 180 ngày: có tải ảnh, tin nhắn, dữ liệu xuống được không, có xóa tài khoản để làm lại được không, thứ tự ưu tiên giữa kháng nghị và cứu dữ liệu, và những thao tác khiến mất cơ hội mở khóa.',
+    excerpt: 'Khi bị đình chỉ 180 ngày, nhiều người nghĩ tới việc tải hết ảnh, tin nhắn về rồi xóa tài khoản làm lại. Thứ tự đúng ngược lại: kháng nghị trong hạn là việc quyết định, dữ liệu và xóa tài khoản tính sau.',
+    category: 'Khôi phục tài khoản',
+    readTime: '6 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-tai-du-lieu-xuong-xoa-tai-khoan-duoc-khong.svg',
+    keywords: ['facebook đình chỉ 180 ngày tải dữ liệu xuống được không', 'tài khoản bị đình chỉ có xóa được không', 'tải ảnh tin nhắn khi facebook bị khóa 180 ngày', 'xóa tài khoản facebook đang bị đình chỉ', 'facebook bị vô hiệu hóa lấy lại ảnh dữ liệu'],
+    tags: ['Đình chỉ 180 ngày', 'Facebook', 'Dữ liệu cá nhân', 'Kháng nghị'],
+    intro: [
+      'Thông báo đình chỉ 180 ngày xuất hiện, câu hỏi đầu tiên của nhiều người không phải kháng nghị thế nào, mà là: ảnh kỷ niệm, tin nhắn khách hàng, danh sách bạn bè trong tài khoản có lấy ra được không, hay xóa luôn tài khoản làm lại cho nhanh. Cả hai ý nghĩ đều dễ hiểu, nhưng làm sai thứ tự có thể khiến bạn mất luôn cơ hội mở khóa, trong khi dữ liệu vẫn chưa lấy được.',
+      'Bài này phân biệt rõ ba việc: kháng nghị trong thời hạn 180 ngày, tải dữ liệu xuống khi tài khoản bị đình chỉ hoặc vô hiệu hóa, và xóa tài khoản. Điểm cốt lõi: 180 ngày là hạn kháng nghị, không phải thời gian chờ tự mở; hết hạn hoặc kháng nghị bị từ chối, tài khoản có thể bị vô hiệu hóa vĩnh viễn và khi đó khả năng lấy dữ liệu cũng hẹp lại nhiều.',
+    ],
+    sections: [
+      {
+        heading: 'Tải dữ liệu xuống khi đang bị đình chỉ: được đến đâu?',
+        bullets: [
+          'Khi tài khoản còn đăng nhập được và chỉ bị hạn chế một số tính năng, mục Tải thông tin của bạn xuống trong Trung tâm tài khoản thường vẫn dùng được: chọn loại dữ liệu, khoảng thời gian, định dạng rồi chờ Meta chuẩn bị file. Đây là lúc nên sao lưu ảnh, video quan trọng.',
+          'Khi đăng nhập chỉ còn thấy thông báo đình chỉ và nút kháng nghị, bạn thường không vào được phần cài đặt để yêu cầu tải dữ liệu. Meta không mở riêng một cửa tải dữ liệu cho tài khoản đang chờ xét kháng nghị.',
+          'Tài khoản đã bị vô hiệu hóa vĩnh viễn: khả năng tải dữ liệu gần như không còn qua đường tự phục vụ. Một số trường hợp Meta cho phép yêu cầu thông tin qua biểu mẫu quyền riêng tư, nhưng kết quả và phạm vi dữ liệu không đảm bảo, không thay được sao lưu chủ động.',
+          'Dữ liệu trong Messenger, ảnh đã gửi cho người khác, nội dung trên Fanpage, nhóm do tài khoản khác quản trị vẫn còn ở phía người nhận và các quản trị viên khác: nhờ họ gửi lại bản sao là đường cứu dữ liệu thực tế nhất khi tài khoản chính bị khóa.',
+          'Không đưa mật khẩu, mã xác thực cho dịch vụ hứa "vào tải dữ liệu hộ" khi tài khoản đang đình chỉ. Không có cửa chính thức nào cho bên thứ ba đăng nhập thay bạn; yêu cầu đó là dấu hiệu lừa đảo.',
+        ],
+      },
+      {
+        heading: 'Xóa tài khoản đang bị đình chỉ để làm lại: vì sao không nên',
+        bullets: [
+          'Tài khoản đang đình chỉ thường không xóa được qua cài đặt thông thường, vì bạn không vào được phần quản lý tài khoản. Yêu cầu xóa qua biểu mẫu cũng không làm hồ sơ vi phạm biến mất khỏi hệ thống của Meta.',
+          'Tạo tài khoản mới bằng cùng số điện thoại, email, thiết bị trong lúc tài khoản cũ đang đình chỉ dễ bị Meta liên kết và hạn chế tiếp, đặc biệt nếu tài khoản mới dùng tên, ảnh giống hệt để tiếp tục hoạt động cũ.',
+          'Xóa hoặc bỏ tài khoản cũ đồng nghĩa bỏ luôn Fanpage, nhóm, tài khoản quảng cáo, lịch sử khách hàng gắn với nó. Kháng nghị thành công giữ lại toàn bộ; làm lại từ đầu mất cả uy tín trang và dữ liệu bán hàng.',
+          'Nếu mục đích chỉ là thoát khỏi thông báo đình chỉ cho đỡ phiền, hãy nhớ mốc 180 ngày vẫn chạy: không kháng nghị trong hạn, tài khoản chuyển sang vô hiệu hóa vĩnh viễn, khi đó muốn cứu cũng khó hơn nhiều.',
+        ],
+      },
+      {
+        heading: 'Thứ tự đúng: kháng nghị trước, cứu dữ liệu song song',
+        bullets: [
+          'Chụp lại nguyên văn thông báo đình chỉ, ngày xuất hiện, hạn kháng nghị còn lại và mọi nút Meta hiển thị. Đây là căn cứ xác định dạng khóa và thời gian xử lý.',
+          'Đối chiếu tên, ngày sinh trên tài khoản với giấy tờ tùy thân trước khi gửi kháng nghị. Giấy tờ không khớp mà gửi vội là lỗi làm hẹp cơ hội rõ nhất; cần giải trình nhất quán nếu dùng tên gọi khác.',
+          'Trong lúc chờ xét duyệt, cứu dữ liệu qua các đường còn mở: nhờ bạn bè, khách hàng gửi lại ảnh, file quan trọng; kiểm tra bản sao lưu trên điện thoại, Google Photos, máy tính; với Fanpage, nhóm, bổ sung quản trị viên dự phòng bằng tài khoản còn hoạt động nếu còn quyền.',
+          'Không đăng nhập dồn dập nhiều thiết bị, nhiều mạng, không gửi kháng nghị trùng lặp liên tục trong lúc chờ. Việc cần làm là theo dõi thông báo trong ứng dụng và email liên kết.',
+          'Kháng nghị thành công: việc đầu tiên sau khi mở lại là tải bản sao lưu dữ liệu, cập nhật email, số điện thoại, bật xác thực hai yếu tố và thêm quản trị viên dự phòng cho Fanpage, BM để không lặp lại cảnh bị khóa là mất hết.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Không ai ngoài Meta quyết định mở lại tài khoản hay cấp lại dữ liệu của tài khoản đã vô hiệu hóa vĩnh viễn. Dịch vụ hỗ trợ chỉ giúp phân biệt dạng khóa, chuẩn bị giấy tờ khớp, giải trình đúng và nộp đúng kênh chính thức; cam kết mở khóa chắc chắn hoặc lấy lại toàn bộ dữ liệu là không trung thực.',
+          'Dữ liệu đã bị Meta xóa theo chính sách lưu trữ sau khi tài khoản vô hiệu hóa vĩnh viễn thường không khôi phục được. Vì vậy, với tài khoản còn trong hạn 180 ngày, kháng nghị đúng hồ sơ trong hạn là cơ hội thật duy nhất để giữ cả tài khoản lẫn dữ liệu.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Bị đình chỉ 180 ngày, tôi chỉ cần ảnh kỷ niệm, không cần tài khoản nữa thì sao? Vẫn nên kháng nghị trong hạn, vì mở lại được tài khoản là đường lấy ảnh đầy đủ nhất. Song song, nhờ người thân, bạn bè gửi lại những ảnh họ còn giữ.',
+          'Hết 180 ngày không kháng nghị, tài khoản tự mở lại không? Không. 180 ngày là hạn kháng nghị; hết hạn mà không kháng nghị hoặc kháng nghị bị từ chối, tài khoản có thể bị vô hiệu hóa vĩnh viễn.',
+          'Tạo tài khoản mới bằng số điện thoại khác để bán hàng tiếp có sao không? Tài khoản mới không thay được Fanpage, khách hàng, lịch sử của tài khoản cũ và có thể bị hạn chế nếu Meta liên kết hành vi. Ưu tiên kháng nghị tài khoản chính; tài khoản dự phòng chỉ là phương án tạm, không mạo danh tài khoản cũ.',
+          'Crisis Shield có tải dữ liệu hộ khi tài khoản bị khóa không? Không, vì không có cửa chính thức cho bên thứ ba đăng nhập thay bạn và Crisis Shield không bao giờ hỏi mật khẩu, mã xác thực. Crisis Shield hỗ trợ phân biệt dạng khóa, chuẩn bị giấy tờ và kháng nghị qua kênh chính thức; chi phí báo riêng qua tin nhắn sau khi đánh giá trường hợp cụ thể, gửi ảnh chụp thông báo qua Zalo 0877852153 để được phân loại miễn phí bước đầu.',
+        ],
+      },
+    ],
+    related: ['facebook-dinh-chi-180-ngay-khang-nghi', 'facebook-dinh-chi-180-ngay-du-lieu-anh-tin-nhan-co-mat-khong', 'facebook-dinh-chi-180-ngay-da-qua-han-con-lam-duoc-gi', 'tao-tai-khoan-facebook-moi-khi-dang-dinh-chi-180-ngay-co-bi-khoa-tiep-khong'],
+    serviceLink: { href: '/services/mo-khoa-facebook-vo-hieu-hoa', label: 'Xem dịch vụ mở khóa Facebook vô hiệu hóa, đình chỉ 180 ngày' },
+  },
   {
     slug: 'tin-nhan-gia-danh-facebook-doa-xoa-trang-ca-nhan-link-xac-minh-chiem-tai-khoan-can-tho',
     kind: 'tin-tuc',
@@ -346,7 +563,7 @@ export const blogPosts: BlogPost[] = [
         bullets: [
           'Ảnh đã bị tải xuống và gửi qua Zalo, Messenger thì sao? Nội dung trong tin nhắn riêng tư vẫn báo cáo được trong ứng dụng; đồng thời dùng StopNCII.org để chặn đăng công khai lại trên các nền tảng tham gia.',
           'Người đăng dùng tài khoản ảo, không biết là ai, có gỡ được không? Được. Báo cáo gỡ xét nội dung vi phạm, không cần biết danh tính người đăng. Danh tính chỉ cần khi bạn muốn xử lý pháp lý tiếp.',
-          'Bao lâu thì gỡ xong? Ca ảnh riêng tư không đồng thuận thường được nền tảng ưu tiên, nhiều ca xử lý trong 24–72 giờ, nhưng thời gian cuối cùng do nền tảng quyết định. Crisis Shield cam kết nộp hồ sơ trong 24 giờ và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+          'Bao lâu thì gỡ xong? Ca ảnh riêng tư không đồng thuận thuộc nhóm khẩn, căn cứ rõ, thường xử lý trong 30 phút đến vài giờ; ca khó, phải kháng nghị mất vài ngày. Thời gian cuối cùng do nền tảng quyết định; Crisis Shield cam kết hồ sơ nộp đúng cửa và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
         ],
       },
     ],
@@ -803,7 +1020,7 @@ export const blogPosts: BlogPost[] = [
         bullets: [
           'Tôi tự báo cáo bị từ chối rồi, còn cách nào không? Còn. Từ chối vòng đầu thường do chọn sai mục hoặc bằng chứng chưa rõ. Kháng nghị đúng đường, kèm mốc thời gian và tài liệu chứng minh, là phần việc chính của dịch vụ.',
           'Video đã bị cắt ghép, chèn chữ xúc phạm thì sao? Vẫn khiếu nại được theo quyền riêng tư, quấy rối hoặc bản quyền tùy nội dung gốc, miễn là bạn chứng minh được mình là người bị ảnh hưởng.',
-          'Bao lâu thì video bị gỡ? Thời gian do nền tảng duyệt, thường 3–14 ngày với TikTok và 3–21 ngày với YouTube. Crisis Shield không hứa mốc chắc chắn, cam kết nằm ở hồ sơ nộp đúng, kháng nghị khi bị từ chối và hoàn cọc nếu không gỡ được trong 30 ngày.',
+          'Bao lâu thì video bị gỡ? Ca khẩn, căn cứ rõ như lộ thông tin, mạo danh, bản quyền thường xử lý trong 30 phút đến vài giờ; ca khó cần đối chứng, kháng nghị mất vài ngày. Thời gian cuối cùng do nền tảng quyết định, cam kết của Crisis Shield nằm ở hồ sơ nộp đúng và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
         ],
       },
     ],
@@ -970,7 +1187,7 @@ export const blogPosts: BlogPost[] = [
       {
         heading: 'Câu hỏi thường gặp',
         bullets: [
-          'Bao lâu bài bị gỡ? Thời gian do Meta duyệt, thường 3–14 ngày với ca có căn cứ rõ. Crisis Shield cam kết nộp hồ sơ trong 24 giờ, kháng nghị khi bị từ chối và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+          'Bao lâu bài bị gỡ? Ca khẩn, căn cứ rõ thường xử lý trong 30 phút đến vài giờ; ca khó cần đối chứng, kháng nghị mất vài ngày. Thời gian cuối cùng do Meta quyết định; Crisis Shield cam kết hồ sơ nộp đúng cửa và hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
           'Bài đăng trong nhóm kín thì sao? Vẫn báo cáo được nếu bạn là thành viên nhóm hoặc có link bài; quản trị viên nhóm cũng có thể gỡ bài và xử lý thành viên vi phạm nội quy.',
           'Tôi là chủ shop bị bóc phốt sai sự thật, cần chuẩn bị gì? Link bài gốc, ảnh chụp có tên người đăng và thời gian, bằng chứng nội dung sai như hóa đơn, lịch sử giao dịch, tin nhắn với khách, và giấy tờ chứng minh bạn là chủ cơ sở nếu form yêu cầu.',
         ],
