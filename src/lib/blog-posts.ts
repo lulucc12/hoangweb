@@ -33,6 +33,67 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'bien-lai-chuyen-khoan-gia-ma-qr-thanh-toan-trao-chiem-tai-khoan-ban-hang-livestream-xuan-mai',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-25T10:55:00+07:00',
+    sourceLabel: 'CafeBiz đăng ngày 13/12/2026, dẫn khuyến cáo của Công an xã Xuân Mai (Hà Nội) hưởng ứng Ngày Thương mại điện tử quốc gia 12/12 và Tuần lễ Thương mại điện tử Việt Nam (Online Friday 2026) về gian lận mua bán, thanh toán trực tuyến dịp cuối năm',
+    sourceUrl: 'https://cafebiz.vn/canh-giac-thu-doan-lua-dao-trong-mua-sam-thanh-toan-truc-tuyen-dip-cuoi-nam-188261213140719921.chn',
+    title: 'Biên lai chuyển khoản giả, mã QR thanh toán bị tráo, tin nhắn giả “vi phạm bản quyền”: công an Xuân Mai cảnh báo nhóm thủ đoạn nhắm vào người bán online',
+    description: 'CafeBiz ngày 13/12/2026 dẫn khuyến cáo của Công an xã Xuân Mai (Hà Nội): dịp cuối năm, khi doanh nghiệp và hộ kinh doanh đẩy mạnh khuyến mại, livestream bán hàng, các đối tượng dùng thủ đoạn giả mạo thương hiệu, chiếm quyền tài khoản bán hàng, đánh cắp thông tin cá nhân, làm giả chứng từ chuyển khoản và mã QR thanh toán để chiếm đoạt tài sản; đồng thời gửi tin nhắn, email giả mạo thông báo vi phạm bản quyền, khóa tài khoản hoặc yêu cầu nâng cấp tài khoản. Khuyến cáo nhấn mạnh người bán chỉ giao hàng khi tiền đã ghi có vào tài khoản, không căn cứ vào ảnh biên lai khách gửi, và thường xuyên rà soát mã QR tại điểm bán lẫn trên nền tảng trực tuyến. Bài ghi đúng khuyến cáo đã công bố, tách riêng phân tích Crisis Shield về vì sao người bán là mục tiêu bị tấn công ở cả ba lớp tài khoản, thanh toán và uy tín thương hiệu.',
+    excerpt: 'Người mua bị lừa mất tiền cọc; người bán bị lừa theo cách khác: ảnh biên lai giả để lấy hàng, mã QR bị tráo để tiền khách chảy sang tài khoản lạ, và tin nhắn “vi phạm bản quyền” để chiếm luôn tài khoản bán hàng.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/bien-lai-chuyen-khoan-gia-ma-qr-thanh-toan-trao-chiem-tai-khoan-ban-hang-livestream-xuan-mai.svg',
+    keywords: ['biên lai chuyển khoản giả lừa chủ shop giao hàng', 'mã qr thanh toán bị tráo tại cửa hàng fanpage', 'tin nhắn giả vi phạm bản quyền khóa tài khoản bán hàng', 'chiếm quyền tài khoản bán hàng livestream cuối năm', 'công an xuân mai cảnh báo gian lận thương mại điện tử'],
+    tags: ['Giả mạo thương hiệu', 'Bị hack', 'Lừa đảo', 'Fanpage', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 13/12/2026, CafeBiz đăng bài cảnh giác thủ đoạn lừa đảo trong mua sắm, thanh toán trực tuyến dịp cuối năm, dẫn khuyến cáo của Công an xã Xuân Mai (Hà Nội) hưởng ứng Ngày Thương mại điện tử quốc gia 12/12 và Tuần lễ Thương mại điện tử Việt Nam (Online Friday 2026). Khác với nhiều cảnh báo chỉ nói về người mua, khuyến cáo này dành một phần riêng cho doanh nghiệp, hộ kinh doanh: chính người bán, chủ Fanpage và kênh livestream cũng là mục tiêu, với các thủ đoạn giả mạo thương hiệu, chiếm quyền sử dụng tài khoản bán hàng, làm giả chứng từ chuyển khoản và mã QR thanh toán.',
+      'Bài viết dưới đây ghi lại đúng nội dung khuyến cáo đã công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao ba thủ đoạn biên lai giả, QR bị tráo và tin nhắn giả “vi phạm bản quyền, khóa tài khoản” thường đi cùng nhau trong mùa bán hàng cuối năm, và chủ shop cần khóa chặt quy trình nào trước để một ảnh chụp màn hình không lấy được hàng, một mã QR dán ở quầy không dẫn tiền khách sang tài khoản lạ.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: người bán bị tấn công ở tài khoản, chứng từ và mã QR',
+        bullets: [
+          'Theo Công an xã Xuân Mai, thời điểm cuối năm nhu cầu mua sắm tăng cao, nhiều doanh nghiệp, hộ kinh doanh đẩy mạnh khuyến mại và livestream bán hàng để kích cầu tiêu dùng. Lợi dụng thời điểm này, các đối tượng sử dụng nhiều thủ đoạn như giả mạo thương hiệu, chiếm quyền sử dụng tài khoản bán hàng, đánh cắp thông tin cá nhân, làm giả chứng từ chuyển khoản, mã QR thanh toán nhằm chiếm đoạt tài sản.',
+          'Các đối tượng còn gửi tin nhắn, email giả mạo thông báo vi phạm bản quyền, khóa tài khoản hoặc yêu cầu nâng cấp tài khoản, đe dọa an toàn thông tin và tài sản của các cơ sở kinh doanh trên nền tảng số.',
+          'Về bảo mật tài khoản, Công an xã Xuân Mai khuyến cáo doanh nghiệp, hộ kinh doanh tăng cường bảo mật tài khoản bán hàng và kênh livestream bằng mật khẩu mạnh, mật khẩu riêng cho từng nền tảng và kích hoạt xác thực hai lớp.',
+          'Về thanh toán không dùng tiền mặt, cơ sở kinh doanh cần kiểm tra giao dịch thực tế trên tài khoản ngân hàng thay vì chỉ căn cứ vào hình ảnh biên lai chuyển khoản do khách hàng cung cấp. Với đơn hàng thanh toán trước, người bán chỉ giao hàng khi xác nhận tiền đã được ghi có vào tài khoản.',
+          'Cơ sở kinh doanh cần thường xuyên rà soát mã QR thanh toán tại điểm bán hàng và trên các nền tảng trực tuyến, kịp thời phát hiện dấu hiệu thay thế, chỉnh sửa hoặc giả mạo; đồng thời bảo vệ dữ liệu cá nhân của khách hàng, không tự ý công khai, chia sẻ số điện thoại, địa chỉ, thông tin đơn hàng trái quy định.',
+          'Khi phát hiện dấu hiệu lừa đảo, người dân và doanh nghiệp cần dừng ngay giao dịch, lưu giữ tin nhắn, số điện thoại, số tài khoản ngân hàng, đường dẫn và chứng từ chuyển tiền; khẩn trương liên hệ ngân hàng để được hỗ trợ và trình báo cơ quan công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: ba lớp tấn công vào cùng một cửa hàng',
+        paragraphs: [
+          'Crisis Shield phân tích: điểm đáng chú ý trong khuyến cáo của Công an xã Xuân Mai là người bán bị tấn công đồng thời ở ba lớp. Lớp thứ nhất là tài khoản: tin nhắn, email giả “vi phạm bản quyền, sắp khóa tài khoản, cần nâng cấp” đánh đúng nỗi sợ của chủ Fanpage, kênh livestream trong mùa cao điểm, khi mất tài khoản vài ngày đồng nghĩa mất doanh thu cả đợt sale. Người bán hoảng loạn bấm vào link “kháng nghị” hoặc “nâng cấp” trong tin nhắn lạ có thể tự trao mật khẩu, mã xác thực, và tài khoản bán hàng bị chiếm quyền ngay giữa mùa bán hàng. Lớp thứ hai là chứng từ: ảnh biên lai chuyển khoản giả khai thác thói quen giao hàng theo ảnh chụp màn hình, đặc biệt khi đơn dồn dập, nhân viên chốt đơn không kịp mở ứng dụng ngân hàng kiểm tra tiền đã ghi có hay chưa. Lớp thứ ba là mã QR: mã QR dán tại quầy, đăng trên Fanpage hoặc ghim trong tin nhắn bị thay bằng mã của tài khoản khác thì tiền khách vẫn chuyển thành công, chỉ là không về tài khoản của cửa hàng, và thiệt hại chỉ lộ ra khi đối soát cuối ngày hoặc cuối tuần.',
+          'Ba lớp này nguy hiểm ở chỗ chúng che chắn cho nhau. Tài khoản bán hàng bị chiếm quyền có thể bị dùng để đăng mã QR giả, nhắn khách chuyển cọc vào tài khoản lạ dưới danh nghĩa cửa hàng thật. Ngược lại, một Fanpage giả mạo thương hiệu dùng ảnh, giá và chương trình khuyến mại sao chép từ trang thật khiến khách chuyển tiền cho kẻ giả mạo, còn cửa hàng thật hứng khiếu nại và mất uy tín. Vì vậy, phòng thủ của người bán không thể chỉ là “cẩn thận với khách lạ”: cần quy trình cố định mà nhân viên nào cũng làm giống nhau, gồm chỉ giao hàng khi tiền đã ghi có trong tài khoản ngân hàng của cửa hàng, đối chiếu tên người thụ hưởng hiển thị ngay cạnh mã QR để khách tự kiểm tra trước khi chuyển, rà soát mã QR tại quầy và trên mọi kênh bán theo lịch, và tuyệt đối không xử lý thông báo “vi phạm, khóa tài khoản” qua link trong tin nhắn hay email lạ mà tự mở ứng dụng chính thức kiểm tra trạng thái tài khoản.',
+          'Một điểm nữa thường bị bỏ qua: dữ liệu khách hàng. Khuyến cáo nhắc cơ sở kinh doanh không tự ý công khai số điện thoại, địa chỉ, thông tin đơn hàng. Danh sách khách từng mua hàng, số điện thoại và địa chỉ giao hàng là nguyên liệu để kẻ gian giả danh cửa hàng gọi điện, nhắn tin thu thêm phí hoặc gửi link độc hại. Bảo vệ dữ liệu khách vì thế cũng là bảo vệ chính thương hiệu của cửa hàng.',
+        ],
+      },
+      {
+        heading: 'Chủ shop, chủ Fanpage cần làm gì ngay trong mùa cao điểm',
+        bullets: [
+          'Chốt quy tắc giao hàng theo tiền ghi có: đơn thanh toán trước chỉ xuất kho, giao cho đơn vị vận chuyển khi ứng dụng ngân hàng của cửa hàng hiển thị tiền đã vào, đúng số tiền và nội dung. Ảnh biên lai khách gửi chỉ là thông tin tham khảo, không phải căn cứ giao hàng; đào tạo lại nhân viên chốt đơn về điểm này trước mỗi đợt sale, livestream.',
+          'Rà soát mã QR ngay hôm nay: quét thử mã QR dán tại quầy, mã đăng trên Fanpage, TikTok, Zalo và mã ghim trong tin nhắn mẫu; kiểm tra tên chủ tài khoản hiển thị có đúng tên cửa hàng hay không. In tên chủ tài khoản ngay cạnh mã QR để khách đối chiếu, và kiểm tra lại định kỳ vì mã dán tại điểm bán có thể bị dán đè.',
+          'Khóa chặt tài khoản bán hàng và kênh livestream: mật khẩu riêng cho từng nền tảng, bật xác thực hai lớp, rà soát danh sách người có quyền quản trị Fanpage, BM, tài khoản quảng cáo và gỡ người không còn liên quan. Không dùng chung một mật khẩu cho email, Facebook, TikTok Shop và ngân hàng.',
+          'Xử lý tin nhắn, email “vi phạm bản quyền, khóa tài khoản, yêu cầu nâng cấp” theo một nguyên tắc duy nhất: không bấm link, không đăng nhập qua đường dẫn được gửi đến. Tự mở ứng dụng chính thức kiểm tra trạng thái tài khoản, mục chất lượng trang, hộp thư hỗ trợ; nếu ứng dụng không hiển thị cảnh báo nào, tin nhắn kia không có giá trị.',
+          'Chuẩn bị sẵn kênh thông báo chính thức cho khách: ghim bài viết hoặc thông tin trên Fanpage nêu rõ tài khoản ngân hàng, mã QR và số điện thoại duy nhất của cửa hàng, để khách có điểm đối chiếu khi nhận yêu cầu chuyển cọc từ tài khoản lạ mạo danh.',
+          'Khi phát hiện biên lai giả, QR bị tráo hoặc tài khoản có dấu hiệu bị chiếm quyền: dừng giao dịch liên quan, lưu giữ tin nhắn, số điện thoại, số tài khoản, đường dẫn và chứng từ, liên hệ ngân hàng ngay để được hỗ trợ và trình báo cơ quan công an gần nhất, đúng như khuyến cáo đã công bố. Đồng thời thông báo cho khách hàng qua kênh chính thức còn kiểm soát được để ngăn chuyển tiền vào tài khoản giả mạo.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Khuyến cáo trong bài là của Công an xã Xuân Mai (Hà Nội), được CafeBiz đăng ngày 13/12/2026 trong bối cảnh Ngày Thương mại điện tử quốc gia 12/12 và Online Friday 2026. Đây là khuyến cáo phòng ngừa, không công bố số vụ việc hay số tiền thiệt hại cụ thể tại địa bàn, nên bài viết không bổ sung con số đó. Các thủ đoạn được nêu là nhóm thủ đoạn cơ quan công an cảnh báo người bán và người mua cần nhận diện, không phải kết luận về một vụ án cụ thể.',
+          'Một giới hạn nữa cần nói thẳng: kiểm tra tiền ghi có và rà soát mã QR ngăn được phần lớn thiệt hại ở khâu thanh toán, nhưng không tự khôi phục được tài khoản bán hàng, Fanpage hay BM đã bị chiếm quyền, cũng không gỡ được Fanpage giả mạo thương hiệu thay cho nền tảng. Những việc đó phải đi qua kênh báo cáo, kháng nghị chính thức của Meta, TikTok với hồ sơ chứng minh quyền sở hữu thương hiệu và quyền quản trị. Nếu cửa hàng của bạn đang bị giả mạo Fanpage, mất quyền quản trị trang hoặc tài khoản quảng cáo bị thêm người lạ, Crisis Shield kiểm tra miễn phí trước và chỉ xử lý qua kênh chính thức, không hứa lấy lại mọi tài khoản và không yêu cầu bạn đưa mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'hoi-nhom-san-ma-giam-gia-san-sale-0-dong-lua-dao-chiem-tai-khoan'],
+    serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ khôi phục quyền quản trị Fanpage' },
+  },
+
+  {
     slug: 'go-bai-boc-phot-trong-nhom-facebook-kin-nhom-rieng-tu',
     kind: 'huong-dan',
     publishedAt: '2026-12-25T09:52:00+07:00',
