@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b2447"/>
+  <circle cx="1130" cy="30" r="210" fill="#123a6d"/>
+  <circle cx="30" cy="610" r="170" fill="#123a6d"/>
+  <text x="64" y="88" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#7dd3fc" letter-spacing="3">CRISIS SHIELD · TIN TỨC BẢO MẬT</text>
+  <text x="64" y="168" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ffffff">Website giả Cổng Dịch vụ công</text>
+  <text x="64" y="238" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ffffff">Dụ quét CCCD bằng camera</text>
+  <text x="64" y="308" font-family="Arial, sans-serif" font-size="33" fill="#bfdbfe">Rồi đưa mã QR quét bằng ứng dụng ngân hàng</text>
+  <rect x="64" y="356" width="610" height="66" rx="33" fill="#dc2626"/>
+  <text x="369" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#ffffff">KIỂM TRA TÊN MIỀN TRƯỚC KHI QUÉT</text>
+  <text x="64" y="502" font-family="Arial, sans-serif" font-size="30" fill="#dbeafe">Cổng chính thức: dichvucong.gov.vn</text>
+  <text x="64" y="552" font-family="Arial, sans-serif" font-size="26" fill="#93c5fd">Không cấp camera, không tải CCCD lên trang lạ</text>
+  <g>
+    <rect x="790" y="82" width="340" height="466" rx="26" fill="#f8fafc"/>
+    <rect x="790" y="82" width="340" height="64" rx="26" fill="#1d4ed8"/>
+    <circle cx="826" cy="114" r="10" fill="#ffffff"/>
+    <circle cx="858" cy="114" r="10" fill="#bfdbfe"/>
+    <rect x="884" y="102" width="214" height="24" rx="12" fill="#eff6ff"/>
+    <rect x="826" y="176" width="268" height="150" rx="18" fill="#dbeafe" stroke="#2563eb" stroke-width="4"/>
+    <circle cx="884" cy="230" r="34" fill="#93c5fd"/>
+    <path d="M842 306c12-34 72-34 84 0z" fill="#2563eb"/>
+    <rect x="938" y="202" width="124" height="18" rx="9" fill="#1e40af"/>
+    <rect x="938" y="238" width="96" height="16" rx="8" fill="#60a5fa"/>
+    <rect x="938" y="272" width="112" height="16" rx="8" fill="#60a5fa"/>
+    <path d="M850 176v-22h34M1036 176v-22h34M850 326v22h34M1036 326v22h34" fill="none" stroke="#dc2626" stroke-width="9" stroke-linecap="round"/>
+    <g fill="#0f172a">
+      <rect x="866" y="382" width="54" height="54"/>
+      <rect x="1000" y="382" width="54" height="54"/>
+      <rect x="866" y="476" width="54" height="54"/>
+      <rect x="948" y="410" width="28" height="28"/>
+      <rect x="1000" y="476" width="54" height="54"/>
+      <rect x="948" y="482" width="24" height="24"/>
+    </g>
+    <g fill="#f8fafc">
+      <rect x="880" y="396" width="26" height="26"/>
+      <rect x="1014" y="396" width="26" height="26"/>
+      <rect x="880" y="490" width="26" height="26"/>
+      <rect x="1014" y="490" width="26" height="26"/>
+    </g>
+    <circle cx="960" cy="315" r="218" fill="none" stroke="#dc2626" stroke-width="11"/>
+    <line x1="812" y1="478" x2="1108" y2="152" stroke="#dc2626" stroke-width="15" stroke-linecap="round"/>
+  </g>
+</svg>

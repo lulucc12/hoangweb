@@ -33,6 +33,68 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'website-gia-mao-cong-dich-vu-cong-quet-cccd-camera-qr-ngan-hang',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-25T15:05:00+07:00',
+    sourceLabel: 'VnReview đăng ngày 25/12/2026, dẫn cảnh báo của Công an TP Hà Nội về website giả mạo Cổng Dịch vụ công Quốc gia dụ cấp quyền camera quét CCCD và quét mã QR bằng ứng dụng ngân hàng; Techz và Kenh14 đăng cùng nội dung ngày 24/12/2026. Trang An toàn thông tin đăng cảnh báo tương tự nhưng ghi nguồn Công an TP Hải Phòng, nên bài này không gán cảnh báo cho duy nhất một đơn vị',
+    sourceUrl: 'https://vnreview.vn/threads/canh-giac-website-gia-mao-cong-dich-vu-cong-du-quet-cccd-ma-qr-de-chiem-doat-tai-khoan-ngan-hang.95806/',
+    title: 'Website giả mạo Cổng Dịch vụ công dụ cấp camera quét CCCD, quét QR ngân hàng: công an cảnh báo chuỗi “xác thực” giả thu thập định danh',
+    description: 'VnReview ngày 25/12/2026 dẫn cảnh báo của Công an TP Hà Nội: nhiều website giả mạo Cổng Dịch vụ công Quốc gia, trong đó có congdichvucongtructuyen[.]com, yêu cầu người dân nhập thông tin, cấp quyền camera để quét CCCD trên trình duyệt rồi hiển thị mã QR kèm tên cơ quan nhà nước để quét bằng ứng dụng ngân hàng. Cổng chính thức là dichvucong.gov.vn. Bài ghi đúng thông tin đã công bố, nêu rõ điểm chưa thống nhất về đơn vị cảnh báo giữa các nguồn, và tách riêng phân tích Crisis Shield về vì sao dữ liệu định danh bị thu thập có thể kéo theo giả mạo tài khoản mạng xã hội, Fanpage và chiếm quyền tài khoản.',
+    excerpt: 'Trang giả không chỉ xin mật khẩu. Nó dựng một quy trình nhiều bước giống thủ tục thật: đăng nhập, “xác thực danh tính” bằng camera quét CCCD, rồi đưa mã QR để quét bằng ứng dụng ngân hàng.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/website-gia-mao-cong-dich-vu-cong-quet-cccd-camera-qr-ngan-hang.svg',
+    keywords: ['website giả mạo cổng dịch vụ công quét cccd', 'congdichvucongtructuyen.com lừa đảo', 'cấp quyền camera quét cccd website lạ', 'quét qr ngân hàng xác thực dịch vụ công giả', 'dichvucong.gov.vn địa chỉ chính thức'],
+    tags: ['Lừa đảo', 'Dữ liệu cá nhân', 'Bảo mật tài khoản', 'Bị hack'],
+    intro: [
+      'Ngày 25/12/2026, VnReview đăng bài cảnh giác website giả mạo Cổng Dịch vụ công, dẫn cảnh báo của Công an TP Hà Nội về nhiều trang web mạo danh Cổng Dịch vụ công Quốc gia, trong đó có địa chỉ congdichvucongtructuyen[.]com. Techz và Kenh14 đã đăng cùng nội dung cảnh báo ngày 24/12/2026. Điểm mới đáng chú ý không nằm ở giao diện sao chép, mà ở quy trình nhiều bước: người dân được yêu cầu nhập thông tin đăng nhập, cấp quyền truy cập camera để quét căn cước công dân (CCCD) ngay trên trình duyệt, sau đó trang hiển thị mã QR kèm tên cơ quan nhà nước và hướng dẫn quét bằng ứng dụng ngân hàng.',
+      'Bài viết dưới đây ghi lại đúng thông tin đã công bố và khuyến cáo chính thức, rồi tách riêng phần phân tích của Crisis Shield: vì sao một chuỗi “xác thực” giả lại thuyết phục hơn một trang đăng nhập giả đơn lẻ, cấp quyền camera thật sự trao đi điều gì và không trao điều gì, và dữ liệu định danh bị thu thập có thể được dùng tiếp để giả mạo tài khoản mạng xã hội, Fanpage hoặc chiếm quyền tài khoản như thế nào.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: ba bước trong chuỗi “xác thực” giả',
+        bullets: [
+          'Theo cảnh báo được VnReview dẫn lại ngày 25/12/2026, qua công tác theo dõi không gian mạng, lực lượng chức năng phát hiện nhiều website giả mạo Cổng Dịch vụ công Quốc gia, trong đó có congdichvucongtructuyen[.]com. Các trang này dùng giao diện, hình ảnh và nội dung dễ gây nhầm lẫn với cổng thông tin chính thức.',
+          'Bước thứ nhất, người dùng có thể được yêu cầu đăng nhập hoặc nhập thông tin cá nhân. Bước thứ hai, trang hiển thị yêu cầu “xác thực danh tính”, đề nghị cấp quyền truy cập camera để quét CCCD ngay trên trình duyệt. Theo cảnh báo, đây là thủ đoạn thu thập dữ liệu định danh và hình ảnh giấy tờ cá nhân.',
+          'Bước thứ ba, một số website hiển thị mã QR kèm tên cơ quan nhà nước và hướng dẫn người dân dùng ứng dụng ngân hàng để quét mã. Nếu làm theo, người dùng có nguy cơ bị dẫn dụ tới giao dịch không an toàn, liên kết tài khoản ngân hàng hoặc thực hiện thao tác tạo điều kiện cho đối tượng chiếm đoạt tài sản.',
+          'Khuyến cáo chính thức nêu rõ Cổng Dịch vụ công Quốc gia chỉ dùng địa chỉ https://dichvucong.gov.vn. Người dân cần kiểm tra chính xác tên miền trước khi đăng nhập hoặc cung cấp thông tin, không truy cập đường dẫn từ nguồn không xác định chỉ vì giao diện có biểu trưng, tên gọi giống cơ quan nhà nước.',
+          'Không tùy tiện cấp quyền camera, tải ảnh CCCD lên website không rõ nguồn gốc; không cung cấp mật khẩu, mã OTP, thông tin tài khoản ngân hàng và không quét mã QR theo yêu cầu của trang chưa được xác minh, nhất là khi mã QR được gắn với lý do xác thực danh tính, liên kết ngân hàng hoặc thanh toán.',
+          'Nếu đã truy cập website nghi vấn và cung cấp thông tin cá nhân, khuyến cáo là nhanh chóng liên hệ ngân hàng để kiểm tra, khóa hoặc tạm thời hạn chế giao dịch nếu có nguy cơ mất an toàn tài khoản; đồng thời đổi mật khẩu liên quan, lưu giữ bằng chứng và thông báo cho cơ quan công an để được hướng dẫn xử lý.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: quy trình nhiều bước là lớp ngụy trang chính',
+        paragraphs: [
+          'Crisis Shield phân tích: một trang đăng nhập giả đơn lẻ thường lộ ở chỗ nó chỉ đòi một thứ duy nhất là mật khẩu. Chuỗi giả mạo trong cảnh báo này khéo hơn vì nó bắt chước nhịp của một thủ tục thật. Người dân vốn quen với việc làm thủ tục trực tuyến phải đăng nhập, xác thực danh tính, quét giấy tờ, rồi xác nhận bằng ứng dụng ngân hàng hoặc mã OTP. Khi các bước xuất hiện đúng thứ tự quen thuộc, mỗi bước riêng lẻ đều nghe hợp lý, và người dùng dễ tự thuyết phục rằng mình đang đi đúng quy trình. Thứ giả duy nhất nhưng quyết định là tên miền: mọi bước “xác thực” diễn ra trên một địa chỉ không phải dichvucong.gov.vn thì không xác thực được điều gì cho cơ quan nhà nước, nó chỉ thu thập dữ liệu cho chủ trang giả.',
+          'Cần hiểu đúng về quyền camera để không hoảng loạn sai chỗ và cũng không chủ quan. Cấp quyền camera cho một website không tự nó trao cho trang đó toàn bộ dữ liệu trong điện thoại. Nhưng trong kịch bản này, quyền camera được dùng để khiến người dùng tự đưa CCCD ra trước ống kính theo hướng dẫn. Hình ảnh giấy tờ khi đó có thể bị ghi nhận và truyền về hệ thống do đối tượng kiểm soát. Nói cách khác, nguy hiểm không nằm ở nút “Cho phép” tự thân, mà nằm ở việc bạn trình giấy tờ định danh cho một nguồn không đáng tin cậy ngay sau đó. Thu hồi quyền camera sau khi đã quét không lấy lại được hình ảnh đã gửi đi.',
+          'Mã QR cũng cần hiểu đúng mức. Không phải mọi mã QR trong kịch bản này đều tự động chiếm được tài khoản ngân hàng; muốn biết chính xác phải phân tích nội dung mã và các yêu cầu xuất hiện sau khi quét, như VnReview đã lưu ý. Nhưng một mã QR do website giả mạo cơ quan nhà nước đưa ra, kèm yêu cầu mở ứng dụng ngân hàng để quét, đã là dấu hiệu rủi ro nghiêm trọng. Mã QR có thể chứa đường dẫn, thông tin tài khoản nhận tiền hoặc dữ liệu cho một thao tác cụ thể. Điểm dừng cuối cùng nằm trên màn hình ứng dụng ngân hàng: nếu nội dung hiển thị là chuyển tiền, liên kết dịch vụ hoặc xác thực bất thường mà bạn không chủ động khởi tạo từ kênh chính thức, không xác nhận.',
+          'Hậu quả không dừng ở tài khoản ngân hàng. Ảnh CCCD chứa họ tên, ngày sinh, số định danh, địa chỉ và ảnh chân dung. Ghép với số điện thoại, email và thông tin công khai trên Facebook, Zalo, TikTok, dữ liệu này đủ để dựng hồ sơ giả mạo danh tính, lập tài khoản mạng xã hội giả, soạn kịch bản gọi điện giả danh cơ quan nhà nước, ngân hàng, hoặc mạo danh chính bạn để nhắn tin cho người thân, khách hàng. Với chủ Fanpage, BM, rủi ro còn đi xa hơn: nếu mật khẩu đã nhập trên trang giả trùng với mật khẩu email hoặc Facebook, hoặc thông tin định danh bị dùng để qua mặt bước kiểm tra khi khôi phục tài khoản, một lần quét CCCD trên trang giả có thể trở thành mắt xích đầu tiên của vụ mất quyền quản trị trang, tài khoản quảng cáo. Đây là phân tích của Crisis Shield về chuỗi rủi ro, không phải khẳng định mọi trường hợp quét CCCD trên trang giả đều dẫn tới mất Fanpage.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm: trước khi bấm, khi đang dở và sau khi đã lỡ làm theo',
+        bullets: [
+          'Kiểm tra tên miền trước mọi thao tác: Cổng Dịch vụ công Quốc gia chính thức là dichvucong.gov.vn. Tự gõ địa chỉ hoặc dùng dấu trang đã lưu từ trước; không vào qua link gửi qua tin nhắn, email, bình luận hoặc quảng cáo, kể cả khi trang đích có logo, màu sắc và tên cơ quan giống thật.',
+          'Gặp yêu cầu cấp quyền camera để quét CCCD, tải ảnh giấy tờ, nhập mật khẩu, mã OTP hoặc quét QR bằng ứng dụng ngân hàng trên một trang bạn chưa xác minh được tên miền: dừng ngay tại đó. Thủ tục thật không trở thành giả chỉ vì bạn dừng lại kiểm tra; trang giả mới cần bạn làm tiếp không ngừng.',
+          'Nếu đã cấp quyền camera nhưng chưa đưa giấy tờ ra quét: đóng trang và thu hồi quyền camera của trang đó trong cài đặt trình duyệt. Nếu đã quét CCCD, tải ảnh giấy tờ hoặc nhập thông tin cá nhân: coi dữ liệu đó đã bị thu thập, đổi mật khẩu các tài khoản liên quan, bật xác thực hai yếu tố và cảnh giác các cuộc gọi, tin nhắn giả danh dùng đúng thông tin của bạn trong thời gian tới.',
+          'Nếu đã nhập mật khẩu, mã OTP, thông tin ngân hàng hoặc đã quét QR và xác nhận giao dịch: liên hệ ngân hàng ngay qua số điện thoại chính thức in trên thẻ hoặc trong ứng dụng để yêu cầu kiểm tra, khóa hoặc hạn chế giao dịch; lưu giữ đường dẫn trang giả, ảnh chụp màn hình các bước, thời gian thao tác và chứng từ giao dịch, rồi trình báo cơ quan công an gần nhất.',
+          'Nếu mật khẩu đã nhập trên trang giả trùng với mật khẩu Facebook, email hoặc tài khoản giữ quyền Fanpage, BM: đổi mật khẩu ngay từ ứng dụng chính thức, đăng xuất các phiên không nhận ra, kiểm tra email, số điện thoại khôi phục, danh sách người có quyền quản trị Trang, BM, tài khoản quảng cáo và phương thức thanh toán. Không chờ tới khi thấy bài đăng lạ mới kiểm tra.',
+          'Cảnh báo người thân, nhân viên và khách hàng bằng kênh chính thức của bạn nếu tài khoản, Fanpage có dấu hiệu bị mạo danh sau sự cố; đồng thời báo cáo trang, tài khoản giả mạo trên nền tảng kèm bằng chứng đường link và ảnh chụp, để nền tảng gỡ trước khi có thêm người làm theo.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo trong bài là khuyến cáo phòng ngừa, không công bố số nạn nhân, số tiền thiệt hại hay kết luận điều tra về một vụ việc cụ thể, và bài viết không bổ sung các con số đó. Một điểm nguồn chưa thống nhất cũng cần nói rõ: VnReview, Techz và Kenh14 dẫn cảnh báo của Công an TP Hà Nội, trong khi trang An toàn thông tin đăng cảnh báo tương tự với cùng địa chỉ website giả mạo nhưng ghi nguồn Công an TP Hải Phòng. Có thể nhiều đơn vị cùng cảnh báo một thủ đoạn; Crisis Shield ghi đúng cả hai cách ghi nguồn thay vì gán cảnh báo cho duy nhất một đơn vị.',
+          'Một giới hạn nữa: không phải cứ website yêu cầu quét giấy tờ đều là giả, và không phải mọi mã QR đều chiếm được tài khoản. Điểm phân biệt nằm ở tên miền và kênh khởi tạo thao tác. Xác thực trên đúng dichvucong.gov.vn do bạn tự truy cập khác hẳn “xác thực” trên một tên miền lạ được gửi tới. Nếu bạn đã lỡ cung cấp CCCD, mật khẩu và sau đó Facebook, Fanpage hoặc BM bị chiếm quyền, bị giả mạo để lừa khách hàng, Crisis Shield kiểm tra miễn phí trước và chỉ xử lý qua kênh báo cáo, kháng nghị chính thức của nền tảng; việc khóa giao dịch ngân hàng và xử lý chiếm đoạt tài sản thuộc về ngân hàng và cơ quan công an. Crisis Shield không yêu cầu bạn đưa mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan', 'facebook-bi-hack-doi-email-so-dien-thoai'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, mất quyền truy cập' },
+  },
+
+  {
     slug: 'bien-lai-chuyen-khoan-gia-ma-qr-thanh-toan-trao-chiem-tai-khoan-ban-hang-livestream-xuan-mai',
     kind: 'tin-tuc',
     publishedAt: '2026-12-25T10:55:00+07:00',
