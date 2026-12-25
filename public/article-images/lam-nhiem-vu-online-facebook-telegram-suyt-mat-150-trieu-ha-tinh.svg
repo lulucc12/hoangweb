@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1e1b4b"/>
+  <circle cx="90" cy="70" r="190" fill="#312e81"/>
+  <circle cx="1150" cy="590" r="220" fill="#3730a3"/>
+  <text x="64" y="88" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#a5b4fc" letter-spacing="3">CRISIS SHIELD · TIN TỨC BẢO MẬT</text>
+  <text x="64" y="172" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#ffffff">“Làm nhiệm vụ online”</text>
+  <text x="64" y="244" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#ffffff">suýt mất 150 triệu</text>
+  <text x="64" y="316" font-family="Arial, sans-serif" font-size="32" fill="#c7d2fe">Facebook → Telegram · thưởng nhỏ trước, nạp lớn sau</text>
+  <rect x="64" y="356" width="620" height="66" rx="33" fill="#dc2626"/>
+  <text x="374" y="399" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">NẠP TIỀN ĐỂ NHẬN THƯỞNG = DỪNG LẠI</text>
+  <text x="64" y="500" font-family="Arial, sans-serif" font-size="30" fill="#e0e7ff">Ngân hàng tạm dừng giao dịch, công an xác minh</text>
+  <text x="64" y="550" font-family="Arial, sans-serif" font-size="26" fill="#a5b4fc">Hà Tĩnh · ngăn chặn trước khi tiền chuyển đi</text>
+  <g>
+    <rect x="820" y="80" width="290" height="470" rx="36" fill="#111827" stroke="#6366f1" stroke-width="4"/>
+    <rect x="845" y="125" width="240" height="52" rx="14" fill="#312e81"/>
+    <text x="965" y="159" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">NHIỆM VỤ</text>
+    <rect x="845" y="205" width="240" height="58" rx="14" fill="#14532d"/>
+    <text x="865" y="242" font-family="Arial, sans-serif" font-size="23" fill="#bbf7d0">✓ Thưởng nhỏ</text>
+    <rect x="845" y="285" width="240" height="58" rx="14" fill="#7f1d1d"/>
+    <text x="865" y="322" font-family="Arial, sans-serif" font-size="23" fill="#fecaca">Nạp 150 triệu</text>
+    <rect x="845" y="365" width="240" height="58" rx="14" fill="#374151"/>
+    <text x="865" y="402" font-family="Arial, sans-serif" font-size="23" fill="#d1d5db">Thưởng lớn hơn?</text>
+    <circle cx="965" cy="485" r="42" fill="#dc2626"/>
+    <rect x="938" y="477" width="54" height="16" rx="8" fill="#ffffff"/>
+  </g>
+</svg>

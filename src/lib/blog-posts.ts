@@ -33,6 +33,67 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'lam-nhiem-vu-online-facebook-telegram-suyt-mat-150-trieu-ha-tinh',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-26T01:05:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử Công an tỉnh Hà Tĩnh đăng ngày 25/12/2026 lúc 16:17, thông tin vụ việc khoảng 16 giờ ngày 24/12/2026 tại Ngân hàng Agribank Chi nhánh Tây Sơn: một thanh niên cùng bố mẹ rút 150 triệu đồng từ sổ tiết kiệm để nạp làm “nhiệm vụ online” nhận thưởng sau khi tham gia chương trình kiếm tiền trên Facebook rồi được hướng dẫn sang Telegram; cán bộ ngân hàng tạm dừng giao dịch, phối hợp Công an xã Sơn Tây xác minh và ngăn chặn trước khi tiền được chuyển đi',
+    sourceUrl: 'https://congan.hatinh.gov.vn/bai-viet/kip-thoi-ngan-chan-vu-lua-dao-qua-hinh-thuc-lam-nhiem-vu-online-12570',
+    title: '“Làm nhiệm vụ online” từ Facebook sang Telegram: suýt rút 150 triệu đồng tiền tiết kiệm của gia đình để nạp, ngân hàng và công an Hà Tĩnh ngăn kịp',
+    description: 'Ngày 25/12/2026, Công an tỉnh Hà Tĩnh thông tin: khoảng 16 giờ ngày 24/12/2026, một thanh niên cùng bố mẹ đến Ngân hàng Agribank Chi nhánh Tây Sơn yêu cầu rút 150 triệu đồng từ sổ tiết kiệm để chuyển cho đối tượng “làm nhiệm vụ online” nhận thưởng. Trước đó anh tham gia chương trình kiếm tiền trực tuyến trên Facebook, được hướng dẫn sang Telegram, nhận một khoản tiền nhỏ tạo lòng tin rồi bị yêu cầu nạp 150 triệu đồng để tiếp tục nhiệm vụ. Cán bộ ngân hàng tạm dừng giao dịch, phối hợp Công an xã Sơn Tây xác minh, ngăn chặn trước khi tiền chuyển đi. Bài ghi đúng thông tin đã công bố và tách riêng phân tích Crisis Shield về cơ chế “thưởng nhỏ trước, nạp lớn sau” cùng điểm dừng cuối cùng tại quầy ngân hàng.',
+    excerpt: 'Khoản thưởng nhỏ ban đầu không phải bằng chứng chương trình thật. Trong vụ việc ở Hà Tĩnh, nó là bước tạo lòng tin trước khi đối tượng yêu cầu nạp 150 triệu đồng, lớn tới mức gia đình phải rút sổ tiết kiệm.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/lam-nhiem-vu-online-facebook-telegram-suyt-mat-150-trieu-ha-tinh.svg',
+    keywords: ['làm nhiệm vụ online lừa đảo 150 triệu hà tĩnh', 'kiếm tiền online facebook telegram nạp tiền nhận thưởng', 'công an hà tĩnh ngăn chặn lừa đảo nhiệm vụ online 24/12/2026', 'nhận thưởng nhỏ rồi nạp tiền lớn lừa đảo', 'rút sổ tiết kiệm nạp nhiệm vụ online'],
+    tags: ['Lừa đảo', 'Bảo mật tài khoản', 'Facebook'],
+    intro: [
+      'Ngày 25/12/2026 lúc 16:17, Cổng thông tin điện tử Công an tỉnh Hà Tĩnh đăng thông tin về một vụ lừa đảo qua hình thức “làm nhiệm vụ online” được ngăn chặn kịp thời. Khoảng 16 giờ ngày 24/12/2026, tại Ngân hàng Agribank Chi nhánh Tây Sơn, một thanh niên cùng bố mẹ đến yêu cầu rút 150 triệu đồng từ sổ tiết kiệm để chuyển vào một tài khoản ngân hàng khác. Nhận thấy số tiền giao dịch lớn nhưng khách hàng không trình bày rõ ràng mục đích chuyển tiền, nhân viên ngân hàng chủ động tạm dừng giao dịch và liên hệ Công an xã Sơn Tây để phối hợp xác minh.',
+      'Bài viết dưới đây ghi lại đúng trình tự vụ việc theo thông tin Công an tỉnh Hà Tĩnh đã công bố, rồi tách riêng phần phân tích của Crisis Shield: vì sao khoản thưởng nhỏ ban đầu khiến người tham gia tin tưởng, vì sao đối tượng chuyển cuộc trò chuyện từ Facebook sang Telegram trước khi yêu cầu nạp số tiền lớn, và gia đình, ngân hàng có những điểm dừng nào để cắt chuỗi lừa đảo trước khi tiền rời khỏi tài khoản.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: thưởng nhỏ trước, yêu cầu nạp 150 triệu đồng sau',
+        bullets: [
+          'Theo Công an tỉnh Hà Tĩnh, trước đó thanh niên này tham gia một chương trình kiếm tiền trực tuyến trên Facebook. Sau đó, các đối tượng hướng dẫn anh chuyển sang ứng dụng Telegram để thực hiện các nhiệm vụ và nhận tiền thưởng.',
+          'Ban đầu, anh được nhận một khoản tiền nhỏ nên nảy sinh tâm lý tin tưởng, tiếp tục tham gia theo hướng dẫn. Nguồn công bố không nêu số tiền thưởng nhỏ này là bao nhiêu, và bài viết không bổ sung con số đó.',
+          'Khi đã tạo được lòng tin, các đối tượng yêu cầu anh nạp 150 triệu đồng để tiếp tục thực hiện nhiệm vụ, với lời hứa hẹn sẽ nhận được khoản tiền thưởng lớn hơn.',
+          'Do không có đủ tiền, anh kể lại sự việc với bố mẹ và được gia đình đồng ý đến ngân hàng rút tiền tiết kiệm để chuyển cho các đối tượng. Tại quầy, anh cùng gia đình cho biết số tiền dùng để thực hiện các nhiệm vụ trực tuyến nhằm nhận tiền thưởng, đồng thời liên tục đề nghị ngân hàng nhanh chóng chuyển tiền vào tài khoản đã được cung cấp để tránh bị mất nhiệm vụ và khoản thưởng dự kiến nhận được.',
+          'Nhận thấy đây là dấu hiệu điển hình của thủ đoạn lừa đảo qua hình thức “làm nhiệm vụ online”, Công an xã Sơn Tây phối hợp với nhân viên ngân hàng tuyên truyền, giải thích, phân tích phương thức, thủ đoạn của các đối tượng. Sau đó, anh mới trình bày rõ sự việc.',
+          'Vụ việc được ngăn chặn trước khi tiền được chuyển đi, giúp gia đình tránh được thiệt hại 150 triệu đồng. Thông tin công bố không nêu danh tính chủ tài khoản nhận tiền, không nêu kết quả truy xét đối tượng và không khẳng định khoản thưởng nhỏ ban đầu đến từ nguồn nào.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: khoản thưởng nhỏ là chi phí mua lòng tin',
+        paragraphs: [
+          'Crisis Shield phân tích: điểm khiến thủ đoạn “làm nhiệm vụ online” khó tự dừng nằm ở khoản tiền nhỏ nhận được lúc đầu. Người tham gia thường tự kiểm chứng bằng một câu hỏi sai: “Nếu lừa đảo thì sao họ lại trả tiền cho mình?”. Câu hỏi đúng phải là: “Khoản tiền nhỏ đó chứng minh được điều gì về khoản nạp lớn sắp tới?”. Nó chỉ chứng minh đối tượng sẵn sàng chi một khoản nhỏ để mua lòng tin, đúng như cách vụ việc ở Hà Tĩnh diễn ra: thưởng nhỏ đến trước, yêu cầu nạp 150 triệu đồng đến sau, kèm lời hứa thưởng lớn hơn. Một chương trình kiếm tiền thật không cần người lao động nạp tiền tiết kiệm của gia đình để được tiếp tục làm việc; khi tiền phải đi từ túi người tham gia sang tài khoản do người lạ cung cấp trước khi nhận thưởng, đó không còn là thu nhập, đó là khoản đặt cược không có gì bảo đảm.',
+          'Bước chuyển từ Facebook sang Telegram cũng cần nhìn đúng vai trò của nó. Facebook là nơi chương trình kiếm tiền tiếp cận người tham gia, còn Telegram là nơi cuộc trò chuyện được đưa vào không gian riêng, khó bị người ngoài nhìn thấy và khó bị nền tảng nơi quảng cáo xuất hiện xử lý trực tiếp. Crisis Shield không khẳng định mọi chương trình chuyển sang Telegram đều là lừa đảo, nhưng tổ hợp dấu hiệu trong vụ việc này rất rõ: lời mời kiếm tiền trên mạng xã hội, chuyển ứng dụng nhắn tin để làm nhiệm vụ, thưởng nhỏ tạo lòng tin, rồi yêu cầu nạp số tiền lớn hơn nhiều lần kèm áp lực “chuyển nhanh kẻo mất nhiệm vụ, mất thưởng”. Áp lực thời gian chính là thứ khiến người tham gia thúc giục cả ngân hàng làm nhanh, như chi tiết anh liên tục đề nghị chuyển tiền ngay tại quầy. Khi một cơ hội kiếm tiền không cho bạn thời gian kiểm chứng, thứ nó bảo vệ không phải khoản thưởng của bạn mà là kịch bản của đối tượng.',
+          'Chi tiết đáng chú ý thứ ba là tiền không còn là tiền của riêng người tham gia. Khi khoản nạp vượt quá khả năng của một cá nhân, kịch bản kéo thêm bố mẹ và sổ tiết kiệm của gia đình vào, biến một quyết định trên điện thoại thành thiệt hại của cả nhà. Đây là lý do điểm dừng tại quầy ngân hàng trong vụ việc này có giá trị: nhân viên ngân hàng nhìn thấy hai dấu hiệu mà người trong cuộc không còn nhìn thấy, gồm số tiền lớn rút từ sổ tiết kiệm và mục đích chuyển tiền không trình bày rõ ràng. Việc tạm dừng giao dịch và gọi công an xã phối hợp xác minh đã cắt chuỗi lừa đảo ở mắt xích cuối cùng, trước khi tiền rời khỏi hệ thống ngân hàng và trở nên khó thu hồi. Bài học không nằm ở chỗ “ngân hàng sẽ luôn ngăn được”, mà ở chỗ gia đình cần một quy tắc dừng từ trước khi ra quầy: bất kỳ khoản nạp nào để nhận thưởng, kể cả khi đã từng nhận thưởng nhỏ, đều phải được một người ngoài cuộc kiểm chứng độc lập.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm: nhận diện sớm, điểm dừng của gia đình và khi đã lỡ nạp tiền',
+        bullets: [
+          'Gặp chương trình kiếm tiền trên Facebook, TikTok, Zalo rồi được hướng dẫn chuyển sang Telegram hoặc ứng dụng nhắn tin khác để làm nhiệm vụ nhận thưởng: coi đây là dấu hiệu cần kiểm chứng độc lập, không làm theo hướng dẫn trong chính cuộc trò chuyện đó. Tự tìm thông tin doanh nghiệp, chương trình qua kênh chính thức ngoài đường link, tài khoản đã liên hệ với bạn.',
+          'Đã nhận được khoản thưởng nhỏ: không dùng nó làm bằng chứng chương trình thật và không nâng mức nạp vì “đã nhận được tiền một lần”. Dừng ngay khi bị yêu cầu nạp tiền để tiếp tục nhiệm vụ, mở khóa khoản thưởng, nâng cấp tài khoản hoặc tránh mất nhiệm vụ, mất thưởng.',
+          'Không rút sổ tiết kiệm, vay mượn hoặc huy động tiền của gia đình để nạp làm nhiệm vụ online. Nếu người thân đề nghị việc này, gia đình cần hỏi rõ ba điều trước khi ra ngân hàng: tiền chuyển cho ai, vì sao phải nạp trước mới nhận thưởng, và có văn bản, hợp đồng hay kênh chính thức nào đứng sau chương trình không. Không trả lời rõ được cả ba điều thì không chuyển.',
+          'Tại quầy ngân hàng, nếu nhân viên hỏi mục đích giao dịch hoặc đề nghị tạm dừng để xác minh, hãy trình bày đúng sự việc thay vì nói theo kịch bản đối tượng dặn. Trong vụ việc ở Hà Tĩnh, chính việc ngân hàng tạm dừng và phối hợp công an xã đã giúp gia đình tránh mất 150 triệu đồng.',
+          'Nếu đã lỡ nạp tiền: dừng mọi khoản nạp tiếp theo kể cả khi đối tượng hứa nạp thêm sẽ rút được cả gốc lẫn thưởng, lưu giữ toàn bộ tin nhắn, tài khoản, đường link chương trình, thông tin tài khoản nhận tiền và biên lai chuyển khoản, liên hệ ngân hàng ngay để đề nghị hỗ trợ kiểm tra giao dịch, đồng thời trình báo cơ quan công an gần nhất. Không thuê dịch vụ “lấy lại tiền” yêu cầu chuyển thêm phí, mã OTP hay mật khẩu.',
+          'Nếu tài khoản Facebook của bạn bị dùng để quảng bá chương trình kiếm tiền, làm nhiệm vụ mà bạn không hề đăng, hoặc bạn bè nhận được lời mời từ tài khoản mang tên bạn: đổi mật khẩu từ ứng dụng chính thức, bật xác thực hai yếu tố, đăng xuất các phiên không nhận ra, cảnh báo người thân và báo cáo bài viết, tài khoản giả mạo trên nền tảng kèm bằng chứng đường link, ảnh chụp.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Thông tin trong bài là vụ việc cụ thể được Công an tỉnh Hà Tĩnh công bố ngày 25/12/2026, với kết quả rõ ràng: giao dịch 150 triệu đồng bị ngăn chặn trước khi tiền chuyển đi. Bài viết không suy rộng thành khẳng định mọi chương trình kiếm tiền trực tuyến đều là lừa đảo, không nêu số tiền thưởng nhỏ ban đầu, danh tính chủ tài khoản nhận tiền hay kết quả truy xét đối tượng vì nguồn công bố không nêu các chi tiết đó. Nếu cơ quan chức năng công bố thêm kết quả xử lý, đó là thông tin mới cần cập nhật riêng.',
+          'Một giới hạn nữa cần nói thẳng: ngân hàng và công an chỉ ngăn được khi giao dịch chưa hoàn tất và có dấu hiệu để tạm dừng xác minh. Một khi tiền đã chuyển sang tài khoản do đối tượng kiểm soát và bị rút, chuyển tiếp nhiều lớp, khả năng thu hồi phụ thuộc vào điều tra và không ai được hứa chắc lấy lại được. Nếu tài khoản Facebook, Fanpage của bạn bị chiếm quyền hoặc bị giả mạo để quảng bá chương trình kiếm tiền, làm nhiệm vụ lừa đảo, Crisis Shield kiểm tra miễn phí trước và chỉ xử lý qua kênh báo cáo, kháng nghị chính thức của nền tảng; việc ngăn chặn giao dịch, thu hồi tiền và xử lý đối tượng lừa đảo thuộc về ngân hàng và cơ quan công an. Crisis Shield không yêu cầu bạn đưa mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['hoi-nhom-san-ma-giam-gia-san-sale-0-dong-lua-dao-chiem-tai-khoan', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, bị giả mạo' },
+  },
+
+  {
     slug: 'tin-don-nhom-nguoi-nhiem-h-tan-cong-nguoi-di-duong-sai-su-that-cong-an-tphcm',
     kind: 'tin-tuc',
     publishedAt: '2026-12-25T20:05:00+07:00',
