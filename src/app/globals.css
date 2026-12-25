@@ -236,3 +236,24 @@ main table{display:block;max-width:100%;overflow-x:auto}
 main input,main select,main textarea{font-size:16px}
 @media(max-width:640px){main h1{font-size:2rem;line-height:1.16}main h2{font-size:1.55rem}}
 @media(prefers-reduced-motion:reduce){.sub-card,.faq-item .faq-chevron{transition:none}}
+
+/* Tinh te cong nghe chuyen nghiep 2026-12-25: than sau, luoi ky thuat mo, vien toc, chu the gon */
+body{background:#0b0f14!important;color:#dbe4ee!important;font-size:15px;background-image:linear-gradient(rgba(148,184,220,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(148,184,220,.045) 1px,transparent 1px);background-size:44px 44px}
+main h1{font-size:clamp(1.65rem,5vw,2.6rem)!important;line-height:1.12!important}
+main h2{font-size:clamp(1.25rem,3.6vw,1.8rem)!important}
+main h3{font-size:1.05rem!important}
+main p,main li{font-size:.94rem!important;line-height:1.65!important;color:#aebccb!important}
+main h1,main h2,main h3,main h4,main h5,main h6{color:#f2f6fb!important}
+.bg-neutral-50,.bg-white{background-color:#10161e!important}
+.bg-neutral-100{background-color:#151d27!important}
+.text-slate-900,.text-neutral-900,.text-neutral-950{color:#eef4fa!important}
+.text-slate-600,.text-slate-700,.text-neutral-600,.text-neutral-700{color:#a7b5c4!important}
+.border-slate-200,.border-neutral-200{border-color:rgba(160,190,220,.16)!important}
+.rounded-3xl{border-radius:14px!important}.rounded-2xl{border-radius:11px!important}
+.case-card,.stat-luxe,.card-luxe{background:linear-gradient(160deg,rgba(255,255,255,.045),rgba(255,255,255,.015))!important;border:1px solid rgba(160,190,220,.16)!important;box-shadow:none!important;transition:transform .45s ease,border-color .45s ease!important}
+.case-card:hover,.stat-luxe:hover{transform:translateY(-2px)!important;border-color:rgba(197,160,89,.45)!important}
+.stat-luxe{padding:.85rem!important}.stat-num{font-size:1.35rem!important;color:#e8d5a8!important}
+header,footer{background:rgba(11,15,20,.92)!important;backdrop-filter:blur(14px)}
+input,textarea,select{background:#0e141c!important;color:#e8eff7!important;border-color:rgba(160,190,220,.25)!important}
+a{transition:color .3s ease,opacity .3s ease}
+@media(max-width:640px){body{font-size:14.5px}main p,main li{font-size:.9rem!important}}
