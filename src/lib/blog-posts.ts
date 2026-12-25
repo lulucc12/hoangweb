@@ -35,6 +35,78 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'fanpage-website-gia-mao-thuong-hieu-mua-sam-tet-binh-luan-ao-gia-shipper-vinh-long',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-26T06:05:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử Công an tỉnh Vĩnh Long, bài “Cảnh giác lừa đảo mua bán hàng hóa trên không gian mạng dịp Tết” (trang nguồn không hiển thị ngày đăng trong bản đọc; Crisis Shield ghi nhận ngày 26/12/2026): đối tượng lập Fanpage, website giả mạo cửa hàng, doanh nghiệp, thương hiệu uy tín, sao chép hình ảnh, thông tin sản phẩm, địa chỉ và quảng cáo của cơ sở thật, dùng nhiều tài khoản bình luận, đánh giá tích cực và đăng ảnh khách nhận hàng để tạo lòng tin, thúc giục đặt cọc hoặc thanh toán toàn bộ vào tài khoản ngân hàng cá nhân; một thủ đoạn khác là giả danh nhân viên giao hàng, chăm sóc khách hàng, hỗ trợ thanh toán gửi link, mã QR tới website giả để lấy thông tin cá nhân, tài khoản ngân hàng, mật khẩu, mã OTP',
+    sourceUrl: 'https://congan.vinhlong.gov.vn/canh-bao-phuong-thuc-thu-doan-cua-toi-pham/canh-giac-lua-dao-mua-ban-hang-hoa-tren-khong-gian-mang-dip-tet-8458.html',
+    title: 'Fanpage, website giả mạo thương hiệu mùa mua sắm Tết: bình luận, đánh giá ảo tạo lòng tin, rồi giả shipper, chăm sóc khách hàng gửi link, QR lấy OTP — công an Vĩnh Long cảnh báo',
+    description: 'Công an tỉnh Vĩnh Long cảnh báo thủ đoạn lừa đảo mua bán hàng hóa trên không gian mạng dịp Tết: lập Fanpage, website giả mạo cửa hàng, doanh nghiệp, thương hiệu có uy tín bằng cách sao chép hình ảnh, thông tin sản phẩm, địa chỉ và nội dung quảng cáo của cơ sở thật; dùng nhiều tài khoản bình luận, đánh giá tích cực, đăng ảnh khách nhận hàng, xác nhận giao dịch thành công để tạo lòng tin; thúc giục chuyển tiền đặt cọc hoặc thanh toán toàn bộ vào tài khoản ngân hàng cá nhân. Cảnh báo còn nêu thủ đoạn giả danh nhân viên giao hàng, chăm sóc khách hàng, hỗ trợ thanh toán gửi link, mã QR tới website giả để lấy mật khẩu, mã OTP, và chương trình quà miễn phí, trúng thưởng, nhiệm vụ mua sắm dụ chuyển tiền ngày càng lớn. Trang nguồn không hiển thị ngày đăng trong bản đọc; Crisis Shield ghi nhận ngày 26/12/2026, ghi đúng cảnh báo đã công bố và tách riêng phân tích về vì sao bình luận ảo không chứng minh được trang thật.',
+    excerpt: 'Ảnh sản phẩm thật, địa chỉ thật, bình luận khen và ảnh khách nhận hàng đều có thể bị sao chép hoặc dàn dựng. Thứ duy nhất trang giả không sao chép được là kênh chính thức bạn tự tìm tới và tài khoản nhận tiền khớp với doanh nghiệp đó.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/fanpage-website-gia-mao-thuong-hieu-mua-sam-tet-binh-luan-ao-gia-shipper-vinh-long.svg',
+    keywords: ['fanpage giả mạo thương hiệu mua sắm tết lừa đảo', 'website giả mạo cửa hàng bình luận đánh giá ảo đặt cọc', 'giả danh shipper chăm sóc khách hàng gửi link qr lấy otp', 'công an vĩnh long cảnh báo lừa đảo mua bán hàng hóa dịp tết', 'mua hàng online tết chuyển tiền tài khoản cá nhân lừa đảo'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage', 'Bảo mật tài khoản'],
+    intro: [
+      'Cổng thông tin điện tử Công an tỉnh Vĩnh Long đăng bài “Cảnh giác lừa đảo mua bán hàng hóa trên không gian mạng dịp Tết”, cảnh báo các đối tượng lợi dụng mạng xã hội và nền tảng mua bán trực tuyến để lập Fanpage, website giả mạo cửa hàng, doanh nghiệp hoặc thương hiệu có uy tín. Trang nguồn không hiển thị ngày đăng trong bản đọc, vì vậy bài viết này không gán một ngày đăng cụ thể cho cảnh báo; Crisis Shield ghi nhận và phân tích cảnh báo ngày 26/12/2026, đúng thời điểm nhu cầu mua sắm cuối năm và dịp Tết tăng cao.',
+      'Điểm đáng chú ý của cảnh báo nằm ở cách lòng tin được dựng lên: trang giả sao chép hình ảnh, thông tin sản phẩm, địa chỉ và quảng cáo của cơ sở thật, rồi dùng nhiều tài khoản để bình luận, đánh giá tích cực, đăng ảnh khách nhận hàng và xác nhận giao dịch thành công. Sau khi người mua liên hệ, đối tượng thúc giục đặt hàng, yêu cầu chuyển tiền đặt cọc hoặc thanh toán toàn bộ vào tài khoản ngân hàng cá nhân. Bài viết dưới đây ghi lại đúng cảnh báo đã công bố, rồi tách riêng phần phân tích của Crisis Shield cho cả người mua lẫn chủ thương hiệu đang bị mạo danh.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: trang giả sao chép cơ sở thật, bình luận ảo dựng lòng tin',
+        bullets: [
+          'Theo Công an tỉnh Vĩnh Long, các đối tượng lập tài khoản Fanpage, website giả mạo cửa hàng, doanh nghiệp hoặc thương hiệu có uy tín, sao chép hình ảnh, thông tin sản phẩm, địa chỉ và nội dung quảng cáo của các cơ sở kinh doanh thật, rồi đăng chương trình khuyến mãi hấp dẫn như giảm giá sâu, thanh lý cuối năm, bán hàng đồng giá, tặng quà tri ân, miễn phí vận chuyển hoặc ưu đãi đặc biệt khi mua số lượng lớn.',
+          'Để tạo lòng tin, đối tượng sử dụng nhiều tài khoản mạng xã hội để bình luận, đánh giá tích cực, đăng hình ảnh khách hàng nhận hàng, xác nhận đã giao dịch thành công.',
+          'Khi người mua liên hệ, đối tượng nhanh chóng tư vấn, thúc giục đặt hàng với lý do số lượng có hạn, chương trình sắp kết thúc hoặc giá ưu đãi chỉ áp dụng trong thời gian ngắn, sau đó yêu cầu chuyển tiền đặt cọc, thanh toán toàn bộ đơn hàng vào tài khoản ngân hàng cá nhân.',
+          'Ngay sau khi nhận được tiền, đối tượng có thể chặn liên lạc, xóa tài khoản, đóng trang bán hàng hoặc tiếp tục viện nhiều lý do để yêu cầu người mua chuyển thêm tiền.',
+          'Cảnh báo không công bố số vụ việc, số nạn nhân hay số tiền thiệt hại cụ thể. Đây là khuyến cáo phòng ngừa theo phương thức, thủ đoạn đã ghi nhận, không phải thông báo kết quả điều tra một vụ án cụ thể.',
+        ],
+      },
+      {
+        heading: 'Thủ đoạn thứ hai trong cảnh báo: giả shipper, chăm sóc khách hàng và quà, nhiệm vụ mua sắm',
+        bullets: [
+          'Đối tượng giả danh nhân viên giao hàng, chăm sóc khách hàng hoặc bộ phận hỗ trợ thanh toán, thông báo đơn hàng bị lỗi, chưa xác nhận thanh toán, cần cập nhật thông tin hoặc hoàn tiền.',
+          'Đối tượng gửi đường link, mã QR hoặc hướng dẫn người mua truy cập website giả mạo để nhập thông tin cá nhân, thông tin tài khoản ngân hàng, mật khẩu, mã OTP. Khi người mua làm theo, thông tin có thể bị đánh cắp, tạo điều kiện để đối tượng chiếm quyền kiểm soát tài khoản và chiếm đoạt tài sản.',
+          'Một số đối tượng quảng cáo chương trình nhận quà miễn phí, trúng thưởng, hoàn tiền, tích điểm đổi quà hoặc tham gia nhiệm vụ mua sắm trực tuyến. Ban đầu chúng có thể tạo lòng tin bằng khoản lợi ích nhỏ, sau đó yêu cầu chuyển tiền, nộp phí hoặc thực hiện giao dịch có giá trị ngày càng lớn; khi nạn nhân không còn khả năng chuyển tiền, đối tượng lập tức cắt đứt liên lạc.',
+          'Khuyến cáo chính thức: kiểm tra kỹ tên cửa hàng, địa chỉ, số điện thoại, lịch sử hoạt động và mức độ uy tín của người bán; đối chiếu thông tin trên kênh chính thức của doanh nghiệp, thương hiệu; không vội chuyển tiền đặt cọc hoặc thanh toán toàn bộ cho tài khoản cá nhân chưa được xác minh; cảnh giác mặt hàng giá thấp bất thường so với thị trường.',
+          'Tuyệt đối không cung cấp mật khẩu, mã OTP, thông tin tài khoản ngân hàng, dữ liệu cá nhân cho người lạ; không truy cập đường link không rõ nguồn gốc, không quét mã QR hoặc cài đặt ứng dụng theo hướng dẫn của tài khoản chưa được xác thực. Khi nhận thông báo về đơn hàng, hoàn tiền, trúng thưởng hoặc nhận quà, chủ động liên hệ đơn vị cung cấp dịch vụ qua số điện thoại, website và kênh thông tin chính thức để kiểm tra.',
+          'Khi phát hiện dấu hiệu bị lừa đảo, nhanh chóng liên hệ ngân hàng đề nghị hỗ trợ kiểm tra, ngăn chặn giao dịch nếu còn khả năng; lưu giữ tin nhắn, hình ảnh, đường link, thông tin tài khoản nhận tiền, chứng từ giao dịch và trình báo cơ quan công an nơi gần nhất. Không tiếp tục chuyển tiền cho bất kỳ cá nhân nào tự xưng có khả năng lấy lại tiền đã mất, vì đây có thể là thủ đoạn lừa đảo tiếp nối.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: bình luận khen nằm trên trang giả thì không chứng minh được gì',
+        paragraphs: [
+          'Crisis Shield phân tích: người mua thường kiểm chứng một Fanpage bằng chính nội dung trên Fanpage đó — ảnh sản phẩm đẹp, địa chỉ rõ ràng, nhiều bình luận khen, ảnh khách nhận hàng, xác nhận giao dịch thành công. Cảnh báo của Công an tỉnh Vĩnh Long cho thấy cả bốn lớp bằng chứng đó đều nằm trong tầm tay đối tượng: ảnh, địa chỉ và quảng cáo sao chép từ cơ sở thật; bình luận, đánh giá và ảnh nhận hàng do nhiều tài khoản của đối tượng dựng lên. Một trang giả tự đăng lời khen cho chính nó không khác gì một người tự viết thư giới thiệu cho mình. Bằng chứng chỉ có giá trị khi nó nằm ngoài quyền kiểm soát của người đang muốn bạn chuyển tiền: kênh chính thức của thương hiệu mà bạn tự tìm tới, số điện thoại trên bao bì, hóa đơn cũ, website bạn đã biết từ trước, hoặc lịch sử hoạt động dài hạn khớp với thương hiệu thật.',
+          'Dấu hiệu quyết định thường xuất hiện ở bước cuối, không phải bước đầu. Trang có thể giống thật đến từng ảnh sản phẩm, nhưng tài khoản nhận tiền lại là tài khoản ngân hàng cá nhân không khớp tên doanh nghiệp, kèm áp lực “số lượng có hạn, chương trình sắp kết thúc” để bạn không kịp đối chiếu. Crisis Shield không khẳng định mọi cửa hàng nhận tiền vào tài khoản cá nhân đều là lừa đảo — nhiều hộ kinh doanh nhỏ hoạt động thật theo cách đó — nhưng tổ hợp gồm giá rẻ bất thường, thúc giục chuyển ngay, tài khoản nhận tiền không đối chiếu được với kênh chính thức và trang mới xuất hiện hoặc không có lịch sử rõ ràng là tổ hợp phải dừng lại. Cách kiểm tra rẻ nhất là rời khỏi cuộc trò chuyện: tự tìm kênh chính thức của thương hiệu, hỏi thẳng chương trình khuyến mãi và số tài khoản nhận tiền có phải của họ không, trước khi chuyển bất kỳ khoản đặt cọc nào.',
+          'Thủ đoạn giả shipper, chăm sóc khách hàng nguy hiểm ở chỗ nó đến sau khi bạn đã đặt hàng thật, nên thông tin đơn hàng nghe rất khớp. Nhưng khớp thông tin không đồng nghĩa đúng người: thông tin đơn có thể lộ từ nhiều khâu, và yêu cầu quyết định vẫn là dấu hiệu nhận diện — bấm link, quét QR, nhập mật khẩu, mã OTP để “xác nhận thanh toán” hoặc “nhận hoàn tiền”. Một đơn vị giao hàng, chăm sóc khách hàng thật không cần mật khẩu và mã OTP ngân hàng của bạn để hoàn tiền. Với chủ thương hiệu, mặt còn lại của cảnh báo cũng quan trọng không kém: trang giả dùng chính ảnh, địa chỉ và quảng cáo của bạn để lấy tiền của khách, rồi khách quay lại khiếu nại với thương hiệu thật. Việc cần làm không chỉ là báo cáo trang giả trên nền tảng, mà còn công bố rõ kênh chính thức duy nhất, số tài khoản nhận tiền chính thức và cảnh báo khách ngay trên trang thật, để khách có một điểm đối chiếu nằm ngoài trang giả.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm: người mua, chủ thương hiệu và khi đã lỡ chuyển tiền, nhập OTP',
+        bullets: [
+          'Trước khi đặt cọc mua hàng dịp Tết trên Fanpage, website lạ: đối chiếu tên trang, địa chỉ, số điện thoại và lịch sử hoạt động với kênh chính thức của thương hiệu mà bạn tự tìm tới, không dùng số điện thoại, đường link do chính trang nghi vấn cung cấp để “xác minh” trang đó.',
+          'Không coi bình luận khen, đánh giá tích cực, ảnh khách nhận hàng trên cùng một trang là bằng chứng trang thật, nhất là khi giá rẻ bất thường và bị thúc giục chuyển tiền ngay vì sắp hết hàng, sắp hết khuyến mãi.',
+          'Kiểm tra tài khoản nhận tiền: tên chủ tài khoản có khớp doanh nghiệp, cửa hàng trên kênh chính thức không. Không đối chiếu được thì không chuyển tiền đặt cọc, không thanh toán toàn bộ vào tài khoản cá nhân chưa xác minh.',
+          'Nhận cuộc gọi, tin nhắn tự xưng nhân viên giao hàng, chăm sóc khách hàng, hỗ trợ thanh toán báo đơn lỗi, hoàn tiền: không bấm link, không quét QR, không nhập mật khẩu, mã OTP. Tự liên hệ lại qua số điện thoại, website, kênh chính thức của đơn vị bán hàng, vận chuyển để kiểm tra.',
+          'Chủ thương hiệu, chủ Fanpage: công bố cố định trên trang thật danh sách kênh chính thức và tài khoản nhận tiền chính thức, ghim cảnh báo trang giả khi phát hiện, lưu đường dẫn, ảnh chụp trang giả, tin nhắn dụ khách chuyển tiền và báo cáo giả mạo, lừa đảo trên nền tảng kèm bằng chứng. Đồng thời kiểm tra quyền quản trị Fanpage, BM, bật xác thực hai yếu tố để trang thật không bị chiếm quyền rồi dùng tiếp để lừa khách.',
+          'Nếu đã chuyển tiền: dừng mọi khoản chuyển tiếp theo kể cả khi đối tượng viện lý do sai cú pháp, thiếu phí, cần chuyển thêm để hoàn tiền; liên hệ ngân hàng ngay đề nghị hỗ trợ kiểm tra, ngăn chặn giao dịch nếu còn khả năng; lưu tin nhắn, hình ảnh, đường link, thông tin tài khoản nhận tiền, chứng từ và trình báo cơ quan công an gần nhất. Không thuê dịch vụ “lấy lại tiền” yêu cầu chuyển thêm phí, mật khẩu hay mã OTP.',
+          'Nếu đã nhập mật khẩu, mã OTP trên website giả: đổi mật khẩu ngân hàng, Facebook, email liên quan từ ứng dụng, website chính thức do bạn tự mở, đăng xuất phiên không nhận ra, bật xác thực hai yếu tố, kiểm tra email, số điện thoại khôi phục và danh sách người có quyền quản trị Fanpage, BM nếu tài khoản đó giữ quyền quản trị.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an tỉnh Vĩnh Long là khuyến cáo phòng ngừa về phương thức, thủ đoạn dịp Tết; trang nguồn không hiển thị ngày đăng trong bản đọc và không công bố số vụ, số nạn nhân hay số tiền thiệt hại, nên bài viết không bổ sung các con số đó và không khẳng định mọi Fanpage bán hàng giá rẻ dịp Tết đều là giả mạo. Nếu cơ quan chức năng công bố vụ việc cụ thể, đó là thông tin mới cần cập nhật riêng.',
+          'Một giới hạn nữa cần nói thẳng: báo cáo trang giả trên Facebook, TikTok hay nền tảng khác giúp nền tảng xem xét gỡ trang, nhưng không tự thu hồi được tiền đã chuyển vào tài khoản cá nhân của đối tượng; việc ngăn chặn giao dịch, truy xét tài khoản nhận tiền thuộc về ngân hàng và cơ quan công an. Nếu thương hiệu của bạn bị lập Fanpage, website giả mạo hoặc Fanpage thật bị chiếm quyền, đổi tên để lừa khách, Crisis Shield kiểm tra miễn phí trước và chỉ xử lý qua kênh báo cáo, kháng nghị chính thức của nền tảng kèm bằng chứng; Crisis Shield không yêu cầu bạn đưa mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking', 'bien-lai-chuyen-khoan-gia-ma-qr-thanh-toan-trao-chiem-tai-khoan-ban-hang-livestream-xuan-mai'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, bị giả mạo' },
+  },
+
+  {
     slug: 'lam-nhiem-vu-online-facebook-telegram-suyt-mat-150-trieu-ha-tinh',
     kind: 'tin-tuc',
     publishedAt: '2026-12-26T01:05:00+07:00',
