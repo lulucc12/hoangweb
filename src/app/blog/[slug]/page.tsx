@@ -1,12 +1,113 @@
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import BlogTags from '@/components/BlogTags';
-import { createMetadata } from '@/lib/seo';
+import { createMetadata, truncateAtWord } from '@/lib/seo';
 import { allBlogPosts, formatPublishedAt, getBlogPost } from '@/lib/blog-posts';
 
 export function generateStaticParams() {
   return allBlogPosts.map((post) => ({ slug: post.slug }));
+}
+
+type PillarLink = { href: string; label: string; note: string };
+
+/**
+ * Xác định trụ cột của bài từ slug/category/tags để link về đúng
+ * trang dịch vụ. Hai trụ cột không trộn trong cùng một khối.
+ */
+function pillarLinks(post: (typeof allBlogPosts)[number]): { title: string; links: PillarLink[] } | null {
+  const text = `${post.slug} ${post.category} ${post.tags.join(' ')}`.toLowerCase();
+  const isTakedown =
+    /boc-phot|go-bai|go-review|review-ao|danh-gia-ao|lo-so-dien-thoai|lo-thong-tin|vi-bang|danh-tieng/.test(text) &&
+    !/dinh-chi|vo-hieu|checkpoint|bi-hack/.test(post.slug);
+  if (isTakedown) {
+    return {
+      title: 'Đi đúng trụ cột: dịch vụ gỡ bài viết',
+      links: [
+        {
+          href: '/dich-vu-go-bai-viet',
+          label: 'Dịch vụ gỡ bài viết — giá công khai, hoàn cọc 100%',
+          note: 'Kiểm tra ca miễn phí, bảng giá Facebook/TikTok/YouTube/Google và điều kiện hoàn cọc.',
+        },
+        {
+          href: '/services/defamation',
+          label: 'Gỡ bài bóc phốt, bôi nhọ sai sự thật',
+          note: 'Dành riêng cho bài bóc phốt, vu khống, xuyên tạc cần hồ sơ đối chứng.',
+        },
+      ],
+    };
+  }
+  const isRecovery =
+    /dinh-chi|vo-hieu|checkpoint|282|956|xac-minh|danh-tinh|selfie|bi-hack|mat-quyen|fanpage|khang-nghi|2fa|mat-so|doi-email|giay-to|khoi-phuc/.test(text);
+  if (!isRecovery) return null;
+  const links: PillarLink[] = [];
+  if (/180|dinh-chi/.test(text)) {
+    links.push({
+      href: '/services/facebook-dinh-chi-180-ngay',
+      label: 'Mở khóa Facebook bị đình chỉ 180 ngày',
+      note: 'Trang dịch vụ riêng cho dạng đình chỉ có đếm ngược 180 ngày.',
+    });
+    if (post.slug !== 'khoi-phuc-tai-khoan-facebook-bi-khoa') {
+      links.push({
+        href: '/blog/khoi-phuc-tai-khoan-facebook-bi-khoa',
+        label: 'Bài trụ cột: cách lấy lại tài khoản Facebook bị khóa 180 ngày',
+        note: 'Toàn cảnh kháng nghị, giấy tờ cần khớp và các mốc không được bỏ lỡ.',
+      });
+    }
+  }
+  if (/checkpoint|282|956/.test(text)) {
+    links.push({
+      href: '/services/checkpoint-956-282',
+      label: 'Xử lý checkpoint 956, 282 Facebook',
+      note: 'Két sắt tím 956 và các dạng checkpoint 282 đi đường xác minh riêng.',
+    });
+  }
+  if (/xac-minh|danh-tinh|selfie|giay-to/.test(text)) {
+    links.push({
+      href: '/services/xac-minh-danh-tinh-facebook',
+      label: 'Hỗ trợ xác minh danh tính Facebook',
+      note: 'Video selfie bị từ chối, tên trên tài khoản không khớp giấy tờ.',
+    });
+  }
+  if (/bi-hack|doi-email|mat-ca-email/.test(text)) {
+    links.push({
+      href: '/services/khoi-phuc-facebook-bi-hack',
+      label: 'Khôi phục Facebook bị hack',
+      note: 'Bị đổi email, số điện thoại, mất quyền kiểm soát tài khoản.',
+    });
+  }
+  if (/2fa|mat-so|mat-email/.test(text)) {
+    links.push({
+      href: '/services/mat-2fa-email-so-dien-thoai',
+      label: 'Mất 2FA, email, số điện thoại Facebook',
+      note: 'Không còn phương thức đăng nhập hoặc xác thực nào dùng được.',
+    });
+  }
+  if (/mat-quyen|fanpage/.test(text) && !/dinh-chi-180/.test(post.slug)) {
+    links.push({
+      href: '/services/mat-quyen-quan-tri-fanpage',
+      label: 'Mất quyền quản trị Fanpage',
+      note: 'Phân biệt mất quyền, bị hack chiếm quyền và bị Meta hạn chế tài sản.',
+    });
+  }
+  if (links.length === 0) {
+    links.push({
+      href: '/services/mo-khoa-facebook-vo-hieu-hoa',
+      label: 'Mở khóa Facebook bị vô hiệu hóa',
+      note: 'Phân biệt vô hiệu hóa vĩnh viễn với đình chỉ 180 ngày và hướng kháng nghị.',
+    });
+  }
+  return { title: 'Đi đúng trụ cột: khôi phục tài khoản Facebook', links: links.slice(0, 3) };
+}
+
+function inferredServiceLink(post: (typeof allBlogPosts)[number]) {
+  if (post.serviceLink) return post.serviceLink;
+  const pillar = pillarLinks(post);
+  if (!pillar) return undefined;
+  const first = pillar.links[0];
+  return { href: first.href, label: first.label };
 }
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
@@ -14,6 +115,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const post = getBlogPost(slug);
   if (!post) notFound();
 
+  const pillar = pillarLinks(post);
+  const serviceLink = inferredServiceLink(post);
+  const heroAlt = `Ảnh minh họa: ${truncateAtWord(post.title, 110)}`;
   const relatedPosts = post.related
     .map((relatedSlug) => getBlogPost(relatedSlug))
     .filter((relatedPost) => relatedPost !== undefined);
@@ -23,14 +127,21 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     '@type': 'Article',
     headline: post.title,
     description: post.description,
-    image: `https://www.crisisshield.biz.vn${post.image}`,
-    author: { '@type': 'Organization', name: 'Crisis Shield' },
+    image: existsSync(path.join(process.cwd(), 'public', 'og', 'blog', `${slug}.png`))
+      ? `https://www.crisisshield.biz.vn/og/blog/${slug}.png`
+      : 'https://www.crisisshield.biz.vn/og-image.png',
+    author: {
+      '@type': 'Person',
+      name: 'Hoàng Nguyễn',
+      worksFor: { '@type': 'Organization', name: 'Crisis Shield', url: 'https://www.crisisshield.biz.vn' },
+    },
     publisher: {
       '@type': 'Organization',
       name: 'Crisis Shield',
       logo: { '@type': 'ImageObject', url: 'https://www.crisisshield.biz.vn/brand-logo.png' },
     },
     datePublished: post.publishedAt,
+    dateModified: post.updatedAt ?? post.publishedAt,
     keywords: post.tags.join(', '),
     mainEntityOfPage: `https://www.crisisshield.biz.vn/blog/${slug}`,
   };
@@ -66,7 +177,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <div className="mb-8">
         <BlogTags tags={post.tags} />
       </div>
-      <img src={post.image} alt={post.title} width={1200} height={630} loading="lazy" decoding="async" className="mb-8 aspect-[16/9] w-full rounded-3xl border border-neutral-200 object-cover shadow-[0_22px_54px_rgba(10,26,51,.16)] sm:mb-10" />
+      <img src={post.image} alt={heroAlt} width={1200} height={630} loading="lazy" decoding="async" className="mb-8 aspect-[16/9] w-full rounded-3xl border border-neutral-200 object-cover shadow-[0_22px_54px_rgba(10,26,51,.16)] sm:mb-10" />
       {post.sections.length > 1 && (
         <nav aria-label="Mục lục bài viết" className="sub-card mb-10 p-5 sm:p-6">
           <h2 className="mb-3 text-xl font-bold text-primary-900">Mục lục</h2>
@@ -105,20 +216,39 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         ))}
       </div>
 
+      {pillar && (
+        <section aria-label={pillar.title} className="sub-card mt-14 border-gold-500/50 p-6 sm:p-8">
+          <h2 className="text-2xl font-bold text-primary-900 mb-3">{pillar.title}</h2>
+          <p className="text-neutral-700 leading-relaxed mb-6">
+            Bài này thuộc một nhóm dịch vụ riêng của Crisis Shield. Xem trang chuyên biệt để biết phạm vi hỗ trợ, hồ sơ cần chuẩn bị, điều kiện chi phí và giới hạn thật.
+          </p>
+          <ul className="space-y-4">
+            {pillar.links.map((link) => (
+              <li key={link.href}>
+                <Link href={link.href} className="font-bold text-primary-900 underline decoration-gold-500 decoration-2 underline-offset-4 hover:text-primary-700">
+                  {link.label}
+                </Link>
+                <p className="mt-1 text-sm leading-6 text-neutral-600">{link.note}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
       <section aria-labelledby="post-tags-title" className="sub-card mt-14 p-6 sm:p-8">
         <h2 id="post-tags-title" className="mb-2 text-xl font-bold text-primary-900">Thẻ bài viết</h2>
         <p className="mb-5 text-sm leading-relaxed text-neutral-600">Bấm một thẻ để xem các bài cùng tình huống.</p>
         <BlogTags tags={post.tags} />
       </section>
 
-      {post.serviceLink && (
+      {serviceLink && (
         <section className="sub-card mt-14 border-gold-500/50 p-6 sm:p-8">
           <h2 className="text-2xl font-bold text-primary-900 mb-3">Dịch vụ liên quan</h2>
           <p className="text-neutral-700 leading-relaxed mb-6">
             Nếu tình huống của bạn phức tạp hơn các bước tự xử lý trong bài, xem trang dịch vụ tương ứng để biết phạm vi hỗ trợ, quy trình và giới hạn thật trước khi quyết định.
           </p>
-          <Link href={post.serviceLink.href} className="btn-gold-shine inline-flex min-h-[56px] items-center rounded-2xl px-6 py-3 font-bold text-primary-950">
-            {post.serviceLink.label}
+          <Link href={serviceLink.href} className="btn-gold-shine inline-flex min-h-[56px] items-center rounded-2xl px-6 py-3 font-bold text-primary-950">
+            {serviceLink.label}
           </Link>
         </section>
       )}
@@ -141,7 +271,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           <div className="grid md:grid-cols-2 gap-5">
             {relatedPosts.map((relatedPost) => (
               <article key={relatedPost.slug} className="sub-card sub-card-hover overflow-hidden">
-                <Link href={`/blog/${relatedPost.slug}`} aria-label={relatedPost.title}><img src={relatedPost.image} alt="" width={800} height={450} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" /></Link>
+                <Link href={`/blog/${relatedPost.slug}`} aria-label={relatedPost.title}><img src={relatedPost.image} alt={truncateAtWord(relatedPost.title, 110)} width={800} height={450} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" /></Link>
                 <div className="p-6">
                 <span className="inline-flex rounded-full bg-primary-50 px-3 py-1.5 text-sm font-bold text-primary-800">{relatedPost.category}</span>
                 <h3 className="text-lg font-semibold text-primary-900 leading-snug mt-4 mb-3">
@@ -180,11 +310,17 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     });
   }
 
+  const ogImage = existsSync(path.join(process.cwd(), 'public', 'og', 'blog', `${slug}.png`))
+    ? `/og/blog/${slug}.png`
+    : '/og-image.png';
   return createMetadata({
     title: post.title,
     description: post.description,
     path: `/blog/${slug}`,
     keywords: [...post.keywords, ...post.tags],
-    image: post.image,
+    image: ogImage,
+    ogType: 'article',
+    publishedTime: post.publishedAt,
+    modifiedTime: post.updatedAt ?? post.publishedAt,
   });
 }

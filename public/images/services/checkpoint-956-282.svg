@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+<rect width="1200" height="675" fill="#123a63"/>
+<circle cx="990" cy="90" r="220" fill="#e8c766" opacity="0.16"/>
+<circle cx="110" cy="610" r="180" fill="#e8c766" opacity="0.12"/>
+<rect x="70" y="70" width="1060" height="535" rx="28" fill="none" stroke="#e8c766" stroke-width="3" opacity="0.75"/>
+<rect x="465" y="170" width="270" height="260" rx="28" fill="none" stroke="#e8c766" stroke-width="10"/><circle cx="600" cy="300" r="62" fill="none" stroke="#e8c766" stroke-width="10"/><path d="M600 238 V270 M600 330 V362 M538 300 H570 M630 300 H662" stroke="#e8c766" stroke-width="10" stroke-linecap="round"/>
+<text x="600" y="520" text-anchor="middle" font-family="Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Checkpoint 956 · 282</text>
+<text x="600" y="575" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" fill="#dbe7f5">Két sắt tím và các dạng khóa xác minh</text>
+<text x="600" y="105" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" letter-spacing="6" fill="#e8c766">CRISIS SHIELD</text>
+</svg>

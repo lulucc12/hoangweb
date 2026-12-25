@@ -38,7 +38,7 @@ export default function Footer() {
               </div>
             </div>
             <p className="text-neutral-300 mb-6 max-w-md">
-              Đơn vị tư vấn chuyên nghiệp về xử lý khủng hoảng truyền thông, kiểm soát rủi ro và ứng phó sự cố tài khoản trên môi trường mạng.
+              Chuyên hai nhóm dịch vụ: khôi phục tài khoản Facebook bị khóa, bị hack, đình chỉ 180 ngày và gỡ bài viết vi phạm chính sách. Không yêu cầu mật khẩu, xử lý qua kênh chính thức.
             </p>
             <div className="space-y-3 text-neutral-300">
               <div className="flex items-center gap-2">
@@ -78,11 +78,11 @@ export default function Footer() {
             <ul className="space-y-1">
               {[
                 { label: 'Mở khóa Facebook bị vô hiệu hóa', href: '/services/mo-khoa-facebook-vo-hieu-hoa' },
-                { label: 'Khiếu nại bóc phốt và tin đồn', href: '/services/defamation' },
+                { label: 'Gỡ bài bóc phốt, bôi nhọ sai sự thật', href: '/services/defamation' },
                 { label: 'Khôi phục Facebook bị hack', href: '/services/khoi-phuc-facebook-bi-hack' },
                 { label: 'Mất quyền quản trị Fanpage', href: '/services/mat-quyen-quan-tri-fanpage' },
                 { label: 'Mất quyền BM / tài khoản quảng cáo', href: '/services/mat-quyen-bm-tai-khoan-quang-cao' },
-                { label: 'Đào tạo xử lý sự cố truyền thông', href: '/services' },
+                { label: 'Dịch vụ gỡ bài viết (giá công khai)', href: '/dich-vu-go-bai-viet' },
               ].map((item) => (
                 <li key={item.label}>
                   {item.href === '/services/defamation' ? (

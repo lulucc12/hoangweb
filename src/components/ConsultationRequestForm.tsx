@@ -3,7 +3,7 @@
 import { useState, FormEvent } from 'react';
 import { MessageCircle, Zap, Loader2, Shield } from 'lucide-react';
 import { logActivity } from '@/lib/activity';
-import { trackEvent } from '@/lib/analytics';
+import { serviceGroupForSelection, trackEvent } from '@/lib/analytics';
 
 interface ConsultationRequestFormProps {
   source?: string;
@@ -12,7 +12,7 @@ interface ConsultationRequestFormProps {
 
 export default function ConsultationRequestForm({ source = 'Trang Chủ', className = 'max-w-xl mx-auto' }: ConsultationRequestFormProps) {
   const openZalo = (message: string) => {
-    const zaloUrl = `http://zalo.me/1221769728911537809?text=${encodeURIComponent(message)}`;
+    const zaloUrl = `https://zalo.me/1221769728911537809?text=${encodeURIComponent(message)}`;
     const newWindow = window.open(zaloUrl, '_blank', 'noopener,noreferrer');
     if (!newWindow) {
       window.location.href = zaloUrl;
@@ -52,7 +52,7 @@ export default function ConsultationRequestForm({ source = 'Trang Chủ', classN
       });
       if (response.ok) {
         // Chỉ ghi loại form, không gửi dữ liệu khách lên Analytics.
-        trackEvent('generate_lead', { form_type: 'consultation' });
+        trackEvent('generate_lead', { form_type: 'consultation', service_group: serviceGroupForSelection(formData.service) });
       }
     } catch {
       // If webhook fails, still open Zalo so user can contact directly.
@@ -116,10 +116,11 @@ export default function ConsultationRequestForm({ source = 'Trang Chủ', classN
         className="w-full rounded-2xl border border-neutral-300 bg-white px-4 py-3.5 mb-4 text-base min-h-[52px] transition focus:outline-none focus:ring-2 focus:ring-gold-500 focus:border-transparent"
       >
         <option>Khôi phục tài khoản Facebook bị khóa/hack</option>
-        <option>Khiếu nại nội dung vi phạm</option>
-        <option>Hỗ trợ khiếu nại bóc phốt</option>
-        <option>Quản trị danh tiếng & Giám sát</option>
-        <option>Tư vấn & Đào tạo nội bộ</option>
+        <option>Facebook bị đình chỉ 180 ngày / checkpoint 956, 282</option>
+        <option>Xác minh danh tính Facebook / mất 2FA, email, số điện thoại</option>
+        <option>Mất quyền quản trị Fanpage / BM</option>
+        <option>Gỡ bài viết bóc phốt, bôi nhọ, lộ thông tin</option>
+        <option>Khiếu nại nội dung vi phạm khác</option>
       </select>
 
       <label className="mb-2 block text-base font-bold text-primary-900">Mô tả tình huống *</label>

@@ -21,7 +21,7 @@ import Disclaimer from '@/components/Disclaimer';
 import { ContactActionLink } from '@/components/ContactActionLink';
 import { formatPublishedAt, getBlogPost } from '@/lib/blog-posts';
 import { servicePages, type ServicePage } from '@/lib/service-pages';
-import { siteName, siteUrl } from '@/lib/seo';
+import { siteName, siteUrl, truncateAtWord } from '@/lib/seo';
 
 function jsonLd(page: ServicePage) {
   const url = new URL(page.path, siteUrl).toString();
@@ -42,14 +42,25 @@ function jsonLd(page: ServicePage) {
       },
       ...(page.pricing
         ? {
-            offers: page.pricing.map((row) => ({
-              '@type': 'Offer',
-              name: row.item,
-              description: `${row.price}. ${row.note}`,
-              priceCurrency: 'VND',
-              availability: 'https://schema.org/InStock',
-              url,
-            })),
+            offers: page.pricing.map((row) => {
+              // Giá thấp nhất trích từ chính chuỗi giá công khai trên trang;
+              // "Miễn phí" = 0. Không suy diễn giá cho trang không có bảng giá.
+              const match = row.price.match(/\d[\d.]*/);
+              const price = /miễn phí/i.test(row.price)
+                ? 0
+                : match
+                  ? Number(match[0].replace(/\./g, ''))
+                  : undefined;
+              return {
+                '@type': 'Offer',
+                name: row.item,
+                description: `${row.price}. ${row.note}`,
+                ...(price !== undefined ? { price } : {}),
+                priceCurrency: 'VND',
+                availability: 'https://schema.org/InStock',
+                url,
+              };
+            }),
           }
         : {}),
     },
@@ -440,7 +451,7 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
                   key={blog.slug}
                   className="card-luxe group overflow-hidden rounded-2xl border border-neutral-200 transition hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl"
                 >
-                  {relatedPost && (<Link href={`/blog/${blog.slug}`} aria-label={`Đọc bài: ${blog.title}`} className="block"><img src={relatedPost.image} alt="" width={800} height={450} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" /></Link>)}
+                  {relatedPost && (<Link href={`/blog/${blog.slug}`} aria-label={`Đọc bài: ${blog.title}`} className="block"><img src={relatedPost.image} alt={truncateAtWord(relatedPost.title, 110)} width={800} height={450} loading="lazy" decoding="async" className="aspect-[16/9] w-full object-cover" /></Link>)}
                   <div className="p-6">
                   <h3 className="mb-2 text-lg font-bold leading-7 text-primary-900 group-hover:text-primary-700">
                     <Link href={`/blog/${blog.slug}`} className="focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold-500">{blog.title}</Link>

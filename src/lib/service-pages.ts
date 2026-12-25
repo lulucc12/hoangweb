@@ -148,9 +148,14 @@ export const servicePages: ServicePage[] = [
     ],
     blogLinks: [
       {
+        slug: 'khoi-phuc-tai-khoan-facebook-bi-khoa',
+        title: 'Cách lấy lại tài khoản Facebook bị khóa 180 ngày',
+        note: 'Bài trụ cột: toàn cảnh kháng nghị đình chỉ 180 ngày, giấy tờ và các mốc cần giữ.',
+      },
+      {
         slug: 'facebook-dinh-chi-180-ngay-khang-nghi',
         title: 'Facebook bị đình chỉ 180 ngày: còn kịp kháng nghị không, giấy tờ cần khớp gì?',
-        note: 'Đọc trước nếu thông báo của bạn ghi rõ thời hạn 180 ngày.',
+        note: 'Đọc trước nếu thông báo của bạn ghi rõ thời hạn 180 ngày. Trang dịch vụ riêng cho dạng này: /services/facebook-dinh-chi-180-ngay.',
       },
       {
         slug: 'khoa-facebook-282-956-la-gi',
@@ -616,9 +621,9 @@ export const servicePages: ServicePage[] = [
         note: 'Đọc thêm nếu vấn đề nằm ở đánh giá, review ảo.',
       },
       {
-        slug: 'khung-hoang-truyen-thong-24-gio-dau',
-        title: 'Khủng hoảng truyền thông doanh nghiệp: 24 giờ đầu làm gì, không làm gì?',
-        note: 'Khi nội dung tiêu cực đang lan nhanh và cần phản ứng truyền thông.',
+        slug: 'lap-vi-bang-noi-dung-boc-phot-facebook',
+        title: 'Lập vi bằng nội dung bóc phốt trên Facebook: khi nào cần, chuẩn bị gì?',
+        note: 'Khi bài bóc phốt có nguy cơ bị sửa hoặc xóa trước lúc khiếu nại.',
       },
     ],
   },
@@ -796,6 +801,627 @@ export const servicePages: ServicePage[] = [
     ],
   },
 
+  {
+    slug: 'facebook-dinh-chi-180-ngay',
+    path: '/services/facebook-dinh-chi-180-ngay',
+    cardTitle: 'Mở khóa Facebook bị đình chỉ 180 ngày',
+    cardDescription:
+      'Màn hình đếm ngược 180 ngày: còn hạn là còn cửa kháng nghị. Rà giấy tờ khớp thông tin tài khoản và gửi đúng quy trình ngay từ lần đầu.',
+    eyebrow: 'Khôi phục tài khoản Facebook · Đình chỉ 180 ngày',
+    h1: 'Mở khóa Facebook bị đình chỉ 180 ngày',
+    metaTitle: 'Mở khóa Facebook bị đình chỉ 180 ngày',
+    metaDescription:
+      'Facebook bị đình chỉ 180 ngày còn kháng nghị được không, giấy tờ cần khớp gì, phân biệt với vô hiệu hóa vĩnh viễn. Kiểm tra ca trước, không yêu cầu mật khẩu.',
+    keywords: [
+      'facebook bị đình chỉ 180 ngày',
+      'mở khóa facebook 180 ngày',
+      'kháng nghị facebook đình chỉ 180 ngày',
+      'dịch vụ mở khóa facebook 180 ngày',
+    ],
+    publishedAt: '2026-12-26T00:00:00+07:00',
+    tags: ['Đình chỉ 180 ngày', 'Kháng nghị', 'Giấy tờ khớp'],
+    directAnswer: [
+      'Facebook bị đình chỉ 180 ngày nghĩa là Meta tạm khóa tài khoản và cho một thời hạn đếm ngược để chủ tài khoản kháng nghị, thường kèm yêu cầu xác minh danh tính. Còn trong hạn 180 ngày là còn cửa xử lý chính thức; hết hạn mà không kháng nghị thành công, tài khoản có thể bị vô hiệu hóa vĩnh viễn và dữ liệu bị xóa theo chính sách của Meta. Việc quyết định không nằm ở tốc độ gửi thật nhiều lần, mà ở giấy tờ có khớp thông tin trên tài khoản hay không và hồ sơ gửi đúng quy trình ngay từ lần đầu.',
+      'Crisis Shield kiểm tra ảnh chụp màn hình khóa để xác nhận đúng dạng đình chỉ, rà soát mức khớp giữa giấy tờ và thông tin tài khoản, chuẩn bị hồ sơ kháng nghị qua kênh chính thức và theo dõi phản hồi. Chúng tôi không yêu cầu mật khẩu hay mã xác thực, không cam kết Meta chắc chắn mở khóa, và báo giá riêng sau khi kiểm tra ca vì mỗi hồ sơ khác nhau về giấy tờ, lịch sử kháng nghị và thời hạn còn lại.',
+    ],
+    situationsIntro:
+      'Đình chỉ 180 ngày bị nhầm với vô hiệu hóa vĩnh viễn rất thường xuyên, và hai dạng đi hai hướng khác nhau. Trước khi nhận ca, chúng tôi phân loại màn hình khóa của bạn thuộc tình huống nào dưới đây.',
+    situations: [
+      {
+        caseName: 'Còn đếm ngược 180 ngày, chưa kháng nghị lần nào',
+        signs: 'Đăng nhập thấy thông báo đình chỉ kèm số ngày còn lại và nút kháng nghị hoặc yêu cầu xác minh danh tính.',
+        direction: 'Đây là thời điểm xử lý tốt nhất. Rà giấy tờ khớp tên, ngày sinh, ảnh đại diện trước khi gửi, vì lần gửi đầu tiên thường là lần hồ sơ sạch nhất.',
+      },
+      {
+        caseName: 'Đã kháng nghị, đang chờ xét duyệt hoặc bị yêu cầu bổ sung',
+        signs: 'Đã gửi giấy tờ, nhận thông báo đang xem xét, hoặc Meta yêu cầu gửi lại ảnh giấy tờ, video selfie rõ hơn.',
+        direction: 'Không gửi trùng lặp liên tục. Đọc đúng yêu cầu bổ sung, chuẩn bị lại đúng điểm bị chê và gửi một lần cho đủ.',
+      },
+      {
+        caseName: 'Kháng nghị bị từ chối nhưng vẫn còn hạn đếm ngược',
+        signs: 'Nhận thông báo từ chối, tài khoản vẫn hiện số ngày đình chỉ còn lại.',
+        direction: 'Phân tích lý do từ chối: giấy tờ không khớp, ảnh mờ, thông tin tài khoản lệch. Chỉ kháng nghị lại khi đã sửa đúng nguyên nhân, không gửi lại nguyên hồ sơ cũ.',
+      },
+      {
+        caseName: 'Tên, ngày sinh trên tài khoản lệch giấy tờ',
+        signs: 'Tài khoản dùng biệt danh, tên rút gọn, ngày sinh khai sai hoặc ảnh đại diện không phải ảnh thật.',
+        direction: 'Đánh giá mức lệch trước: lệch dấu, thứ tự tên khác hẳn tài khoản mang tên người khác. Mức lệch quyết định còn đường kháng nghị hay phải nói rõ giới hạn ngay từ đầu.',
+      },
+      {
+        caseName: 'Hết hạn 180 ngày hoặc chuyển thành vô hiệu hóa vĩnh viễn',
+        signs: 'Không còn đếm ngược, thông báo tài khoản bị vô hiệu hóa và không còn nút kháng nghị.',
+        direction: 'Chuyển sang hướng xử lý vô hiệu hóa vĩnh viễn, cơ hội hẹp hơn nhiều. Chúng tôi nói rõ khả năng thực tế thay vì nhận ca theo giá đình chỉ còn hạn.',
+      },
+    ],
+    stepsIntro:
+      'Quy trình đi hoàn toàn qua kênh kháng nghị và xác minh chính thức của Meta. Không dùng tài khoản ảo báo cáo, không thuê người xưng nhân viên Meta, vì quyết định cuối cùng thuộc về hệ thống xét duyệt của nền tảng.',
+    steps: [
+      'Kiểm tra ca: bạn gửi ảnh chụp màn hình khóa thấy rõ số ngày còn lại, thông báo nguyên văn và các bước đã thử. Chúng tôi xác nhận đúng dạng đình chỉ và thời hạn còn lại.',
+      'Rà soát giấy tờ: đối chiếu tên, ngày sinh, ảnh trên giấy tờ với thông tin tài khoản; xác định giấy tờ nào dùng được, điểm lệch nào cần giải trình.',
+      'Chuẩn bị hồ sơ: ảnh giấy tờ rõ nét, đủ bốn góc, không lóa; nội dung kháng nghị ngắn gọn, đúng sự thật, không khai thêm thông tin mâu thuẫn.',
+      'Gửi kháng nghị qua kênh chính thức trong hạn đếm ngược. Bước đăng nhập và tải giấy tờ nhạy cảm do chính bạn thao tác trên thiết bị của bạn.',
+      'Theo dõi phản hồi: nếu Meta yêu cầu bổ sung hoặc từ chối, đọc lý do, sửa đúng điểm thiếu và kháng nghị lại khi còn hạn.',
+      'Khi tài khoản mở lại: hướng dẫn đổi mật khẩu, bật xác thực hai yếu tố, rà soát email, số điện thoại liên kết và phiên đăng nhập lạ để tránh bị khóa lại.',
+    ],
+    documents: [
+      'Ảnh chụp màn hình thông báo đình chỉ, thấy rõ số ngày còn lại.',
+      'Giấy tờ tùy thân có ảnh, tên và ngày sinh khớp nhất với thông tin tài khoản.',
+      'Email và số điện thoại từng liên kết với tài khoản, nếu còn truy cập được.',
+      'Ảnh đại diện và tên hiển thị trên tài khoản trước khi bị đình chỉ.',
+      'Lịch sử đã kháng nghị: ngày gửi, giấy tờ đã dùng, thông báo phản hồi của Meta.',
+    ],
+    mistakes: [
+      'Chờ gần hết 180 ngày mới xử lý, để thời hạn đếm ngược thành vô hiệu hóa vĩnh viễn.',
+      'Gửi giấy tờ mờ, cắt góc, lóa sáng hoặc giấy tờ của người khác không khớp tài khoản.',
+      'Kháng nghị liên tục nhiều lần với cùng một hồ sơ khi chưa biết lý do bị từ chối.',
+      'Đưa mật khẩu, mã xác thực hoặc giấy tờ gốc cho người lạ xưng dịch vụ mở khóa.',
+      'Tạo tài khoản mới cùng thông tin trong lúc đang kháng nghị, làm hồ sơ thêm rối.',
+    ],
+    faqs: [
+      {
+        question: 'Facebook bị đình chỉ 180 ngày có lấy lại được không?',
+        answer:
+          'Còn trong hạn đếm ngược là còn cửa kháng nghị chính thức. Kết quả phụ thuộc giấy tờ có khớp thông tin tài khoản và lý do Meta đình chỉ. Không đơn vị nào cam kết chắc chắn thay Meta được; điều làm được là chuẩn bị hồ sơ đúng ngay từ đầu.',
+      },
+      {
+        question: 'Đình chỉ 180 ngày khác vô hiệu hóa vĩnh viễn thế nào?',
+        answer:
+          'Đình chỉ 180 ngày có thời hạn kháng nghị rõ ràng trên màn hình. Vô hiệu hóa vĩnh viễn thường không còn đếm ngược và cửa kháng nghị hẹp hơn nhiều. Phân biệt đúng hai dạng quyết định hướng xử lý và chi phí.',
+      },
+      {
+        question: 'Giấy tờ không khớp tên, ngày sinh thì sao?',
+        answer:
+          'Cần đánh giá mức lệch cụ thể. Lệch dấu, thứ tự tên khác với tài khoản mang tên người khác hoặc ngày sinh khai sai hoàn toàn. Gửi ảnh chụp màn hình và mô tả mức lệch để kiểm tra trước khi quyết định.',
+      },
+      {
+        question: 'Đã kháng nghị bị từ chối, còn làm được gì?',
+        answer:
+          'Nếu vẫn còn hạn đếm ngược, cần đọc lý do từ chối và sửa đúng nguyên nhân rồi mới kháng nghị lại. Gửi lại nguyên hồ sơ cũ thường nhận kết quả cũ.',
+      },
+      {
+        question: 'Chi phí mở khóa đình chỉ 180 ngày là bao nhiêu?',
+        answer:
+          'Giá báo riêng sau khi kiểm tra ca: thời hạn còn lại, giấy tờ có khớp không và lịch sử kháng nghị quyết định khối lượng hồ sơ. Điều kiện cọc và hoàn tiền được thỏa thuận rõ theo từng ca trước khi làm.',
+      },
+      {
+        question: 'Có phải đưa mật khẩu cho Crisis Shield không?',
+        answer:
+          'Không bao giờ. Kháng nghị chính thức không cần bạn đưa mật khẩu hay mã xác thực cho bất kỳ ai. Bước đăng nhập nhạy cảm do chính bạn thao tác.',
+      },
+    ],
+    images: [
+      { src: '/images/services/facebook-dinh-chi-180-ngay.svg', alt: 'Mở khóa Facebook bị đình chỉ 180 ngày trong hạn đếm ngược', caption: 'Còn hạn 180 ngày là còn cửa kháng nghị chính thức' },
+    ],
+    blogLinks: [
+      {
+        slug: 'khoi-phuc-tai-khoan-facebook-bi-khoa',
+        title: 'Cách lấy lại tài khoản Facebook bị khóa 180 ngày',
+        note: 'Bài trụ cột toàn cảnh kháng nghị đình chỉ 180 ngày.',
+      },
+      {
+        slug: 'facebook-dinh-chi-180-ngay-khang-nghi',
+        title: 'Facebook bị đình chỉ 180 ngày: còn kịp kháng nghị không, giấy tờ cần khớp gì?',
+        note: 'Điểm quyết định nằm ở giấy tờ khớp thông tin tài khoản.',
+      },
+      {
+        slug: 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao',
+        title: 'Đếm ngược 180 ngày Facebook tính từ khi nào?',
+        note: 'Hiểu đúng mốc thời hạn để không bỏ lỡ cửa kháng nghị.',
+      },
+    ],
+  },
+  {
+    slug: 'xac-minh-danh-tinh-facebook',
+    path: '/services/xac-minh-danh-tinh-facebook',
+    cardTitle: 'Hỗ trợ xác minh danh tính Facebook',
+    cardDescription:
+      'Video selfie bị từ chối, tên trên tài khoản không khớp giấy tờ, ảnh giấy tờ không được chấp nhận: rà đúng nguyên nhân trước khi gửi lại.',
+    eyebrow: 'Khôi phục tài khoản Facebook · Xác minh danh tính',
+    h1: 'Hỗ trợ xác minh danh tính Facebook',
+    metaTitle: 'Xác minh danh tính Facebook bị từ chối',
+    metaDescription:
+      'Facebook yêu cầu xác minh danh tính, video selfie bị từ chối, tên không khớp giấy tờ: nguyên nhân thường gặp và cách chuẩn bị hồ sơ gửi lại đúng.',
+    keywords: [
+      'xác minh danh tính facebook',
+      'video selfie facebook bị từ chối',
+      'facebook yêu cầu xác nhận danh tính',
+      'giấy tờ không khớp tên facebook',
+    ],
+    publishedAt: '2026-12-26T00:00:00+07:00',
+    tags: ['Xác minh danh tính', 'Video selfie', 'Giấy tờ khớp'],
+    directAnswer: [
+      'Facebook yêu cầu xác minh danh tính khi hệ thống nghi ngờ tài khoản không phải của người thật, thông tin không khớp, hoặc tài khoản đang bị đình chỉ, checkpoint và cần chứng minh chủ tài khoản. Các lỗi thường gặp nhất là video selfie bị từ chối, ảnh giấy tờ mờ hoặc cắt góc, tên và ngày sinh trên tài khoản lệch giấy tờ, ảnh đại diện không phải khuôn mặt thật. Gửi lại liên tục cùng một bộ ảnh thường chỉ nhận cùng một kết quả từ chối.',
+      'Crisis Shield rà soát nguyên nhân bị từ chối, đối chiếu mức khớp giữa tài khoản và giấy tờ, hướng dẫn chuẩn bị lại ảnh giấy tờ, video selfie đúng yêu cầu của Meta và gửi qua kênh xác minh chính thức. Giấy tờ chỉ tải lên biểu mẫu của Meta do chính bạn thao tác; chúng tôi không yêu cầu mật khẩu, mã xác thực và không giữ bản gốc giấy tờ của bạn.',
+    ],
+    situationsIntro:
+      'Mỗi thông báo từ chối xác minh chỉ về một nguyên nhân khác nhau. Nhận diện đúng nguyên nhân trước khi gửi lại quan trọng hơn gửi nhanh.',
+    situations: [
+      {
+        caseName: 'Video selfie bị từ chối một hoặc nhiều lần',
+        signs: 'Quay video khuôn mặt theo hướng dẫn nhưng hệ thống báo không xác nhận được, hoặc bị từ chối lần hai.',
+        direction: 'Kiểm tra ánh sáng, góc quay, vật che mặt và mức giống giữa khuôn mặt hiện tại với ảnh đại diện, ảnh đã đăng trên tài khoản.',
+      },
+      {
+        caseName: 'Tên trên tài khoản là biệt danh, tên rút gọn',
+        signs: 'Tài khoản dùng tên gọi thường ngày, tên thiếu họ hoặc đảo thứ tự so với giấy tờ.',
+        direction: 'Đánh giá mức lệch và khả năng giải trình. Lệch nhẹ khác hẳn tài khoản mang tên một người khác hoàn toàn.',
+      },
+      {
+        caseName: 'Ngày sinh trên tài khoản khai sai',
+        signs: 'Ngày, tháng hoặc năm sinh đăng ký không trùng giấy tờ, thường do khai vội lúc tạo tài khoản.',
+        direction: 'Đối chiếu từng trường thông tin, xác định giấy tờ nào khớp nhất và nội dung giải trình kèm hồ sơ.',
+      },
+      {
+        caseName: 'Ảnh giấy tờ mờ, lóa, cắt góc không được chấp nhận',
+        signs: 'Hệ thống báo không đọc được giấy tờ dù thông tin trên giấy tờ là đúng.',
+        direction: 'Chụp lại đủ bốn góc, nền phẳng, không lóa sáng, không che thông tin; kiểm tra giấy tờ còn hạn và đúng loại Meta chấp nhận.',
+      },
+      {
+        caseName: 'Xác minh danh tính gắn với đình chỉ 180 ngày hoặc checkpoint',
+        signs: 'Yêu cầu xác minh xuất hiện cùng màn hình đình chỉ đếm ngược hoặc khóa checkpoint.',
+        direction: 'Xử lý xác minh như một phần của hồ sơ kháng nghị tổng thể, đúng thời hạn của dạng khóa chính.',
+      },
+    ],
+    stepsIntro:
+      'Xác minh danh tính chỉ đi qua biểu mẫu và luồng kiểm tra chính thức của Meta. Không có kênh tắt nào bỏ qua được bước đối chiếu khuôn mặt và giấy tờ.',
+    steps: [
+      'Kiểm tra ca: bạn gửi ảnh chụp thông báo yêu cầu xác minh và các lần bị từ chối, mô tả tên, ngày sinh trên tài khoản so với giấy tờ.',
+      'Chẩn đoán nguyên nhân: phân biệt lỗi ảnh chụp, lỗi video selfie, lệch thông tin hay tài khoản không đủ dấu hiệu chính chủ.',
+      'Chuẩn bị lại hồ sơ: chọn giấy tờ khớp nhất, hướng dẫn chụp ảnh giấy tờ và quay video selfie đúng điều kiện ánh sáng, góc mặt.',
+      'Gửi qua kênh xác minh chính thức do chính bạn thao tác trên thiết bị quen thuộc.',
+      'Theo dõi kết quả: nếu bị từ chối tiếp, đọc thông báo mới và chỉ gửi lại khi đã thay đổi đúng điểm bị chê.',
+      'Sau khi xác minh thành công: cập nhật thông tin tài khoản cho khớp giấy tờ, bật xác thực hai yếu tố để giảm nguy cơ bị yêu cầu lại.',
+    ],
+    documents: [
+      'Ảnh chụp thông báo yêu cầu xác minh và thông báo từ chối gần nhất.',
+      'Giấy tờ tùy thân có ảnh, còn hạn, tên và ngày sinh khớp nhất với tài khoản.',
+      'Tên hiển thị, ngày sinh và ảnh đại diện hiện tại trên tài khoản.',
+      'Thiết bị và mạng thường dùng đăng nhập tài khoản trước khi bị yêu cầu xác minh.',
+    ],
+    mistakes: [
+      'Gửi lại nguyên bộ ảnh, video đã bị từ chối mà không thay đổi điều kiện chụp quay.',
+      'Dùng giấy tờ của người khác hoặc chỉnh sửa ảnh giấy tờ, video selfie.',
+      'Quay video selfie nơi tối, ngược sáng, đeo kính râm, khẩu trang che mặt.',
+      'Gửi giấy tờ qua tin nhắn cho người lạ thay vì chỉ tải lên biểu mẫu chính thức của Meta.',
+      'Khai thêm thông tin mâu thuẫn với hồ sơ đã gửi ở các lần trước.',
+    ],
+    faqs: [
+      {
+        question: 'Video selfie Facebook bị từ chối thì làm sao?',
+        answer:
+          'Cần xác định bị từ chối vì điều kiện quay hay vì khuôn mặt không khớp ảnh trên tài khoản. Sửa đúng nguyên nhân rồi mới gửi lại; gửi lặp lại cùng một video thường không đổi kết quả.',
+      },
+      {
+        question: 'Tên Facebook là biệt danh, giấy tờ tên thật có xác minh được không?',
+        answer:
+          'Phụ thuộc mức lệch và dấu hiệu chính chủ khác trên tài khoản. Lệch nhẹ có thể giải trình; tài khoản mang tên người khác hoàn toàn thì cơ hội thấp và cần nói rõ trước khi nhận ca.',
+      },
+      {
+        question: 'Meta chấp nhận giấy tờ nào?',
+        answer:
+          'Thường là giấy tờ tùy thân do cơ quan nhà nước cấp, có ảnh, tên và ngày sinh, còn hạn sử dụng. Loại giấy tờ cụ thể hiển thị trong luồng xác minh của từng tài khoản.',
+      },
+      {
+        question: 'Có phải gửi ảnh CCCD cho Crisis Shield không?',
+        answer:
+          'Không cần gửi bản gốc hay ảnh giấy tờ đầy đủ qua tin nhắn. Giấy tờ chỉ tải lên biểu mẫu chính thức của Meta do chính bạn thao tác; chúng tôi hướng dẫn chuẩn bị và kiểm tra mức khớp thông tin.',
+      },
+      {
+        question: 'Chi phí hỗ trợ xác minh danh tính là bao nhiêu?',
+        answer:
+          'Báo riêng sau khi kiểm tra nguyên nhân từ chối và mức lệch thông tin. Điều kiện cọc, hoàn tiền thỏa thuận rõ theo từng ca trước khi làm.',
+      },
+    ],
+    images: [
+      { src: '/images/services/xac-minh-danh-tinh-facebook.svg', alt: 'Hỗ trợ xác minh danh tính Facebook, video selfie và giấy tờ khớp tên', caption: 'Rà đúng nguyên nhân bị từ chối trước khi gửi lại' },
+    ],
+    blogLinks: [
+      {
+        slug: 'video-selfie-khang-nghi-facebook-bi-tu-choi-lan-hai',
+        title: 'Video selfie kháng nghị Facebook bị từ chối lần hai: sửa gì trước khi gửi lại?',
+        note: 'Nguyên nhân video selfie bị từ chối và cách quay lại đúng.',
+      },
+      {
+        slug: 'giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook',
+        title: 'Giấy tờ không khớp tên, ngày sinh khi kháng nghị Facebook: xử lý thế nào?',
+        note: 'Phân biệt mức lệch thông tin trước khi gửi hồ sơ.',
+      },
+      {
+        slug: 'anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook',
+        title: 'Ảnh giấy tờ mờ, cắt góc, selfie không được chấp nhận trên Facebook',
+        note: 'Chuẩn bị ảnh giấy tờ và selfie đúng yêu cầu hệ thống.',
+      },
+    ],
+  },
+  {
+    slug: 'checkpoint-956-282',
+    path: '/services/checkpoint-956-282',
+    cardTitle: 'Xử lý checkpoint 956, 282 Facebook',
+    cardDescription:
+      'Két sắt tím 956, checkpoint 282 các dạng: nhận diện đúng màn hình khóa và đi đường xác minh chính thức thay vì thử sai làm nặng thêm.',
+    eyebrow: 'Khôi phục tài khoản Facebook · Checkpoint 956/282',
+    h1: 'Xử lý checkpoint 956, 282 Facebook',
+    metaTitle: 'Checkpoint 956, 282 Facebook là gì',
+    metaDescription:
+      'Facebook bị checkpoint 956 két sắt tím, khóa 282 các dạng: cách nhận diện, giấy tờ cần chuẩn bị và hướng xác minh chính thức, không yêu cầu mật khẩu.',
+    keywords: [
+      'checkpoint 956 facebook',
+      'két sắt tím facebook',
+      'khóa facebook 282',
+      'mở khóa checkpoint facebook',
+    ],
+    publishedAt: '2026-12-26T00:00:00+07:00',
+    tags: ['Checkpoint 956', 'Khóa 282', 'Két sắt tím'],
+    directAnswer: [
+      '956 và 282 là cách cộng đồng gọi tắt các dạng khóa checkpoint của Facebook theo số đuôi đường dẫn kiểm tra. Màn hình két sắt tím thường gắn với dạng 956, yêu cầu xác minh danh tính chặt; các dạng 282 có nhiều biến thể như xác minh bạn bè, giấy tờ, độ tuổi hoặc nội dung. Điểm chung là Meta đang yêu cầu chứng minh tài khoản thuộc về người thật, chính chủ, trước khi cho đăng nhập lại. Thử sai nhiều lần, đổi thiết bị và mạng liên tục hoặc gửi giấy tờ không khớp có thể làm dạng khóa nặng thêm.',
+      'Crisis Shield nhận diện đúng dạng checkpoint từ ảnh chụp màn hình, kiểm tra giấy tờ và dấu hiệu chính chủ, hướng dẫn đi đúng luồng xác minh chính thức của Meta. Chúng tôi không yêu cầu mật khẩu, mã xác thực, không dùng công cụ đăng nhập hộ và báo giá riêng sau khi kiểm tra dạng khóa cụ thể.',
+    ],
+    situationsIntro:
+      'Cùng gọi là checkpoint nhưng mỗi màn hình khóa yêu cầu một loại bằng chứng khác nhau. Gửi nhầm loại bằng chứng là lỗi phổ biến nhất.',
+    situations: [
+      {
+        caseName: 'Két sắt tím 956',
+        signs: 'Màn hình khóa có hình két sắt màu tím, yêu cầu xác minh danh tính, thường xuất hiện sau đăng nhập bất thường hoặc bị báo cáo.',
+        direction: 'Chuẩn bị giấy tờ khớp thông tin tài khoản và đi luồng xác minh danh tính chính thức; tránh thử đăng nhập dồn dập trên nhiều thiết bị.',
+      },
+      {
+        caseName: 'Checkpoint 282 yêu cầu giấy tờ',
+        signs: 'Đường dẫn kiểm tra đuôi 282, hệ thống yêu cầu tải giấy tờ tùy thân để xác nhận danh tính.',
+        direction: 'Rà mức khớp tên, ngày sinh, ảnh đại diện trước khi tải giấy tờ; ảnh giấy tờ phải rõ, đủ góc.',
+      },
+      {
+        caseName: 'Checkpoint 282 xác minh bạn bè, hoạt động gần đây',
+        signs: 'Hệ thống hỏi nhận diện bạn bè, bình luận hoặc hoạt động gần đây trên tài khoản.',
+        direction: 'Trả lời dựa trên hoạt động thật của chính chủ; đoán mò sai nhiều lần làm giảm độ tin cậy của phiên kiểm tra.',
+      },
+      {
+        caseName: 'Checkpoint liên quan độ tuổi, nội dung',
+        signs: 'Khóa gắn với nghi ngờ chưa đủ tuổi hoặc nội dung, bình luận bị hệ thống gắn cờ.',
+        direction: 'Giấy tờ chứng minh độ tuổi và rà soát nội dung liên quan; hướng xử lý khác checkpoint danh tính thông thường.',
+      },
+      {
+        caseName: 'Checkpoint lặp lại sau khi vừa mở',
+        signs: 'Mở được một thời gian ngắn rồi bị khóa lại khi đăng nhập thiết bị mới, đổi mạng hoặc hoạt động bất thường.',
+        direction: 'Ổn định thiết bị, mạng đăng nhập, cập nhật thông tin chính chủ và bật bảo mật hai lớp sau khi mở.',
+      },
+    ],
+    stepsIntro:
+      'Checkpoint là cổng kiểm tra của Meta, không phải lỗi có thể bỏ qua bằng đăng nhập hộ. Cách xử lý đúng là cung cấp đúng bằng chứng hệ thống đang yêu cầu.',
+    steps: [
+      'Kiểm tra ca: bạn gửi ảnh chụp màn hình khóa, đường dẫn kiểm tra nếu thấy, và mô tả hoạt động trước khi bị khóa.',
+      'Nhận diện dạng checkpoint và loại bằng chứng Meta yêu cầu: giấy tờ, video selfie, bạn bè, độ tuổi hay nội dung.',
+      'Rà dấu hiệu chính chủ: thông tin tài khoản, giấy tờ khớp, thiết bị và mạng thường dùng.',
+      'Chuẩn bị và gửi bằng chứng qua luồng kiểm tra chính thức do chính bạn thao tác.',
+      'Theo dõi kết quả: bị từ chối thì đọc thông báo, sửa đúng điểm thiếu, không thử dồn dập làm phiên kiểm tra xấu đi.',
+      'Sau khi mở: đổi mật khẩu, bật xác thực hai yếu tố, kiểm tra phiên đăng nhập và thông tin liên kết.',
+    ],
+    documents: [
+      'Ảnh chụp màn hình checkpoint, thấy rõ biểu tượng và nội dung yêu cầu.',
+      'Giấy tờ tùy thân khớp tên, ngày sinh trên tài khoản nếu dạng khóa yêu cầu.',
+      'Thiết bị, mạng và trình duyệt thường dùng đăng nhập trước khi bị khóa.',
+      'Thông tin hoạt động gần đây trên tài khoản nếu hệ thống hỏi xác minh bạn bè.',
+    ],
+    mistakes: [
+      'Thử đăng nhập liên tục trên nhiều thiết bị, nhiều mạng trong thời gian ngắn.',
+      'Đoán mò câu hỏi xác minh bạn bè, hoạt động gần đây.',
+      'Gửi giấy tờ không khớp tên, ngày sinh trên tài khoản.',
+      'Đưa mật khẩu, mã xác thực cho dịch vụ hứa mở checkpoint không cần giấy tờ.',
+      'Dùng công cụ đăng nhập tự động, đổi IP liên tục làm hệ thống nghi ngờ thêm.',
+    ],
+    faqs: [
+      {
+        question: 'Checkpoint 956 két sắt tím có mở được không?',
+        answer:
+          'Phụ thuộc giấy tờ và dấu hiệu chính chủ có khớp tài khoản hay không. Đây là dạng xác minh chặt; chuẩn bị đúng hồ sơ ngay từ đầu quan trọng hơn thử nhiều lần.',
+      },
+      {
+        question: 'Khóa 282 và 956 khác nhau thế nào?',
+        answer:
+          '956 thường gắn màn hình két sắt tím và xác minh danh tính chặt. 282 có nhiều biến thể yêu cầu bằng chứng khác nhau. Nhận diện đúng dạng từ màn hình khóa mới chọn đúng hướng xử lý.',
+      },
+      {
+        question: 'Không có giấy tờ khớp tên tài khoản thì sao?',
+        answer:
+          'Cần đánh giá mức lệch và dấu hiệu chính chủ còn lại. Nếu không có cơ sở chứng minh chính chủ, chúng tôi nói rõ giới hạn thay vì nhận ca không có đường xử lý.',
+      },
+      {
+        question: 'Mở checkpoint mất bao lâu?',
+        answer:
+          'Phụ thuộc thời gian hệ thống Meta xét duyệt bằng chứng, không có mốc chắc chắn cho mọi ca. Chúng tôi báo mốc dự kiến sau khi kiểm tra dạng khóa.',
+      },
+      {
+        question: 'Chi phí xử lý checkpoint là bao nhiêu?',
+        answer:
+          'Báo riêng theo dạng khóa, giấy tờ có khớp không và lịch sử đã thử xử lý. Điều kiện cọc, hoàn tiền thỏa thuận rõ trước khi làm.',
+      },
+    ],
+    images: [
+      { src: '/images/services/checkpoint-956-282.svg', alt: 'Xử lý checkpoint 956 két sắt tím và khóa 282 Facebook', caption: 'Nhận diện đúng dạng checkpoint trước khi gửi bằng chứng' },
+    ],
+    blogLinks: [
+      {
+        slug: 'khoa-facebook-282-956-la-gi',
+        title: 'Khóa Facebook 282, 956 là gì? Khác vô hiệu hóa vĩnh viễn thế nào?',
+        note: 'Phân biệt các dạng khóa checkpoint với vô hiệu hóa.',
+      },
+      {
+        slug: 'giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook',
+        title: 'Giấy tờ không khớp tên, ngày sinh khi kháng nghị Facebook: xử lý thế nào?',
+        note: 'Mức lệch thông tin quyết định đường xác minh.',
+      },
+      {
+        slug: 'facebook-dinh-chi-180-ngay-khang-nghi',
+        title: 'Facebook bị đình chỉ 180 ngày: còn kịp kháng nghị không, giấy tờ cần khớp gì?',
+        note: 'Nếu màn hình khóa có đếm ngược 180 ngày, đây là dạng khác checkpoint.',
+      },
+    ],
+  },
+  {
+    slug: 'mat-2fa-email-so-dien-thoai',
+    path: '/services/mat-2fa-email-so-dien-thoai',
+    cardTitle: 'Mất 2FA, email, số điện thoại Facebook',
+    cardDescription:
+      'Mất ứng dụng xác thực hai yếu tố, mất email và số điện thoại liên kết: rà dấu hiệu chính chủ còn lại và đi đường khôi phục chính thức.',
+    eyebrow: 'Khôi phục tài khoản Facebook · Mất quyền truy cập',
+    h1: 'Mất 2FA, email, số điện thoại Facebook',
+    metaTitle: 'Mất 2FA, email, số điện thoại Facebook',
+    metaDescription:
+      'Facebook mất xác thực hai yếu tố, mất email và số điện thoại liên kết, không đăng nhập được: cách rà dấu hiệu chính chủ và khôi phục qua kênh chính thức.',
+    keywords: [
+      'mất 2fa facebook',
+      'mất xác thực hai yếu tố facebook',
+      'facebook mất email số điện thoại',
+      'không đăng nhập được facebook',
+    ],
+    publishedAt: '2026-12-26T00:00:00+07:00',
+    tags: ['Mất 2FA', 'Mất email', 'Không đăng nhập được'],
+    directAnswer: [
+      'Mất 2FA, email và số điện thoại liên kết là tình huống mất quyền truy cập khó nhất, vì mọi đường đặt lại mật khẩu thông thường đều gửi mã về đúng những nơi bạn không còn dùng được. Đường còn lại phụ thuộc dấu hiệu chính chủ bạn còn giữ: thiết bị từng đăng nhập, trình duyệt còn phiên, giấy tờ khớp thông tin tài khoản, bạn bè tin cậy hoặc email, số điện thoại cũ có khôi phục lại được từ nhà mạng, nhà cung cấp hay không.',
+      'Crisis Shield rà soát toàn bộ dấu hiệu chính chủ còn lại, xác định đường khôi phục chính thức khả thi nhất và hướng dẫn từng bước, đồng thời cảnh báo các dịch vụ hứa lấy lại tài khoản bằng cách yêu cầu mật khẩu, mã OTP. Giá báo riêng sau kiểm tra ca vì khả thi của mỗi hồ sơ khác nhau rất lớn.',
+    ],
+    situationsIntro:
+      'Mất một phương thức xác thực khác hẳn mất tất cả. Phân loại đúng mức mất quyền truy cập quyết định còn đường nào.',
+    situations: [
+      {
+        caseName: 'Mất ứng dụng 2FA, còn email hoặc số điện thoại',
+        signs: 'Đổi điện thoại, xóa ứng dụng xác thực, không còn mã dự phòng nhưng vẫn nhận được email hoặc tin nhắn.',
+        direction: 'Đi đường đặt lại qua email, số điện thoại còn dùng được và thiết lập lại xác thực hai yếu tố ngay sau khi vào được.',
+      },
+      {
+        caseName: 'Mất email và số điện thoại, còn thiết bị từng đăng nhập',
+        signs: 'Không nhận được mã đặt lại nhưng điện thoại, máy tính cũ vẫn còn phiên đăng nhập hoặc lịch sử thiết bị quen thuộc.',
+        direction: 'Tận dụng phiên và thiết bị quen thuộc để cập nhật thông tin liên kết trước khi phiên hết hạn.',
+      },
+      {
+        caseName: 'Mất toàn bộ phương thức liên kết, chỉ còn giấy tờ',
+        signs: 'Không còn email, số điện thoại, ứng dụng 2FA, thiết bị cũ; chỉ chứng minh được danh tính khớp tài khoản.',
+        direction: 'Đi đường xác minh danh tính chính thức nếu tài khoản đủ dấu hiệu chính chủ; nói rõ giới hạn nếu thông tin tài khoản không khớp giấy tờ.',
+      },
+      {
+        caseName: 'Bị hack đổi email, số điện thoại và bật 2FA của kẻ gian',
+        signs: 'Email cũ nhận thông báo thay đổi thông tin, mật khẩu bị đổi, mã xác thực gửi về số lạ.',
+        direction: 'Đây là ca bị chiếm quyền, ưu tiên thư hoàn tác trong email cũ và trang khôi phục chính thức trong giờ đầu tiên.',
+      },
+      {
+        caseName: 'Quên mật khẩu và không còn thông tin liên kết',
+        signs: 'Không nhớ mật khẩu, email đăng ký đã mất, số điện thoại đã đổi chủ.',
+        direction: 'Rà khả năng khôi phục lại email, số điện thoại từ nhà cung cấp trước; song song đánh giá dấu hiệu chính chủ trên tài khoản.',
+      },
+    ],
+    stepsIntro:
+      'Khôi phục mất quyền truy cập không có đường tắt bỏ qua xác minh chính chủ. Thứ tự đúng là giữ lại mọi dấu hiệu còn dùng được trước khi chúng hết hạn.',
+    steps: [
+      'Kiểm tra ca: liệt kê những gì còn giữ được — thiết bị, phiên đăng nhập, email, số điện thoại, mã dự phòng, giấy tờ khớp tài khoản.',
+      'Ưu tiên đường còn sống: phiên đăng nhập cũ, email hoàn tác, khôi phục email hoặc số điện thoại từ nhà cung cấp.',
+      'Xác định đường chính thức khả thi: đặt lại mật khẩu, xác minh danh tính hay kháng nghị chiếm quyền.',
+      'Chuẩn bị bằng chứng chính chủ và thực hiện từng bước trên thiết bị quen thuộc do chính bạn thao tác.',
+      'Khi vào lại được: đổi mật khẩu, cập nhật email, số điện thoại mới, bật lại 2FA và lưu mã dự phòng an toàn.',
+      'Rà soát phiên đăng nhập lạ, ứng dụng liên kết và thông tin khôi phục để không mất quyền lần hai.',
+    ],
+    documents: [
+      'Danh sách email, số điện thoại từng liên kết và tình trạng còn dùng được hay không.',
+      'Thiết bị, trình duyệt từng đăng nhập tài khoản.',
+      'Giấy tờ tùy thân khớp tên, ngày sinh trên tài khoản.',
+      'Ảnh chụp thông báo thay đổi email, mật khẩu nếu nghi bị hack.',
+    ],
+    mistakes: [
+      'Xóa ứng dụng, đăng xuất khỏi thiết bị cũ còn phiên đăng nhập trước khi cập nhật thông tin liên kết.',
+      'Đưa mã OTP, mật khẩu cho người hứa lấy lại tài khoản không cần xác minh.',
+      'Thử đặt lại mật khẩu dồn dập làm tài khoản bị khóa thêm vì hoạt động bất thường.',
+      'Bỏ qua thư hoàn tác trong email cũ khi bị hack đổi thông tin.',
+      'Không lưu mã dự phòng sau khi bật lại xác thực hai yếu tố.',
+    ],
+    faqs: [
+      {
+        question: 'Mất 2FA và mất cả email, số điện thoại có lấy lại được không?',
+        answer:
+          'Phụ thuộc dấu hiệu chính chủ còn lại: thiết bị quen thuộc, giấy tờ khớp tài khoản, khả năng khôi phục email hoặc số điện thoại cũ. Kiểm tra ca trước mới kết luận được đường khả thi.',
+      },
+      {
+        question: 'Có cách nào bỏ qua mã xác thực hai yếu tố không?',
+        answer:
+          'Không có cách hợp lệ bỏ qua xác minh của Meta. Mọi lời hứa bỏ qua 2FA bằng cách yêu cầu mật khẩu, mã OTP đều là dấu hiệu lừa đảo hoặc chiếm quyền thêm.',
+      },
+      {
+        question: 'Số điện thoại cũ đã đổi chủ thì sao?',
+        answer:
+          'Không nên gửi mã về số không còn của mình. Cần đi đường xác minh chính chủ khác và cập nhật số mới ngay khi vào lại được tài khoản.',
+      },
+      {
+        question: 'Bị hack đổi email, số điện thoại khác mất 2FA thế nào?',
+        answer:
+          'Bị hack là kẻ gian chủ động đổi thông tin, thường còn thư hoàn tác trong email cũ và cần xử lý khẩn trong giờ đầu. Mất 2FA do đổi thiết bị đi đường đặt lại bình tĩnh hơn.',
+      },
+      {
+        question: 'Chi phí khôi phục mất 2FA, email, số điện thoại là bao nhiêu?',
+        answer:
+          'Báo riêng sau khi rà dấu hiệu chính chủ còn lại. Ca còn email hoặc thiết bị quen thuộc khác hẳn ca mất toàn bộ phương thức liên kết.',
+      },
+    ],
+    images: [
+      { src: '/images/services/mat-2fa-email-so-dien-thoai.svg', alt: 'Khôi phục Facebook mất 2FA, email và số điện thoại liên kết', caption: 'Rà dấu hiệu chính chủ còn lại trước khi chọn đường khôi phục' },
+    ],
+    blogLinks: [
+      {
+        slug: 'mat-so-dien-thoai-email-khi-facebook-dinh-chi-180-ngay',
+        title: 'Mất số điện thoại, email khi Facebook bị đình chỉ 180 ngày: còn đường nào?',
+        note: 'Mất thông tin liên kết trong lúc tài khoản đang đình chỉ.',
+      },
+      {
+        slug: 'facebook-bi-hack-doi-email-so-dien-thoai',
+        title: 'Facebook bị hack đổi email, số điện thoại: làm ngay trong giờ đầu tiên',
+        note: 'Nếu thông tin bị kẻ gian đổi, xử lý theo hướng chiếm quyền.',
+      },
+      {
+        slug: 'facebook-bi-hack-mat-ca-email-so-dien-thoai',
+        title: 'Facebook bị hack mất cả email, số điện thoại: còn dấu hiệu chính chủ nào?',
+        note: 'Đánh giá dấu hiệu chính chủ khi mất toàn bộ liên kết.',
+      },
+    ],
+  },
+  {
+    slug: 'chi-phi-khoi-phuc-facebook',
+    path: '/services/chi-phi-khoi-phuc-facebook',
+    cardTitle: 'Chi phí khôi phục tài khoản Facebook',
+    cardDescription:
+      'Yếu tố quyết định giá khôi phục Facebook, quy trình báo giá sau kiểm tra ca và điều kiện cọc, hoàn tiền thỏa thuận rõ trước khi làm.',
+    eyebrow: 'Khôi phục tài khoản Facebook · Chi phí và điều kiện',
+    h1: 'Chi phí khôi phục tài khoản Facebook',
+    metaTitle: 'Chi phí khôi phục tài khoản Facebook',
+    metaDescription:
+      'Khôi phục tài khoản Facebook giá bao nhiêu phụ thuộc dạng khóa, giấy tờ, lịch sử kháng nghị. Quy trình kiểm tra ca, báo giá riêng và điều kiện cọc rõ ràng.',
+    keywords: [
+      'chi phí khôi phục facebook',
+      'giá mở khóa facebook',
+      'mở khóa facebook bao nhiêu tiền',
+      'báo giá khôi phục tài khoản facebook',
+    ],
+    publishedAt: '2026-12-26T00:00:00+07:00',
+    tags: ['Chi phí khôi phục', 'Báo giá theo ca', 'Điều kiện cọc'],
+    directAnswer: [
+      'Crisis Shield không niêm yết một giá chung cho khôi phục tài khoản Facebook, vì chi phí phụ thuộc dạng khóa và hồ sơ của từng ca: đình chỉ 180 ngày còn hạn khác vô hiệu hóa vĩnh viễn, checkpoint giấy tờ khớp khác tài khoản lệch tên, ngày sinh, ca chưa kháng nghị lần nào khác ca đã bị từ chối nhiều vòng. Báo một giá chung cho mọi trường hợp hoặc hứa chắc chắn mở được đều là dấu hiệu cần cảnh giác.',
+      'Quy trình của chúng tôi: kiểm tra ca từ ảnh chụp màn hình khóa và thông tin giấy tờ, phân loại dạng khóa và khả thi, sau đó báo giá riêng kèm điều kiện cọc, hoàn tiền thỏa thuận rõ theo từng ca trước khi bắt đầu. Bạn biết tổng chi phí và điều kiện của mình trước khi quyết định, không phát sinh khoản ngoài thỏa thuận. Giá gỡ bài viết là nhóm dịch vụ riêng và được công khai trên trang dịch vụ gỡ bài.',
+    ],
+    situationsIntro:
+      'Năm yếu tố dưới đây quyết định báo giá khôi phục. Gửi đủ thông tin ngay từ đầu giúp báo giá đúng một lần, không báo thấp rồi tăng giá giữa chừng.',
+    situations: [
+      {
+        caseName: 'Dạng khóa và thời hạn còn lại',
+        signs: 'Đình chỉ 180 ngày còn nhiều hạn, checkpoint, vô hiệu hóa vĩnh viễn hay mất quyền truy cập.',
+        direction: 'Dạng khóa quyết định đường xử lý và khối lượng hồ sơ. Ca sắp hết hạn kháng nghị cần ưu tiên xử lý ngay.',
+      },
+      {
+        caseName: 'Giấy tờ có khớp thông tin tài khoản không',
+        signs: 'Tên, ngày sinh, ảnh đại diện trên tài khoản so với giấy tờ tùy thân.',
+        direction: 'Giấy tờ khớp giúp hồ sơ đi thẳng. Lệch thông tin cần thêm bước giải trình và đánh giá khả thi.',
+      },
+      {
+        caseName: 'Lịch sử đã tự xử lý trước đó',
+        signs: 'Đã kháng nghị mấy lần, bị từ chối vì lý do gì, đã gửi giấy tờ nào.',
+        direction: 'Hồ sơ đã bị từ chối cần sửa đúng nguyên nhân, khối lượng việc khác ca chưa gửi lần nào.',
+      },
+      {
+        caseName: 'Tài sản gắn với tài khoản',
+        signs: 'Fanpage, BM, tài khoản quảng cáo, nhóm đang phụ thuộc tài khoản bị khóa.',
+        direction: 'Ca có tài sản kinh doanh cần thêm bước rà soát quyền quản trị và phương án dự phòng trong lúc chờ xét duyệt.',
+      },
+      {
+        caseName: 'Mức khẩn cấp và kênh theo dõi',
+        signs: 'Tài khoản đang chạy quảng cáo, bán hàng, giữ đơn khách hoặc sắp hết hạn kháng nghị.',
+        direction: 'Mức khẩn cấp ảnh hưởng thứ tự ưu tiên xử lý và tần suất cập nhật, được nói rõ trong báo giá.',
+      },
+    ],
+    stepsIntro:
+      'Báo giá chỉ có ý nghĩa sau khi biết đúng dạng khóa. Quy trình dưới đây bảo đảm bạn biết chi phí và điều kiện trước khi bất kỳ khoản cọc nào được chuyển.',
+    steps: [
+      'Gửi ảnh chụp màn hình khóa và mô tả ngắn: dạng thông báo, thời hạn còn lại, đã thử xử lý gì.',
+      'Kiểm tra ca: phân loại dạng khóa, mức khớp giấy tờ và khả thi qua kênh chính thức.',
+      'Báo giá riêng kèm phạm vi công việc, mốc dự kiến, điều kiện cọc và hoàn tiền của ca.',
+      'Bạn xác nhận điều kiện rồi mới bắt đầu; không phát sinh khoản ngoài thỏa thuận đã chốt.',
+      'Triển khai hồ sơ, cập nhật tiến độ và phản hồi của Meta theo từng mốc.',
+      'Kết thúc ca: bàn giao kết quả, hướng dẫn bảo mật lại tài khoản; trường hợp không đạt kết quả xử lý theo đúng điều kiện hoàn tiền đã thỏa thuận.',
+    ],
+    documents: [
+      'Ảnh chụp màn hình khóa hoặc thông báo lỗi đăng nhập.',
+      'Thông tin tên, ngày sinh trên tài khoản so với giấy tờ (chưa cần gửi ảnh giấy tờ đầy đủ khi kiểm tra ca).',
+      'Lịch sử kháng nghị, xác minh đã thử và thông báo phản hồi của Meta.',
+      'Danh sách Fanpage, BM, tài khoản quảng cáo gắn với tài khoản nếu có.',
+    ],
+    mistakes: [
+      'Chọn dịch vụ chỉ vì giá rẻ nhất mà không hỏi điều kiện cọc, hoàn tiền và phạm vi công việc.',
+      'Chuyển tiền cho bên hứa chắc chắn mở khóa, cam kết thời gian tuyệt đối thay Meta.',
+      'Đưa mật khẩu, mã xác thực như một phần của thỏa thuận giá.',
+      'Không hỏi rõ giá đã gồm mấy vòng kháng nghị, bổ sung hồ sơ hay chưa.',
+      'So giá khôi phục tài khoản với giá gỡ bài viết, hai nhóm dịch vụ hoàn toàn khác nhau.',
+    ],
+    faqs: [
+      {
+        question: 'Khôi phục tài khoản Facebook giá bao nhiêu?',
+        answer:
+          'Không có một giá chung. Giá phụ thuộc dạng khóa, thời hạn kháng nghị, giấy tờ có khớp không và lịch sử đã bị từ chối. Gửi ảnh chụp màn hình khóa để kiểm tra ca và nhận báo giá riêng.',
+      },
+      {
+        question: 'Vì sao không công khai bảng giá khôi phục như gỡ bài?',
+        answer:
+          'Gỡ bài phân loại được theo nền tảng và dạng vi phạm nên niêm yết được. Khôi phục phụ thuộc hồ sơ từng tài khoản và quyết định xét duyệt của Meta, niêm yết giá chung sẽ gây hiểu nhầm cho cả hai phía.',
+      },
+      {
+        question: 'Điều kiện cọc và hoàn tiền thế nào?',
+        answer:
+          'Thỏa thuận rõ theo từng ca trước khi làm: mức cọc, mốc thanh toán còn lại và trường hợp hoàn tiền. Bạn xác nhận điều kiện của ca mình rồi mới bắt đầu.',
+      },
+      {
+        question: 'Kiểm tra ca có mất phí không?',
+        answer:
+          'Gửi ảnh chụp màn hình khóa qua Zalo để phân loại dạng khóa và nhận báo giá. Nếu ca không có đường xử lý khả thi, chúng tôi nói rõ thay vì nhận tiền.',
+      },
+      {
+        question: 'Giá có phát sinh giữa chừng không?',
+        answer:
+          'Phạm vi công việc và tổng chi phí được chốt trong báo giá của ca. Nếu tình huống thay đổi bản chất, ví dụ phát hiện tài sản Fanpage/BM liên quan, phần việc mới chỉ làm khi bạn xác nhận.',
+      },
+    ],
+    images: [
+      { src: '/images/services/chi-phi-khoi-phuc-facebook.svg', alt: 'Chi phí khôi phục tài khoản Facebook báo giá sau kiểm tra ca', caption: 'Biết tổng chi phí và điều kiện trước khi bắt đầu' },
+    ],
+    blogLinks: [
+      {
+        slug: 'khoi-phuc-tai-khoan-facebook-bi-khoa',
+        title: 'Cách lấy lại tài khoản Facebook bị khóa 180 ngày',
+        note: 'Hiểu dạng khóa của mình trước khi hỏi giá.',
+      },
+      {
+        slug: 'khoa-facebook-282-956-la-gi',
+        title: 'Khóa Facebook 282, 956 là gì? Khác vô hiệu hóa vĩnh viễn thế nào?',
+        note: 'Dạng khóa là yếu tố đầu tiên quyết định báo giá.',
+      },
+      {
+        slug: 'facebook-bi-hack-doi-email-so-dien-thoai',
+        title: 'Facebook bị hack đổi email, số điện thoại: làm ngay trong giờ đầu tiên',
+        note: 'Ca bị chiếm quyền cần xử lý khẩn trước khi bàn chi phí dài hạn.',
+      },
+    ],
+  },
 ];
 
 export function getServicePage(slug: string): ServicePage {

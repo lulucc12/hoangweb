@@ -14,6 +14,8 @@ export type BlogPost = {
   kind?: 'tin-tuc' | 'huong-dan';
   /** Ngày giờ đăng thật, ISO 8601 kèm múi giờ Việt Nam. Bài cũ chỉ có ngày thì giờ để 00:00 và giao diện chỉ hiện ngày. */
   publishedAt: string;
+  /** Ngày giờ cập nhật thật nếu bài đã sửa sau đăng; bỏ trống = chưa cập nhật. */
+  updatedAt?: string;
   /** Tên nguồn chính thức của bài tin, nếu có. */
   sourceLabel?: string;
   sourceUrl?: string;

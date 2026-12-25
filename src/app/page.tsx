@@ -42,10 +42,10 @@ const caseCards = [
     href: '/services/defamation',
   },
   {
-    title: 'Khủng hoảng truyền thông',
-    subtitle: 'Ứng phó khi thông tin xấu lan truyền trên mạng xã hội.',
+    title: 'Facebook bị đình chỉ 180 ngày, checkpoint 956/282',
+    subtitle: 'Phân biệt đúng dạng khóa, chuẩn bị giấy tờ khớp và kháng nghị trong hạn đếm ngược.',
     image: '/card-crisis.png',
-    href: '/blog/khung-hoang-truyen-thong-24-gio-dau',
+    href: '/services/facebook-dinh-chi-180-ngay',
   },
   {
     title: 'Fanpage / Ads gặp sự cố',
@@ -54,8 +54,8 @@ const caseCards = [
     href: '/services/mat-quyen-bm-tai-khoan-quang-cao',
   },
   {
-    title: 'Danh tiếng cá nhân & thương hiệu',
-    subtitle: 'Kiểm soát vi phạm, bóc phốt và sai lệch thông tin.',
+    title: 'Bị bóc phốt, bôi nhọ sai sự thật',
+    subtitle: 'Giữ bằng chứng, đối chứng từng luận điểm sai và khiếu nại gỡ bài đúng hạng mục vi phạm.',
     image: '/card-reputation.png',
     href: '/services/defamation',
   },
@@ -119,20 +119,20 @@ export default function HomePage() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 sm:mt-16 relative z-10">
         <div className="mt-8 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5 text-center text-slate-900">
           <div className="stat-luxe rounded-2xl border border-gold-500/40 bg-white p-5 shadow-sm">
-            <div className="stat-num text-[1.85rem] font-extrabold">1500+</div>
-            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Hồ sơ đã xử lý thực tế</div>
+            <div className="stat-num text-[1.85rem] font-extrabold">2</div>
+            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Nhóm dịch vụ chuyên biệt: khôi phục Facebook và gỡ bài viết</div>
           </div>
           <div className="stat-luxe rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="stat-num text-[1.85rem] font-extrabold">85%+</div>
-            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Tỉ lệ thành công</div>
+            <div className="stat-num text-[1.85rem] font-extrabold">0</div>
+            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Lần yêu cầu mật khẩu hay mã xác thực của bạn</div>
           </div>
           <div className="stat-luxe rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="stat-num text-[1.85rem] font-extrabold">200+</div>
-            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Doanh nghiệp đã phục vụ</div>
+            <div className="stat-num text-[1.85rem] font-extrabold">100%</div>
+            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Hoàn cọc gỡ bài nếu không gỡ được trong 30 ngày</div>
           </div>
           <div className="stat-luxe rounded-2xl border border-slate-200 bg-white p-5 shadow-sm">
-            <div className="stat-num text-[1.85rem] font-extrabold">30p–48h</div>
-            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Phản hồi sơ bộ ban đầu</div>
+            <div className="stat-num text-[1.85rem] font-extrabold">24/7</div>
+            <div className="text-sm font-medium text-slate-600 mt-1.5 leading-6">Tiếp nhận kiểm tra ca qua hotline và Zalo</div>
           </div>
         </div>
         <div className="reveal mt-14 max-w-3xl">
@@ -175,7 +175,7 @@ export default function HomePage() {
           {featuredArticles.map((article) => (
             <article key={article.href} className="case-card reveal group overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1.5 hover:border-gold-500/60 hover:shadow-xl">
               <Link href={article.href} aria-label={`Đọc bài: ${article.title}`} className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-gold-500">
-                <img src={article.image} alt="" className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
+                <img src={article.image} alt={article.title} className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
               </Link>
               <div className="p-5">
                 <div className="mb-4">
@@ -274,7 +274,7 @@ export default function HomePage() {
                 <p className="text-sm font-bold uppercase tracking-[0.22em] text-gold-600 mb-3">Tư vấn nhanh</p>
                 <h2 className="text-2xl md:text-3xl font-semibold text-slate-900 mb-4">Đừng để sự cố lan xa thêm — nhận hướng dẫn xử lý ngay hôm nay</h2>
                 <p className="text-base leading-8 text-slate-600">
-                  Để lại thông tin bên dưới, đội ngũ sẽ đánh giá tình huống và định hướng phương án phù hợp: khôi phục tài khoản, khiếu nại nội dung hay kiểm soát danh tiếng. Sợ lộ thông tin? Mọi trao đổi được giữ bảo mật. Chưa biết bắt đầu từ đâu? Đó chính là việc của chúng tôi. Đã tự khiếu nại mà chưa có kết quả? Chúng tôi rà soát lại hồ sơ và kênh xử lý cho bạn. Chi phí được báo riêng qua tin nhắn/Zalo sau khi đánh giá từng trường hợp, rõ ràng trước khi bắt đầu.
+                  Để lại thông tin bên dưới, đội ngũ sẽ đánh giá tình huống và định hướng đúng một trong hai nhóm dịch vụ: khôi phục tài khoản Facebook hoặc gỡ bài viết vi phạm. Sợ lộ thông tin? Mọi trao đổi được giữ bảo mật. Chưa biết bắt đầu từ đâu? Đó chính là việc của chúng tôi. Đã tự khiếu nại mà chưa có kết quả? Chúng tôi rà soát lại hồ sơ và kênh xử lý cho bạn. Giá gỡ bài công khai trên trang dịch vụ; chi phí khôi phục báo riêng qua tin nhắn/Zalo sau khi kiểm tra từng ca, rõ ràng trước khi bắt đầu.
                 </p>
               </div>
               <div className="rounded-3xl border border-slate-200 bg-white p-4 sm:p-6 shadow-sm">

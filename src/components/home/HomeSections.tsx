@@ -18,7 +18,7 @@ const playfair = Playfair_Display({ subsets: ['latin'] });
 const solutionCards = [
   {
     title: 'Đánh giá tình huống & đề xuất phương án',
-    description: 'Phân tích rủi ro và đề xuất giải pháp ứng phó phù hợp theo từng tình huống truyền thông.',
+    description: 'Phân loại đúng dạng khóa tài khoản hoặc dạng vi phạm của bài viết trước khi chọn hướng xử lý.',
     icon: Zap,
     accent: 'blue',
   },
@@ -35,8 +35,8 @@ const solutionCards = [
     accent: 'green',
   },
   {
-    title: 'Giám sát & kiểm soát rủi ro',
-    description: 'Theo dõi tiến độ phản hồi, điều chỉnh phương án và bảo đảm xử lý minh bạch.',
+    title: 'Theo dõi & cập nhật tiến độ',
+    description: 'Theo dõi phản hồi của nền tảng, bổ sung hồ sơ khi bị từ chối và cập nhật cho khách từng bước.',
     icon: AlertCircle,
     accent: 'orange',
   },
@@ -48,7 +48,7 @@ const trustStats = [
   ['Tiến độ', 'Báo cáo rõ'],
 ];
 
-const platforms = ['Mạng xã hội', 'Công cụ tìm kiếm', 'Diễn đàn', 'Tin tức & Báo chí', 'Video & Livestream', 'Khác'];
+const platforms = ['Facebook', 'TikTok', 'YouTube', 'Google', 'Fanpage / BM', 'Instagram'];
 
 export function HeroSection() {
   return (
@@ -64,15 +64,15 @@ export function HeroSection() {
             Tiếp nhận 24/7 · Bảo mật thông tin · Tư vấn bước đầu rõ ràng
           </div>
           <h1 className={`${playfair.className} hero-title mb-5 text-[2.35rem] font-extrabold leading-[1.12] tracking-tight text-white sm:text-5xl lg:text-[3.4rem]`}>
-            Tài khoản bị khóa, nội dung sai sự thật đang lan? Xử lý khủng hoảng &amp; phục hồi Facebook đúng quy trình
+            Khôi phục tài khoản Facebook bị khóa, bị hack &amp; gỡ bài viết vi phạm
           </h1>
           <p className="mb-6 max-w-2xl text-[17px] leading-8 text-primary-100 sm:text-lg">
             Đừng tự mò mẫm rồi thao tác sai làm mất bằng chứng. Crisis Shield đánh giá tình huống, chuẩn bị hồ sơ có căn cứ và đồng hành theo dõi đến khi có phản hồi từ nền tảng — bạn biết rõ mình đang ở bước nào.
           </p>
           <ul className="mb-7 space-y-3 text-[16px] leading-7 text-white sm:text-[17px]">
             {[
-              'Phục hồi tài khoản bị khóa, bị chiếm quyền, đình chỉ 180 ngày',
-              'Khiếu nại gỡ nội dung sai sự thật, xuyên tạc, bóc phốt',
+              'Khôi phục tài khoản bị vô hiệu hóa, đình chỉ 180 ngày, bị hack, checkpoint 956/282',
+              'Gỡ bài viết bóc phốt, bôi nhọ, lộ thông tin cá nhân — giá công khai, hoàn cọc 100% nếu không gỡ được trong 30 ngày',
               'Hồ sơ có căn cứ pháp lý, nộp đúng kênh chính thức của nền tảng',
               'Không bao giờ yêu cầu mật khẩu hay mã xác thực của bạn',
               'Bảo mật thông tin trao đổi, báo cáo tiến độ rõ ràng từng bước',
@@ -96,7 +96,7 @@ export function HeroSection() {
         </div>
         <div className="relative mx-auto w-full max-w-xl lg:max-w-none">
           <div aria-hidden className="hero-frame" />
-          <img src="/card-crisis.png" alt="Xử lý khủng hoảng truyền thông" width={400} height={300} fetchPriority="high" decoding="async" className="hero-image relative aspect-[4/3] w-full rounded-[1.75rem] object-cover shadow-2xl shadow-black/40" />
+          <img src="/card-crisis.png" alt="Khôi phục tài khoản Facebook và gỡ bài viết vi phạm" width={400} height={300} fetchPriority="high" decoding="async" className="hero-image relative aspect-[4/3] w-full rounded-[1.75rem] object-cover shadow-2xl shadow-black/40" />
           <div className="trust-strip relative mx-4 -mt-10 grid grid-cols-3 divide-x divide-white/15 rounded-2xl px-2 py-4 text-center backdrop-blur sm:mx-8">
             {trustStats.map(([value, label]) => (
               <div key={label} className="px-1">
@@ -132,7 +132,7 @@ export function ContractInvoiceSection() {
                 Quy trình đánh giá và tư vấn
               </h2>
               <p className="text-base md:text-lg text-neutral-600 mb-6">
-                Đánh giá rủi ro, xác định mục tiêu và xây dựng phương án phù hợp với từng đặc thù sự cố.
+                Kiểm tra ca trước, xác định đúng dạng khóa hoặc dạng vi phạm rồi mới chốt phương án và chi phí.
               </p>
               <ul className="grid gap-3 text-neutral-700">
                 <li className="flex items-start gap-3"><CheckCircle className="w-5 h-5 text-gold-600 mt-0.5" /> Định hướng xử lý rõ ràng theo mục tiêu ưu tiên.</li>
@@ -145,7 +145,7 @@ export function ContractInvoiceSection() {
               <div className="space-y-4 text-[15px] leading-7 text-primary-100">
                 <div className="rounded-2xl bg-white/5 p-5 ring-1 ring-white/10">
                   <div className="font-semibold mb-2">1. Đánh giá tình huống</div>
-                  <div>Xác định nguồn phát sinh, mức độ ảnh hưởng và mục tiêu cần kiểm soát.</div>
+                  <div>Xác định tài khoản thuộc dạng khóa nào, hoặc bài viết vi phạm chính sách ở điểm nào.</div>
                 </div>
                 <div className="rounded-2xl bg-white/5 p-5 ring-1 ring-white/10">
                   <div className="font-semibold mb-2">2. Xây dựng phương án</div>
@@ -153,7 +153,7 @@ export function ContractInvoiceSection() {
                 </div>
                 <div className="rounded-2xl bg-white/5 p-5 ring-1 ring-white/10">
                   <div className="font-semibold mb-2">3. Theo dõi tiến độ</div>
-                  <div>Giám sát phản hồi, điều chỉnh phương án và cập nhật khách hàng.</div>
+                  <div>Theo dõi phản hồi của nền tảng, bổ sung hồ sơ khi cần và cập nhật khách hàng.</div>
                 </div>
               </div>
             </div>
@@ -173,18 +173,18 @@ export function ServiceFocusSection() {
             <div>
               <div className="inline-flex items-center gap-2 rounded-full bg-gold-500/15 px-3.5 py-1.5 text-sm font-bold text-gold-600 ring-1 ring-gold-500/40 mb-4">
                 <Shield className="w-4 h-4" />
-                Tư vấn xử lý khủng hoảng truyền thông & kiểm soát sự cố tài khoản
+                Hai nhóm dịch vụ riêng: khôi phục Facebook · gỡ bài viết
               </div>
               <h2 className="text-2xl md:text-3xl font-bold text-primary-900 mb-4">
-                Hỗ trợ xử lý sự cố và khôi phục tài khoản
+                Khôi phục tài khoản Facebook và gỡ bài viết vi phạm
               </h2>
               <p className="text-base md:text-lg text-neutral-600 mb-6">
-                Đội ngũ đã tư vấn, hỗ trợ xử lý nhiều trường hợp tài khoản gặp sự cố và thông tin tiêu cực lan truyền, với phương án được đánh giá theo từng tình huống cụ thể.
+                Mỗi nhóm dịch vụ có quy trình, hồ sơ và điều kiện riêng. Ca khôi phục được kiểm tra tình trạng và báo giá riêng; ca gỡ bài có bảng giá công khai và cam kết hoàn cọc.
               </p>
               <ul className="space-y-3.5 text-[16px] leading-7 text-neutral-700">
-                <li className="flex items-start gap-2"><CheckCircle className="w-5 h-5 text-gold-600 mt-0.5" /> Định hướng giải pháp phù hợp từng tình huống khủng hoảng và tài khoản.</li>
+                <li className="flex items-start gap-2"><CheckCircle className="w-5 h-5 text-gold-600 mt-0.5" /> Phân loại đúng tình huống: dạng khóa tài khoản hoặc dạng vi phạm của nội dung.</li>
                 <li className="flex items-start gap-2"><CheckCircle className="w-5 h-5 text-gold-600 mt-0.5" /> Chuẩn bị tài liệu, chứng cứ, hồ sơ khôi phục và yêu cầu gỡ nội dung.</li>
-                <li className="flex items-start gap-2"><CheckCircle className="w-5 h-5 text-gold-600 mt-0.5" /> Hỗ trợ khôi phục quyền truy cập Facebook, fanpage, group và kiểm soát nội dung xấu.</li>
+                <li className="flex items-start gap-2"><CheckCircle className="w-5 h-5 text-gold-600 mt-0.5" /> Hỗ trợ khôi phục quyền truy cập Facebook, Fanpage, BM và khiếu nại gỡ nội dung vi phạm.</li>
               </ul>
             </div>
 
@@ -210,7 +210,7 @@ export function PlatformsSection() {
         <div className="text-center mb-14">
           <h2 className="text-2xl md:text-3xl font-bold text-primary-900 mb-4">Các kênh và nền tảng hỗ trợ triển khai</h2>
           <p className="text-sm md:text-base text-neutral-600 max-w-2xl mx-auto">
-            Hỗ trợ khiếu nại, khôi phục và giám sát trên các nền tảng chính của mạng xã hội, tìm kiếm và tin tức.
+            Khôi phục tài khoản tập trung vào Facebook và tài sản liên quan; gỡ bài viết xử lý trên Facebook, TikTok, YouTube và kết quả tìm kiếm Google.
           </p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 items-stretch">

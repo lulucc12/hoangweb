@@ -3,7 +3,7 @@
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 import Script from 'next/script';
-import { GA_MEASUREMENT_ID, GTM_ID, trackEvent } from '@/lib/analytics';
+import { GA_MEASUREMENT_ID, GTM_ID, serviceGroupForPath, trackEvent } from '@/lib/analytics';
 
 /**
  * Google Tag Manager + Google Analytics 4, mỗi thẻ nạp đúng một lần
@@ -17,7 +17,7 @@ export default function GoogleTag() {
 
   useEffect(() => {
     if (!pathname) return;
-    trackEvent('page_view', { page_location: `${window.location.origin}${pathname}` });
+    trackEvent('page_view', { page_location: `${window.location.origin}${pathname}`, service_group: serviceGroupForPath(pathname) });
   }, [pathname]);
 
   useEffect(() => {
@@ -29,9 +29,9 @@ export default function GoogleTag() {
       // Chỉ ghi loại liên hệ và đường dẫn trang; không gửi href/text
       // vì liên kết Zalo từ form có thể chứa nội dung khách nhập.
       if (href.startsWith('tel:')) {
-        trackEvent('click_call', { method: 'phone' });
+        trackEvent('click_call', { method: 'phone', service_group: serviceGroupForPath(window.location.pathname) });
       } else if (href.includes('zalo.me')) {
-        trackEvent('click_zalo', { method: 'zalo' });
+        trackEvent('click_zalo', { method: 'zalo', service_group: serviceGroupForPath(window.location.pathname) });
       }
     };
     document.addEventListener('click', onClick, true);

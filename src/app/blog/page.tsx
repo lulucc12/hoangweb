@@ -1,8 +1,38 @@
+import type { Metadata } from 'next';
 import { ChevronRight } from 'lucide-react';
 import Link from 'next/link';
 import BlogTags from '@/components/BlogTags';
+import Pagination, { PAGE_SIZE, parsePage } from '@/components/Pagination';
 import QuickContactCta from '@/components/QuickContactCta';
 import { allBlogPosts, formatPublishedAt, type BlogPost } from '@/lib/blog-posts';
+import { createMetadata, truncateAtWord } from '@/lib/seo';
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<{ tag?: string; page?: string }>;
+}): Promise<Metadata> {
+  const { tag, page } = await searchParams;
+  const allTags = [...new Set(allBlogPosts.flatMap((post) => post.tags))];
+  const activeTag = tag && allTags.includes(tag) ? tag : undefined;
+  if (activeTag) {
+    return createMetadata({
+      title: `Bài viết theo thẻ ${activeTag}`,
+      description: `Danh sách bài viết Crisis Shield lọc theo thẻ ${activeTag}: hướng dẫn khôi phục tài khoản Facebook và xử lý bài viết vi phạm qua kênh chính thức.`,
+      path: '/blog',
+      noIndex: true,
+    });
+  }
+  const totalPages = Math.max(1, Math.ceil(allBlogPosts.length / PAGE_SIZE));
+  const currentPage = parsePage(page, totalPages);
+  return createMetadata({
+    title: currentPage > 1 ? `Kiến thức Facebook - trang ${currentPage}` : 'Kiến thức khôi phục Facebook, gỡ bài viết',
+    description:
+      'Hướng dẫn khôi phục tài khoản Facebook bị khóa, đình chỉ 180 ngày, bị hack, checkpoint và xử lý bài viết bóc phốt, lộ thông tin, review ảo qua kênh chính thức.',
+    path: currentPage > 1 ? `/blog?page=${currentPage}` : '/blog',
+    keywords: ['hướng dẫn khôi phục facebook', 'facebook bị đình chỉ 180 ngày', 'gỡ bài bóc phốt'],
+  });
+}
 
 const groups: { id: string; label: string; description: string; match: (post: BlogPost) => boolean }[] = [
   {
@@ -28,7 +58,7 @@ const groups: { id: string; label: string; description: string; match: (post: Bl
   {
     id: 'boc-phot-danh-tieng',
     label: 'Bóc phốt / danh tiếng',
-    description: 'Bị bóc phốt, xuyên tạc, review ảo, giả mạo thương hiệu, khủng hoảng truyền thông và bảo vệ danh tiếng.',
+    description: 'Bị bóc phốt, xuyên tạc, review ảo, giả mạo thương hiệu, lộ thông tin cá nhân và hướng gỡ bài đúng chính sách.',
     match: () => true,
   },
 ];
@@ -44,19 +74,24 @@ function groupPosts(posts: BlogPost[]) {
     .filter((group) => group.posts.length > 0);
 }
 
-export default async function BlogPage({ searchParams }: { searchParams: Promise<{ tag?: string }> }) {
-  const { tag } = await searchParams;
+export default async function BlogPage({ searchParams }: { searchParams: Promise<{ tag?: string; page?: string }> }) {
+  const { tag, page } = await searchParams;
   const allTags = [...new Set(allBlogPosts.flatMap((post) => post.tags))];
   const activeTag = tag && allTags.includes(tag) ? tag : undefined;
   const visiblePosts = activeTag ? allBlogPosts.filter((post) => post.tags.includes(activeTag)) : allBlogPosts;
-  const grouped = groupPosts(visiblePosts);
+  const groupedAll = groupPosts(visiblePosts);
+  const flatPosts = groupedAll.flatMap((group) => group.posts);
+  const totalPages = Math.max(1, Math.ceil(flatPosts.length / PAGE_SIZE));
+  const currentPage = parsePage(page, totalPages);
+  const pagePosts = flatPosts.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+  const grouped = groupPosts(pagePosts);
 
   return (
     <div className="bg-neutral-50 pt-24 pb-24">
       <section className="page-hero px-4 py-14 text-center text-white sm:py-20">
         <p className="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-gold-300">Bài viết / Hướng dẫn</p>
         <h1 className="mx-auto mb-6 max-w-4xl text-3xl font-bold leading-tight sm:text-4xl">
-          Kiến thức xử lý sự cố Facebook &amp; khủng hoảng truyền thông
+          Kiến thức khôi phục tài khoản Facebook &amp; gỡ bài viết
         </h1>
         <p className="mx-auto max-w-2xl text-primary-200">
           Chọn đúng cụm tình huống bên dưới rồi bấm vào thẻ bài để đọc hướng dẫn chi tiết: đình chỉ 180 ngày, bị hack, mất quyền Fanpage/BM, bị bóc phốt.
@@ -69,7 +104,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
           .
         </p>
         <nav aria-label="Nhóm bài viết" className="mx-auto mt-8 flex max-w-3xl flex-wrap justify-center gap-3">
-          {grouped.map((group) => (
+          {groupedAll.map((group) => (
             <a
               key={group.id}
               href={`#${group.id}`}
@@ -125,7 +160,7 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
                   className="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:border-gold-500/60 hover:shadow-xl"
                 >
                   <Link href={`/blog/${post.slug}`} aria-label={`Đọc bài: ${post.title}`} className="block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-gold-500">
-                    <img src={post.image} alt="" className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
+                    <img src={post.image} alt={truncateAtWord(post.title, 110)} className="h-40 w-full object-cover" loading="lazy" width={400} height={300} decoding="async" />
                   </Link>
                   <div className="flex flex-1 flex-col p-6">
                     <span className="mb-4 w-max rounded-full bg-primary-50 px-3 py-1 text-sm font-bold text-primary-800">
@@ -148,6 +183,12 @@ export default async function BlogPage({ searchParams }: { searchParams: Promise
             </div>
           </section>
         ))}
+        <Pagination
+          basePath="/blog"
+          page={currentPage}
+          totalPages={totalPages}
+          extraParams={activeTag ? { tag: activeTag } : {}}
+        />
       </section>
     </div>
   );

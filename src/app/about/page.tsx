@@ -8,10 +8,10 @@ export default function AboutPage() {
   const [openFaq, setOpenFaq] = useState<number | null>(null);
 
   const stats = [
-    { value: '1500+', label: 'Hồ sơ đã xử lý' },
-    { value: '85%+', label: 'Tỉ lệ thành công' },
-    { value: '200+', label: 'Doanh nghiệp phục vụ' },
-    { value: '48h', label: 'Phản hồi sơ bộ' },
+    { value: '2', label: 'Nhóm dịch vụ chuyên biệt' },
+    { value: '0', label: 'Lần hỏi mật khẩu, mã xác thực' },
+    { value: '100%', label: 'Hoàn cọc gỡ bài nếu không gỡ được trong 30 ngày' },
+    { value: '24/7', label: 'Tiếp nhận kiểm tra ca' },
   ];
 
   const methodology = [
@@ -22,7 +22,7 @@ export default function AboutPage() {
   ];
 
   const highlights = [
-    'Tư vấn thực chiến với các vụ việc liên quan đến nội dung vi phạm, tài khoản bị khóa và rủi ro truyền thông.',
+    'Chuyên sâu hai nhóm việc: khôi phục tài khoản Facebook và gỡ bài viết vi phạm chính sách.',
     'Làm việc theo quy trình rõ ràng: tiếp nhận, đánh giá, xây hồ sơ, theo dõi và báo cáo minh bạch.',
     'Không sử dụng cách thức trái phép, không lạm dụng thao tác kỹ thuật, luôn giữ đúng quy định của nền tảng và pháp luật.',
   ];
@@ -36,7 +36,7 @@ export default function AboutPage() {
   const faqs = [
     { q: 'Có cam kết thành công 100% không?', a: 'Không. Kết quả phụ thuộc vào quy định của từng nền tảng và bằng chứng pháp lý. Chúng tôi làm việc dựa trên quy trình chuẩn, minh bạch và thực tế.' },
     { q: 'Thông tin có được bảo mật không?', a: 'Có. Mọi thông tin và bằng chứng đều được xử lý với mức độ bảo mật cao, phù hợp với mục đích hỗ trợ vụ việc.' },
-    { q: 'Thời gian xử lý mất bao lâu?', a: 'Thông thường từ 3-10 ngày làm việc tùy mức độ phức tạp của hồ sơ, nhưng có thể kéo dài hơn nếu nền tảng yêu cầu bổ sung thông tin.' },
+    { q: 'Thời gian xử lý mất bao lâu?', a: 'Ca gỡ bài gấp hoặc rõ vi phạm thường xử lý trong 30 phút đến vài giờ, ca khó vài ngày. Ca khôi phục tài khoản phụ thuộc thời gian xét duyệt của Meta; chúng tôi nói rõ mốc dự kiến sau khi kiểm tra ca, không hứa ngày chắc chắn.' },
   ];
 
   return (
@@ -59,7 +59,7 @@ export default function AboutPage() {
                 <p className="text-sm font-medium text-neutral-800 mb-1">Người đại diện của CRISIS SHIELD</p>
                 <p className="text-sm font-semibold text-neutral-900 mb-3">Đơn vị vận hành: HOANG NGUYEN CRISIS SHIELD MEDIA</p>
                 <p className="text-neutral-700 leading-relaxed">
-                  Chúng tôi chuyên tư vấn xử lý khủng hoảng truyền thông, khôi phục tài khoản Facebook và xây dựng hồ sơ khiếu nại với tư duy thực chiến, căn cứ pháp lý và quy trình minh bạch. Mỗi vụ việc được tiếp cận dựa trên bằng chứng, mục tiêu rõ ràng và phương án ứng phó phù hợp với từng tình huống.
+                  Crisis Shield chuyên hai nhóm dịch vụ riêng biệt: khôi phục tài khoản Facebook bị vô hiệu hóa, đình chỉ 180 ngày, bị hack, checkpoint, lỗi xác minh danh tính; và gỡ bài viết bóc phốt, bôi nhọ, lộ thông tin cá nhân vi phạm chính sách. Mọi ca đều được kiểm tra trước, xử lý qua kênh chính thức của nền tảng và nói rõ giới hạn ngay từ đầu.
                 </p>
               </div>
             </div>
@@ -67,7 +67,7 @@ export default function AboutPage() {
             <div className="grid sm:grid-cols-2 gap-5">
               <div className="rounded-2xl border border-neutral-200 bg-primary-50/70 p-5">
                 <div className="text-sm font-semibold text-primary-900 mb-1">Phạm vi hoạt động</div>
-                <div className="text-sm text-neutral-600">Khôi phục tài khoản Facebook, khiếu nại nội dung vi phạm, quản trị rủi ro truyền thông.</div>
+                <div className="text-sm text-neutral-600">Khôi phục tài khoản Facebook và gỡ bài viết vi phạm chính sách nền tảng.</div>
               </div>
               <div className="rounded-2xl border border-neutral-200 bg-primary-50/70 p-5">
                 <div className="text-sm font-semibold text-primary-900 mb-1">Cách làm việc</div>
@@ -107,7 +107,7 @@ export default function AboutPage() {
         <section className="sub-card mb-14 p-6 sm:p-8">
           <h2 className="heading-luxe text-2xl font-bold text-primary-900 mb-6">Kinh nghiệm thực tế</h2>
           <p className="text-neutral-700 leading-relaxed mb-4">
-            Chúng tôi đã đồng hành với nhiều trường hợp liên quan đến khôi phục quyền truy cập, xử lý nội dung vi phạm, quản trị rủi ro truyền thông và xây dựng hồ sơ khiếu nại theo hướng có căn cứ, rõ mục tiêu và dễ theo dõi.
+            Cách làm việc của Crisis Shield dựa trên hồ sơ có căn cứ: phân loại đúng dạng khóa hoặc dạng vi phạm, chuẩn bị bằng chứng đối chứng, nộp đúng kênh chính thức và cập nhật tiến độ thay vì hứa hẹn kết quả tuyệt đối.
           </p>
           <div className="grid md:grid-cols-3 gap-4">
             <div className="rounded-2xl border border-neutral-200 bg-primary-50/70 p-5">
@@ -115,12 +115,12 @@ export default function AboutPage() {
               <div className="text-sm text-neutral-600">Hỗ trợ xử lý tình huống bị khóa, bị hack hoặc mất quyền truy cập.</div>
             </div>
             <div className="rounded-2xl border border-neutral-200 bg-primary-50/70 p-5">
-              <div className="text-sm font-semibold text-primary-900 mb-1">Xử lý nội dung</div>
-              <div className="text-sm text-neutral-600">Tư vấn hồ sơ khiếu nại và cách tiếp cận với nội dung vi phạm.</div>
+              <div className="text-sm font-semibold text-primary-900 mb-1">Hồ sơ có căn cứ</div>
+              <div className="text-sm text-neutral-600">Bằng chứng đối chứng từng luận điểm, nộp đúng hạng mục vi phạm của nền tảng.</div>
             </div>
             <div className="rounded-2xl border border-neutral-200 bg-primary-50/70 p-5">
-              <div className="text-sm font-semibold text-primary-900 mb-1">Quản trị rủi ro</div>
-              <div className="text-sm text-neutral-600">Đánh giá kịch bản ứng phó và kiểm soát ảnh hưởng truyền thông.</div>
+              <div className="text-sm font-semibold text-primary-900 mb-1">Gỡ bài viết</div>
+              <div className="text-sm text-neutral-600">Giá công khai, kiểm tra ca miễn phí, hoàn cọc 100% nếu không gỡ được trong 30 ngày.</div>
             </div>
           </div>
         </section>
@@ -139,7 +139,7 @@ export default function AboutPage() {
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle className="w-5 h-5 text-primary-700 mt-0.5 flex-shrink-0" />
-                <span>Phân tích rủi ro thông tin tiêu cực và đề xuất kịch bản ứng phó phù hợp.</span>
+                <span>Gỡ bài viết bóc phốt, lộ thông tin, mạo danh, vi phạm bản quyền theo bảng giá công khai.</span>
               </li>
             </ul>
           </div>

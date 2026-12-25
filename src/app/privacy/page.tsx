@@ -7,7 +7,7 @@ export default function PrivacyPage() {
       <header className="page-hero mb-8 rounded-3xl px-6 py-10 text-white sm:px-10"><p className="mb-3 text-sm font-bold uppercase tracking-[0.22em] text-gold-300">Crisis Shield</p><h1 className="hero-title text-4xl font-bold leading-tight">Chính sách Bảo mật Thông tin</h1></header>
       
       <div className="legal-prose sub-card space-y-8 p-6 sm:p-10">
-        <p>Tại <strong>Crisis Shield</strong>, chúng tôi hiểu rằng thông tin của bạn là tài sản quý giá nhất. Chúng tôi cam kết bảo mật tuyệt đối mọi thông tin khách hàng trong quá trình tư vấn và hỗ trợ thủ tục xử lý khủng hoảng truyền thông.</p>
+        <p>Tại <strong>Crisis Shield</strong>, chúng tôi hiểu rằng thông tin của bạn là tài sản quý giá nhất. Chúng tôi cam kết bảo mật tuyệt đối mọi thông tin khách hàng trong quá trình kiểm tra ca khôi phục tài khoản Facebook và gỡ bài viết.</p>
 
         <h2 className="text-2xl font-bold">1. Phạm vi thu thập thông tin</h2>
         <p>Chúng tôi chỉ thu thập các thông tin cần thiết để phục vụ công tác tư vấn và lập hồ sơ khiếu nại, bao gồm:</p>

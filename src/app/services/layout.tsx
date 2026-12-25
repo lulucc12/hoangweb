@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import { createMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
-  title: "Dịch vụ tư vấn khủng hoảng truyền thông và xử lý sự cố tài khoản",
-  description: "Cung cấp dịch vụ tư vấn khủng hoảng truyền thông, hỗ trợ khiếu nại nội dung vi phạm, khôi phục tài khoản Facebook và bảo vệ danh tiếng.",
+  title: "Dịch vụ khôi phục Facebook và gỡ bài viết",
+  description: "Hai nhóm dịch vụ riêng: khôi phục tài khoản Facebook bị khóa, bị hack, đình chỉ 180 ngày, checkpoint, xác minh danh tính; và gỡ bài viết bóc phốt, lộ thông tin, vi phạm chính sách.",
   path: "/services",
-  keywords: ["dịch vụ khủng hoảng truyền thông", "hỗ trợ tài khoản facebook", "bảo vệ danh tiếng"],
+  keywords: ["dịch vụ khôi phục facebook", "mở khóa facebook", "dịch vụ gỡ bài viết"],
 });
 
 export default function ServicesLayout({ children }: { children: React.ReactNode }) {

@@ -1,9 +1,38 @@
+import type { Metadata } from 'next';
 import { ChevronRight, Newspaper } from 'lucide-react';
 import Link from 'next/link';
 import BlogTags from '@/components/BlogTags';
+import Pagination, { PAGE_SIZE, parsePage } from '@/components/Pagination';
 import QuickContactCta from '@/components/QuickContactCta';
 import { getNewsPosts, newsGroups, newsKindLabel } from '@/lib/news';
 import { formatPublishedAt, type BlogPost } from '@/lib/blog-posts';
+import { createMetadata, truncateAtWord } from '@/lib/seo';
+
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams: Promise<{ nhom?: string; page?: string }>;
+}): Promise<Metadata> {
+  const { nhom, page } = await searchParams;
+  const activeGroup = newsGroups.find((group) => group.id === nhom);
+  if (activeGroup) {
+    return createMetadata({
+      title: `Tin tức nhóm ${activeGroup.label}`,
+      description: `Tin tức và phân tích bảo mật mạng xã hội thuộc nhóm ${activeGroup.label} tại Crisis Shield.`,
+      path: '/tin-tuc',
+      noIndex: true,
+    });
+  }
+  const totalPages = Math.max(1, Math.ceil(getNewsPosts().length / PAGE_SIZE));
+  const currentPage = parsePage(page, totalPages);
+  return createMetadata({
+    title: currentPage > 1 ? `Tin tức bảo mật - trang ${currentPage}` : 'Tin tức bảo mật mạng xã hội',
+    description:
+      'Tin tức và phân tích bảo mật mạng xã hội: chính sách Meta, lừa đảo chiếm tài khoản, đình chỉ 180 ngày, Fanpage/BM và giả mạo thương hiệu, kèm hướng dẫn xử lý qua kênh chính thức.',
+    path: currentPage > 1 ? `/tin-tuc?page=${currentPage}` : '/tin-tuc',
+    keywords: ['tin tức bảo mật mạng xã hội', 'chính sách meta', 'facebook bị đình chỉ 180 ngày'],
+  });
+}
 
 function groupPosts(posts: BlogPost[]) {
   // Gán bài theo nhóm cụ thể trước để Lừa đảo/Giả mạo không bị nhóm rộng nuốt mất,
@@ -26,14 +55,26 @@ function groupPosts(posts: BlogPost[]) {
 export default async function NewsPage({
   searchParams,
 }: {
-  searchParams: Promise<{ nhom?: string }>;
+  searchParams: Promise<{ nhom?: string; page?: string }>;
 }) {
-  const { nhom } = await searchParams;
+  const { nhom, page } = await searchParams;
   const posts = getNewsPosts();
   const grouped = groupPosts(posts);
   const activeGroup = grouped.find((group) => group.id === nhom);
-  const visibleGroups = activeGroup ? [activeGroup] : grouped;
-  const visibleCount = visibleGroups.reduce((sum, group) => sum + group.posts.length, 0);
+  const allVisibleGroups = activeGroup ? [activeGroup] : grouped;
+  const visibleCount = allVisibleGroups.reduce((sum, group) => sum + group.posts.length, 0);
+  const flatPosts = allVisibleGroups.flatMap((group) =>
+    group.posts.map((post) => ({ post, groupLabel: group.label })),
+  );
+  const totalPages = Math.max(1, Math.ceil(flatPosts.length / PAGE_SIZE));
+  const currentPage = parsePage(page, totalPages);
+  const pageItems = flatPosts.slice((currentPage - 1) * PAGE_SIZE, currentPage * PAGE_SIZE);
+  const visibleGroups = allVisibleGroups
+    .map((group) => ({
+      ...group,
+      posts: pageItems.filter((item) => item.groupLabel === group.label).map((item) => item.post),
+    }))
+    .filter((group) => group.posts.length > 0);
 
   return (
     <div className="bg-neutral-50 pt-24 pb-24">
@@ -125,7 +166,7 @@ export default async function NewsPage({
                   >
                     <img
                       src={post.image}
-                      alt=""
+                      alt={truncateAtWord(post.title, 110)}
                       className="h-40 w-full object-cover"
                       loading="lazy"
                       width={400}
@@ -177,6 +218,12 @@ export default async function NewsPage({
             </div>
           </section>
         ))}
+        <Pagination
+          basePath="/tin-tuc"
+          page={currentPage}
+          totalPages={totalPages}
+          extraParams={activeGroup ? { nhom: activeGroup.id } : {}}
+        />
       </section>
     </div>
   );

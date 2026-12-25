@@ -34,7 +34,7 @@ export default function Header() {
             </div>
             <div className="flex flex-col min-w-0">
               <div className="text-base sm:text-lg font-semibold text-neutral-950 leading-tight tracking-[0.01em] antialiased">CRISIS SHIELD</div>
-              <div className="hidden min-[420px]:max-xl:block 2xl:block text-[10px] sm:text-[11px] uppercase text-neutral-600 tracking-[0.14em] whitespace-nowrap">Xử lý khủng hoảng truyền thông</div>
+              <div className="hidden min-[420px]:max-xl:block 2xl:block text-[10px] sm:text-[11px] uppercase text-neutral-600 tracking-[0.14em] whitespace-nowrap">Khôi phục Facebook · Gỡ bài viết</div>
             </div>
           </Link>
 

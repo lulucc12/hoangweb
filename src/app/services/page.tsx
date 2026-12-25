@@ -10,71 +10,57 @@ import { servicePages } from '@/lib/service-pages';
 export default function ServicesPage() {
   const platformProcedures = [
     {
-      platform: 'Mạng xã hội phổ biến (Facebook, TikTok, YouTube, Zalo)',
-      time: 'Thường 1-30 ngày (tùy nền tảng)',
+      platform: 'Khôi phục tài khoản Facebook',
+      time: 'Phụ thuộc xét duyệt của Meta, báo mốc dự kiến sau kiểm tra ca',
       measures: [
-        'Tư vấn thủ tục báo cáo vi phạm tiêu chuẩn cộng đồng',
-        'Soạn thảo văn bản yêu cầu hỗ trợ từ nền tảng',
-        'Hướng dẫn quy trình khiếu nại theo chính sách bảo mật',
-        'Phối hợp xử lý các hành vi giả mạo thông tin',
-        'Hỗ trợ thực thi quyền bảo vệ danh dự trực tuyến',
+        'Phân loại dạng khóa: vô hiệu hóa, đình chỉ 180 ngày, checkpoint, xác minh danh tính',
+        'Rà soát giấy tờ khớp tên, ngày sinh, ảnh đại diện trên tài khoản',
+        'Kháng nghị qua biểu mẫu và kênh hỗ trợ chính thức của Meta',
+        'Xử lý mất quyền truy cập do hack, mất 2FA, email, số điện thoại',
+        'Bảo mật lại tài khoản sau khôi phục: đổi mật khẩu, bật xác thực hai yếu tố',
       ],
-      legalBasis: 'Điều khoản dịch vụ nền tảng, Luật An ninh mạng, Luật Bảo vệ quyền lợi cá nhân',
+      legalBasis: 'Điều khoản và Tiêu chuẩn cộng đồng của Meta, quy trình kháng nghị chính thức',
     },
     {
-      platform: 'Công cụ tìm kiếm (Google, Bing, Cốc Cốc)',
-      time: 'Thường 2-4 tuần',
+      platform: 'Gỡ bài viết Facebook, TikTok, YouTube, Google',
+      time: 'Ca gấp/dễ 30 phút–vài giờ, ca khó vài ngày',
       measures: [
-        'Tư vấn yêu cầu gỡ bỏ kết quả tìm kiếm vi phạm quyền riêng tư',
-        'Soạn thảo hồ sơ yêu cầu theo căn cứ pháp lý',
-        'Xử lý yêu cầu gỡ bỏ nội dung không chính xác',
-        'Tối ưu hóa thông tin định danh cá nhân',
-        'Quản trị cache và snapshot dữ liệu',
+        'Kiểm tra ca miễn phí, phân loại nội dung vi phạm chính sách nào',
+        'Giữ bằng chứng và lập hồ sơ đối chứng từng thông tin sai',
+        'Khiếu nại đúng hạng mục: riêng tư, mạo danh, bản quyền, quấy rối, sai sự thật',
+        'Gỡ kết quả tìm kiếm Google chứa thông tin cá nhân thuộc diện chấp nhận',
+        'Kháng nghị khi nền tảng từ chối vòng đầu, theo dõi tái đăng',
       ],
-      legalBasis: 'Luật Tiếp cận thông tin, Luật Bảo vệ dữ liệu cá nhân',
+      legalBasis: 'Chính sách nội dung của từng nền tảng, quy định bảo vệ dữ liệu cá nhân',
     },
   ];
 
   const packages = [
     {
-      name: 'Tư vấn Khẩn cấp',
-      subtitle: 'Hỗ trợ đánh giá và ứng phó ngay khi sự cố xuất hiện',
-      price: 'Liên hệ',
-      duration: '3-7 ngày',
+      name: 'Khôi phục tài khoản Facebook',
+      subtitle: 'Vô hiệu hóa, đình chỉ 180 ngày, bị hack, checkpoint 956/282, xác minh danh tính, mất 2FA/email/SĐT, mất quyền Fanpage/BM',
+      price: 'Báo giá riêng sau kiểm tra ca',
+      duration: 'Theo thời gian xét duyệt của Meta',
       features: [
-        'Đánh giá rủi ro truyền thông và mức độ ảnh hưởng',
-        'Tư vấn phương án ứng phó trong 24 giờ đầu',
-        'Hướng dẫn thu thập bằng chứng và hồ sơ hỗ trợ',
-        'Theo dõi tiến độ & báo cáo phản hồi',
-        'Tư vấn bước tiếp theo nếu tình huống tiếp tục phát triển',
-      ],
-      highlight: false,
-    },
-    {
-      name: 'Kiểm soát Khủng hoảng',
-      subtitle: 'Giám sát & xây dựng phương án ứng phó đa nền tảng',
-      price: 'Liên hệ',
-      duration: '7-14 ngày',
-      features: [
-        'Giám sát từ khóa, nội dung tiêu cực và diễn biến truyền thông',
-        'Xây dựng lộ trình ứng phó và kiểm soát thông tin lan rộng',
-        'Báo cáo tiến độ hàng tuần',
-        'Tư vấn chiến lược phòng ngừa khủng hoảng',
-        'Hỗ trợ phối hợp với nền tảng và các bên liên quan',
+        'Kiểm tra tình trạng và phân loại đúng dạng khóa trước khi nhận ca',
+        'Không yêu cầu mật khẩu hay mã xác thực; khách tự thao tác bước đăng nhập nhạy cảm',
+        'Chuẩn bị giấy tờ khớp thông tin tài khoản, kháng nghị qua kênh chính thức',
+        'Báo giá và điều kiện cọc/hoàn tiền rõ ràng theo từng ca trước khi làm',
+        'Cập nhật tiến độ, đọc lý do từ chối và bổ sung hồ sơ khi cần',
       ],
       highlight: true,
     },
     {
-      name: 'Đào tạo Nội bộ',
-      subtitle: 'Hướng dẫn đội ngũ xử lý sự cố và phòng ngừa rủi ro',
-      price: 'Liên hệ',
-      duration: 'Theo hợp đồng',
+      name: 'Dịch vụ gỡ bài viết',
+      subtitle: 'Bóc phốt, bôi nhọ sai sự thật, lộ thông tin cá nhân, mạo danh, vi phạm bản quyền trên Facebook, TikTok, YouTube, Google',
+      price: 'Giá công khai từ 1.490.000đ',
+      duration: 'Ca gấp/dễ 30 phút–vài giờ, ca khó vài ngày',
       features: [
-        'Audit rủi ro truyền thông hiện trạng',
-        'Xây dựng SOP xử lý sự cố và phản ứng khẩn',
-        'Đào tạo nhân sự thao tác trên nền tảng và quy trình báo cáo',
-        'Cung cấp template hồ sơ và kịch bản ứng phó',
-        'Hỗ trợ từ xa 3 tháng',
+        'Kiểm tra ca miễn phí, chỉ nhận khi có căn cứ vi phạm chính sách',
+        'Giá công khai: Facebook/TikTok 1.990.000–2.990.000đ, YouTube 2.490.000–3.490.000đ, Google 1.490.000đ/link',
+        'Cọc 50%, phần còn lại chỉ thu khi bài đã gỡ và khách xác nhận',
+        'Không gỡ được trong 30 ngày hoàn cọc 100%',
+        'Không báo cáo bẩn hàng loạt, không mạo danh, không đe dọa người đăng',
       ],
       highlight: false,
     },
@@ -85,10 +71,10 @@ export default function ServicesPage() {
       <section className="page-hero py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h1 className="hero-title text-4xl md:text-5xl font-bold mb-6">
-            Tư vấn Khủng Hoảng Truyền Thông & Xử Lý Sự Cố Tài Khoản Facebook
+            Khôi Phục Tài Khoản Facebook & Dịch Vụ Gỡ Bài Viết
           </h1>
           <p className="text-lg leading-8 text-primary-100 max-w-3xl mx-auto">
-            Cung cấp tư vấn nghiệp vụ, xây dựng hồ sơ và triển khai phương án ứng phó phù hợp cho doanh nghiệp, tổ chức và cá nhân khi gặp sự cố truyền thông hoặc tài khoản trên môi trường mạng.
+            Hai nhóm dịch vụ riêng biệt, không trộn lẫn: khôi phục tài khoản Facebook bị khóa, bị hack, đình chỉ 180 ngày; và gỡ bài viết bóc phốt, lộ thông tin, vi phạm chính sách với giá công khai.
           </p>
         </div>
       </section>
@@ -107,16 +93,16 @@ export default function ServicesPage() {
               <div>
                 <div className="inline-flex items-center gap-2 rounded-full bg-primary-100 px-3 py-1 text-sm font-semibold text-primary-800 mb-4">
                   <Shield className="w-4 h-4" />
-                  Dịch vụ cốt lõi: Tư vấn khủng hoảng truyền thông
+                  Hai trụ cột dịch vụ chuyên biệt
                 </div>
-                <h2 className="text-3xl font-bold text-primary-900 mb-4">Hỗ trợ đánh giá rủi ro, kiểm soát sự cố và xử lý các vấn đề liên quan đến tài khoản Facebook</h2>
+                <h2 className="text-3xl font-bold text-primary-900 mb-4">Chọn đúng trụ cột: tài khoản của bạn bị khóa, hay bài viết của người khác đang gây hại?</h2>
                 <p className="text-lg text-neutral-600 mb-6">
-                  Khi tài khoản bị khóa đột ngột, bị tấn công, bị ảnh hưởng bởi nội dung tiêu cực hoặc phát sinh rủi ro truyền thông, chúng tôi hỗ trợ xác định nguyên nhân, chuẩn bị hồ sơ và đề xuất phương án ứng phó phù hợp.
+                  Tài khoản bị khóa đi đường kháng nghị với giấy tờ khớp thông tin. Bài viết vi phạm đi đường khiếu nại nội dung với bằng chứng đối chứng. Hai việc khác nhau hoàn toàn về hồ sơ, điều kiện và chi phí, nên Crisis Shield tách riêng từng trang dịch vụ.
                 </p>
                 <ul className="space-y-3 text-sm text-neutral-700">
-                  <li className="flex items-start gap-2"><Check className="w-5 h-5 text-green-500 mt-0.5" />Phân tích tình trạng tài khoản và mức độ ảnh hưởng truyền thông.</li>
-                  <li className="flex items-start gap-2"><Check className="w-5 h-5 text-green-500 mt-0.5" />Tư vấn cách sử dụng các công cụ xác minh và hồ sơ hỗ trợ do nền tảng cung cấp.</li>
-                  <li className="flex items-start gap-2"><Check className="w-5 h-5 text-green-500 mt-0.5" />Hỗ trợ chuẩn bị thông tin cần thiết để tăng khả năng kiểm soát và phục hồi hiệu quả.</li>
+                  <li className="flex items-start gap-2"><Check className="w-5 h-5 text-green-500 mt-0.5" />Kiểm tra ca và phân loại đúng dạng khóa hoặc dạng vi phạm trước khi nhận.</li>
+                  <li className="flex items-start gap-2"><Check className="w-5 h-5 text-green-500 mt-0.5" />Không yêu cầu mật khẩu hay mã xác thực; mọi bước nhạy cảm khách tự thao tác.</li>
+                  <li className="flex items-start gap-2"><Check className="w-5 h-5 text-green-500 mt-0.5" />Báo giá, điều kiện cọc và hoàn tiền rõ ràng trước khi bắt đầu.</li>
                 </ul>
               </div>
               <div className="section-luxe-dark rounded-3xl p-6 text-white sm:p-8">
@@ -141,10 +127,10 @@ export default function ServicesPage() {
               Chọn đúng tình huống của bạn
             </div>
             <h2 className="text-2xl md:text-3xl font-bold text-primary-900 mb-3">
-              Năm tình huống thường gặp, mỗi tình huống một hướng xử lý riêng
+              Mỗi tình huống một trang dịch vụ riêng
             </h2>
             <p className="text-neutral-600">
-              Mở khóa tài khoản bị vô hiệu hóa, khôi phục Facebook bị hack, mất quyền Fanpage, mất quyền BM/tài khoản quảng cáo hay gỡ bài bóc phốt bôi nhọ — xem trang chuyên biệt để biết giấy tờ cần chuẩn bị và lỗi cần tránh trước khi gửi hồ sơ.
+              Mở khóa vô hiệu hóa, đình chỉ 180 ngày, checkpoint 956/282, xác minh danh tính, mất 2FA, bị hack, mất quyền Fanpage/BM, chi phí khôi phục, gỡ bài viết và gỡ bài bóc phốt — xem trang chuyên biệt để biết giấy tờ cần chuẩn bị và lỗi cần tránh.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -170,7 +156,7 @@ export default function ServicesPage() {
 
       <section className="py-12 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-center mb-14 text-primary-900">Quy trình Nghiệp vụ Theo Nền Tảng</h2>
+          <h2 className="text-3xl font-bold text-center mb-14 text-primary-900">Quy trình theo từng trụ cột dịch vụ</h2>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {platformProcedures.map((procedure) => (
               <div key={procedure.platform} className="sub-card p-6 sm:p-8">
@@ -194,17 +180,19 @@ export default function ServicesPage() {
 
       <section className="py-12 bg-neutral-50 sm:py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h2 className="text-3xl font-bold text-center mb-14 text-primary-900">Gói Giải pháp Tư vấn</h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <h2 className="text-3xl font-bold text-center mb-14 text-primary-900">Hai nhóm dịch vụ và điều kiện chi phí</h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-10 max-w-5xl mx-auto">
             {packages.map((pkg) => (
               <div key={pkg.name} className={`sub-card p-6 sm:p-8 ${pkg.highlight ? 'relative border-gold-500 ring-2 ring-gold-500/40' : ''}`}>
                 {pkg.highlight && (
                   <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-gold-500 text-primary-950 text-sm font-bold px-4 py-1.5 rounded-full">
-                    Phổ biến nhất
+                    Trụ cột 1
                   </div>
                 )}
                 <h3 className="text-xl font-bold mb-2">{pkg.name}</h3>
-                <p className="mb-6 text-base leading-7 text-neutral-700">{pkg.subtitle}</p>
+                <p className="mb-3 text-base leading-7 text-neutral-700">{pkg.subtitle}</p>
+                <p className="mb-1 text-base font-bold text-primary-900">{pkg.price}</p>
+                <p className="mb-6 text-sm font-medium text-neutral-600">{pkg.duration}</p>
                 <ul className="space-y-3 mb-8">
                   {pkg.features.map((feature, i) => (
                     <li key={i} className="flex items-start gap-3 text-base leading-7 text-neutral-800">
@@ -228,10 +216,10 @@ export default function ServicesPage() {
       <section className="section-luxe-dark py-14 sm:py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl font-bold text-white mb-4">
-            Cần Tư vấn Quản trị Danh tiếng?
+            Tài khoản bị khóa hay bài viết đang gây hại?
           </h2>
           <p className="mb-8 text-lg text-primary-100">
-            Liên hệ trực tiếp để được tư vấn chuyên sâu
+            Gửi ảnh chụp màn hình khóa hoặc link bài viết qua Zalo để kiểm tra ca trước
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <ContactActionLink

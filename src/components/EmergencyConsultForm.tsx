@@ -3,12 +3,12 @@
 import { useEffect, useRef, useState, FormEvent } from 'react';
 import { Phone, MessageCircle, Zap, X, Loader2, Shield } from 'lucide-react';
 import { logActivity } from '@/lib/activity';
-import { trackEvent } from '@/lib/analytics';
+import { serviceGroupForSelection, trackEvent } from '@/lib/analytics';
 import { ContactActionLink } from '@/components/ContactActionLink';
 
 export default function EmergencyConsultForm() {
   const openZalo = (message: string) => {
-    const zaloUrl = `http://zalo.me/1221769728911537809?text=${encodeURIComponent(message)}`;
+    const zaloUrl = `https://zalo.me/1221769728911537809?text=${encodeURIComponent(message)}`;
     const newWindow = window.open(zaloUrl, '_blank', 'noopener,noreferrer');
     if (!newWindow) {
       window.location.href = zaloUrl;
@@ -19,7 +19,7 @@ export default function EmergencyConsultForm() {
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
-    service: 'Khiếu nại nội dung vi phạm',
+    service: 'Khôi phục tài khoản Facebook bị khóa/hack',
     message: '',
   });
   const [isSubmitting, setIsSubmitting] = useState(false);
@@ -35,10 +35,10 @@ export default function EmergencyConsultForm() {
   }, []);
 
   const services = [
-    'Khiếu nại nội dung vi phạm',
-    'Hỗ trợ khiếu nại bóc phốt',
-    'Quản trị danh tiếng & Giám sát',
-    'Tư vấn & Đào tạo nội bộ',
+    'Khôi phục tài khoản Facebook bị khóa/hack',
+    'Gỡ bài viết bóc phốt, bôi nhọ, lộ thông tin',
+    'Khiếu nại nội dung vi phạm khác',
+    'Mất quyền quản trị Fanpage / BM',
   ];
 
   const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
@@ -61,7 +61,7 @@ export default function EmergencyConsultForm() {
       });
       if (response.ok) {
         // Chỉ ghi loại form, không gửi dữ liệu khách lên Analytics.
-        trackEvent('generate_lead', { form_type: 'emergency' });
+        trackEvent('generate_lead', { form_type: 'emergency', service_group: serviceGroupForSelection(formData.service) });
       }
     } catch {
       // Ignore webhook errors, continue to open Zalo
@@ -82,7 +82,7 @@ export default function EmergencyConsultForm() {
     openZalo(zaloMessage);
 
     setIsSubmitted(true);
-    setFormData({ name: '', phone: '', service: 'Khiếu nại nội dung vi phạm', message: '' });
+    setFormData({ name: '', phone: '', service: 'Khôi phục tài khoản Facebook bị khóa/hack', message: '' });
     setIsSubmitting(false);
 
     // Đóng form sau 3s

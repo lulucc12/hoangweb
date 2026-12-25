@@ -3,7 +3,7 @@ import { createMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createMetadata({
   title: "Điều khoản hợp tác",
-  description: "Điều khoản hợp tác dịch vụ tư vấn xử lý khủng hoảng truyền thông của Crisis Shield.",
+  description: "Điều khoản dịch vụ khôi phục tài khoản Facebook và gỡ bài viết của Crisis Shield.",
   path: "/terms",
 });
 

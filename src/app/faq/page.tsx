@@ -73,7 +73,7 @@ export default function FAQPage() {
         <div className="max-w-4xl mx-auto px-4">
           <h1 className="hero-title mb-4 text-4xl font-bold sm:text-5xl">FAQ - Câu hỏi thường gặp</h1>
           <p className="text-lg leading-8 text-primary-100">
-            Các trả lời nhanh về khôi phục tài khoản, khiếu nại nội dung và xử lý khủng hoảng truyền thông.
+            Các trả lời nhanh về khôi phục tài khoản Facebook và gỡ bài viết vi phạm chính sách.
           </p>
         </div>
       </section>

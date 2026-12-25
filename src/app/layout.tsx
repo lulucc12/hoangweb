@@ -16,15 +16,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = createMetadata({
-  title: "Xử lý khủng hoảng truyền thông & khôi phục Facebook",
+  title: "Khôi phục tài khoản Facebook & gỡ bài viết",
   description:
     "Tài khoản Facebook bị khóa, bị hack hoặc nội dung sai sự thật đang lan? Crisis Shield đánh giá hồ sơ, khiếu nại đúng kênh chính thức, bảo mật thông tin. Hotline/Zalo 0877 852 153.",
   keywords: [
-    "hỗ trợ khiếu nại bảo vệ thương hiệu",
-    "quản trị danh tiếng doanh nghiệp",
-    "chiến lược truyền thông khủng hoảng",
-    "giải quyết tranh chấp thông tin",
-    "kiểm soát rủi ro thông tin",
+    "khôi phục tài khoản facebook bị khóa",
+    "facebook bị đình chỉ 180 ngày",
+    "dịch vụ gỡ bài viết facebook",
+    "gỡ bài bóc phốt",
   ],
 });
 

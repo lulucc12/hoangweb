@@ -45,3 +45,6 @@ next-env.d.ts
 **/.next/
 **/node_modules/
 
+
+# OG PNG sinh lúc build từ SVG
+/public/og/

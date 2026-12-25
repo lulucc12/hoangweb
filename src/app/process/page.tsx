@@ -81,7 +81,7 @@ export default function ProcessPage() {
       details: [
         'Xác nhận kết quả: Đã gỡ / Từ chối / Yêu cầu bổ sung',
         'Screenshot quyết định nền tảng làm bằng chứng',
-        'Nếu gỡ thành công: giám sát 30 ngày để phát hiện tái đăng',
+        'Nếu gỡ thành công: theo dõi tái đăng trong 30 ngày',
         'Nếu từ chối: tư vấn biện pháp thay thế phù hợp như phản biện, SEO suppression hoặc hỗ trợ pháp lý',
         'Tổng hợp báo cáo PDF: Timeline, Ticket ID, Evidence, Decision, Next steps',
       ],
@@ -226,7 +226,7 @@ export default function ProcessPage() {
                 <CheckCircle className="w-6 h-6 text-green-600" />
               </div>
               <h3 className="font-bold text-green-800 mb-2">Nền tảng gỡ bài</h3>
-              <p className="text-base leading-7 text-neutral-700">Khiếu nại được chấp thuận, nội dung vi phạm bị gỡ bỏ. Đội ngũ giám sát 30 ngày và theo dõi khả năng tái đăng.</p>
+              <p className="text-base leading-7 text-neutral-700">Khiếu nại được chấp thuận, nội dung vi phạm bị gỡ bỏ. Đội ngũ theo dõi khả năng tái đăng trong 30 ngày.</p>
             </div>
             <div className="sub-card p-6 sm:p-8">
               <div className="w-12 h-12 bg-yellow-100 rounded-xl flex items-center justify-center mb-4">
