@@ -257,3 +257,30 @@ header,footer{background:rgba(11,15,20,.92)!important;backdrop-filter:blur(14px)
 input,textarea,select{background:#0e141c!important;color:#e8eff7!important;border-color:rgba(160,190,220,.25)!important}
 a{transition:color .3s ease,opacity .3s ease}
 @media(max-width:640px){body{font-size:14.5px}main p,main li{font-size:.9rem!important}}
+
+/* Crisis Shield refined tech effects v2 2026-12-26 */
+html{background:#070b10}
+body{position:relative;background-color:#0b0f14!important;background-image:radial-gradient(900px 520px at 88% -8%,rgba(197,160,89,.16),transparent 58%),radial-gradient(820px 560px at -12% 18%,rgba(79,111,180,.18),transparent 62%),linear-gradient(rgba(148,184,220,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(148,184,220,.055) 1px,transparent 1px)!important;background-size:auto,auto,44px 44px,44px 44px!important;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:-20% -10% auto;height:62vh;pointer-events:none;z-index:0;background:conic-gradient(from 205deg at 72% 18%,transparent 0deg,rgba(231,207,154,.13) 52deg,transparent 118deg,rgba(104,136,200,.14) 196deg,transparent 282deg);filter:blur(42px);animation:cs-aurora 14s ease-in-out infinite alternate}
+@keyframes cs-aurora{from{transform:translate3d(-2%,0,0) rotate(-1.5deg);opacity:.65}to{transform:translate3d(2%,2%,0) rotate(1.5deg);opacity:1}}
+header,main,footer{position:relative;z-index:1}
+main section{background-color:transparent!important}
+main .bg-gradient-crisis,main .bg-primary-50,main .bg-primary-100,main .bg-neutral-50,main .bg-white{background:linear-gradient(160deg,rgba(255,255,255,.035),rgba(255,255,255,.008))!important}
+main .bg-neutral-100,main .bg-slate-50,main .bg-slate-100{background:rgba(21,29,39,.72)!important}
+main [class*="shadow"]{box-shadow:0 18px 44px rgba(0,0,0,.22)!important}
+main article,main .sub-card,main .case-card,main .stat-luxe,main .card-luxe,main details{border:1px solid rgba(160,190,220,.16)!important;background:linear-gradient(155deg,rgba(255,255,255,.055),rgba(255,255,255,.014))!important;backdrop-filter:blur(10px)}
+main article,main .sub-card,main .case-card,main .stat-luxe{transition:transform .45s cubic-bezier(.2,.8,.2,1),border-color .45s ease,background .45s ease!important}
+main article:hover,main .sub-card:hover,main .case-card:hover,main .stat-luxe:hover{transform:translateY(-3px);border-color:rgba(217,185,111,.48)!important;background:linear-gradient(155deg,rgba(255,255,255,.075),rgba(255,255,255,.02))!important}
+main h2{position:relative;padding-bottom:.55rem}
+main h2::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:2px;border-radius:999px;background:linear-gradient(90deg,#a8843f,#f3dfae,transparent);background-size:220% 100%;animation:gold-sheen 6s ease-in-out infinite}
+main h2.text-center::after,main .text-center h2::after{left:50%;transform:translateX(-50%)}
+main a[class*="bg-"],main button{transition:transform .3s ease,filter .3s ease,box-shadow .3s ease!important}
+main a[class*="bg-"]:hover,main button:hover{transform:translateY(-1px);filter:brightness(1.07)}
+main img{border:1px solid rgba(160,190,220,.14)}
+@supports (animation-timeline: view()){
+ main section>div,main article,main .sub-card,main .case-card,main .stat-luxe{animation:cs-reveal .85s ease both;animation-timeline:view();animation-range:entry 0% entry 38%}
+ @keyframes cs-reveal{from{opacity:.25;transform:translateY(18px)}to{opacity:1;transform:none}}
+}
+@media(max-width:640px){main section{padding-top:2.4rem!important;padding-bottom:2.4rem!important}main article,main .sub-card{border-radius:12px!important}}
+@media(prefers-reduced-motion:reduce){body::before,main h2::after{animation:none!important}main section>div,main article,main .sub-card,main .case-card,main .stat-luxe{animation:none!important;transition:none!important}}
+
