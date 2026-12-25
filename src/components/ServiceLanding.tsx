@@ -276,7 +276,7 @@ export default function ServiceLanding({ page }: { page: ServicePage }) {
       {page.images ? (
         <section className="py-12 md:py-16" aria-labelledby="hinh-anh-dich-vu">
           <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-            <h2 id="hinh-anh-dich-vu" className="heading-luxe mb-8 text-3xl font-bold text-primary-900">Quy trình gỡ bài viết qua hình ảnh</h2>
+            <h2 id="hinh-anh-dich-vu" className="heading-luxe mb-8 text-3xl font-bold text-primary-900">Quy trình xử lý qua hình ảnh</h2>
             <div className="grid gap-5 sm:grid-cols-2">
               {page.images.map((image) => (
                 <figure key={image.src} className="card-luxe overflow-hidden rounded-2xl border border-neutral-200 bg-white">
