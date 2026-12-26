@@ -35,6 +35,82 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'ma-doc-gia-tuyen-dung-hoa-don-ban-quyen-danh-cap-cookie-facebook-quang-cao-phu-tho',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-27T01:50:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử Bộ Công an (bocongan.gov.vn), bài “Công an tỉnh Phú Thọ đấu tranh, làm rõ đường dây sản xuất, mua bán và phát tán mã độc xuyên quốc gia” đăng ngày 07/12/2026: mã độc được phát tán qua thông tin tuyển dụng, hóa đơn thanh toán, thông báo vi phạm bản quyền giả mạo; sau khi xâm nhập, mã độc đánh cắp dữ liệu cá nhân, thông tin tài khoản Facebook, tài khoản quảng cáo, tên đăng nhập, mật khẩu và cookie phiên đăng nhập lưu trên trình duyệt; dữ liệu thu thập liên quan 52 quốc gia và vùng lãnh thổ, hơn 9.100 tệp (riêng Việt Nam 2.235 tệp), khoảng 7,8 GB, chứa hơn 300.000 thông tin đăng nhập, mật khẩu; ngày 19/11/2026 Công an tỉnh Phú Thọ khởi tố vụ án theo Điều 285 và Điều 289 Bộ luật Hình sự, điều tra vẫn tiếp tục',
+    sourceUrl: 'https://bocongan.gov.vn/bai-viet/cong-an-tinh-phu-tho-dau-tranh-lam-ro-duong-day-san-xuat-mua-ban-va-phat-tan-ma-doc-xuyen-quoc-gia-1796619138',
+    title: 'Mã độc giả tuyển dụng, hóa đơn, thông báo bản quyền đánh cắp cookie Facebook và tài khoản quảng cáo: đường dây xuyên quốc gia bị Công an Phú Thọ làm rõ — vì sao bật 2FA vẫn có thể mất phiên đăng nhập?',
+    description: 'Ngày 07/12/2026, Cổng thông tin điện tử Bộ Công an thông tin Công an tỉnh Phú Thọ đã đấu tranh, làm rõ đường dây sản xuất, mua bán và phát tán mã độc xuyên quốc gia: tệp giả mạo thông tin tuyển dụng, hóa đơn thanh toán, thông báo vi phạm bản quyền dụ người dùng tải xuống; mã độc hoạt động ngầm, đánh cắp dữ liệu cá nhân, thông tin tài khoản Facebook, tài khoản quảng cáo, mật khẩu và cookie phiên đăng nhập trên trình duyệt. Dữ liệu thu thập liên quan 52 quốc gia và vùng lãnh thổ, hơn 9.100 tệp, riêng Việt Nam 2.235 tệp, khoảng 7,8 GB chứa hơn 300.000 thông tin đăng nhập, mật khẩu. Crisis Shield phân tích riêng vì sao mất cookie phiên đăng nhập khác mất mật khẩu, và chủ Fanpage, BM cần rà soát gì ngay.',
+    excerpt: 'Mật khẩu mạnh và xác thực hai yếu tố bảo vệ cửa đăng nhập. Nhưng nếu mã độc lấy được cookie phiên đăng nhập đang mở trên trình duyệt, đối tượng có thể bước vào tài khoản Facebook, tài khoản quảng cáo như một phiên đã xác thực — đó là điểm đáng chú ý nhất trong vụ việc Công an tỉnh Phú Thọ thông tin ngày 07/12/2026.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/ma-doc-gia-tuyen-dung-hoa-don-ban-quyen-danh-cap-cookie-facebook-quang-cao-phu-tho.svg',
+    keywords: ['mã độc đánh cắp cookie facebook tài khoản quảng cáo phú thọ', 'tệp giả tuyển dụng hóa đơn vi phạm bản quyền chứa mã độc', 'mất cookie phiên đăng nhập facebook dù bật 2fa', 'hơn 300000 thông tin đăng nhập mật khẩu bị thu thập', 'bảo mật fanpage bm máy tính nhiễm mã độc'],
+    tags: ['Bị hack', 'Fanpage', 'BM', 'Bảo mật tài khoản', 'Rò rỉ dữ liệu'],
+    intro: [
+      'Ngày 07/12/2026, Cổng thông tin điện tử Bộ Công an đăng bài “Công an tỉnh Phú Thọ đấu tranh, làm rõ đường dây sản xuất, mua bán và phát tán mã độc xuyên quốc gia”. Theo thông tin đã công bố, mã độc được quảng cáo, mua bán và cho thuê trên mạng xã hội từ đầu năm 2025, phát tán bằng cách giả mạo thông tin tuyển dụng, hóa đơn thanh toán và thông báo vi phạm bản quyền để dụ người dùng tải tệp chứa mã độc. Sau khi xâm nhập máy tính, mã độc hoạt động ngầm và đánh cắp, trong đó có thông tin tài khoản Facebook, tài khoản quảng cáo cùng cookie phiên đăng nhập lưu trên trình duyệt.',
+      'Crisis Shield ghi nhận và phân tích vụ việc này ngày 27/12/2026 vì nó chạm đúng một hiểu lầm phổ biến của chủ Fanpage, BM và người chạy quảng cáo: đã bật xác thực hai yếu tố thì không thể bị chiếm tài khoản. Bài viết dưới đây ghi lại đúng thông tin cơ quan công an đã công bố, rồi tách riêng phần phân tích của Crisis Shield về cookie phiên đăng nhập và thứ tự rà soát khi nghi máy tính quản trị đã nhiễm mã độc.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố ngày 07/12/2026: từ tệp giả mạo tới dữ liệu 52 quốc gia',
+        bullets: [
+          'Qua công tác nghiệp vụ, Phòng An ninh mạng Công an tỉnh Phú Thọ phát hiện đường dây sản xuất, mua bán và phát tán mã độc trên không gian mạng. Quá trình xác minh, điều tra bước đầu làm rõ: khoảng đầu năm 2024, hai đối tượng nảy sinh ý định sản xuất mã độc để kiếm tiền, tự nghiên cứu lập trình công cụ mã độc; đến đầu năm 2025 bắt đầu hợp tác quảng cáo, mua bán và cho thuê mã độc trên mạng xã hội nhằm thu lợi bất chính.',
+          'Để phát tán, các đối tượng giả mạo thông tin tuyển dụng, hóa đơn thanh toán, thông báo vi phạm bản quyền nhằm dụ người dùng tải xuống tệp chứa mã độc. Theo cơ quan công an, các công cụ này có khả năng vượt qua tường lửa, né tránh cơ chế phát hiện và ngăn chặn của phần mềm diệt virus để xâm nhập trái phép vào máy tính.',
+          'Sau khi xâm nhập, mã độc hoạt động ngầm, có khả năng chiếm quyền điều khiển máy tính, đánh cắp dữ liệu cá nhân, thông tin tài khoản Facebook, tài khoản quảng cáo, tên đăng nhập, mật khẩu và cookie phiên đăng nhập lưu trên trình duyệt. Từ dữ liệu thu thập được, các đối tượng có thể chiếm quyền kiểm soát tài khoản của nạn nhân để trục lợi.',
+          'Kết quả đấu tranh bước đầu ghi nhận dữ liệu liên quan đến 52 quốc gia và vùng lãnh thổ thuộc 6 châu lục, với hơn 9.100 tệp dữ liệu; riêng tại Việt Nam có 2.235 tệp. Tổng dung lượng dữ liệu thu thập được khoảng 7,8 GB, chứa hơn 300.000 thông tin đăng nhập, mật khẩu. Số tiền các đối tượng có dấu hiệu thu lợi bất chính lên đến hàng tỷ đồng.',
+          'Ngày 19/11/2026, Công an tỉnh Phú Thọ đã khởi tố vụ án hình sự về tội “Sản xuất, mua bán, trao đổi hoặc tặng cho công cụ, thiết bị, phần mềm để sử dụng vào mục đích trái pháp luật” theo Điều 285 và tội “Xâm nhập trái phép vào mạng máy tính, mạng viễn thông hoặc phương tiện điện tử của người khác” theo Điều 289 Bộ luật Hình sự. Cơ quan Cảnh sát điều tra Công an tỉnh Phú Thọ đang tiếp tục điều tra, xử lý theo quy định của pháp luật — bài viết này không suy đoán kết quả xử lý cuối cùng.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Công an tỉnh Phú Thọ',
+        bullets: [
+          'Nâng cao cảnh giác trước thông tin tuyển dụng, thư điện tử, hóa đơn và thông báo có dấu hiệu giả mạo; tuyệt đối không truy cập đường dẫn đáng ngờ, không mở hoặc cài đặt tệp tin, phần mềm không rõ nguồn gốc.',
+          'Thường xuyên cập nhật phần mềm bảo mật, sử dụng xác thực hai lớp để bảo vệ tài khoản cá nhân.',
+          'Khi phát hiện thiết bị có dấu hiệu nhiễm mã độc: nhanh chóng ngắt kết nối Internet, sử dụng thiết bị an toàn để thay đổi mật khẩu các tài khoản liên quan, đồng thời thông báo cho cơ quan công an để được hướng dẫn, hỗ trợ kịp thời.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: mất cookie phiên đăng nhập khác mất mật khẩu ở điểm nào?',
+        paragraphs: [
+          'Crisis Shield phân tích: mật khẩu và mã xác thực hai yếu tố bảo vệ thời điểm đăng nhập. Cookie phiên đăng nhập là thứ trình duyệt giữ lại sau khi bạn đã đăng nhập thành công, để các lần mở trang tiếp theo không phải nhập lại mật khẩu. Nếu mã độc lấy được cookie của một phiên đang còn hiệu lực, đối tượng có thể khôi phục phiên đó trên máy của họ và vào tài khoản ở trạng thái đã xác thực, không cần đi qua bước nhập mật khẩu và mã 2FA như một lần đăng nhập mới. Đây là lý do trong vụ việc trên, danh sách dữ liệu bị đánh cắp được cơ quan công an nêu riêng “cookie phiên đăng nhập lưu trên trình duyệt” bên cạnh tên đăng nhập và mật khẩu — hai thứ này mở hai cánh cửa khác nhau.',
+          'Hệ quả thực tế với chủ Fanpage và BM nặng hơn tài khoản cá nhân thông thường: một máy tính quản trị nhiễm mã độc có thể đồng thời lộ phiên Facebook cá nhân của quản trị viên, quyền vào Fanpage, BM và tài khoản quảng cáo đang đăng nhập trên cùng trình duyệt. Đối tượng không cần “hack” từng tài sản một; chỉ cần một phiên quản trị còn sống là có thể thêm người, đổi quyền, chạy quảng cáo lạ hoặc dùng Fanpage phát tán nội dung lừa đảo, kéo theo Fanpage bị hạn chế và thương hiệu bị khách hàng hiểu nhầm.',
+          'Cũng cần nói rõ giới hạn của phân tích này: cơ quan công an không công bố danh sách nạn nhân, không nói tài khoản Facebook hay tài khoản quảng cáo cụ thể nào trong 2.235 tệp tại Việt Nam đã bị chiếm quyền thành công, và Crisis Shield không bổ sung các chi tiết đó. Con số hơn 300.000 là thông tin đăng nhập, mật khẩu chứa trong dữ liệu thu thập được, không đồng nghĩa hơn 300.000 tài khoản đã bị chiếm.',
+        ],
+      },
+      {
+        heading: 'Ba mồi nhử trong vụ việc và cách tự kiểm tra trước khi mở tệp',
+        bullets: [
+          'Thông tin tuyển dụng giả mạo: tệp “hồ sơ”, “mô tả công việc” hoặc yêu cầu cài phần mềm phỏng vấn gửi qua mạng xã hội, thư điện tử lạ. Việc thật không buộc ứng viên chạy tệp lạ trên máy cá nhân để đọc mô tả công việc; hãy mở thông tin tuyển dụng trên trang chính thức tự tìm của doanh nghiệp.',
+          'Hóa đơn thanh toán giả mạo: tệp đính kèm mang tên hóa đơn, biên lai, đối soát gửi tới người bán hàng, kế toán, người chạy quảng cáo. Trước khi mở, đối chiếu người gửi, mã số thuế, số hóa đơn và kênh nhận thường lệ; hóa đơn thật có thể tra cứu trên hệ thống của đơn vị phát hành thay vì chỉ dựa vào tệp đính kèm.',
+          'Thông báo vi phạm bản quyền giả mạo: đây là mồi nhử đánh thẳng vào chủ Fanpage, kênh nội dung — nỗi sợ bị gỡ bài, hạn chế trang khiến người nhận bấm mở tệp “bằng chứng vi phạm” hoặc link “kháng nghị” ngay. Thông báo thật về vi phạm nằm trong phần chất lượng tài khoản, hộp thư hỗ trợ của chính nền tảng; tệp đính kèm từ địa chỉ lạ không phải kênh kháng nghị chính thức.',
+          'Điểm chung để dừng lại: tệp yêu cầu bật macro, cài phần mềm, tắt diệt virus, đăng nhập lại Facebook để “xem nội dung” hoặc mở bằng quyền quản trị. Bất kỳ yêu cầu nào trong số đó đều đủ để không mở tệp trên máy đang giữ quyền quản trị Fanpage, BM.',
+        ],
+      },
+      {
+        heading: 'Nghi máy quản trị nhiễm mã độc: thứ tự xử lý để cắt phiên đăng nhập',
+        bullets: [
+          'Ngắt kết nối Internet của máy nghi nhiễm như khuyến cáo chính thức, không tiếp tục đăng nhập thêm tài khoản quan trọng trên máy đó và không đổi mật khẩu ngay trên chính máy nghi nhiễm.',
+          'Từ một thiết bị an toàn khác: đổi mật khẩu Facebook, thư điện tử chính và các tài khoản liên quan; đăng xuất khỏi mọi phiên đăng nhập không nhận ra, đặc biệt các phiên trên máy nghi nhiễm — bước này mới cắt được cookie phiên đã bị lấy, chỉ đổi mật khẩu mà không đăng xuất các phiên cũ có thể vẫn để phiên lạ còn hiệu lực một thời gian.',
+          'Rà soát quyền quản trị Fanpage, BM và tài khoản quảng cáo: người, đối tác, ứng dụng lạ được thêm gần đây; lịch sử thay đổi quyền, phương thức thanh toán và chiến dịch quảng cáo đang chạy. Ghi lại thời gian, ảnh chụp màn hình trước khi gỡ quyền lạ để còn bằng chứng đối chiếu.',
+          'Bật lại xác thực hai yếu tố bằng ứng dụng xác thực, kiểm tra email, số điện thoại khôi phục có bị thay đổi không; nếu tài khoản đã bị đổi thông tin khôi phục hoặc mất quyền quản trị, đi theo kênh khôi phục, kháng nghị chính thức của nền tảng và lưu toàn bộ bằng chứng.',
+          'Thông báo cơ quan công an khi có thiệt hại hoặc dấu hiệu chiếm đoạt, theo đúng khuyến cáo đã công bố; đồng thời cảnh báo khách hàng trên kênh chính thức nếu Fanpage từng phát tán nội dung lạ trong thời gian bị chiếm quyền.',
+        ],
+      },
+      {
+        heading: 'Phòng ngừa cho đội quản trị Fanpage, BM: tách máy, tách quyền, tách phiên',
+        paragraphs: [
+          'Crisis Shield khuyến nghị ba lớp tách bạch mà doanh nghiệp nhỏ vẫn làm được. Tách máy: máy dùng quản trị Fanpage, BM và tài khoản quảng cáo không mở tệp tuyển dụng, hóa đơn, “bằng chứng bản quyền” gửi từ người lạ; việc mở tệp lạ chuyển sang máy hoặc môi trường không giữ phiên quản trị. Tách quyền: mỗi người một tài khoản cá nhân thật, quyền quản trị cấp theo đúng vai trò, không dùng chung một tài khoản “admin tổng” cho cả đội và không để nhân viên cũ còn quyền sau khi nghỉ việc. Tách phiên: đăng xuất khỏi trình duyệt dùng chung, không lưu mật khẩu quản trị trên máy nhiều người dùng, và định kỳ rà soát nơi đang đăng nhập của từng quản trị viên.',
+          'Vụ việc Công an tỉnh Phú Thọ thông tin cho thấy mã độc đánh cắp phiên đăng nhập đã được mua bán, cho thuê như một dịch vụ trên mạng xã hội, với dữ liệu nạn nhân tính bằng hàng nghìn tệp riêng tại Việt Nam. Phòng thủ vì vậy không thể chỉ dựa vào mật khẩu mạnh: nó nằm ở thói quen mở tệp, ở việc ai đang giữ phiên quản trị nào, và ở tốc độ cắt phiên khi có dấu hiệu lạ đầu tiên.',
+        ],
+      },
+    ],
+    related: ['nam-ung-dung-muse-gia-mao-app-store-chiem-phien-facebook-fanpage-bm', 'lo-lot-150-tai-khoan-he-thong-trong-yeu-luu-mat-khau-trinh-duyet-ma-doc', 'mat-quyen-quan-tri-fanpage-bm'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'gia-danh-nguoi-mua-gui-link-qr-nhan-tien-chiem-tai-khoan-nguoi-ban-xuan-mai',
     kind: 'tin-tuc',
     publishedAt: '2026-12-26T21:05:00+07:00',

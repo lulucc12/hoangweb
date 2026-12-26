@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Mã độc giả mạo tuyển dụng, hóa đơn và thông báo bản quyền đánh cắp cookie phiên đăng nhập Facebook và tài khoản quảng cáo">
+  <rect width="1200" height="675" fill="#082f2e"/>
+  <rect x="0" y="0" width="1200" height="92" fill="#ccfbf1"/>
+  <text x="600" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#134e4a">TỆP GIẢ MẠO LẤY COOKIE PHIÊN ĐĂNG NHẬP</text>
+  <rect x="60" y="140" width="430" height="440" rx="20" fill="#f0fdfa"/>
+  <text x="100" y="198" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#115e59">BA MỒI NHỬ TỆP LẠ</text>
+  <rect x="100" y="225" width="350" height="86" rx="14" fill="#ccfbf1"/>
+  <text x="125" y="262" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#134e4a">Tuyển dụng</text>
+  <text x="125" y="293" font-family="Arial, sans-serif" font-size="21" fill="#115e59">“Mô tả công việc.doc”</text>
+  <rect x="100" y="330" width="350" height="86" rx="14" fill="#ccfbf1"/>
+  <text x="125" y="367" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#134e4a">Hóa đơn thanh toán</text>
+  <text x="125" y="398" font-family="Arial, sans-serif" font-size="21" fill="#115e59">“Đối soát tháng này.xls”</text>
+  <rect x="100" y="435" width="350" height="86" rx="14" fill="#fee2e2"/>
+  <text x="125" y="472" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#991b1b">Vi phạm bản quyền</text>
+  <text x="125" y="503" font-family="Arial, sans-serif" font-size="21" fill="#b91c1c">“Bằng chứng vi phạm.zip”</text>
+  <line x1="85" y1="160" x2="465" y2="560" stroke="#dc2626" stroke-width="10" stroke-linecap="round"/>
+  <path d="M520 360 L610 360" stroke="#5eead4" stroke-width="10" stroke-linecap="round"/>
+  <path d="M585 332 L618 360 L585 388" fill="none" stroke="#5eead4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="650" y="140" width="490" height="440" rx="20" fill="#ffffff"/>
+  <rect x="650" y="140" width="490" height="64" rx="20" fill="#134e4a"/>
+  <circle cx="695" cy="172" r="11" fill="#f87171"/>
+  <circle cx="735" cy="172" r="11" fill="#fbbf24"/>
+  <circle cx="775" cy="172" r="11" fill="#34d399"/>
+  <text x="950" y="183" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#ffffff">PHIÊN ĐÃ ĐĂNG NHẬP</text>
+  <circle cx="770" cy="330" r="82" fill="#f59e0b"/>
+  <circle cx="738" cy="300" r="13" fill="#92400e"/>
+  <circle cx="798" cy="282" r="10" fill="#92400e"/>
+  <circle cx="812" cy="348" r="14" fill="#92400e"/>
+  <circle cx="748" cy="366" r="10" fill="#92400e"/>
+  <text x="770" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#134e4a">Cookie phiên</text>
+  <rect x="895" y="252" width="205" height="62" rx="12" fill="#f0fdfa" stroke="#14b8a6" stroke-width="3"/>
+  <text x="997" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#115e59">Facebook</text>
+  <rect x="895" y="334" width="205" height="62" rx="12" fill="#f0fdfa" stroke="#14b8a6" stroke-width="3"/>
+  <text x="997" y="373" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" fill="#115e59">Tài khoản quảng cáo</text>
+  <rect x="895" y="416" width="205" height="62" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="3"/>
+  <text x="997" y="455" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#92400e">2FA không hỏi lại</text>
+  <text x="895" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#991b1b">Nghi nhiễm: ngắt mạng · đăng xuất mọi phiên</text>
+</svg>
