@@ -35,6 +35,291 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'tuyen-dung-viec-nhe-luong-cao-cho-thue-tai-khoan-mang-xa-hoi-ngan-hang-vinh-long',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-26T11:05:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử Công an tỉnh Vĩnh Long, bài “Cảnh giác bẫy tuyển dụng việc nhẹ lương cao trên không gian mạng” (trang nguồn không hiển thị ngày đăng trong bản đọc; Crisis Shield ghi nhận ngày 26/12/2026): đối tượng lập tài khoản mạng xã hội, hội nhóm tuyển dụng, Fanpage giả mạo doanh nghiệp, cửa hàng, trung tâm giới thiệu việc làm, hứa thu nhập cao, thời gian linh hoạt, không cần trình độ hay kinh nghiệm; sau đó yêu cầu nộp phí hồ sơ, giữ chỗ, đồng phục, đào tạo, bảo đảm, hoặc làm nhiệm vụ trực tuyến nạp tiền nhận hoa hồng; nguy hiểm hơn là dụ cho thuê, cho mượn, mua bán tài khoản ngân hàng, tài khoản mạng xã hội, cung cấp thông tin Căn cước, mã xác thực, nhận tiền rồi chuyển tiếp để che giấu dòng tiền lừa đảo',
+    sourceUrl: 'https://congan.vinhlong.gov.vn/canh-bao-phuong-thuc-thu-doan-cua-toi-pham/canh-giac-bay-tuyen-dung-viec-nhe-luong-cao-tren-khong-gian-mang-8312.html',
+    title: 'Bẫy tuyển dụng “việc nhẹ lương cao” trên Fanpage, hội nhóm: nộp phí, nạp tiền làm nhiệm vụ, rồi bị dụ cho thuê tài khoản mạng xã hội, ngân hàng, nhận tiền chuyển tiếp — công an Vĩnh Long cảnh báo',
+    description: 'Công an tỉnh Vĩnh Long cảnh báo bẫy tuyển dụng việc nhẹ lương cao trên không gian mạng: đối tượng lập tài khoản mạng xã hội, hội nhóm tuyển dụng, Fanpage giả mạo doanh nghiệp, cửa hàng, trung tâm giới thiệu việc làm, trình bày chuyên nghiệp kèm ảnh văn phòng, giấy phép kinh doanh và nhận xét tích cực, hứa thu nhập cao, thời gian linh hoạt, không cần trình độ, kinh nghiệm. Sau khi tạo lòng tin, đối tượng yêu cầu nộp phí hồ sơ, giữ chỗ, đồng phục, đào tạo, tiền bảo đảm, hoặc làm nhiệm vụ đặt mua sản phẩm, tăng tương tác, đánh giá đơn hàng, nạp tiền ngày càng lớn để nhận hoa hồng. Cảnh báo nhấn mạnh thủ đoạn nguy hiểm hơn: dụ cho thuê, cho mượn, mua bán tài khoản ngân hàng, tài khoản mạng xã hội, cung cấp thông tin Căn cước, mã xác thực, nhận tiền rồi chuyển tiếp, có thể là cách che giấu dòng tiền phục vụ lừa đảo. Trang nguồn không hiển thị ngày đăng trong bản đọc; Crisis Shield ghi nhận ngày 26/12/2026 và tách riêng phân tích vì sao người cho thuê tài khoản không còn là nạn nhân đứng ngoài.',
+    excerpt: 'Mất tiền nộp phí, nạp nhiệm vụ mới là lớp đầu. Lớp nguy hiểm hơn là khi “công việc” yêu cầu bạn cho thuê tài khoản ngân hàng, mạng xã hội, đưa ảnh Căn cước, mã OTP hoặc nhận tiền rồi chuyển tiếp: lúc đó tên của bạn đứng trên dòng tiền của người khác.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/tuyen-dung-viec-nhe-luong-cao-cho-thue-tai-khoan-mang-xa-hoi-ngan-hang-vinh-long.svg',
+    keywords: ['tuyển dụng việc nhẹ lương cao lừa đảo công an vĩnh long', 'cho thuê tài khoản ngân hàng mạng xã hội nhận tiền chuyển tiếp', 'fanpage giả mạo doanh nghiệp tuyển dụng nộp phí hồ sơ', 'làm nhiệm vụ nạp tiền hoa hồng tuyển dụng online lừa đảo', 'cung cấp căn cước mã otp cho nhà tuyển dụng giả mạo'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage', 'Bảo mật tài khoản'],
+    intro: [
+      'Cổng thông tin điện tử Công an tỉnh Vĩnh Long đăng bài “Cảnh giác bẫy tuyển dụng việc nhẹ lương cao trên không gian mạng”, cảnh báo thủ đoạn lập tài khoản mạng xã hội, hội nhóm tuyển dụng, Fanpage giả mạo doanh nghiệp, cửa hàng, trung tâm giới thiệu việc làm để đăng tin tuyển nhân viên. Trang nguồn không hiển thị ngày đăng trong bản đọc, vì vậy bài viết này không gán một ngày đăng cụ thể cho cảnh báo; Crisis Shield ghi nhận và phân tích cảnh báo ngày 26/12/2026, thời điểm nhu cầu tìm việc, làm thêm dịp cuối năm, cận Tết tăng cao — đúng nhóm người cảnh báo nhắc tới: thanh niên, sinh viên và người lao động.',
+      'Điểm đáng chú ý nhất của cảnh báo không nằm ở khoản phí hồ sơ hay tiền nạp nhiệm vụ, mà ở bước tiếp theo: đối tượng dụ người tìm việc cho thuê, cho mượn hoặc mua bán tài khoản ngân hàng, tài khoản mạng xã hội, cung cấp thông tin Căn cước, mã xác thực, hoặc nhận tiền rồi chuyển tiếp đến tài khoản khác để hưởng tiền công. Theo cơ quan công an, đây có thể là phương thức che giấu dòng tiền phục vụ hoạt động lừa đảo và các hành vi vi phạm pháp luật khác. Bài viết dưới đây ghi lại đúng cảnh báo đã công bố, rồi tách riêng phần phân tích của Crisis Shield về vì sao người cho thuê tài khoản, nhận tiền hộ không còn đứng ngoài vụ việc.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: Fanpage, hội nhóm giả mạo doanh nghiệp dựng lòng tin tuyển dụng',
+        bullets: [
+          'Theo Công an tỉnh Vĩnh Long, thủ đoạn phổ biến là đối tượng lập tài khoản mạng xã hội, hội nhóm tuyển dụng, Fanpage giả mạo doanh nghiệp, cửa hàng, trung tâm giới thiệu việc làm hoặc sử dụng danh nghĩa nhà tuyển dụng để đăng thông tin tuyển nhân viên.',
+          'Nội dung tuyển dụng thường được trình bày chuyên nghiệp, kèm hình ảnh văn phòng, giấy phép kinh doanh, thông tin doanh nghiệp hoặc những lời nhận xét tích cực nhằm tạo lòng tin.',
+          'Khi có người liên hệ, đối tượng nhanh chóng tiếp cận, tư vấn và hứa hẹn mức thu nhập cao, thời gian làm việc linh hoạt, không cần trình độ chuyên môn hay kinh nghiệm.',
+          'Sau khi tạo được sự tin tưởng, đối tượng đưa ra yêu cầu bất thường như nộp phí hồ sơ, phí giữ chỗ, phí đồng phục, phí đào tạo hoặc tiền bảo đảm để được nhận việc.',
+          'Một số trường hợp yêu cầu người tìm việc thực hiện nhiệm vụ trực tuyến như đặt mua sản phẩm, tăng tương tác, đánh giá đơn hàng, bình chọn hoặc hoàn thành giao dịch để nhận hoa hồng; ban đầu nạn nhân có thể được hoàn trả một khoản tiền nhỏ tạo niềm tin, sau đó nhiệm vụ có giá trị lớn hơn, yêu cầu nạp thêm tiền với lý do nâng cấp nhiệm vụ, xác minh tài khoản, hoàn thành chỉ tiêu hoặc mở khóa khoản tiền đã tích lũy, rồi trì hoãn hoàn trả và chiếm đoạt toàn bộ số tiền khi người tham gia không còn khả năng chuyển tiền.',
+          'Cảnh báo không công bố số vụ việc, số nạn nhân hay số tiền thiệt hại cụ thể. Đây là khuyến cáo phòng ngừa theo phương thức, thủ đoạn đã ghi nhận, không phải thông báo kết quả điều tra một vụ án cụ thể.',
+        ],
+      },
+      {
+        heading: 'Thủ đoạn nguy hiểm hơn trong cảnh báo: cho thuê tài khoản, đưa Căn cước, OTP, nhận tiền chuyển tiếp',
+        bullets: [
+          'Theo cơ quan công an, nguy hiểm hơn cả việc bị chiếm đoạt tiền, một số đối tượng lợi dụng tuyển dụng trực tuyến để dụ dỗ người dân tham gia những hoạt động có dấu hiệu vi phạm pháp luật: mời gọi làm việc lương cao, không cần trình độ, sau đó yêu cầu cho thuê, cho mượn hoặc mua bán tài khoản ngân hàng, tài khoản mạng xã hội, cung cấp thông tin Căn cước, thông tin định danh, mã xác thực hoặc nhận tiền rồi chuyển tiếp đến những tài khoản khác.',
+          'Thực chất, đây có thể là phương thức đối tượng sử dụng để che giấu dòng tiền, phục vụ hoạt động lừa đảo và các hành vi vi phạm pháp luật khác. Người tham gia dù chỉ nghĩ đơn giản là làm thêm để nhận tiền công vẫn có nguy cơ bị lợi dụng, liên quan đến các vụ việc có tính chất phức tạp.',
+          'Cảnh báo còn nêu chiêu trò tuyển dụng việc làm ở nước ngoài hứa thu nhập cao, bao ăn ở, chi phí thấp hoặc không mất phí; sau khi tạo lòng tin, đối tượng yêu cầu chuyển tiền làm thủ tục, đặt cọc, mua vé hoặc cung cấp giấy tờ cá nhân, một số trường hợp có nguy cơ bị đưa ra nước ngoài trái phép, bóc lột sức lao động hoặc cưỡng ép tham gia lừa đảo trên không gian mạng.',
+          'Khuyến cáo chính thức: xác minh đầy đủ tên doanh nghiệp, địa chỉ hoạt động, mã số doanh nghiệp, người đại diện và thông tin liên hệ trước khi ứng tuyển; ưu tiên đơn vị, tổ chức giới thiệu việc làm có địa chỉ và hoạt động hợp pháp.',
+          'Tuyệt đối không chuyển tiền cho nhà tuyển dụng dưới bất kỳ hình thức nào khi chưa xác minh rõ tính hợp pháp; không tham gia nhiệm vụ trực tuyến yêu cầu nạp tiền nhận hoa hồng; không cho thuê, cho mượn, mua bán tài khoản ngân hàng, tài khoản mạng xã hội; không cung cấp giấy tờ tùy thân, thông tin định danh, mật khẩu, mã OTP cho người không rõ ràng trên không gian mạng; đặc biệt không nhận tiền từ người không quen biết vào tài khoản cá nhân rồi chuyển tiếp theo yêu cầu để hưởng tiền công.',
+          'Với lời mời làm việc ở nước ngoài: tìm hiểu kỹ đơn vị tuyển dụng, doanh nghiệp dịch vụ và điều kiện hợp đồng, không tự ý chuyển tiền hoặc giao giấy tờ cá nhân cho môi giới không rõ lai lịch. Khi phát hiện tuyển dụng có dấu hiệu giả mạo, lừa đảo hoặc bị đe dọa, ép buộc tham gia hoạt động trái pháp luật, lưu giữ chứng cứ, ngừng giao dịch và thông báo ngay cho cơ quan công an.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: cho thuê tài khoản là đưa tên mình đứng đầu dòng tiền của người khác',
+        paragraphs: [
+          'Crisis Shield phân tích: ba lớp của bẫy tuyển dụng này gây hại theo ba cách khác nhau, và lớp cuối khác hẳn hai lớp đầu. Nộp phí hồ sơ, phí giữ chỗ là mất một khoản tiền xác định. Nạp tiền làm nhiệm vụ là mất tiền theo cơ chế leo thang quen thuộc: khoản hoàn nhỏ ban đầu tạo niềm tin, rồi mỗi nhiệm vụ sau lớn hơn nhiệm vụ trước, kèm lý do nâng cấp, xác minh, mở khóa tiền đã tích lũy để người tham gia tự nạp tiếp thay vì dừng lại. Nhưng cho thuê tài khoản ngân hàng, tài khoản mạng xã hội, đưa ảnh Căn cước, mã OTP hay nhận tiền rồi chuyển tiếp không chỉ là mất tiền: nó biến danh tính và tài khoản của chính người tìm việc thành công cụ trong chuỗi lừa đảo người khác. Khi nạn nhân của một vụ lừa đảo khác chuyển tiền vào tài khoản mang tên bạn, hoặc một Fanpage, tài khoản mạng xã hội mang thông tin của bạn bị dùng để đăng tin giả mạo, đầu mối đầu tiên cơ quan chức năng, ngân hàng và nền tảng nhìn thấy là tên của bạn, không phải đối tượng đứng sau đã trả tiền công cho bạn.',
+          'Đó là lý do lời hứa “chỉ cho mượn tài khoản, không làm gì sai, vẫn nhận tiền công” nguy hiểm hơn vẻ ngoài của nó. Người cho thuê thường không biết tiền đi qua tài khoản mình là tiền gì, của ai, và cũng không kiểm soát được tài khoản mạng xã hội, ảnh Căn cước, mã xác thực đã giao đi sẽ bị dùng vào việc gì: lập tài khoản giả mạo, xác minh danh tính cho tài khoản khác, hay tiếp tục dụ người tiếp theo. Cảnh báo của Công an tỉnh Vĩnh Long dùng đúng cụm từ cần nhớ: che giấu dòng tiền. Dòng tiền cần che giấu là dòng tiền không muốn lộ chủ thật, và người cho thuê tài khoản chính là lớp che đó. Crisis Shield không kết luận thay cơ quan điều tra về trách nhiệm pháp lý của từng trường hợp cụ thể — việc đó phụ thuộc vào việc người tham gia biết gì, làm gì và hưởng lợi ra sao — nhưng nói thẳng giới hạn này để người tìm việc hiểu: “em chỉ nhận tiền công, không biết gì” là câu phải giải trình sau khi sự việc xảy ra, không phải lá chắn ngăn sự việc xảy ra.',
+          'Dấu hiệu nhận diện nằm ở tổ hợp, không nằm ở từng chi tiết riêng lẻ. Ảnh văn phòng, giấy phép kinh doanh, nhận xét tích cực trên Fanpage, hội nhóm tuyển dụng đều có thể sao chép hoặc dàn dựng, giống hệt cách trang bán hàng giả dựng bình luận khen. Tổ hợp phải dừng lại là: thu nhập cao bất thường so với công việc đơn giản, không rõ bản chất; không cần trình độ, kinh nghiệm; và một yêu cầu chạm vào tiền hoặc danh tính của bạn trước khi có hợp đồng, địa chỉ, pháp nhân kiểm chứng được — nộp phí, nạp tiền nhiệm vụ, cho thuê tài khoản, đưa Căn cước, OTP, nhận tiền chuyển tiếp. Một nhà tuyển dụng thật trả lương cho bạn; nhà tuyển dụng giả mạo trong cảnh báo này làm ngược lại: tiền và danh tính chảy từ bạn sang họ trước, còn “công việc” chỉ là câu chuyện bọc bên ngoài.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm: trước khi ứng tuyển, khi bị yêu cầu cho thuê tài khoản và khi đã lỡ giao tài khoản, giấy tờ',
+        bullets: [
+          'Trước khi ứng tuyển qua Fanpage, hội nhóm, tài khoản mạng xã hội: xác minh tên doanh nghiệp, địa chỉ hoạt động, mã số doanh nghiệp, người đại diện và thông tin liên hệ qua kênh chính thức bạn tự tìm tới, không dùng số điện thoại, đường link do chính trang tuyển dụng nghi vấn cung cấp để tự xác minh trang đó.',
+          'Không chuyển bất kỳ khoản phí hồ sơ, giữ chỗ, đồng phục, đào tạo, bảo đảm nào khi chưa xác minh rõ tính hợp pháp của việc tuyển dụng; không nạp tiền làm nhiệm vụ đặt mua sản phẩm, tăng tương tác, đánh giá đơn hàng để nhận hoa hồng, kể cả khi nhiệm vụ đầu tiên đã được hoàn một khoản nhỏ.',
+          'Dừng ngay khi “công việc” yêu cầu cho thuê, cho mượn, mua bán tài khoản ngân hàng, tài khoản mạng xã hội, cung cấp ảnh Căn cước, thông tin định danh, mật khẩu, mã OTP, hoặc nhận tiền từ người lạ vào tài khoản cá nhân rồi chuyển tiếp để hưởng tiền công. Đây không còn là tuyển dụng, dù mức lương hứa hẹn cao đến đâu.',
+          'Với lời mời làm việc ở nước ngoài bao ăn ở, chi phí thấp, không mất phí: kiểm tra kỹ đơn vị tuyển dụng, doanh nghiệp dịch vụ, điều kiện hợp đồng; không chuyển tiền đặt cọc, làm thủ tục, mua vé và không giao giấy tờ cá nhân cho môi giới không rõ lai lịch.',
+          'Chủ doanh nghiệp, thương hiệu bị lập Fanpage, hội nhóm giả mạo tuyển dụng: công bố cố định kênh tuyển dụng chính thức và khẳng định rõ doanh nghiệp không thu phí hồ sơ, không yêu cầu ứng viên cho thuê tài khoản hay nạp tiền nhiệm vụ; lưu đường dẫn, ảnh chụp trang giả, tin nhắn dụ ứng viên và báo cáo giả mạo, lừa đảo trên nền tảng kèm bằng chứng, đồng thời kiểm tra quyền quản trị Fanpage, BM, bật xác thực hai yếu tố để trang thật không bị chiếm quyền dùng tiếp.',
+          'Nếu đã nộp phí, nạp tiền nhiệm vụ: dừng mọi khoản chuyển tiếp theo kể cả khi đối tượng nói cần nạp thêm để mở khóa tiền đã tích lũy; liên hệ ngân hàng ngay đề nghị hỗ trợ kiểm tra, ngăn chặn giao dịch nếu còn khả năng; lưu tin nhắn, đường link, thông tin tài khoản nhận tiền, chứng từ và trình báo cơ quan công an gần nhất.',
+          'Nếu đã cho thuê, cho mượn tài khoản, đưa ảnh Căn cước, mật khẩu, mã OTP hoặc đã nhận tiền chuyển tiếp: ngừng ngay, liên hệ ngân hàng đề nghị khóa, kiểm soát tài khoản liên quan, đổi mật khẩu Facebook, email, ngân hàng từ ứng dụng, website chính thức do bạn tự mở, đăng xuất phiên không nhận ra, bật xác thực hai yếu tố, kiểm tra email, số điện thoại khôi phục và danh sách quản trị Fanpage, BM nếu tài khoản giữ quyền quản trị; lưu giữ toàn bộ tin nhắn, thỏa thuận tiền công, lịch sử giao dịch và chủ động trình báo cơ quan công an để được hướng dẫn, thay vì chờ bị gọi tên trong vụ việc của người khác.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Cảnh báo của Công an tỉnh Vĩnh Long là khuyến cáo phòng ngừa về phương thức, thủ đoạn tuyển dụng việc nhẹ lương cao; trang nguồn không hiển thị ngày đăng trong bản đọc và không công bố số vụ, số nạn nhân hay số tiền thiệt hại, nên bài viết không bổ sung các con số đó và không khẳng định mọi tin tuyển dụng online, mọi công việc làm thêm dịp cuối năm đều là lừa đảo. Việc làm thật vẫn tồn tại; điểm phân biệt là pháp nhân kiểm chứng được, hợp đồng rõ ràng và việc nhà tuyển dụng không yêu cầu tiền, tài khoản, giấy tờ định danh của bạn trước khi bạn làm ra đồng lương đầu tiên.',
+          'Một giới hạn nữa cần nói thẳng: báo cáo Fanpage, hội nhóm tuyển dụng giả mạo trên Facebook hay nền tảng khác giúp nền tảng xem xét gỡ trang, nhưng không tự thu hồi được tiền đã nộp phí, nạp nhiệm vụ, và không tự xóa được lịch sử giao dịch đã đi qua tài khoản bạn cho thuê, cho mượn; việc ngăn chặn giao dịch, truy xét dòng tiền và xác định trách nhiệm thuộc về ngân hàng và cơ quan công an. Nếu tài khoản Facebook, Fanpage của bạn bị chiếm quyền, bị dùng để đăng tin tuyển dụng, bán hàng giả mạo, Crisis Shield kiểm tra miễn phí trước và chỉ xử lý qua kênh báo cáo, kháng nghị chính thức của nền tảng kèm bằng chứng; Crisis Shield không yêu cầu bạn đưa mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['lam-nhiem-vu-online-facebook-telegram-suyt-mat-150-trieu-ha-tinh', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'lua-ban-bm-facebook-260-trieu-khoi-to-hung-yen-mua-tai-khoan-quang-cao'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, bị giả mạo' },
+  },
+
+  {
+    slug: 'facebook-dinh-chi-180-ngay-ban-be-con-thay-trang-ca-nhan-bai-viet-khong',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-26T10:00:00+07:00',
+    title: 'Facebook bị đình chỉ 180 ngày: bạn bè còn thấy trang cá nhân, bài viết và ảnh của bạn không?',
+    description: 'Tài khoản Facebook bị đình chỉ 180 ngày thì người khác còn tìm thấy trang cá nhân, xem bài viết cũ, ảnh và bình luận không? Phân biệt đình chỉ, vô hiệu hóa và khóa tạm thời, cách kiểm tra từ tài khoản khác và việc nên làm trong lúc chờ kháng nghị.',
+    excerpt: 'Bị đình chỉ không đồng nghĩa trang cá nhân biến mất ngay với mọi người. Mức hiển thị phụ thuộc trạng thái tài khoản, cài đặt quyền riêng tư cũ và từng nội dung; đừng suy từ việc bạn không đăng nhập được.',
+    category: 'Khôi phục Facebook',
+    readTime: '6 phút',
+    image: '/article-images/facebook-dinh-chi-180-ngay-ban-be-con-thay-trang-ca-nhan-bai-viet-khong.svg',
+    keywords: ['facebook đình chỉ 180 ngày bạn bè còn thấy trang cá nhân không', 'tài khoản bị đình chỉ người khác có xem được bài viết không', 'facebook bị vô hiệu hóa bạn bè có tìm thấy không', 'kiểm tra trang cá nhân facebook bị đình chỉ từ tài khoản khác'],
+    tags: ['Đình chỉ 180 ngày', 'Facebook', 'Trang cá nhân', 'Kháng nghị'],
+    intro: [
+      'Khi Facebook báo tài khoản bị đình chỉ 180 ngày, câu hỏi nhiều người lo ngay sau hạn kháng nghị là: bạn bè, khách hàng còn thấy trang cá nhân, bài viết bán hàng, ảnh và bình luận cũ của mình không? Có người sợ khách tưởng mình chặn họ; có người ngược lại sợ nội dung cũ vẫn hiện trong khi mình không vào sửa, xóa hay trả lời được.',
+      'Không có một đáp án chung cho mọi tài khoản. "Bạn không đăng nhập được" và "người khác không thấy gì" là hai chuyện khác nhau. Bài này tách rõ ba trạng thái dễ nhầm — đình chỉ chờ kháng nghị, tài khoản bị vô hiệu hóa và khóa/xác minh tạm thời — cách tự kiểm tra bằng tài khoản khác mà không làm hỏng hồ sơ, và việc nên thông báo cho khách trong lúc chờ.',
+    ],
+    sections: [
+      {
+        heading: 'Ba trạng thái dễ nhầm và mức hiển thị thường gặp',
+        bullets: [
+          'Đình chỉ chờ kháng nghị (màn hình đếm 180 ngày): bạn bị chặn đăng nhập, đăng bài và tương tác. Trang cá nhân có thể vẫn còn trong danh sách bạn bè, tin nhắn cũ vẫn nằm trong hộp thư của người kia, nhưng bài viết, ảnh và khả năng tìm kiếm thường bị hạn chế mạnh hoặc không mở được tùy trường hợp. Đừng kết luận chỉ từ một lần tìm kiếm.',
+          'Tài khoản bị vô hiệu hóa sau khi kháng nghị bị từ chối hoặc quá hạn: trang cá nhân thường không còn hiển thị như một tài khoản đang hoạt động, người khác khó tìm thấy, nhưng tin nhắn, bình luận, bài được gắn thẻ và nội dung người khác đăng về bạn không tự biến mất theo.',
+          'Khóa xác minh tạm thời (checkpoint 956/282, yêu cầu xác minh danh tính): đây chưa phải đình chỉ 180 ngày. Sau khi xác minh đạt, tài khoản thường trở lại; trong lúc khóa, hiển thị cũng có thể bị hạn chế. Nhầm hai trạng thái này khiến nhiều người kháng nghị sai cửa.',
+          'Fanpage, nhóm và tài khoản quảng cáo là đối tượng riêng: trang cá nhân bị đình chỉ không tự xóa Fanpage bạn quản trị, nhưng nếu bạn là quản trị viên duy nhất thì Fanpage mất người điều hành. Bài viết trên Fanpage vẫn có thể hiện với khách trong khi bạn không trả lời được.',
+        ],
+      },
+      {
+        heading: 'Cách kiểm tra đúng từ bên ngoài, không làm hỏng hồ sơ',
+        bullets: [
+          'Nhờ một người bạn đáng tin cậy (không dùng tài khoản giả mạo danh bạn) tìm tên bạn, mở từ danh sách bạn bè và từ một bài viết/bình luận cũ, chụp lại kết quả kèm ngày giờ. Kiểm tra cả ba đường: tìm kiếm, danh sách bạn bè, link trực tiếp tới trang cá nhân nếu còn lưu.',
+          'Kiểm tra riêng Fanpage, nhóm bán hàng và bài viết được gắn thẻ: khách còn thấy giá, số điện thoại, bài ghim cũ không; có ai khác còn quyền quản trị để ghim thông báo tạm thời không.',
+          'Ghi lại những gì còn hiện mà gây rủi ro: số điện thoại, địa chỉ, ảnh giấy tờ, thông tin ngân hàng trong bài cũ. Đây là danh sách xử lý ngay khi lấy lại được tài khoản, hoặc báo cáo quyền riêng tư nếu nội dung bị người khác đăng lại.',
+          'Không tạo tài khoản mới mạo danh chính mình để "kiểm tra" rồi kết bạn, nhắn tin cho toàn bộ khách: tài khoản mới dễ bị khóa tiếp, khách dễ nhầm với giả mạo, và việc này không giúp hồ sơ kháng nghị gốc.',
+        ],
+      },
+      {
+        heading: 'Việc nên làm trong lúc chờ kháng nghị 180 ngày',
+        bullets: [
+          'Ưu tiên kháng nghị đúng cửa trước: giấy tờ khớp tên, ngày sinh trên tài khoản, ảnh rõ bốn góc, video selfie theo hướng dẫn trên màn hình nếu được yêu cầu. Hạn 180 ngày là hạn gửi kháng nghị, không phải thời gian chờ tự mở.',
+          'Nếu bán hàng: thông báo qua kênh khách đã biết (số điện thoại, Zalo, Fanpage còn quản trị viên khác) rằng tài khoản đang bị đình chỉ, đang kháng nghị qua kênh chính thức, và cảnh báo khách không chuyển tiền cho tài khoản mới lạ tự xưng là bạn. Kẻ giả mạo thường xuất hiện đúng lúc này.',
+          'Chuẩn bị danh sách quyền cần khôi phục sau khi mở: quản trị Fanpage, BM, tài khoản quảng cáo, nhóm. Kiểm tra ai còn quyền, bổ sung quản trị viên dự phòng đáng tin cậy cho Fanpage/nhóm khi có thể, để một tài khoản bị khóa không kéo theo toàn bộ kênh bán hàng.',
+          'Lưu bằng chứng trạng thái: ảnh chụp màn hình đình chỉ có ngày, email thông báo của Meta, kết quả kiểm tra hiển thị từ tài khoản bạn bè. Hồ sơ này dùng khi kháng nghị bị từ chối hoặc cần đối chiếu về sau.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội và giới hạn thật',
+        bullets: [
+          'Nghe lời "chờ hết 180 ngày tự mở": hết hạn mà chưa kháng nghị đạt, tài khoản có thể bị vô hiệu hóa vĩnh viễn. Đây là lỗi mất cơ hội phổ biến nhất của cụm 180 ngày.',
+          'Gửi giấy tờ của người khác, giấy tờ đã sửa ảnh, hoặc video selfie quay lại màn hình: hồ sơ bị từ chối và mỗi lần từ chối làm vòng sau khó hơn.',
+          'Đưa mật khẩu, mã xác thực cho người hứa "mở khóa hiển thị lại trong vài giờ": không kênh chính thức nào cần mật khẩu của bạn qua tin nhắn.',
+          'Giới hạn thật: Crisis Shield không quyết định được Meta hiển thị hay ẩn trang cá nhân trong thời gian đình chỉ, và không hứa kháng nghị nào cũng đạt. Việc làm được là kiểm tra đúng trạng thái, chuẩn bị hồ sơ giấy tờ khớp và đi đúng cửa kháng nghị chính thức; giá khôi phục tài khoản báo riêng qua tin nhắn sau khi kiểm tra ca, không công khai một giá chung cho mọi trường hợp.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Bạn bè còn nhắn tin cho tôi được không? Tin nhắn cũ vẫn nằm trong hộp thư của họ; bạn có trả lời được hay không phụ thuộc trạng thái đình chỉ và việc Messenger còn dùng được. Đừng hứa với khách qua kênh bạn không kiểm soát được.',
+          'Bài viết cũ bị người khác chụp màn hình đăng lại thì sao? Đó là nội dung của người đăng lại, xử lý bằng báo cáo quyền riêng tư, thông tin sai lệch trên từng bài đăng lại, tách khỏi hồ sơ kháng nghị tài khoản.',
+          'Tôi nên tạo tài khoản mới để bán hàng tiếp không? Nếu tạo, dùng đúng danh tính thật của bạn, thông báo rõ kênh chính thức và không dùng để lách quyết định đình chỉ; tài khoản mới lập để né tránh có thể bị khóa tiếp. Ưu tiên vẫn là kháng nghị tài khoản gốc giữ bạn bè, khách hàng và quyền quản trị.',
+        ],
+      },
+    ],
+    related: ['khoi-phuc-tai-khoan-facebook-bi-khoa', 'facebook-dinh-chi-180-ngay-du-lieu-anh-tin-nhan-co-mat-khong', 'facebook-dinh-chi-180-ngay-messenger-con-dung-duoc-khong', 'dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao'],
+    serviceLink: { href: '/services/facebook-dinh-chi-180-ngay', label: 'Xem dịch vụ hỗ trợ Facebook bị đình chỉ 180 ngày' },
+  },
+  {
+    slug: 'go-livestream-boc-phot-facebook-tiktok-video-phat-lai',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-26T09:56:00+07:00',
+    title: 'Gỡ livestream bóc phốt trên Facebook, TikTok: buổi live đã kết thúc nhưng video phát lại vẫn còn thì xử lý thế nào?',
+    description: 'Bị livestream bóc phốt sai sự thật, lộ số điện thoại, hình ảnh riêng tư trên Facebook, TikTok: cách giữ bằng chứng khi live đang chạy và sau khi thành video phát lại, báo cáo đúng hạng mục, xử lý bản cắt đăng lại và giá dịch vụ công khai.',
+    excerpt: 'Livestream có hai đời sống: lúc đang phát và video phát lại sau đó. Gỡ được bản phát lại chưa đủ nếu đoạn cắt đã bị tải xuống đăng lại nơi khác; phải xử lý cả ba lớp cùng lúc.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/article-images/go-livestream-boc-phot-facebook-tiktok-video-phat-lai.svg',
+    keywords: ['gỡ livestream bóc phốt facebook', 'xóa video phát lại livestream tiktok bóc phốt', 'bị livestream vu khống lộ số điện thoại báo cáo thế nào', 'gỡ đoạn cắt livestream đăng lại'],
+    tags: ['Gỡ bài', 'Livestream', 'Facebook', 'TikTok', 'Bóc phốt'],
+    intro: [
+      'Livestream bóc phốt gây thiệt hại khác bài viết ở tốc độ và cảm xúc: người phát nói trực tiếp, đọc tên, số điện thoại, địa chỉ, chiếu ảnh chụp màn hình, khán giả bình luận dồn dập và nhiều người quay lại màn hình ngay trong lúc phát. Khi buổi live kết thúc, nó thường trở thành video phát lại nằm trên trang cá nhân, Fanpage hoặc kênh TikTok, tiếp tục được chia sẻ như một video bình thường.',
+      'Vì vậy xử lý livestream phải tính ba lớp: buổi live đang chạy, video phát lại chính thức và các đoạn cắt do người xem tải xuống đăng lại. Bài này hướng dẫn giữ bằng chứng cho từng lớp, báo cáo đúng hạng mục trên Facebook và TikTok, và giới hạn thật: nội dung phản ánh trải nghiệm thật, không sai lệch, không lộ thông tin cá nhân thì không gỡ được chỉ vì nó gây khó chịu.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: giữ bằng chứng ngay, kể cả khi live đang chạy',
+        bullets: [
+          'Quay màn hình đoạn có nội dung sai sự thật, lộ thông tin cá nhân: thấy rõ tên tài khoản phát, thời gian, lời nói hoặc chữ trên màn hình. Ghi lại phút thứ mấy trong buổi live xuất hiện từng nội dung vi phạm; hồ sơ có mốc thời gian cụ thể được xét nhanh và đúng hơn báo cáo chung chung.',
+          'Lưu link buổi live, link video phát lại sau khi kết thúc, tên tài khoản, Fanpage, kênh TikTok và số người xem, lượt chia sẻ nếu hiện. Chụp cả phần mô tả, bình luận ghim vì số điện thoại, địa chỉ thường bị ghim ở đó.',
+          'Lưu bằng chứng đối chứng: hóa đơn, hợp đồng, tin nhắn gốc chứng minh câu nói trong live sai ở điểm nào. Với thông tin cá nhân bị đọc lên, ghi rõ đó là số điện thoại, địa chỉ, CCCD hay hình ảnh riêng tư của ai.',
+          'Tìm các đoạn cắt đăng lại: tìm theo tên bạn, tên cửa hàng, cụm từ đặc trưng trong buổi live trên Facebook, TikTok, YouTube và Google. Mỗi đoạn cắt là một link gỡ riêng; lập danh sách ngay từ đầu thay vì xử lý lẻ tẻ.',
+          'Không vào live đôi co, không huy động người quen vào bình luận chửi lại: tương tác đó đẩy buổi live tới thêm người xem và tạo thêm đoạn cắt. Việc của bạn là bằng chứng và hồ sơ, không phải thắng thua trong khung bình luận.',
+        ],
+      },
+      {
+        heading: 'Bước 2: báo cáo đúng hạng mục trên từng nền tảng',
+        bullets: [
+          'Facebook: mở video phát lại, chọn báo cáo video, chọn hạng mục khớp nhất — quấy rối, xâm phạm quyền riêng tư nếu lộ thông tin cá nhân, thông tin sai lệch nếu vu khống có đối chứng, hình ảnh riêng tư không đồng thuận nếu có. Mô tả ngắn gọn kèm mốc thời gian: "phút 12:30 đọc số điện thoại..., phút 18:05 nói... sai vì bằng chứng kèm theo".',
+          'TikTok: báo cáo video phát lại hoặc đoạn cắt theo hạng mục quấy rối, thông tin cá nhân, thông tin sai lệch tương ứng; nếu live còn đang chạy, báo cáo ngay trong buổi live để nền tảng can thiệp sớm, đồng thời vẫn lưu bằng chứng cho bản phát lại.',
+          'YouTube (nếu đoạn cắt đăng lại ở đó): báo cáo theo chính sách quấy rối, quyền riêng tư; lộ số điện thoại, địa chỉ, giấy tờ là căn cứ rõ. Video dùng hình ảnh, giọng nói của bạn sai sự thật cần đối chứng cụ thể từng đoạn.',
+          'Bị từ chối vòng đầu: đọc lý do, bổ sung đúng điểm thiếu — thường là bằng chứng đối chứng hoặc chứng minh bạn là người bị nêu — rồi kháng nghị. Không gửi lại nguyên văn nhiều lần, không báo cáo sai hạng mục hàng loạt.',
+          'Song song: nếu nội dung đe dọa, tống tiền, kêu gọi đến nhà, cửa hàng quấy rối, lưu bằng chứng và trình báo cơ quan công an. Báo cáo nền tảng gỡ video; xử lý người phát tán thuộc cơ quan chức năng.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội gỡ livestream',
+        bullets: [
+          'Chờ live kết thúc mới bắt đầu lưu bằng chứng: người phát có thể xóa bản phát lại, sửa mô tả, gỡ bình luận ghim, làm mất mốc thời gian và nội dung gốc để đối chiếu.',
+          'Chỉ gỡ video phát lại mà bỏ đoạn cắt: người tìm tên bạn thường thấy đoạn cắt ngắn, giật tít trên TikTok, Facebook trước cả bản gốc.',
+          'Báo cáo "bóc phốt tôi" mà không chỉ ra câu nào sai, bằng chứng thật là gì: nền tảng xếp vào tranh chấp, ý kiến cá nhân và từ chối.',
+          'Trả tiền, đưa mật khẩu cho dịch vụ hứa "sập live trong vài phút" bằng báo cáo spam, tài khoản ảo: live có thể bị gián đoạn tạm thời rồi phát lại, hồ sơ chính thức của bạn yếu đi và tài khoản của bạn có rủi ro bị khóa.',
+          'Tự đăng video đáp trả nêu thông tin cá nhân của người kia: bạn chuyển từ người bị hại thành người vi phạm, bị báo cáo ngược.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Nền tảng chỉ gỡ nội dung vi phạm chính sách: vu khống có bằng chứng đối chứng, lộ thông tin cá nhân, hình ảnh không đồng thuận, quấy rối, đe dọa. Livestream phản ánh trải nghiệm thật, ý kiến cá nhân, phê bình dịch vụ không kèm thông tin sai lệch thì không gỡ được bằng đường báo cáo. Gỡ video cũng không xóa được bản quay trong máy người xem; cách bền là xử lý bản phát lại, đoạn cắt công khai và kết quả tìm kiếm, theo dõi tái đăng thời gian đầu.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ gỡ livestream, video bóc phốt của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Gửi link live, video phát lại, đoạn cắt và bằng chứng đối chứng qua Zalo 0877852153, Crisis Shield xác nhận gỡ được bằng cửa nào, thời gian dự kiến và giá trước khi bạn quyết định. Không cần gửi mật khẩu hay mã xác thực.',
+          'Gỡ một video, livestream phát lại Facebook hoặc TikTok: 1.990.000–2.990.000đ; YouTube: 2.490.000–3.490.000đ; gỡ kết quả tìm kiếm Google chứa thông tin cá nhân: 1.490.000đ/link. Ca khẩn, căn cứ rõ như lộ số điện thoại, CCCD, ảnh riêng tư thường xử lý trong 30 phút đến vài giờ; ca vu khống cần đối chứng, kháng nghị mất vài ngày.',
+          'Điều kiện: cọc 50% khi nhận ca, phần còn lại chỉ thu khi nội dung đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Crisis Shield chỉ đi đường báo cáo, khiếu nại chính thức, không hack tài khoản người phát, không báo cáo spam hàng loạt.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Live đã bị xóa nhưng đoạn cắt vẫn còn thì sao? Xử lý từng đoạn cắt như video độc lập, kèm bằng chứng gốc bạn đã lưu; đây là lý do phải quay màn hình ngay khi live đang chạy.',
+          'Người phát dùng tài khoản ảo, không biết là ai thì gỡ được không? Gỡ nội dung không cần biết danh tính người đăng; xác định người phát tán để xử lý pháp lý là việc của cơ quan công an.',
+          'Bao lâu gỡ được? Căn cứ rõ thường 30 phút đến vài giờ; ca cần đối chứng, kháng nghị vài ngày. Thời gian cuối cùng do nền tảng quyết định, cam kết của Crisis Shield là hoàn cọc 100% nếu không gỡ được trong 30 ngày.',
+        ],
+      },
+    ],
+    related: ['go-bai-boc-phot-sai-su-that-facebook', 'go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep', 'bi-boc-phot-xuyen-tac-giu-bang-chung', 'go-bai-dang-lai-chup-man-hinh-lan-truyen-nhieu-noi-facebook-tiktok'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ livestream, video bóc phốt' },
+  },
+  {
+    slug: 'go-bai-dang-lai-chup-man-hinh-lan-truyen-nhieu-noi-facebook-tiktok',
+    kind: 'huong-dan',
+    publishedAt: '2026-12-26T09:52:00+07:00',
+    title: 'Bài bóc phốt bị chụp màn hình đăng lại nhiều nơi: gỡ bài gốc rồi vẫn còn bản lan truyền thì làm thế nào?',
+    description: 'Bài bóc phốt sai sự thật bị chụp màn hình, đăng lại trên Facebook, TikTok, nhóm kín và lên Google: cách lập danh sách bản lan truyền, thứ tự ưu tiên gỡ, bằng chứng dùng chung và giá dịch vụ công khai.',
+    excerpt: 'Gỡ bài gốc không tự gỡ các bản chụp màn hình. Mỗi bản đăng lại là một nội dung độc lập trên nền tảng; xử lý theo danh sách ưu tiên sẽ nhanh và rẻ hơn đuổi theo từng link rời rạc.',
+    category: 'Bảo vệ danh tiếng',
+    readTime: '7 phút',
+    image: '/article-images/go-bai-dang-lai-chup-man-hinh-lan-truyen-nhieu-noi-facebook-tiktok.svg',
+    keywords: ['gỡ bài đăng lại chụp màn hình bóc phốt', 'bài bóc phốt lan truyền nhiều nơi gỡ thế nào', 'xóa ảnh chụp màn hình đăng lại facebook tiktok', 'gỡ kết quả google bài bóc phốt đăng lại'],
+    tags: ['Gỡ bài', 'Bóc phốt', 'Lan truyền', 'Facebook', 'TikTok'],
+    intro: [
+      'Tình huống quen thuộc: bài bóc phốt gốc đã gỡ, hoặc người đăng đã xóa, nhưng ảnh chụp màn hình của bài đó vẫn xuất hiện trong nhóm khác, trên TikTok, trang cá nhân người lạ và kết quả tìm kiếm Google khi gõ tên bạn hoặc tên cửa hàng. Khách hàng nhìn thấy bản lan truyền, không nhìn thấy bài gốc đã biến mất.',
+      'Nguyên tắc cần hiểu trước: mỗi bản đăng lại là một nội dung độc lập. Nền tảng không tự suy ra "bài gốc đã gỡ thì mọi bản chụp cũng phải gỡ"; từng link cần báo cáo riêng, nhưng dùng chung một bộ bằng chứng đối chứng. Bài này hướng dẫn lập danh sách, xếp thứ tự ưu tiên để không tốn tiền gỡ những bản không ai thấy trước những bản đang gây thiệt hại thật.',
+    ],
+    sections: [
+      {
+        heading: 'Bước 1: lập danh sách bản lan truyền trước khi báo cáo bất kỳ link nào',
+        bullets: [
+          'Tìm theo nhiều cụm: tên bạn, tên cửa hàng, số điện thoại, cụm từ đặc trưng trong bài gốc, trên Facebook, TikTok, YouTube và Google. Ghi từng link kèm nền tảng, tài khoản đăng, ngày đăng, lượt xem, chia sẻ, bình luận nếu hiện.',
+          'Phân loại từng bản: nguyên văn chụp màn hình, cắt một phần, đăng lại kèm bình luận thêm thắt, video đọc lại nội dung. Bản có thêm thông tin sai mới cần đối chứng riêng cho phần thêm đó.',
+          'Đánh dấu bản nào lộ thông tin cá nhân (số điện thoại, CCCD, địa chỉ, ảnh riêng tư): đây là căn cứ gỡ rõ nhất, xử lý trước. Bản chỉ là ý kiến, phản ánh trải nghiệm thật không sai lệch thì không thuộc diện gỡ.',
+          'Lưu ảnh chụp, quay màn hình từng bản kèm link trước khi báo cáo: người đăng có thể xóa hoặc sửa khi biết bị khiếu nại, và bạn cần bằng chứng cho kháng nghị, cho cơ quan công an nếu có đe dọa, tống tiền.',
+          'Chuẩn bị một bộ hồ sơ dùng chung: bằng chứng đối chứng từng câu sai, giấy tờ chứng minh bạn là người, doanh nghiệp bị nêu, quyết định gỡ bài gốc nếu đã có. Quyết định gỡ gốc là chi tiết hỗ trợ tốt nhưng không thay báo cáo từng bản.',
+        ],
+      },
+      {
+        heading: 'Bước 2: thứ tự ưu tiên gỡ để tiền và thời gian đi đúng chỗ',
+        bullets: [
+          'Ưu tiên 1: bản lộ thông tin cá nhân, hình ảnh riêng tư, đe dọa — căn cứ rõ, xử lý nhanh, thiệt hại trực tiếp.',
+          'Ưu tiên 2: bản đang có lượt xem, chia sẻ cao, nằm trong nhóm đông thành viên, kênh TikTok nhiều người theo dõi, hoặc xuất hiện trang đầu Google khi tìm tên bạn, tên cửa hàng — đây là bản khách hàng thật sự nhìn thấy.',
+          'Ưu tiên 3: bản ít tương tác, nhóm nhỏ, tài khoản ít người theo dõi. Vẫn gỡ nhưng sau; đừng để một link không ai thấy chiếm trước ngân sách của link đang lan.',
+          'Báo cáo từng link đúng hạng mục của nền tảng đó, mô tả ngắn gọn dẫn về cùng bộ đối chứng. Bị từ chối thì kháng nghị bằng điểm còn thiếu, không gửi lại nguyên văn.',
+          'Sau khi gỡ đợt đầu, theo dõi tái đăng 2–4 tuần: tìm lại theo cùng cụm từ khóa mỗi tuần, bản mới xuất hiện xử lý ngay bằng hồ sơ sẵn có. Lan truyền thường có đợt sóng thứ hai khi ai đó chụp lại bản cũ.',
+        ],
+      },
+      {
+        heading: 'Lỗi làm mất cơ hội và tốn tiền oan',
+        bullets: [
+          'Chỉ gỡ bài gốc rồi dừng: bản chụp màn hình mới là thứ khách thấy trên Google, TikTok.',
+          'Báo cáo hàng loạt sai hạng mục, thuê báo cáo spam: nền tảng xét nội dung theo chính sách, số lượng báo cáo sai không thay hồ sơ đối chứng và có thể làm tài khoản của bạn bị hạn chế.',
+          'Đôi co trong từng bài đăng lại, đe dọa người đăng: mỗi bình luận của bạn đẩy bài lên, tạo thêm ảnh chụp mới.',
+          'Đưa mật khẩu, mã xác thực cho dịch vụ hứa xóa mọi bản lan truyền trong vài giờ: không cửa chính thức nào cần mật khẩu của bạn.',
+          'Không lưu bằng chứng trước khi báo cáo: bản bị xóa mất dấu vết, nhưng người đăng tải lại bản khác và bạn không chứng minh được đây là cùng một vụ tái đăng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Không ai xóa được ảnh chụp màn hình trong máy cá nhân của người đã lưu, và không cam kết được 100% mọi bản lan truyền biến mất vĩnh viễn. Mục tiêu thực tế là gỡ các bản công khai gây thiệt hại, đưa kết quả tìm kiếm về trạng thái sạch và chặn đợt tái đăng. Nội dung đúng sự thật, phản ánh trải nghiệm thật, báo chí, đánh giá trung thực không thuộc diện gỡ; Crisis Shield chỉ nhận ca có căn cứ chính sách, pháp lý rõ ràng.',
+        ],
+      },
+      {
+        heading: 'Giá dịch vụ gỡ bài đăng lại, bản lan truyền của Crisis Shield',
+        paragraphs: [
+          'Kiểm tra và phân loại ca: miễn phí. Gửi danh sách link lan truyền qua Zalo 0877852153, Crisis Shield xếp ưu tiên, xác nhận link nào gỡ được, thời gian và giá trước khi bạn quyết định. Không cần gửi mật khẩu hay mã xác thực.',
+          'Gỡ một bài, video Facebook hoặc TikTok: 1.990.000–2.990.000đ; YouTube: 2.490.000–3.490.000đ; gỡ kết quả tìm kiếm Google: 1.490.000đ/link. Ca khẩn, căn cứ rõ thường xử lý trong 30 phút đến vài giờ; ca khó cần đối chứng, kháng nghị mất vài ngày. Nhiều bản trong cùng vụ sẽ được báo giá theo danh sách ưu tiên trước khi nhận ca.',
+          'Điều kiện: cọc 50% khi nhận ca, phần còn lại chỉ thu khi nội dung đã gỡ và bạn xác nhận. Không gỡ được trong 30 ngày: hoàn cọc 100%. Crisis Shield chỉ đi đường báo cáo, khiếu nại chính thức, không hack tài khoản người đăng, không báo cáo spam.',
+        ],
+      },
+      {
+        heading: 'Câu hỏi thường gặp',
+        bullets: [
+          'Bài gốc đã gỡ, vì sao bản chụp màn hình vẫn còn? Vì đó là nội dung do tài khoản khác đăng, nền tảng xét từng nội dung riêng. Hồ sơ đối chứng dùng chung giúp các báo cáo sau nhanh hơn.',
+          'Bản đăng lại trong nhóm kín, tôi không mở được link thì sao? Nhờ thành viên chụp, quay màn hình và lưu link bài; vẫn báo cáo được với Meta kèm bằng chứng, như hướng dẫn gỡ bài trong nhóm kín của Crisis Shield.',
+          'Gỡ hết một lần có tái đăng nữa không? Có thể. Theo dõi tìm kiếm theo tên, số điện thoại trong vài tuần đầu và xử lý bản mới ngay bằng hồ sơ sẵn có là phần không thể bỏ.',
+        ],
+      },
+    ],
+    related: ['go-bai-boc-phot-sai-su-that-facebook', 'go-bai-boc-phot-trong-nhom-facebook-kin-nhom-rieng-tu', 'xoa-thong-tin-ca-nhan-khoi-ket-qua-tim-kiem-google-so-dien-thoai-cccd', 'go-livestream-boc-phot-facebook-tiktok-video-phat-lai'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết và bản lan truyền' },
+  },
+
+  {
     slug: 'fanpage-website-gia-mao-thuong-hieu-mua-sam-tet-binh-luan-ao-gia-shipper-vinh-long',
     kind: 'tin-tuc',
     publishedAt: '2026-12-26T06:05:00+07:00',
