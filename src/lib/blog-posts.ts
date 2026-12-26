@@ -35,6 +35,67 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'tai-lieu-on-thi-mien-phi-chiem-facebook-doi-mat-khau-van-bi-de-doa-anh-chinh-sua-da-nang',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-26T16:05:00+07:00',
+    sourceLabel: 'Tạp chí An ninh mạng Việt Nam, bài “Mượn danh chia sẻ đề thi miễn phí để đánh cắp tài khoản” đăng ngày 26/12/2026, dẫn cảnh báo của Công an tỉnh An Giang và vụ việc do Công an TP Đà Nẵng thông tin: học sinh tìm tài liệu ôn tập Địa lý lớp 12 qua link chia sẻ trên Facebook, đăng nhập vào website yêu cầu tài khoản Facebook nhưng không xem được tài liệu; hôm sau tài khoản có dấu hiệu bị đăng nhập trái phép, bị mạo danh nhắn tin vay tiền, và dù đã đổi mật khẩu vẫn tiếp tục nhận tin nhắn đe dọa, hình ảnh cá nhân bị thu thập, chỉnh sửa để gây sức ép',
+    sourceUrl: 'https://tapchianninhmang.vn/muon-danh-chia-se-de-thi-mien-phi-de-danh-cap-tai-khoan',
+    title: 'Tài liệu ôn thi miễn phí chiếm Facebook: học sinh ở Đà Nẵng đổi mật khẩu vẫn bị đe dọa bằng ảnh cá nhân chỉnh sửa — vì sao đổi mật khẩu chưa đủ?',
+    description: 'Ngày 26/12/2026, Tạp chí An ninh mạng Việt Nam đăng bài “Mượn danh chia sẻ đề thi miễn phí để đánh cắp tài khoản”, dẫn cảnh báo Công an tỉnh An Giang và vụ việc Công an TP Đà Nẵng thông tin: học sinh tìm tài liệu Địa lý lớp 12 qua link trên Facebook, đăng nhập vào trang giả mạo nhưng không xem được tài liệu; hôm sau tài khoản bị đăng nhập trái phép, mạo danh vay tiền, và dù đã đổi mật khẩu vẫn bị đe dọa bằng hình ảnh cá nhân đã thu thập, chỉnh sửa. Bài viết còn cảnh báo tệp Word, Excel, PDF ngụy trang tài liệu có thể chứa mã độc. Crisis Shield phân tích vì sao đổi mật khẩu chưa cắt hết rủi ro và thứ tự xử lý khi bị đe dọa.',
+    excerpt: 'Đổi mật khẩu khóa được cánh cửa đăng nhập, nhưng không lấy lại được ảnh, tin nhắn và thông tin đối tượng đã kịp thu thập. Vụ việc ở Đà Nẵng cho thấy phần đe dọa có thể tiếp tục sau khi tài khoản đã đổi mật khẩu — và đó là lúc bằng chứng, trình báo quan trọng hơn việc trả lời tin nhắn.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/tai-lieu-on-thi-mien-phi-chiem-facebook-doi-mat-khau-van-bi-de-doa-anh-chinh-sua-da-nang.svg',
+    keywords: ['tài liệu ôn thi miễn phí chiếm facebook đà nẵng', 'đổi mật khẩu vẫn bị đe dọa ảnh cá nhân chỉnh sửa', 'link đề thi miễn phí đánh cắp tài khoản học sinh', 'tệp word pdf tài liệu chứa mã độc', 'bị đe dọa phát tán ảnh sau khi bị hack facebook'],
+    tags: ['Bị hack', 'Lừa đảo', 'Giả mạo thương hiệu', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 26/12/2026, Tạp chí An ninh mạng Việt Nam đăng bài “Mượn danh chia sẻ đề thi miễn phí để đánh cắp tài khoản”, tổng hợp cảnh báo của Công an tỉnh An Giang về thủ đoạn mượn danh chia sẻ đề thi, tài liệu học tập miễn phí và một vụ việc cụ thể do Công an TP Đà Nẵng thông tin. Crisis Shield đã có bài riêng về cảnh báo của Công an tỉnh An Giang ngày 14/12/2026; bài viết này tập trung vào phần mới trong thông tin ngày 26/12: diễn biến sau khi tài khoản bị chiếm, khi nạn nhân đã đổi mật khẩu nhưng vẫn tiếp tục bị đe dọa, cùng cảnh báo về tệp tài liệu chứa mã độc.',
+      'Theo vụ việc được thông tin, trong quá trình tìm tài liệu ôn tập môn Địa lý lớp 12, học sinh A.T. truy cập đường link được chia sẻ trên Facebook. Website yêu cầu đăng nhập tài khoản Facebook nhưng sau khi thực hiện, A.T. vẫn không thể xem tài liệu. Ngày hôm sau, tài khoản xuất hiện dấu hiệu bị đăng nhập trái phép, đối tượng mạo danh nạn nhân nhắn tin cho bạn bè, người thân để lừa vay tiền. Đáng chú ý, dù đã thay đổi mật khẩu, A.T. vẫn tiếp tục nhận tin nhắn đe dọa; đối tượng còn sử dụng hình ảnh cá nhân thu thập được để chỉnh sửa, gây sức ép, ảnh hưởng tâm lý và danh dự. Bài viết dưới đây ghi lại đúng thông tin đã công bố, rồi tách riêng phân tích của Crisis Shield.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố ngày 26/12/2026: từ link tài liệu tới đe dọa sau khi đổi mật khẩu',
+        bullets: [
+          'Theo Công an tỉnh An Giang được Tạp chí An ninh mạng Việt Nam dẫn lại, đối tượng đăng nội dung như “Tải trọn bộ đề thi miễn phí”, “Đề cương ôn tập mới nhất”, “Tài liệu học tập miễn phí” trên hội, nhóm học tập Facebook, Zalo và nhiều nền tảng khác, dùng tên gọi, hình ảnh tương tự trang chia sẻ học liệu uy tín để tạo lòng tin.',
+          'Khi nhấn vào đường link, người dùng bị chuyển tới website giả mạo có giao diện gần giống Facebook, yêu cầu đăng nhập để xem hoặc tải tài liệu. Qua đó đối tượng thu thập tên đăng nhập, mật khẩu và mã xác thực OTP để chiếm quyền kiểm soát tài khoản.',
+          'Vụ việc ở Đà Nẵng: học sinh A.T. tìm tài liệu Địa lý lớp 12, vào link chia sẻ trên Facebook, đăng nhập nhưng không xem được tài liệu; hôm sau tài khoản có dấu hiệu bị đăng nhập trái phép và bị mạo danh nhắn tin vay tiền bạn bè, người thân.',
+          'Dù đã thay đổi mật khẩu, nạn nhân vẫn tiếp tục nhận tin nhắn đe dọa; hình ảnh cá nhân thu thập được bị chỉnh sửa để gây sức ép. Bài báo không công bố số tiền bị đòi, kết quả xử lý vụ việc hay danh tính đối tượng, và Crisis Shield không bổ sung các chi tiết đó.',
+          'Ngoài trang đăng nhập giả mạo, bài viết cảnh báo đối tượng còn phát tán mã độc qua tệp ngụy trang tài liệu Word, Excel, PDF; mở tệp, cài phần mềm không rõ nguồn gốc hoặc cấp quyền truy cập bất thường có thể khiến thiết bị bị xâm nhập, dữ liệu cá nhân bị đánh cắp.',
+          'Khuyến cáo chính thức: cảnh giác website tên miền bất thường, link rút gọn không rõ nguồn gốc, trang yêu cầu đăng nhập mạng xã hội, email để xem tài liệu được giới thiệu là công khai; kiểm tra địa chỉ trên thanh trình duyệt, không đánh giá độ tin cậy chỉ qua hình ảnh, logo, giao diện; ưu tiên tài liệu từ giáo viên, nhà trường, thư viện điện tử, nền tảng giáo dục uy tín; không cung cấp mật khẩu, mã OTP qua link lạ, không cài phần mềm không rõ nguồn gốc để tải tài liệu; bật xác thực hai yếu tố, dùng mật khẩu riêng cho từng tài khoản, kiểm tra lịch sử đăng nhập và thiết bị đang truy cập.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: đổi mật khẩu khóa cửa mới, không xóa được thứ đã bị lấy đi',
+        paragraphs: [
+          'Crisis Shield phân tích: chi tiết “đã đổi mật khẩu vẫn bị đe dọa” là điểm quan trọng nhất của vụ việc, vì nó phá vỡ suy nghĩ phổ biến rằng xử lý tài khoản bị hack chỉ là đổi mật khẩu. Đổi mật khẩu, đăng xuất phiên lạ và bật xác thực hai yếu tố là việc phải làm ngay để cắt quyền truy cập tiếp theo. Nhưng trong khoảng thời gian đối tượng đã vào được tài khoản, họ có thể đã xem, tải xuống ảnh cá nhân, tin nhắn, danh sách bạn bè và thông tin riêng tư. Những thứ đã bị sao chép ra ngoài không tự biến mất khi mật khẩu thay đổi. Vì vậy nạn nhân có thể đồng thời ở hai trạng thái: tài khoản đã an toàn hơn, nhưng phần đe dọa bằng ảnh chỉnh sửa, thông tin đã thu thập vẫn tiếp diễn. Hai trạng thái này cần hai cách xử lý khác nhau, và trộn lẫn chúng khiến nhiều người hoặc hoảng loạn chuyển tiền, hoặc chủ quan bỏ qua tin đe dọa vì nghĩ đổi mật khẩu là xong.',
+          'Lớp thứ hai là tệp tài liệu chứa mã độc. Trang đăng nhập giả mạo lấy mật khẩu, mã OTP tại thời điểm bạn nhập; tệp Word, Excel, PDF ngụy trang và phần mềm không rõ nguồn gốc tấn công thiết bị, có thể mở đường lấy dữ liệu sau đó. Người dùng vì vậy phải kiểm tra cả hai cửa: trang đích có đòi đăng nhập Facebook, email, mã OTP không, và tệp tải về có đòi cài thêm phần mềm, cấp quyền bất thường không. Một tài liệu ôn thi thật không cần mật khẩu Facebook của bạn, không cần mã OTP và không cần bạn tắt cảnh báo bảo mật hay cấp quyền truy cập sâu vào thiết bị. Link được chia sẻ trong nhóm học tập quen thuộc cũng không bảo chứng điều gì, vì chính bài báo lưu ý tài khoản người quen có thể đã bị chiếm quyền và bị dùng để phát tán link độc hại.',
+          'Với học sinh, sinh viên, sức ép tâm lý là một phần của thủ đoạn: ảnh cá nhân bị chỉnh sửa, đe dọa danh dự khiến nạn nhân sợ gia đình, nhà trường biết chuyện và dễ làm theo yêu cầu trong im lặng. Crisis Shield nói thẳng: im lặng và chuyển tiền không làm bằng chứng trong tay đối tượng biến mất, mà thường mở thêm yêu cầu tiếp theo. Việc cần làm là giữ bằng chứng, nói với phụ huynh, thầy cô hoặc người lớn đáng tin cậy và trình báo cơ quan công an khi bị đe dọa, tống tiền, như khuyến cáo trong bài báo. Đây không phải lỗi đáng xấu hổ của người tìm tài liệu ôn thi; đây là hành vi chiếm tài khoản và đe dọa của đối tượng.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm: khi thấy link tài liệu, khi đã đăng nhập nhầm và khi đang bị đe dọa',
+        bullets: [
+          'Trước khi bấm: ưu tiên tài liệu từ giáo viên, nhà trường, thư viện điện tử, nền tảng giáo dục uy tín. Với link trong nhóm học tập, kiểm tra tên miền trên thanh trình duyệt; dừng ngay nếu trang đòi đăng nhập Facebook, email để xem tài liệu công khai, hoặc đòi mật khẩu, mã OTP. Không cài phần mềm không rõ nguồn gốc, không cấp quyền bất thường để mở tệp Word, Excel, PDF tải từ link lạ.',
+          'Nếu đã nhập mật khẩu, mã OTP: mở ứng dụng Facebook chính thức hoặc tự gõ địa chỉ chính thức trên thiết bị quen thuộc, đổi mật khẩu ngay, đăng xuất mọi phiên, thiết bị lạ, kiểm tra email, số điện thoại khôi phục có bị đổi không, bật xác thực hai yếu tố và dùng mật khẩu riêng cho Facebook, email, ngân hàng. Đổi cả mật khẩu email liên kết nếu đã dùng chung mật khẩu.',
+          'Báo ngay cho bạn bè, người thân qua kênh khác rằng tài khoản có thể bị mạo danh vay tiền, gửi link lạ; đồng thời rà soát tin nhắn đã gửi, bài đăng, ảnh và thông tin cá nhân trong tài khoản để biết đối tượng có thể đã tiếp cận những gì.',
+          'Nếu đã mở tệp tài liệu nghi chứa mã độc hoặc cài phần mềm lạ: ngắt kết nối mạng của thiết bị nếu thấy dấu hiệu bất thường, không đăng nhập ngân hàng trên thiết bị đó, quét bằng phần mềm bảo mật uy tín đã có sẵn, đổi mật khẩu các tài khoản quan trọng từ một thiết bị sạch khác và cân nhắc nhờ kỹ thuật viên, nhà trường hỗ trợ kiểm tra thiết bị.',
+          'Nếu đang bị đe dọa bằng ảnh cá nhân chỉnh sửa: không chuyển tiền, không gửi thêm ảnh, giấy tờ, mã OTP và không thương lượng một mình. Lưu toàn bộ tin nhắn đe dọa, tài khoản gửi, đường link, thời gian, ảnh bị chỉnh sửa nếu đối tượng gửi kèm; nói với phụ huynh, thầy cô và trình báo cơ quan công an gần nhất. Nếu ảnh nhạy cảm bị đăng, phát tán, báo cáo trên nền tảng theo hạng mục hình ảnh riêng tư không đồng thuận, quấy rối, đe dọa kèm bằng chứng, tách khỏi việc khôi phục tài khoản.',
+          'Phụ huynh, giáo viên: hướng dẫn học sinh nhận diện website giả mạo nhất là mùa ôn thi, tuyển sinh, nhập học; cảnh giác lời mời “đề thi thật”, “đáp án độc quyền”, “tài liệu nội bộ”. Khi con em báo bị chiếm tài khoản, bị đe dọa, ưu tiên giữ bằng chứng và trình báo thay vì trách mắng khiến nạn nhân giấu tiếp.',
+        ],
+      },
+      {
+        heading: 'Giới hạn thật cần biết trước',
+        paragraphs: [
+          'Bài báo ngày 26/12/2026 dẫn cảnh báo của Công an tỉnh An Giang và vụ việc do Công an TP Đà Nẵng thông tin; bài báo không công bố kết quả điều tra, số tiền thiệt hại hay việc đối tượng đã bị xử lý ra sao, nên bài viết này không khẳng định các điểm đó và không coi mọi link tài liệu học tập, mọi tệp Word, PDF chia sẻ trong nhóm học tập đều là lừa đảo. Điểm phân biệt là yêu cầu đăng nhập, mật khẩu, mã OTP, cài phần mềm lạ và cấp quyền bất thường.',
+          'Giới hạn nữa cần nói rõ: khôi phục, bảo vệ tài khoản Facebook xử lý được quyền truy cập và hỗ trợ báo cáo nội dung vi phạm trên nền tảng, nhưng không tự thu hồi được ảnh, dữ liệu đối tượng đã sao chép ra ngoài và không thay thế việc trình báo cơ quan công an khi bị đe dọa, tống tiền. Nếu tài khoản của bạn bị chiếm quyền, bị mạo danh vay tiền hoặc ảnh cá nhân bị chỉnh sửa, phát tán, Crisis Shield kiểm tra miễn phí trước và chỉ xử lý qua kênh chính thức của nền tảng kèm bằng chứng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, và giá khôi phục tài khoản báo riêng sau khi kiểm tra ca.',
+        ],
+      },
+    ],
+    related: ['canh-bao-link-de-thi-mien-phi-gia-mao-chiem-tai-khoan-facebook', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'tuyen-dung-viec-nhe-luong-cao-cho-thue-tai-khoan-mang-xa-hoi-ngan-hang-vinh-long',
     kind: 'tin-tuc',
     publishedAt: '2026-12-26T11:05:00+07:00',
