@@ -35,6 +35,85 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'ma-doc-file-lich-hop-thiep-moi-tai-lieu-cong-viec-tu-tai-khoan-dong-nghiep-bi-chiem-dai-phuoc',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-27T12:05:00+07:00',
+    sourceLabel: 'Trang thông tin điện tử xã Đại Phước, Đồng Nai (daiphuoc.dongnai.gov.vn), bài “Cảnh giác thủ đoạn phát tán mã độc qua file lịch họp, thiệp mời, tài liệu công việc” đăng ngày 14/12/2026, đưa cảnh báo của Công an xã Đại Phước: đối tượng chiếm quyền tài khoản Zalo, Facebook của một người trong cơ quan hoặc nhóm trò chuyện, dùng chính tài khoản đó gửi tệp đính kèm dạng “lịch họp online”, “danh sách khen thưởng cuối năm”, “thiệp mời sự kiện”; mã độc có thể đánh cắp dữ liệu nội bộ, chiếm quyền tài khoản ngân hàng và chiếm đoạt tiền; khuyến cáo không mở tệp không rõ nguồn gốc kể cả từ tài khoản người quen, liên hệ trực tiếp người gửi để xác minh, không cung cấp OTP, mật khẩu, ghi nhớ nguyên tắc “3 KHÔNG - 2 NHỚ”',
+    sourceUrl: 'http://daiphuoc.dongnai.gov.vn/vi/news/thong-tin-tuyen-truyen/canh-giac-thu-doan-phat-tan-ma-doc-qua-file-lich-hop-thiep-moi-tai-lieu-cong-viec-1962.html',
+    title: 'Mã độc giả file “lịch họp”, “thiệp mời”, “danh sách khen thưởng” gửi từ tài khoản đồng nghiệp bị chiếm: Công an xã Đại Phước cảnh báo — vì sao người gửi là người quen vẫn chưa đủ để mở tệp?',
+    description: 'Ngày 14/12/2026, Công an xã Đại Phước (Đồng Nai) cảnh báo thủ đoạn phát tán mã độc qua tệp giả dạng lịch họp online, danh sách khen thưởng cuối năm, thiệp mời sự kiện và tài liệu công việc. Điểm nguy hiểm nằm ở người gửi: đối tượng chiếm quyền tài khoản Zalo, Facebook của một người trong cơ quan hoặc nhóm trò chuyện rồi dùng chính tài khoản đó gửi tệp, lợi dụng tâm lý tin người quen và thói quen mở nhanh tài liệu. Mã độc có thể đánh cắp dữ liệu nội bộ, chiếm quyền tài khoản ngân hàng và chiếm đoạt tiền. Crisis Shield phân tích riêng vì sao “đúng tài khoản đồng nghiệp” không còn là bằng chứng an toàn, và quy trình xác minh hai kênh trước khi mở tệp trong nhóm làm việc, nhóm quản trị Fanpage.',
+    excerpt: 'Tệp đính kèm đến từ đúng tài khoản Zalo, Facebook của đồng nghiệp, trong đúng nhóm làm việc, với cái tên rất quen: lịch họp online, danh sách khen thưởng cuối năm, thiệp mời sự kiện. Theo cảnh báo của Công an xã Đại Phước ngày 14/12/2026, đó có thể là mã độc gửi đi từ một tài khoản đã bị chiếm quyền.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/ma-doc-file-lich-hop-thiep-moi-tai-lieu-cong-viec-tu-tai-khoan-dong-nghiep-bi-chiem-dai-phuoc.svg',
+    keywords: ['mã độc file lịch họp thiệp mời tài liệu công việc', 'tài khoản đồng nghiệp bị chiếm gửi file mã độc zalo facebook', 'công an đại phước cảnh báo mã độc danh sách khen thưởng cuối năm', 'không mở file đính kèm từ tài khoản người quen', '3 không 2 nhớ phòng lừa đảo mạng'],
+    tags: ['Bị hack', 'Lừa đảo', 'Bảo mật tài khoản', 'Rò rỉ dữ liệu'],
+    intro: [
+      'Ngày 14/12/2026, Trang thông tin điện tử xã Đại Phước (Đồng Nai) đăng bài “Cảnh giác thủ đoạn phát tán mã độc qua file lịch họp, thiệp mời, tài liệu công việc”, đưa cảnh báo của Công an xã Đại Phước. Theo cảnh báo, các đối tượng thường chiếm quyền kiểm soát tài khoản Zalo, Facebook của một người trong cơ quan hoặc nhóm trò chuyện, sau đó sử dụng chính tài khoản này để gửi các tệp tin đính kèm có nội dung như “lịch họp online”, “danh sách khen thưởng cuối năm”, “thiệp mời sự kiện” đến những người khác.',
+      'Crisis Shield ghi nhận và phân tích cảnh báo này ngày 27/12/2026 vì nó khác các bài mã độc giả tuyển dụng, hóa đơn hay tài liệu ôn thi đã viết trước đó ở một điểm quyết định: mồi nhử không đến từ người lạ. Nó đến từ tài khoản thật của đồng nghiệp, người quen trong nhóm — thứ mà hầu hết chúng ta vẫn dùng làm bằng chứng an toàn để mở tệp. Bài viết ghi lại đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Công an xã Đại Phước đã công bố ngày 14/12/2026',
+        bullets: [
+          'Thủ đoạn: đối tượng chiếm quyền kiểm soát tài khoản Zalo, Facebook của một người trong cơ quan hoặc nhóm trò chuyện, rồi dùng chính tài khoản đó gửi tệp đính kèm giả dạng “lịch họp online”, “danh sách khen thưởng cuối năm”, “thiệp mời sự kiện” và các tài liệu công việc tương tự cho những người còn lại.',
+          'Cơ chế gây hại theo cảnh báo: lợi dụng tâm lý tin tưởng người quen và thói quen mở nhanh tài liệu trên máy tính, điện thoại, người nhận dễ tải xuống hoặc mở tệp mà không kiểm tra nguồn gốc. Khi đó, mã độc có thể âm thầm đánh cắp dữ liệu nội bộ, chiếm quyền kiểm soát tài khoản ngân hàng và thực hiện hành vi chiếm đoạt tiền trong tài khoản.',
+          'Cảnh báo nhấn mạnh người dân cần nâng cao cảnh giác với tệp đính kèm qua Zalo, Facebook hoặc các nền tảng mạng xã hội khác, kể cả khi tin nhắn được gửi từ tài khoản của người quen.',
+          'Giới hạn của thông tin đã công bố: đây là cảnh báo phòng ngừa, không nêu số nạn nhân, số tiền thiệt hại, tên cơ quan, nhóm cụ thể hay định dạng tệp mã độc; bài viết này không bổ sung các chi tiết đó từ vụ việc khác.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức trong cảnh báo',
+        bullets: [
+          'Không tùy tiện mở, tải xuống tệp đính kèm không rõ nguồn gốc, kể cả tệp được gửi từ tài khoản người quen.',
+          'Chủ động liên hệ trực tiếp với người gửi để xác minh tính xác thực của tài liệu trước khi mở hoặc tải về.',
+          'Không truy cập đường link lạ, không cài đặt ứng dụng không rõ nguồn gốc theo hướng dẫn từ tin nhắn.',
+          'Không cung cấp mã OTP, mật khẩu ngân hàng và thông tin cá nhân cho bất kỳ ai qua điện thoại hoặc mạng xã hội.',
+          'Khi phát hiện tài khoản của mình có dấu hiệu bị chiếm quyền kiểm soát hoặc nghi ngờ bị lừa đảo, kịp thời trình báo cơ quan Công an nơi gần nhất để được hướng dẫn, hỗ trợ xử lý.',
+          'Nguyên tắc “3 KHÔNG - 2 NHỚ”: không bấm vào đường link lạ; không cung cấp thông tin bảo mật; không chuyển tiền theo yêu cầu đáng ngờ; nhớ kiểm chứng thông tin qua các kênh chính thống và nhớ trình báo cơ quan Công an khi phát hiện dấu hiệu nghi vấn.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: khi “đúng người gửi” không còn là bằng chứng an toàn',
+        paragraphs: [
+          'Crisis Shield phân tích: phần lớn lời khuyên phòng mã độc trước đây dựa vào việc nhận diện người lạ — địa chỉ email lạ, tài khoản mới lập, link rút gọn không rõ đích. Kịch bản trong cảnh báo này vô hiệu hóa toàn bộ lớp kiểm tra đó. Tài khoản gửi là tài khoản thật, có lịch sử trò chuyện thật, nằm trong nhóm làm việc thật, và tên tệp khớp đúng nhịp công việc cuối năm: lịch họp, danh sách khen thưởng, thiệp mời sự kiện. Thứ duy nhất bị thay đổi là người đang điều khiển tài khoản — và đó là thứ người nhận không nhìn thấy được từ màn hình chat.',
+          'Hệ quả là điểm kiểm chứng phải dịch chuyển: từ “ai gửi?” sang “việc này có đúng quy trình thường lệ không, và người gửi có xác nhận được qua một kênh khác không?”. Một tệp lịch họp thật thường đi kèm thông báo họp qua kênh chính thức của cơ quan, doanh nghiệp; một danh sách khen thưởng thật thường có văn bản, quyết định hoặc thông báo nội bộ đối chiếu được. Tệp chỉ xuất hiện trong nhóm chat, kèm lời giục mở ngay, yêu cầu bật macro, cài phần mềm hoặc đăng nhập lại để xem nội dung là tệp phải dừng lại — bất kể avatar người gửi quen đến đâu.',
+          'Mùa cuối năm làm rủi ro này cao hơn vì mật độ tệp công việc thật tăng mạnh: tổng kết, khen thưởng, lịch trực Tết, thiệp mời tất niên. Kẻ gian không cần bịa ra một nhu cầu mới; chúng chỉ cần chen một tệp giả vào dòng tệp thật đang chảy mỗi ngày, đúng lúc mọi người mở tài liệu nhanh nhất và ít kiểm tra nhất. Với nhóm quản trị Fanpage, BM, hậu quả còn nhân lên: một máy quản trị nhiễm mã độc từ tệp “kế hoạch truyền thông Tết” có thể lộ đồng thời phiên Facebook cá nhân, quyền Fanpage và tài khoản quảng cáo đang đăng nhập trên cùng máy.',
+        ],
+      },
+      {
+        heading: 'Quy trình xác minh hai kênh trước khi mở tệp trong nhóm làm việc',
+        bullets: [
+          'Dừng ở tên tệp: lịch họp, khen thưởng, thiệp mời gửi ngoài nhịp thông báo thường lệ, gửi vào giờ lạ, hoặc người gửi vốn không phụ trách việc đó — đều là lý do để chưa mở, dù tài khoản là của đồng nghiệp.',
+          'Xác minh qua kênh thứ hai: gọi điện trực tiếp theo số đã lưu, hỏi trực tiếp tại nơi làm việc, hoặc nhắn qua một kênh khác với kênh vừa gửi tệp. Không xác minh bằng cách nhắn lại ngay trong chính cuộc trò chuyện đó, vì nếu tài khoản đã bị chiếm, người trả lời “đúng rồi, mở đi” cũng là đối tượng.',
+          'Hỏi một câu chỉ người thật mới trả lời khớp ngữ cảnh: nội dung chính của tệp, ai chủ trì cuộc họp, văn bản nào ban hành danh sách. Câu trả lời vòng vo, thúc giục hoặc né tránh là tín hiệu dừng hẳn và cảnh báo cả nhóm.',
+          'Kiểm tra yêu cầu đi kèm tệp: bật macro, tắt phần mềm diệt virus, cài ứng dụng, quét mã QR, đăng nhập lại Facebook, Zalo, ngân hàng để “xem tài liệu” — bất kỳ yêu cầu nào trong số này đều đủ để không mở tệp trên máy đang giữ quyền quản trị, tài khoản ngân hàng.',
+          'Nếu người gửi xác nhận không hề gửi tệp: coi tài khoản của họ đã bị chiếm. Cảnh báo ngay trong nhóm bằng kênh khác, yêu cầu mọi người không mở tệp, và hỗ trợ chủ tài khoản đổi mật khẩu, đăng xuất các phiên lạ, bật xác thực hai yếu tố từ thiết bị an toàn.',
+        ],
+      },
+      {
+        heading: 'Đã mở tệp hoặc nghi máy nhiễm mã độc: thứ tự xử lý',
+        bullets: [
+          'Ngắt kết nối Internet của máy nghi nhiễm, không tiếp tục đăng nhập thêm tài khoản quan trọng trên máy đó và không đổi mật khẩu ngay trên chính máy nghi nhiễm.',
+          'Từ một thiết bị an toàn khác: đổi mật khẩu Facebook, Zalo, thư điện tử chính và ngân hàng điện tử nếu có liên quan; đăng xuất khỏi mọi phiên đăng nhập không nhận ra; bật xác thực hai yếu tố bằng ứng dụng xác thực; kiểm tra email, số điện thoại khôi phục có bị thay đổi không.',
+          'Liên hệ ngân hàng qua tổng đài chính thức nếu thấy giao dịch lạ hoặc nghi thông tin ngân hàng đã lộ, yêu cầu khóa, tạm khóa và hỗ trợ ngăn chặn giao dịch đang chờ xử lý.',
+          'Cảnh báo nhóm làm việc, nhóm quản trị bằng kênh khác ngoài tài khoản, máy nghi nhiễm, vì tệp mã độc có thể đã được gửi tiếp dưới tên của chính bạn; đồng thời rà soát quyền quản trị Fanpage, BM, tài khoản quảng cáo nếu máy đó từng dùng để quản trị.',
+          'Lưu giữ tệp đã nhận, tin nhắn, thời gian gửi, ảnh chụp màn hình và trình báo cơ quan Công an nơi gần nhất theo đúng khuyến cáo chính thức, nhất là khi có thiệt hại tài sản hoặc dữ liệu nội bộ bị lộ.',
+        ],
+      },
+      {
+        heading: 'Phòng ngừa cho cơ quan, doanh nghiệp và đội quản trị Fanpage',
+        paragraphs: [
+          'Crisis Shield khuyến nghị biến việc xác minh thành quy ước của nhóm thay vì phụ thuộc vào sự cẩn thận của từng người: tài liệu chính thức chỉ phát hành qua một kênh cố định đã thống nhất; tệp gửi trong nhóm chat luôn kèm thông báo đối chiếu trên kênh đó; ai nhận tệp bất thường có quyền — và được khuyến khích — gọi xác minh mà không bị coi là làm chậm việc. Một quy ước đơn giản như vậy cắt đứt đúng lợi thế của thủ đoạn này, vì đối tượng chiếm được một tài khoản nhưng không chiếm được quy trình của cả nhóm.',
+          'Lớp phòng thủ thứ hai nằm ở chính các tài khoản thành viên: mật khẩu riêng cho Facebook, Zalo và thư điện tử, xác thực hai yếu tố bật cho mọi tài khoản trong nhóm làm việc, nhóm quản trị, và thói quen đăng xuất phiên lạ. Cảnh báo của Công an xã Đại Phước cho thấy mắt xích đầu tiên của chuỗi tấn công là một tài khoản bị chiếm; giữ chắc từng tài khoản thành viên vì vậy không còn là việc riêng của mỗi người, mà là điều kiện an toàn của cả nhóm.',
+        ],
+      },
+    ],
+    related: ['ma-doc-gia-tuyen-dung-hoa-don-ban-quyen-danh-cap-cookie-facebook-quang-cao-phu-tho', 'tai-lieu-on-thi-mien-phi-chiem-facebook-doi-mat-khau-van-bi-de-doa-anh-chinh-sua-da-nang', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: "khang-nghi-facebook-180-ngay-bi-yeu-cau-bo-sung-giay-to",
     kind: "huong-dan",
     publishedAt: "2026-12-27T10:00:00+07:00",

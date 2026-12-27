@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#052e22"/>
+  <circle cx="1130" cy="30" r="230" fill="#34d399" opacity="0.22"/>
+  <circle cx="30" cy="620" r="190" fill="#f59e0b" opacity="0.18"/>
+  <rect x="70" y="318" width="500" height="8" rx="4" fill="#34d399"/>
+  <text x="70" y="96" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#6ee7b7" letter-spacing="3">CRISIS SHIELD · TIN TỨC BẢO MẬT</text>
+  <text x="70" y="176" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#ecfdf5">File “lịch họp” từ</text>
+  <text x="70" y="242" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#ecfdf5">tài khoản đồng nghiệp</text>
+  <text x="70" y="398" font-family="Arial, sans-serif" font-size="31" fill="#a7f3d0">Tài khoản thật vẫn có thể đã bị chiếm quyền.</text>
+  <text x="70" y="448" font-family="Arial, sans-serif" font-size="31" fill="#a7f3d0">Xác minh qua kênh khác trước khi mở tệp.</text>
+  <rect x="70" y="496" width="470" height="64" rx="14" fill="#f59e0b"/>
+  <text x="305" y="539" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#451a03">ĐỪNG MỞ VỘI · GỌI XÁC MINH</text>
+  <g>
+    <rect x="700" y="92" width="420" height="446" rx="26" fill="#ecfdf5"/>
+    <rect x="700" y="92" width="420" height="74" rx="26" fill="#065f46"/>
+    <circle cx="752" cy="129" r="24" fill="#a7f3d0"/>
+    <text x="752" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#065f46">ĐN</text>
+    <text x="792" y="122" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#ecfdf5">Nhóm làm việc</text>
+    <text x="792" y="152" font-family="Arial, sans-serif" font-size="21" fill="#a7f3d0">Đồng nghiệp vừa gửi 3 tệp</text>
+    <g font-family="Arial, sans-serif">
+      <rect x="732" y="196" width="356" height="86" rx="14" fill="#ffffff" stroke="#d1fae5" stroke-width="3"/>
+      <rect x="752" y="216" width="46" height="46" rx="8" fill="#059669"/>
+      <text x="775" y="249" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffffff">F</text>
+      <text x="816" y="232" font-size="25" font-weight="bold" fill="#064e3b">Lich-hop-online</text>
+      <text x="816" y="262" font-size="21" fill="#6b7280">Tệp đính kèm</text>
+      <rect x="732" y="300" width="356" height="86" rx="14" fill="#ffffff" stroke="#d1fae5" stroke-width="3"/>
+      <rect x="752" y="320" width="46" height="46" rx="8" fill="#d97706"/>
+      <text x="775" y="353" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffffff">F</text>
+      <text x="816" y="336" font-size="25" font-weight="bold" fill="#064e3b">Danh-sach-khen-thuong</text>
+      <text x="816" y="366" font-size="21" fill="#6b7280">Cuối năm</text>
+      <rect x="732" y="404" width="356" height="86" rx="14" fill="#fff7ed" stroke="#fed7aa" stroke-width="3"/>
+      <rect x="752" y="424" width="46" height="46" rx="8" fill="#dc2626"/>
+      <text x="775" y="457" text-anchor="middle" font-size="24" font-weight="bold" fill="#ffffff">!</text>
+      <text x="816" y="440" font-size="25" font-weight="bold" fill="#7f1d1d">Thiep-moi-su-kien</text>
+      <text x="816" y="470" font-size="21" fill="#b45309">Chưa xác minh người gửi</text>
+    </g>
+  </g>
+</svg>
