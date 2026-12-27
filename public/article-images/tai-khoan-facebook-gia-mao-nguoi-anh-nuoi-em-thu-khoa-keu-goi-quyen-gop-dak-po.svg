@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#fdf6ec"/>
+  <circle cx="1140" cy="40" r="220" fill="#b45309" opacity="0.14"/>
+  <circle cx="20" cy="610" r="180" fill="#7f1d1d" opacity="0.10"/>
+  <rect x="70" y="318" width="480" height="8" rx="4" fill="#b45309"/>
+  <text x="70" y="96" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#92400e" letter-spacing="3">CRISIS SHIELD · TIN TỨC BẢO MẬT</text>
+  <text x="70" y="176" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#431407">Câu chuyện thật,</text>
+  <text x="70" y="240" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#431407">tài khoản nhận tiền giả</text>
+  <text x="70" y="398" font-family="Arial, sans-serif" font-size="31" fill="#78350f">Ảnh thật, nhân vật thật chưa chứng minh</text>
+  <text x="70" y="448" font-family="Arial, sans-serif" font-size="31" fill="#78350f">được tài khoản đang kêu gọi là chính chủ.</text>
+  <rect x="70" y="496" width="500" height="64" rx="14" fill="#7f1d1d"/>
+  <text x="320" y="539" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#fef3c7">KIỂM CHỨNG TRƯỚC KHI CHUYỂN TIỀN</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="660" y="86" width="470" height="200" rx="24" fill="#ffffff" stroke="#d6c7ae" stroke-width="3"/>
+    <circle cx="736" cy="152" r="38" fill="#b45309"/>
+    <text x="736" y="166" text-anchor="middle" font-size="34" font-weight="bold" fill="#fffbeb">T</text>
+    <text x="792" y="142" font-size="29" font-weight="bold" fill="#431407">Thuong Em</text>
+    <text x="792" y="178" font-size="22" fill="#78716c">Tài khoản chính chủ duy nhất</text>
+    <rect x="700" y="216" width="390" height="44" rx="12" fill="#ecfdf5"/>
+    <text x="895" y="246" text-anchor="middle" font-size="23" font-weight="bold" fill="#065f46">✓ Đã được công an công bố</text>
+    <rect x="660" y="322" width="470" height="222" rx="24" fill="#fff7ed" stroke="#dc2626" stroke-width="4"/>
+    <circle cx="736" cy="388" r="38" fill="#78716c"/>
+    <text x="736" y="402" text-anchor="middle" font-size="34" font-weight="bold" fill="#ffffff">T</text>
+    <text x="792" y="378" font-size="29" font-weight="bold" fill="#431407">Thuong Em</text>
+    <text x="792" y="414" font-size="22" fill="#78716c">Sao chép tên và hình ảnh</text>
+    <rect x="700" y="444" width="390" height="44" rx="12" fill="#fef2f2"/>
+    <text x="895" y="474" text-anchor="middle" font-size="23" font-weight="bold" fill="#b91c1c">“Quyên góp qua tài khoản này…”</text>
+    <circle cx="1096" cy="356" r="30" fill="#dc2626"/>
+    <text x="1096" y="368" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">!</text>
+  </g>
+</svg>

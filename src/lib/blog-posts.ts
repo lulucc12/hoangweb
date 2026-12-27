@@ -35,6 +35,84 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'tai-khoan-facebook-gia-mao-nguoi-anh-nuoi-em-thu-khoa-keu-goi-quyen-gop-dak-po',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-27T17:05:00+07:00',
+    sourceLabel: 'Báo Dân Việt (danviet.vn), bài “Công an xã Đak Pơ cảnh báo chiêu trò mạo danh người anh nuôi em trai tốt nghiệp thủ khoa” đăng ngày 27/12/2026 lúc 11:49 GMT+7, đưa cảnh báo của Công an xã Đak Pơ, tỉnh Gia Lai: sau khi câu chuyện anh Nguyễn Ngọc Nhất Thương nhiều năm nuôi em trai Nguyễn Ngọc Thạch ăn học đến tốt nghiệp thủ khoa lan tỏa trên mạng xã hội, một số tài khoản Facebook giả mạo anh Thương đã xuất hiện, dùng tên gọi, hình ảnh và thông tin liên quan để tạo lòng tin; công an thông tin anh Thương chỉ dùng duy nhất một tài khoản Facebook chính chủ mang tên “Thuong Em” và khuyến cáo kiểm tra kỹ danh tính trước khi tương tác, chia sẻ, đặc biệt trước khi chuyển tiền cho tài khoản chưa được xác thực',
+    sourceUrl: 'https://danviet.vn/cong-an-xa-dak-po-canh-bao-chieu-tro-mao-danh-nguoi-anh-nuoi-em-trai-tot-nghiep-thu-khoa-d1485839.html',
+    title: 'Tài khoản Facebook giả mạo người anh nuôi em tốt nghiệp thủ khoa để kêu gọi quyên góp: Công an xã Đak Pơ cảnh báo — câu chuyện thật, nhân vật thật vẫn có thể dẫn tới tài khoản nhận tiền giả',
+    description: 'Ngày 27/12/2026, Báo Dân Việt đưa cảnh báo của Công an xã Đak Pơ (Gia Lai): sau khi câu chuyện anh Nguyễn Ngọc Nhất Thương nhiều năm nuôi em trai Nguyễn Ngọc Thạch ăn học, em Thạch tốt nghiệp thủ khoa toàn khóa 57 Học viện Kỹ thuật Quân sự, lan tỏa trên mạng xã hội, một số tài khoản Facebook giả mạo anh Thương đã xuất hiện, sao chép tên, hình ảnh và thông tin từ trang chính chủ để tạo lòng tin, hướng tới kêu gọi quyên góp, hỗ trợ bằng tiền. Công an thông tin anh Thương chỉ sử dụng duy nhất một tài khoản Facebook chính chủ mang tên “Thuong Em”. Crisis Shield phân tích riêng vì sao câu chuyện càng thật, càng xúc động thì tài khoản giả càng dễ qua mặt người muốn giúp, và cách kiểm chứng tài khoản nhận tiền trước khi chuyển.',
+    excerpt: 'Câu chuyện có thật, nhân vật có thật, hình ảnh cũng thật — nhưng tài khoản đang kêu gọi quyên góp có thể không phải của người trong câu chuyện. Công an xã Đak Pơ vừa cảnh báo các tài khoản Facebook giả mạo anh Nguyễn Ngọc Nhất Thương và công bố tài khoản chính chủ duy nhất của anh.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/tai-khoan-facebook-gia-mao-nguoi-anh-nuoi-em-thu-khoa-keu-goi-quyen-gop-dak-po.svg',
+    keywords: ['tài khoản facebook giả mạo kêu gọi quyên góp', 'công an đak pơ cảnh báo mạo danh nhất thương', 'giả mạo người anh nuôi em thủ khoa facebook', 'kiểm chứng tài khoản quyên góp trước khi chuyển tiền', 'tài khoản chính chủ thuong em'],
+    tags: ['Giả mạo thương hiệu', 'Lừa đảo', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 27/12/2026 lúc 11:49, Báo Dân Việt đăng bài “Công an xã Đak Pơ cảnh báo chiêu trò mạo danh người anh nuôi em trai tốt nghiệp thủ khoa”, đưa cảnh báo của Công an xã Đak Pơ, tỉnh Gia Lai. Theo bài báo, những ngày gần đây câu chuyện anh Nguyễn Ngọc Nhất Thương ở xã Đak Pơ dành nhiều năm chăm lo, nuôi em trai Nguyễn Ngọc Thạch ăn học được chia sẻ rộng rãi; em Thạch vừa tốt nghiệp thủ khoa toàn khóa 57, Học viện Kỹ thuật Quân sự và được phong quân hàm trung úy.',
+      'Lợi dụng sự quan tâm đó, một số đối tượng đã lập các tài khoản Facebook giả mạo anh Nguyễn Ngọc Nhất Thương, sử dụng tên gọi, hình ảnh và thông tin liên quan đến câu chuyện để tạo lòng tin với người dùng. Crisis Shield ghi lại đúng cảnh báo đã công bố, rồi tách riêng phần phân tích: vì sao những câu chuyện nhân văn lan tỏa nhanh là mảnh đất thuận lợi nhất cho tài khoản giả mạo kêu gọi quyên góp, và người muốn giúp cần kiểm chứng điều gì trước khi chuyển tiền.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin Công an xã Đak Pơ đã công bố qua Báo Dân Việt ngày 27/12/2026',
+        bullets: [
+          'Sau khi câu chuyện về anh Nguyễn Ngọc Nhất Thương và em trai Nguyễn Ngọc Thạch lan tỏa trên mạng xã hội, một số tài khoản Facebook giả mạo anh Thương đã xuất hiện, dùng tên gọi, hình ảnh và thông tin liên quan đến câu chuyện để tạo lòng tin.',
+          'Theo Công an xã Đak Pơ, các đối tượng lừa đảo thường lợi dụng những câu chuyện có sức lan tỏa, đánh vào lòng trắc ẩn và tâm lý muốn giúp đỡ người gặp hoàn cảnh khó khăn để chiếm đoạt tài sản: khi một câu chuyện được quan tâm, chia sẻ rộng rãi, đối tượng nhanh chóng tạo tài khoản giả mạo, sao chép hình ảnh, nội dung từ trang cá nhân chính chủ rồi đăng thông tin kêu gọi quyên góp, hỗ trợ bằng tiền.',
+          'Để người dân tránh nhầm lẫn, Công an xã Đak Pơ thông tin anh Nguyễn Ngọc Nhất Thương hiện chỉ sử dụng duy nhất một tài khoản mạng xã hội Facebook chính chủ mang tên “Thuong Em”, tại địa chỉ https://www.facebook.com/share/1KEZDo2VHd/ — mọi tài khoản khác mang tên, hình ảnh của anh đều không phải tài khoản chính chủ theo thông tin này.',
+          'Giới hạn của thông tin đã công bố: cảnh báo không nêu số tài khoản giả mạo cụ thể, số người đã chuyển tiền hay số tiền thiệt hại; đây là cảnh báo phòng ngừa trước nguy cơ kêu gọi quyên góp giả mạo, bài viết này không bổ sung số liệu từ vụ việc khác.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Công an xã Đak Pơ',
+        bullets: [
+          'Kiểm tra kỹ danh tính tài khoản trước khi tương tác, chia sẻ, đặc biệt là trước khi chuyển tiền cho các tài khoản chưa được xác thực.',
+          'Không vội tin những bài viết kêu gọi quyên góp trên các trang cá nhân không rõ nguồn gốc.',
+          'Tuyệt đối không cung cấp thông tin cá nhân, mã OTP, thông tin tài khoản ngân hàng hoặc truy cập các đường link lạ theo yêu cầu của người không quen biết.',
+          'Khi phát hiện tài khoản có dấu hiệu giả mạo, sử dụng hình ảnh người khác để kêu gọi quyên góp hoặc có hành vi lừa đảo, lưu lại thông tin, hình ảnh, đường link liên quan và thông báo cho cơ quan Công an gần nhất để được tiếp nhận, xử lý theo quy định.',
+          'Dịp cuối năm, khi nhu cầu chia sẻ, hỗ trợ hoàn cảnh khó khăn được cộng đồng quan tâm, cần tỉnh táo, kiểm chứng thông tin trước khi tham gia hoạt động từ thiện, quyên góp trên không gian mạng.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: câu chuyện càng thật, tài khoản giả càng dễ được tin',
+        paragraphs: [
+          'Crisis Shield phân tích: thủ đoạn này khác các Fanpage từ thiện giả mạo dùng ảnh người bệnh, trẻ mồ côi không rõ danh tính ở một điểm then chốt — ở đây mọi thứ người xem kiểm tra được đều là thật. Nhân vật có thật, câu chuyện có thật, báo chí đưa tin thật, hình ảnh sao chép từ trang chính chủ cũng là ảnh thật. Người muốn giúp tra cứu tên nhân vật sẽ thấy hàng loạt bài báo xác nhận câu chuyện, và chính sự xác nhận đó vô tình trở thành “bằng chứng” cho tài khoản giả đang đứng trước mặt họ, dù các bài báo không hề xác nhận tài khoản đó.',
+          'Khoảng trống nằm ở khâu cuối cùng: tài khoản nhận tiền. Câu chuyện thật không tự động chứng minh người đang nhắn tin với bạn là nhân vật trong câu chuyện, càng không chứng minh số tài khoản ngân hàng trong bài kêu gọi thuộc về người đó. Đối tượng giả mạo chỉ cần sao chép được bề mặt — tên, ảnh, vài bài đăng — trong vài phút, trong khi người xem thường kiểm chứng ở tầng câu chuyện rồi dừng lại, không kiểm chứng tiếp ở tầng tài khoản. Cảnh báo của Công an xã Đak Pơ cắt đúng khoảng trống này bằng cách công bố duy nhất một tài khoản chính chủ: từ thời điểm đó, mọi tài khoản còn lại tự động nằm ngoài vòng tin cậy, bất kể ảnh và nội dung giống đến đâu.',
+          'Thời điểm cũng là một phần của thủ đoạn. Câu chuyện lan tỏa mạnh nhất trong vài ngày đầu, khi cảm xúc của cộng đồng đang cao và nhu cầu “làm một việc tốt ngay” mạnh nhất; tài khoản giả xuất hiện đúng cửa sổ đó, trước khi nhân vật chính kịp lên tiếng đính chính. Cuối năm càng thuận lợi vì quyên góp, hỗ trợ hoàn cảnh khó khăn là hành vi quen thuộc, ít ai thấy lạ khi thấy một bài kêu gọi. Người bị mạo danh chịu thiệt hai lớp: tiền của người ủng hộ bị chiếm đoạt dưới tên mình, và uy tín cá nhân bị kéo vào những lời kêu gọi mình không hề đưa ra.',
+        ],
+      },
+      {
+        heading: 'Cách kiểm chứng trước khi chuyển tiền cho một lời kêu gọi quyên góp',
+        bullets: [
+          'Tìm tài khoản chính chủ từ nguồn độc lập, không từ chính bài kêu gọi: bài báo, trang cơ quan, tổ chức đã đưa tin về nhân vật, hoặc thông báo của công an địa phương như trường hợp này. Tài khoản tự giới thiệu “trang chính thức” trong phần mô tả không phải bằng chứng.',
+          'Đối chiếu ba thứ trên tài khoản định chuyển tiền: lịch sử hoạt động có trước thời điểm câu chuyện lan tỏa hay mới lập vài ngày; nội dung có phải chỉ sao chép lại bài đăng, hình ảnh của trang chính chủ; và tên chủ tài khoản ngân hàng nhận tiền có khớp với nhân vật, tổ chức được công bố hay là một cái tên hoàn toàn khác.',
+          'Hỏi ngược qua kênh chính chủ: nhắn vào tài khoản chính chủ đã được công bố, hoặc liên hệ cơ quan, tổ chức đứng tên chương trình để hỏi họ có đang kêu gọi quyên góp qua tài khoản, số tài khoản đó hay không. Chậm một ngày để hỏi không làm mất ý nghĩa của khoản giúp, nhưng chuyển nhầm thì tiền thường không quay lại được.',
+          'Không cung cấp mã OTP, mật khẩu, thông tin thẻ cho bất kỳ “thủ tục xác nhận quyên góp”, “hoàn tiền ủng hộ” hay “nhận quà tri ân” nào đi kèm bài kêu gọi; quyên góp thật chỉ cần bạn chuyển tiền đi, không cần bạn chứng minh danh tính bằng mã xác thực ngân hàng.',
+          'Khi thấy tài khoản nghi giả mạo: chụp màn hình bài đăng, đường link tài khoản, số tài khoản ngân hàng được đăng kèm, báo cáo tài khoản đó trên Facebook theo diện giả mạo người khác, đồng thời thông báo cơ quan Công an gần nhất theo khuyến cáo chính thức — nhất là khi tài khoản đang tích cực kêu gọi chuyển tiền.',
+        ],
+      },
+      {
+        heading: 'Nếu bạn là người bị giả mạo kêu gọi quyên góp',
+        bullets: [
+          'Lên tiếng đính chính ngay trên tài khoản chính chủ và ghim bài đính chính: nêu rõ bạn chỉ dùng tài khoản nào, có hay không kêu gọi quyên góp, và nếu có thì duy nhất số tài khoản nào. Nhờ người thân, bạn bè, trang cộng đồng đã chia sẻ câu chuyện chia sẻ lại bài đính chính để nó chạy kịp tốc độ của tài khoản giả.',
+          'Báo cáo từng tài khoản giả mạo trên Facebook theo diện mạo danh, kèm đường link tài khoản chính chủ và bằng chứng hình ảnh, nội dung bị sao chép; lưu lại toàn bộ đường link, ảnh chụp màn hình trước khi tài khoản giả bị xóa hoặc đổi tên, vì đó là chứng cứ khi trình báo công an.',
+          'Trình báo cơ quan Công an nơi cư trú khi tài khoản giả đã kêu gọi, nhận tiền dưới tên bạn, kèm danh sách tài khoản giả, số tài khoản ngân hàng chúng đăng và các bài kêu gọi đã chụp lại — như cách Công an xã Đak Pơ đã vào cuộc cảnh báo trong trường hợp này.',
+          'Khóa chặt tài khoản chính chủ trong lúc bị chú ý: đổi mật khẩu mạnh riêng, bật xác thực hai yếu tố, kiểm tra phiên đăng nhập lạ, vì giai đoạn câu chuyện lan tỏa cũng là lúc tài khoản thật dễ bị nhắm tới để chiếm quyền, biến giả mạo thành chiếm đoạt thật.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Cảnh báo của Công an xã Đak Pơ là khuyến cáo phòng ngừa; thông tin đã công bố không nêu số tài khoản giả mạo, số nạn nhân hay thiệt hại, và không khẳng định anh Nguyễn Ngọc Nhất Thương có hay không nhu cầu nhận hỗ trợ qua kênh chính chủ. Điều chắc chắn rút ra được chỉ gồm hai điểm: anh Thương chỉ dùng duy nhất một tài khoản Facebook chính chủ mang tên “Thuong Em” theo thông tin công an công bố, và mọi lời kêu gọi quyên góp dưới tên, hình ảnh của anh từ tài khoản khác đều cần bị coi là chưa xác thực cho tới khi được kiểm chứng qua kênh chính chủ.',
+          'Nếu cá nhân, Fanpage hoặc tổ chức của bạn đang bị giả mạo để kêu gọi quyên góp, bán hàng hoặc chiếm đoạt tiền của người ủng hộ, khách hàng, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem bằng chứng tài khoản giả mạo và thiệt hại cụ thể, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['fanpage-tu-thien-gia-mao-dip-tet-cong-an-quang-ninh-canh-bao-quyen-gop', 'go-tai-khoan-dung-anh-dai-dien-gia-mao-vay-tien-lua-ban-be', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+
+
+  {
     slug: 'ma-doc-file-lich-hop-thiep-moi-tai-lieu-cong-viec-tu-tai-khoan-dong-nghiep-bi-chiem-dai-phuoc',
     kind: 'tin-tuc',
     publishedAt: '2026-12-27T12:05:00+07:00',
