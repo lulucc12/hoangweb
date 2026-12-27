@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2b1230"/>
+  <circle cx="1120" cy="40" r="240" fill="#f59e0b" opacity="0.14"/>
+  <circle cx="30" cy="620" r="200" fill="#db2777" opacity="0.16"/>
+  <text x="70" y="92" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#fbbf24" letter-spacing="3">CRISIS SHIELD · CHÍNH SÁCH META</text>
+  <text x="70" y="168" font-family="Arial, sans-serif" font-size="53" font-weight="bold" fill="#ffffff">Instagram cảnh báo</text>
+  <text x="70" y="232" font-family="Arial, sans-serif" font-size="53" font-weight="bold" fill="#ffffff">phụ huynh khi con gặp</text>
+  <text x="70" y="296" font-family="Arial, sans-serif" font-size="53" font-weight="bold" fill="#f9a8d4">tài khoản đáng ngờ</text>
+  <rect x="70" y="330" width="470" height="8" rx="4" fill="#f59e0b"/>
+  <text x="70" y="392" font-family="Arial, sans-serif" font-size="27" fill="#e9d5ff">Tín hiệu để mở lời — không phải bằng chứng con có lỗi</text>
+  <text x="70" y="436" font-family="Arial, sans-serif" font-size="27" fill="#e9d5ff">Đợt đầu: Mỹ · Anh · Canada · Australia</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="24" fill="#c4b5fd">crisisshield.biz.vn</text>
+  <g>
+    <rect x="800" y="110" width="230" height="430" rx="34" fill="#1f0b24" stroke="#f59e0b" stroke-width="5"/>
+    <rect x="828" y="160" width="174" height="58" rx="18" fill="#db2777"/>
+    <text x="915" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">CẢNH BÁO</text>
+    <circle cx="915" cy="300" r="52" fill="none" stroke="#fbbf24" stroke-width="9"/>
+    <path d="M915 268 v42" stroke="#fbbf24" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="915" cy="334" r="7" fill="#fbbf24"/>
+    <rect x="840" y="386" width="150" height="20" rx="10" fill="#7e57c2"/>
+    <rect x="862" y="424" width="106" height="20" rx="10" fill="#5e35b1"/>
+    <path d="M915 470 l42 16 v34 c0 30 -18 48 -42 60 c-24 -12 -42 -30 -42 -60 v-34 z" fill="#f59e0b"/>
+    <path d="M898 522 l13 13 l24 -27" fill="none" stroke="#2b1230" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

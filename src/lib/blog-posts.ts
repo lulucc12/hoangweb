@@ -35,6 +35,68 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'meta-canh-bao-phu-huynh-instagram-tai-khoan-nghi-tong-tien-anh-rieng-tu-thanh-thieu-nien',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-28T03:05:00+07:00',
+    sourceLabel: 'Meta Newsroom (about.fb.com), thông cáo “Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents” đăng ngày 08/12/2026: Instagram bắt đầu gửi cảnh báo cho phụ huynh đang giám sát khi con tương tác với tài khoản có khả năng liên quan lừa đảo tống tiền bằng ảnh riêng tư (sextortion) — gồm tài khoản chỉ có điểm giống các tài khoản đã bị gỡ vì hành vi này nhưng chưa có bằng chứng vi phạm; cảnh báo hiện có trên Instagram cho phụ huynh giám sát tại Mỹ, Anh, Canada và Australia, Meta nói hy vọng mở rộng sớm hơn nhưng chưa công bố ngày áp dụng cho Việt Nam. Cùng thông cáo, Meta cho biết tuần trước đó hãng đã thông báo tự động gỡ hơn 1,8 triệu tài khoản bị nghi liên quan tống tiền bằng ảnh riêng tư từ Nigeria và Bờ Biển Ngà trong ba tháng, đồng thời phối hợp cơ quan thực thi pháp luật trong một chiến dịch chung tại Tây Phi — đây là số liệu Meta tự công bố',
+    sourceUrl: 'https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/',
+    title: 'Chính sách Meta: Instagram bắt đầu cảnh báo phụ huynh khi con tương tác với tài khoản nghi tống tiền bằng ảnh riêng tư — Việt Nam chưa nằm trong đợt đầu',
+    description: 'Ngày 08/12/2026, Meta thông báo Instagram đã triển khai cảnh báo mới cho phụ huynh đang giám sát tài khoản của con: khi thanh thiếu niên nhận thông báo an toàn vì sắp theo dõi, đang trò chuyện hoặc vừa tương tác với tài khoản bị nghi liên quan lừa đảo tống tiền bằng ảnh riêng tư, phụ huynh giám sát cũng nhận được cảnh báo cùng lúc kèm hướng dẫn hỗ trợ con. Đợt đầu chỉ gồm Mỹ, Anh, Canada và Australia; Meta chưa công bố ngày áp dụng tại Việt Nam và cảnh báo chỉ gửi tới phụ huynh đã bật giám sát. Crisis Shield phân tích riêng ý nghĩa thật của thay đổi này: giá trị lớn nhất không nằm ở việc “bắt quả tang” mà ở việc phá vỡ sự im lặng, xấu hổ mà kẻ tống tiền dựa vào — và phụ huynh tại Việt Nam cần chuẩn bị cuộc trò chuyện, cài đặt riêng tư và quy trình giữ bằng chứng ngay từ bây giờ thay vì chờ tính năng về nước.',
+    excerpt: 'Cảnh báo mới của Instagram không chứng minh con đã gửi ảnh riêng tư hay đã bị tống tiền. Nó chỉ là một tín hiệu để phụ huynh mở lời đúng lúc — trước khi kẻ gian dùng sự xấu hổ và sợ hãi để ép con im lặng, chuyển tiền hoặc gửi thêm ảnh.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/meta-canh-bao-phu-huynh-instagram-tai-khoan-nghi-tong-tien-anh-rieng-tu-thanh-thieu-nien.svg',
+    keywords: ['instagram cảnh báo phụ huynh tài khoản nghi tống tiền ảnh riêng tư', 'con bị đe dọa phát tán ảnh riêng tư phải làm gì', 'sextortion thanh thiếu niên instagram meta 2026', 'phụ huynh giám sát instagram con an toàn', 'gỡ ảnh nhạy cảm bị đăng không đồng ý facebook instagram'],
+    tags: ['Chính sách Meta', 'Bảo mật tài khoản', 'Lừa đảo', 'Quyền riêng tư'],
+    intro: [
+      'Ngày 08/12/2026, Meta đăng thông cáo trên Meta Newsroom về đợt cập nhật mới chống lừa đảo tống tiền bằng ảnh riêng tư (sextortion) nhắm vào thanh thiếu niên. Điểm mới đáng chú ý nhất không phải một nút bấm mới cho người dùng phổ thông, mà là một kênh thông tin mới trong gia đình: khi Instagram gửi thông báo an toàn cho thanh thiếu niên về một tài khoản đáng ngờ, phụ huynh đang giám sát tài khoản của con cũng nhận được cảnh báo tương ứng, kèm giải thích chuyện gì đã xảy ra và cách hỗ trợ con.',
+      'Crisis Shield ghi lại đúng thông tin Meta đã công bố ngày 08/12/2026, tách riêng phần phân tích về giới hạn của tính năng — đợt đầu chưa gồm Việt Nam, chỉ phụ huynh đã bật giám sát mới nhận cảnh báo, và tài khoản bị gắn cờ ở hai trong ba tình huống mới chỉ là tài khoản có điểm giống tài khoản tống tiền đã bị gỡ, chưa có bằng chứng vi phạm — cùng phần việc phụ huynh tại Việt Nam làm được ngay hôm nay mà không cần chờ tính năng.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Meta đã công bố ngày 08/12/2026',
+        bullets: [
+          'Cảnh báo phụ huynh mới được xây dựng trên các thông báo an toàn (Safety Notices) Instagram vốn đã gửi cho thanh thiếu niên. Từ đợt cập nhật này, mỗi khi thanh thiếu niên nhận một trong ba thông báo dưới đây, phụ huynh đang giám sát cũng nhận cảnh báo cùng lúc.',
+          'Tình huống một: thanh thiếu niên định theo dõi một tài khoản có khả năng liên quan lừa đảo tống tiền bằng ảnh riêng tư — Instagram hiện cửa sổ nhắc thận trọng khi theo dõi người không quen biết, đồng thời báo cho phụ huynh giám sát.',
+          'Tình huống hai: thanh thiếu niên đang trò chuyện với một tài khoản như vậy — Instagram hiện cửa sổ nhắc cảnh giác với lừa đảo và kiểm tra kỹ hồ sơ, đồng thời báo cho phụ huynh giám sát.',
+          'Tình huống ba: thanh thiếu niên vừa tương tác với một tài khoản đã bị Meta gỡ vì tống tiền bằng ảnh riêng tư — Instagram thông báo cho thanh thiếu niên kèm cách nhận hỗ trợ, và nay báo cho phụ huynh giám sát cùng thời điểm.',
+          'Meta định nghĩa rõ phạm vi gắn cờ: tài khoản đáng ngờ là tài khoản có một số điểm giống các tài khoản đã bị gỡ vì tống tiền bằng ảnh riêng tư, nhưng Meta chưa thấy bằng chứng về hành vi vi phạm. Cảnh báo vì vậy là tín hiệu thận trọng, không phải kết luận tài khoản kia là kẻ tống tiền, và càng không phải bằng chứng thanh thiếu niên đã gửi ảnh riêng tư hay đã bị hại.',
+          'Cảnh báo hiện có trên Instagram cho phụ huynh giám sát tại Mỹ, Anh, Canada và Australia. Meta nói hy vọng mở rộng rộng hơn trong thời gian sớm nhưng thông cáo ngày 08/12/2026 không nêu ngày áp dụng cho Việt Nam hay các nước khác. Meta khuyến khích phụ huynh bật giám sát của phụ huynh để nhận các cảnh báo này cùng các thông tin, kiểm soát khác.',
+          'Cùng thông cáo, Meta cho biết tuần trước đó hãng đã thông báo tự động gỡ hơn 1,8 triệu tài khoản bị nghi liên quan tống tiền bằng ảnh riêng tư từ Nigeria và Bờ Biển Ngà trong ba tháng, và phối hợp cơ quan thực thi pháp luật trong một chiến dịch chung chống tội phạm tống tiền bằng ảnh riêng tư tại Tây Phi. Đây là số liệu và mô tả do Meta tự công bố; Crisis Shield không có điều kiện kiểm chứng độc lập con số này.',
+          'Phần còn lại của thông cáo là giáo dục phòng ngừa: video hướng dẫn nhận diện dấu hiệu tống tiền bằng ảnh riêng tư nhắm tới nam thanh niên và thiếu niên nam — nhóm Meta nói thường là mục tiêu của thủ đoạn này — cùng nội dung giáo dục cho thanh thiếu niên xây dựng với hội đồng thanh niên của NoFiltr và chiến dịch Know2Protect của Bộ An ninh Nội địa Mỹ. Thông điệp xuyên suốt Meta nêu: nạn nhân không có lỗi và không đơn độc.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: kẻ tống tiền dựa vào im lặng, cảnh báo phá vỡ đúng điểm đó',
+        paragraphs: [
+          'Crisis Shield phân tích: tống tiền bằng ảnh riêng tư khác lừa đảo chuyển tiền thông thường ở thứ kẻ gian nắm giữ. Tiền chỉ là một yêu cầu; đòn bẩy thật là sự xấu hổ và nỗi sợ gia đình, nhà trường biết chuyện. Kẻ gian thường bắt đầu bằng một tài khoản giả mạo người trẻ, hấp dẫn, làm quen nhanh, chuyển cuộc trò chuyện sang kênh riêng tư hơn, dụ gửi ảnh riêng tư, rồi lập tức đổi giọng: đe dọa gửi ảnh cho bạn bè, người thân nếu không chuyển tiền, mua thẻ quà tặng hoặc gửi thêm ảnh. Nạn nhân càng im lặng và làm theo, yêu cầu tiếp theo càng đến nhanh, vì mỗi lần chuyển tiền đều chứng minh đòn bẩy còn tác dụng.',
+          'Đặt trong cơ chế đó, cảnh báo cho phụ huynh có giá trị ở thời điểm nó xuất hiện. Hai trong ba tình huống kích hoạt cảnh báo — sắp theo dõi, đang trò chuyện với tài khoản đáng ngờ — nằm ở giai đoạn trước khi thiệt hại xảy ra, khi một cuộc trò chuyện bình tĩnh trong gia đình còn ngăn được bước tiếp theo. Tình huống thứ ba, tương tác với tài khoản đã bị gỡ, giúp phụ huynh biết con có thể đang lo sợ một mình ngay cả khi kẻ gian đã bị nền tảng xử lý. Nói cách khác, tính năng này không thay phụ huynh giám sát từng tin nhắn; nó tạo ra một lý do chính đáng, đúng lúc để mở lời — thứ nhiều gia đình thiếu nhất khi chủ đề là ảnh riêng tư.',
+          'Giới hạn cũng phải nói thẳng. Thứ nhất, Việt Nam chưa nằm trong đợt đầu công bố ngày 08/12/2026, và Meta chưa nêu ngày mở rộng, nên phụ huynh trong nước hôm nay không thể trông vào cảnh báo này. Thứ hai, chỉ phụ huynh đã bật giám sát mới nhận cảnh báo; tài khoản thanh thiếu niên không liên kết giám sát thì không có ai được báo. Thứ ba, gắn cờ dựa trên điểm giống hành vi của tài khoản đã bị gỡ: một tài khoản mới tinh, chưa giống mẫu nào Meta đã thấy, có thể không kích hoạt cảnh báo nào, và cuộc trò chuyện bị chuyển sang ứng dụng khác thì cảnh báo của Instagram không đi theo được. Thứ tư, cảnh báo đến tay phụ huynh chỉ có tác dụng nếu phản ứng đầu tiên là bảo vệ con, không phải tra hỏi, tịch thu điện thoại hay trách móc — phản ứng làm con xấu hổ thêm sẽ dạy con giấu kỹ hơn ở lần sau, đúng điều kẻ tống tiền mong muốn.',
+        ],
+      },
+      {
+        heading: 'Phụ huynh tại Việt Nam làm gì ngay, không chờ tính năng',
+        bullets: [
+          'Mở cuộc trò chuyện trước khi có sự cố, bằng câu nói rõ ràng và không đe dọa: nếu có người lạ dụ gửi ảnh riêng tư rồi đe dọa, đó là tội phạm tống tiền, con không có lỗi, và việc đầu tiên là nói với bố mẹ hoặc người lớn đáng tin cậy — không chuyển tiền, không gửi thêm ảnh, không tự xóa cuộc trò chuyện. Thỏa thuận trước một “câu cầu cứu” đơn giản để con dùng khi khó mở lời trực tiếp.',
+          'Cùng con rà soát cài đặt riêng tư trên Instagram, Facebook, TikTok: tài khoản để riêng tư, chỉ người quen biết mới theo dõi và nhắn tin được, tắt hiển thị trạng thái hoạt động và vị trí nếu không cần, kiểm tra danh sách người theo dõi, đang theo dõi để gỡ tài khoản lạ, tài khoản mới lập, tài khoản dùng ảnh người mẫu, người nổi tiếng. Bật xác thực hai yếu tố cho tài khoản của con và của chính phụ huynh, vì tài khoản bị chiếm quyền cũng là đường kẻ gian lấy ảnh, danh bạ bạn bè để tống tiền.',
+          'Dạy con ba dấu hiệu dừng lại ngay: người mới quen khen ngợi, tỏ tình quá nhanh và đòi chuyển sang ứng dụng nhắn tin khác; yêu cầu giữ bí mật với gia đình; bất kỳ yêu cầu gửi ảnh riêng tư, chuyển tiền, mua thẻ quà tặng kèm đe dọa. Gặp một trong ba dấu hiệu, dừng trả lời và báo người lớn — không cần tự xác minh tài khoản kia thật hay giả.',
+          'Nếu con đã bị đe dọa: giữ nguyên bằng chứng gồm tên tài khoản, đường link hồ sơ, ảnh chụp màn hình cuộc trò chuyện, số điện thoại, số tài khoản nhận tiền nếu có; không chuyển tiền, không gửi thêm ảnh, không xóa tài khoản hay tin nhắn trước khi lưu bằng chứng. Báo cáo tài khoản ngay trong ứng dụng, chặn liên lạc sau khi đã lưu bằng chứng, và trình báo cơ quan công an nơi cư trú khi có đe dọa, tống tiền — xử lý người đe dọa thuộc cơ quan chức năng, không phải việc gia đình tự thương lượng.',
+          'Nếu ảnh riêng tư đã bị đăng hoặc bị đe dọa đăng: báo cáo nội dung ngay trên nền tảng theo mục ảnh riêng tư, khỏa thân không đồng ý; đồng thời tìm hiểu kênh ngăn phát tán lại như StopNCII.org cho người trưởng thành và các kênh bảo vệ trẻ em tương ứng cho người dưới 18 tuổi, vì gỡ một bài đăng không tự ngăn bản sao xuất hiện ở nơi khác. Gia đình không tự liên hệ, trả tiền cho tài khoản đe dọa để “mua lại” ảnh — không có gì bảo đảm ảnh bị xóa sau khi trả tiền.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Thông cáo ngày 08/12/2026 của Meta không công bố lịch mở rộng cảnh báo phụ huynh ra ngoài Mỹ, Anh, Canada và Australia, nên việc phụ huynh tại Việt Nam chưa thấy tính năng này là đúng với thông tin đã công bố, không phải lỗi cài đặt. Con số hơn 1,8 triệu tài khoản bị gỡ là số liệu Meta tự công bố về tài khoản bị nghi liên quan, không phải số vụ tống tiền đã được cơ quan chức năng kết luận, và không nói lên mức độ rủi ro cụ thể tại Việt Nam.',
+          'Cảnh báo của nền tảng, khi về tới Việt Nam, cũng không thay thế được cuộc trò chuyện trong gia đình và việc trình báo khi có đe dọa thật. Nếu ảnh riêng tư của bạn hoặc người thân đang bị đăng, bị đe dọa đăng trên Facebook, Instagram, TikTok, Crisis Shield kiểm tra hồ sơ miễn phí trước, chỉ xử lý qua kênh báo cáo chính thức của nền tảng kèm bằng chứng, và báo giá gỡ bài rõ ràng trước khi bắt đầu; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn và không thương lượng, trả tiền thay gia đình cho tài khoản tống tiền.',
+        ],
+      },
+    ],
+    related: ['bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok', 'meta-siet-tai-khoan-thanh-thieu-nien-facebook-instagram-xac-dinh-do-tuoi', 'quang-cao-hack-zalo-doc-trom-tin-nhan-chong-thu-thap-anh-rieng-tu-tong-tien-da-nang'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài, ảnh riêng tư bị đăng không đồng ý' },
+  },
+
+  {
     slug: 'meta-tu-chuyen-trung-tam-tai-khoan-thanh-meta-account-facebook-instagram',
     kind: 'tin-tuc',
     publishedAt: '2026-12-27T22:05:00+07:00',
