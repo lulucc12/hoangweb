@@ -35,6 +35,75 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'meta-tu-chuyen-trung-tam-tai-khoan-thanh-meta-account-facebook-instagram',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-27T22:05:00+07:00',
+    sourceLabel: 'Meta Newsroom (about.fb.com), thông cáo “Meta Account: The Simpler Way to Access Your Apps and Devices” đăng ngày 23/04/2026: Trung tâm tài khoản (Accounts Center) sẽ tự động được cập nhật thành Meta Account trong khoảng một năm, người dùng được thông báo khi việc chuyển đổi diễn ra; mật khẩu, xác thực hai yếu tố và email được quản lý tập trung, khóa mật khẩu (passkey) dùng được trên Instagram bên cạnh Facebook và Messenger, WhatsApp chỉ tham gia nếu đã thêm vào Trung tâm tài khoản hoặc tự chọn thêm sau; người dùng có thể giữ các Meta Account riêng cho từng ứng dụng. Bối cảnh cuối tháng 12/2026: Storyboard18 đăng ngày 24/12/2026 phân tích đợt chuyển đổi tự động này, nêu không có lựa chọn ở lại hệ thống cũ, hồ sơ trong cùng Meta Account có thể đăng nhập lẫn nhau theo tính năng “Logging in with profiles” và việc tách hồ sơ không đảo ngược phần thông tin đã kết hợp trước đó theo trang trợ giúp của Meta được bài báo dẫn lại',
+    sourceUrl: 'https://about.fb.com/news/2026/04/meta-account/',
+    title: 'Chính sách Meta: Trung tâm tài khoản tự chuyển thành Meta Account cho Facebook, Instagram — không cần bấm đồng ý, nhưng cần rà soát hồ sơ nào đang đăng nhập lẫn nhau',
+    description: 'Meta đã thông báo từ ngày 23/04/2026 rằng Trung tâm tài khoản sẽ tự động được cập nhật thành Meta Account trong khoảng một năm và người dùng chỉ được thông báo khi việc chuyển đổi diễn ra. Cuối tháng 12/2026, khi đợt chuyển đổi tiếp tục tới tay nhiều người dùng, Storyboard18 phân tích điểm ít được chú ý: không có lựa chọn ở lại hệ thống cũ, các hồ sơ trong cùng một Meta Account có thể đăng nhập lẫn nhau, và tách hồ sơ ra sau đó không đảo ngược phần thông tin đã kết hợp. Crisis Shield phân tích riêng hệ quả bảo mật cho người dùng Facebook, Instagram tại Việt Nam: một mật khẩu, một email khôi phục và một phiên đăng nhập bị chiếm có thể chạm tới nhiều hồ sơ cùng lúc, nên việc cần làm ngay khi thấy thông báo chuyển đổi là rà soát danh sách hồ sơ, quyền đăng nhập chéo và tách riêng tài khoản công việc khỏi tài khoản cá nhân.',
+    excerpt: 'Thấy thông báo “Meta Account đã sẵn sàng” không có nghĩa tài khoản bị hack, cũng không cần bấm xác nhận qua đường link nào. Điều cần kiểm tra là hồ sơ Facebook, Instagram, Threads nào đang nằm chung một Meta Account và hồ sơ nào có quyền đăng nhập vào hồ sơ còn lại.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/meta-tu-chuyen-trung-tam-tai-khoan-thanh-meta-account-facebook-instagram.svg',
+    keywords: ['meta account là gì trung tâm tài khoản tự chuyển đổi', 'facebook instagram chung một meta account đăng nhập lẫn nhau', 'tách instagram khỏi meta account facebook', 'thông báo your meta account is here có phải lừa đảo', 'bảo mật facebook instagram passkey xác thực hai yếu tố'],
+    tags: ['Chính sách Meta', 'Bảo mật tài khoản', 'Bị hack', 'Đình chỉ 180 ngày'],
+    intro: [
+      'Ngày 23/04/2026, Meta đăng thông cáo trên Meta Newsroom giới thiệu Meta Account bản cải tiến, xây dựng trên Trung tâm tài khoản (Accounts Center) hiện tại. Theo thông cáo, Trung tâm tài khoản sẽ tự động được cập nhật thành Meta Account, đợt triển khai diễn ra dần trong khoảng một năm và người dùng sẽ được thông báo khi tài khoản của mình được chuyển đổi. Meta nói trải nghiệm dùng ứng dụng hằng ngày không thay đổi; thay đổi nằm ở cách đăng nhập và nơi quản lý các cài đặt dùng chung.',
+      'Cuối tháng 12/2026, khi thông báo chuyển đổi tiếp tục xuất hiện trên Facebook và Instagram của nhiều người dùng, Storyboard18 đăng bài phân tích ngày 24/12/2026 về mặt còn lại của thay đổi này: người dùng không được hỏi ý kiến trước và không có lựa chọn ở lại hệ thống Trung tâm tài khoản cũ. Crisis Shield ghi lại đúng thông tin Meta đã công bố, tách riêng phần phân tích của Storyboard18 và phần phân tích của Crisis Shield về rủi ro chiếm quyền liên kết, đình chỉ lan từ hồ sơ này sang hồ sơ khác và cách rà soát ngay sau khi tài khoản được chuyển đổi.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức Meta đã công bố ngày 23/04/2026',
+        bullets: [
+          'Trung tâm tài khoản tự động được cập nhật thành Meta Account trong đợt triển khai kéo dài khoảng một năm; mọi ứng dụng, thiết bị đang nằm trong Trung tâm tài khoản sẽ xuất hiện trong Meta Account và người dùng được thông báo khi việc này diễn ra. Meta không nêu trong thông cáo lịch chuyển đổi riêng cho từng quốc gia, trong đó có Việt Nam.',
+          'Meta Account hỗ trợ Facebook, Instagram, Messenger, Threads, Meta AI, kính AI và tai nghe Meta Quest. WhatsApp là tùy chọn: nếu trước đây đã thêm WhatsApp vào Trung tâm tài khoản thì WhatsApp được chuyển theo và vẫn gỡ ra được bất cứ lúc nào; nếu chưa thêm, WhatsApp vẫn tách riêng như hiện nay và tin nhắn, cuộc gọi cá nhân vẫn được mã hóa đầu cuối theo thông cáo.',
+          'Người dùng có thể đặt một mật khẩu duy nhất để đăng nhập các ứng dụng, thiết bị của mình thay vì nhớ nhiều mật khẩu. Khóa mật khẩu (passkey) — đăng nhập bằng vân tay, nhận diện khuôn mặt hoặc mật khẩu thiết bị — dùng được trên Instagram bên cạnh Facebook và Messenger; passkey của WhatsApp được quản lý riêng trong WhatsApp.',
+          'Các cài đặt dùng chung giữa các ứng dụng được quản lý tập trung trong Meta Account, gồm mật khẩu, xác thực hai yếu tố và địa chỉ email gắn với tài khoản. Cài đặt riêng của từng ứng dụng vẫn nằm trong ứng dụng đó, ví dụ ai xem được bài viết Facebook là cài đặt của Facebook, ai gắn thẻ bạn trong ảnh Instagram là cài đặt của Instagram.',
+          'Không bắt buộc gom mọi ứng dụng vào một Meta Account: Meta nói người dùng có thể có Meta Account riêng cho từng ứng dụng hoặc thiết bị, ví dụ một Meta Account cho Facebook và một Meta Account khác cho hồ sơ Instagram, và có thể giữ WhatsApp tách riêng.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Storyboard18 ngày 24/12/2026: điểm cần chú ý không nằm ở giao diện mới',
+        bullets: [
+          'Storyboard18 nêu người dùng được thông báo sau khi Trung tâm tài khoản đã chuyển thành Meta Account, thay vì được hỏi phê duyệt trước; không có lựa chọn từ chối đợt chuyển đổi hay ở lại hệ thống cũ. Muốn tách hồ sơ, người dùng phải tự vào cài đặt Meta Account, chọn Manage account, chọn hồ sơ muốn tách rồi chọn “Move out of this Meta Account”.',
+          'Theo trang trợ giúp của Meta được Storyboard18 dẫn lại, các hồ sơ trong cùng một Meta Account có thể dùng để đăng nhập lẫn nhau qua tính năng “Logging in with profiles”, và mặc định các hồ sơ trong cùng Meta Account có thể đăng nhập vào nhau; với một số Meta Account, Meta tự động cho phép mọi hồ sơ đăng nhập lẫn nhau. Người dùng có thể chọn hồ sơ nào được đăng nhập vào hồ sơ nào, và quyền này không nhất thiết hai chiều.',
+          'Cũng theo trang trợ giúp được dẫn lại, sau khi một hồ sơ được gỡ khỏi Meta Account, Meta sẽ ngừng kết hợp thông tin giữa các hồ sơ cho các mục đích đã nêu trong vòng bảy ngày; phần thông tin đã kết hợp trước đó vẫn giữ nguyên trạng thái đã kết hợp. Tách hồ sơ vì vậy ngăn việc kết hợp tiếp theo, không đảo ngược toàn bộ quá khứ.',
+          'Storyboard18 kể một sự cố được báo cáo với tòa soạn: một nhân viên từng quản lý tài khoản Instagram của tổ chức, sau khi nghỉ việc và đăng xuất, đồng nghiệp còn quyền truy cập tài khoản tổ chức vẫn mở được hồ sơ Instagram cá nhân của người đã nghỉ trên một thiết bị khác mà không cần nhập mật khẩu của hồ sơ cá nhân đó. Đây là sự cố do một tòa soạn ghi nhận và đặt câu hỏi về cách quyền đăng nhập chéo được cấu hình; thông tin đã công bố không kèm phản hồi xác nhận của Meta về trường hợp cụ thể này, và bài viết này không coi đó là kết luận về mọi tài khoản.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: gom đăng nhập làm một điểm yếu chạm tới nhiều hồ sơ',
+        paragraphs: [
+          'Crisis Shield phân tích: Meta Account không tự nó làm tài khoản yếu đi — passkey và xác thực hai yếu tố quản lý tập trung là cải tiến thật. Rủi ro nằm ở thói quen cũ đi theo cấu trúc mới. Trước đây, Facebook và Instagram tách nhau còn là một lớp đệm vô tình: mất mật khẩu Instagram chưa chắc mất Facebook. Khi các hồ sơ nằm chung một Meta Account với một mật khẩu, một email khôi phục và quyền đăng nhập lẫn nhau, một phiên đăng nhập bị chiếm, một email khôi phục bị mất quyền kiểm soát hoặc một thiết bị quản trị nhiễm mã độc có thể chạm tới nhiều hồ sơ trong cùng một lần. Người bán hàng, chủ Fanpage và nhân viên agency là nhóm chịu hệ quả rõ nhất, vì hồ sơ cá nhân, hồ sơ công việc và tài khoản khách hàng thường nằm chung trên một chiếc điện thoại.',
+          'Hệ quả thứ hai đã quen thuộc với khách hàng của Crisis Shield từ thời Trung tâm tài khoản: liên kết làm sự cố lan truyền. Facebook bị đình chỉ 180 ngày có thể kéo theo Instagram liên kết bị đình chỉ theo, và ngược lại việc kháng nghị phải xử lý đúng hồ sơ gốc gây ra đình chỉ. Meta Account giữ nguyên logic liên kết đó dưới tên mới, cộng thêm quyền đăng nhập chéo mặc định. Vì vậy câu hỏi quan trọng sau khi chuyển đổi không phải “giao diện mới trông thế nào” mà là “hồ sơ nào đang nằm chung với hồ sơ nào, và hồ sơ nào mở được hồ sơ còn lại”.',
+          'Hệ quả thứ ba là lừa đảo ăn theo thông báo thật. Đợt chuyển đổi tự động tạo ra một mẫu thông báo chính thức mà kẻ gian sao chép được: email hoặc tin nhắn “xác nhận Meta Account”, “kích hoạt tài khoản Meta để tránh bị khóa” kèm đường link đăng nhập giả. Theo thông cáo của Meta, việc chuyển đổi diễn ra tự động và người dùng được thông báo khi nó diễn ra — không có bước bấm link xác nhận, nhập mật khẩu hay cung cấp mã xác thực để “hoàn tất chuyển đổi”. Bất kỳ yêu cầu nào như vậy đều nằm ngoài quy trình Meta đã công bố.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm ngay khi thấy thông báo chuyển sang Meta Account',
+        bullets: [
+          'Mở cài đặt Meta Account ngay trong ứng dụng Facebook hoặc Instagram chính thức, không bấm đường link trong email, tin nhắn. Liệt kê toàn bộ hồ sơ đang nằm trong Meta Account: Facebook, Instagram, Threads, Messenger, Meta AI và thiết bị; hồ sơ nào không nhận ra hoặc không còn dùng thì gỡ ra và kiểm tra lại phiên đăng nhập.',
+          'Kiểm tra quyền đăng nhập chéo giữa các hồ sơ (“Logging in with profiles”): chỉ giữ quyền đăng nhập lẫn nhau cho những hồ sơ bạn thật sự cần chuyển đổi nhanh; hồ sơ công việc, tài khoản khách hàng và hồ sơ cá nhân nên tách thành các Meta Account riêng theo đúng lựa chọn Meta đã công bố, thay vì để mặc định mở lẫn nhau.',
+          'Rà soát ba thứ nay quản lý tập trung: email khôi phục còn truy cập được và là email của chính bạn; mật khẩu đủ mạnh, không dùng lại từ dịch vụ khác; xác thực hai yếu tố đã bật và phương thức dự phòng còn dùng được. Cân nhắc tạo passkey trên thiết bị chính vì passkey không bị lừa nhập vào trang đăng nhập giả như mật khẩu và mã OTP.',
+          'Kiểm tra nơi đang đăng nhập trên từng hồ sơ và đăng xuất khỏi phiên, thiết bị không nhận ra, đặc biệt trên máy tính, điện thoại từng cho người khác mượn hoặc từng cài ứng dụng không rõ nguồn gốc. Đổi mật khẩu sau khi đăng xuất các phiên lạ, không đổi trước rồi để phiên lạ tiếp tục tồn tại.',
+          'Với đội ngũ và agency: khi nhân viên nghỉ việc, việc đăng xuất khỏi tài khoản công việc là chưa đủ. Cần gỡ hồ sơ, thiết bị của người đó khỏi Meta Account liên quan, thu hồi quyền đăng nhập chéo, đổi mật khẩu và kiểm tra lại danh sách quản trị Fanpage, BM — đúng bài học từ sự cố Storyboard18 ghi nhận.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Thông cáo ngày 23/04/2026 của Meta không công bố lịch chuyển đổi theo quốc gia, nên việc tài khoản tại Việt Nam đã thấy Meta Account hay vẫn thấy Trung tâm tài khoản phụ thuộc đợt triển khai dần trong khoảng một năm; chưa thấy thông báo không có nghĩa tài khoản có vấn đề. Bài phân tích của Storyboard18 là quan điểm và ghi nhận của một tòa soạn về quyền riêng tư, quyền truy cập và dữ liệu quảng cáo, không phải kết luận của cơ quan quản lý hay xác nhận của Meta về từng trường hợp cụ thể.',
+          'Nếu Facebook bị đình chỉ 180 ngày kéo theo Instagram liên kết, hoặc một hồ sơ trong Meta Account bị chiếm quyền và lan sang các hồ sơ còn lại, chi phí đánh giá hồ sơ của Crisis Shield được báo riêng qua tin nhắn sau khi xem tình trạng liên kết, thông báo đình chỉ và bằng chứng chiếm quyền cụ thể, rõ ràng trước khi bắt đầu.',
+        ],
+      },
+    ],
+    related: ['instagram-bi-dinh-chi-theo-facebook-180-ngay-accounts-center', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'meta-xoa-vinh-vien-ho-so-phu-facebook-chuyen-quyen-nhom-fanpage'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền liên kết' },
+  },
+
+
+  {
     slug: 'tai-khoan-facebook-gia-mao-nguoi-anh-nuoi-em-thu-khoa-keu-goi-quyen-gop-dak-po',
     kind: 'tin-tuc',
     publishedAt: '2026-12-27T17:05:00+07:00',

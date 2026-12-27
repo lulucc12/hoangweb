@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0b1e3a"/>
+  <circle cx="1130" cy="30" r="230" fill="#0ea5e9" opacity="0.16"/>
+  <circle cx="10" cy="620" r="190" fill="#2563eb" opacity="0.18"/>
+  <rect x="70" y="318" width="470" height="8" rx="4" fill="#38bdf8"/>
+  <text x="70" y="96" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#7dd3fc" letter-spacing="3">CRISIS SHIELD · CHÍNH SÁCH META</text>
+  <text x="70" y="176" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f0f9ff">Trung tâm tài khoản</text>
+  <text x="70" y="240" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f0f9ff">tự thành Meta Account</text>
+  <text x="70" y="398" font-family="Arial, sans-serif" font-size="31" fill="#bae6fd">Không cần bấm xác nhận. Cần rà soát</text>
+  <text x="70" y="448" font-family="Arial, sans-serif" font-size="31" fill="#bae6fd">hồ sơ nào đăng nhập lẫn nhau.</text>
+  <rect x="70" y="496" width="470" height="64" rx="14" fill="#0369a1"/>
+  <text x="305" y="539" text-anchor="middle" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#f0f9ff">KIỂM TRA LIÊN KẾT NGAY</text>
+  <g font-family="Arial, sans-serif">
+    <line x1="895" y1="315" x2="730" y2="150" stroke="#38bdf8" stroke-width="5" opacity="0.65"/>
+    <line x1="895" y1="315" x2="1060" y2="150" stroke="#38bdf8" stroke-width="5" opacity="0.65"/>
+    <line x1="895" y1="315" x2="730" y2="480" stroke="#38bdf8" stroke-width="5" opacity="0.65"/>
+    <line x1="895" y1="315" x2="1060" y2="480" stroke="#38bdf8" stroke-width="5" opacity="0.65"/>
+    <rect x="640" y="92" width="180" height="116" rx="24" fill="#ffffff"/>
+    <circle cx="730" cy="136" r="27" fill="#1877f2"/>
+    <text x="730" y="148" text-anchor="middle" font-size="32" font-weight="bold" fill="#ffffff">f</text>
+    <text x="730" y="190" text-anchor="middle" font-size="24" font-weight="bold" fill="#0b1e3a">Facebook</text>
+    <rect x="970" y="92" width="180" height="116" rx="24" fill="#ffffff"/>
+    <rect x="1003" y="109" width="54" height="54" rx="16" fill="none" stroke="#e1306c" stroke-width="7"/>
+    <circle cx="1030" cy="136" r="13" fill="none" stroke="#e1306c" stroke-width="6"/>
+    <text x="1060" y="190" text-anchor="middle" font-size="24" font-weight="bold" fill="#0b1e3a">Instagram</text>
+    <rect x="640" y="422" width="180" height="116" rx="24" fill="#ffffff"/>
+    <circle cx="730" cy="466" r="27" fill="#0084ff"/>
+    <text x="730" y="477" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">M</text>
+    <text x="730" y="520" text-anchor="middle" font-size="24" font-weight="bold" fill="#0b1e3a">Messenger</text>
+    <rect x="970" y="422" width="180" height="116" rx="24" fill="#ffffff"/>
+    <circle cx="1060" cy="466" r="27" fill="#111827"/>
+    <text x="1060" y="477" text-anchor="middle" font-size="26" font-weight="bold" fill="#ffffff">@</text>
+    <text x="1060" y="520" text-anchor="middle" font-size="24" font-weight="bold" fill="#0b1e3a">Threads</text>
+    <rect x="775" y="243" width="240" height="144" rx="28" fill="#0284c7" stroke="#7dd3fc" stroke-width="4"/>
+    <text x="895" y="300" text-anchor="middle" font-size="31" font-weight="bold" fill="#ffffff">Meta Account</text>
+    <text x="895" y="340" text-anchor="middle" font-size="22" fill="#e0f2fe">1 mật khẩu · 1 email · 2FA</text>
+    <circle cx="1001" cy="243" r="29" fill="#f59e0b"/>
+    <text x="1001" y="255" text-anchor="middle" font-size="31" font-weight="bold" fill="#ffffff">!</text>
+  </g>
+</svg>
