@@ -35,6 +35,230 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: "khang-nghi-facebook-180-ngay-bi-yeu-cau-bo-sung-giay-to",
+    kind: "huong-dan",
+    publishedAt: "2026-12-27T10:00:00+07:00",
+    title: "Kháng nghị Facebook 180 ngày bị yêu cầu bổ sung giấy tờ: gửi lại thế nào cho đúng?",
+    description: "Đang kháng nghị đình chỉ 180 ngày, Facebook yêu cầu bổ sung hoặc gửi lại giấy tờ xác minh. Phân biệt yêu cầu bổ sung thật với thông báo từ chối, chuẩn bị giấy tờ khớp tên, ngày sinh và lỗi khiến hồ sơ bị trả lại lần hai.",
+    excerpt: "Gửi giấy tờ rồi lại nhận yêu cầu bổ sung không có nghĩa hồ sơ đã hỏng. Đây thường là vòng xác minh thứ hai; gửi đúng thứ được yêu cầu, khớp thông tin tài khoản, quyết định kết quả hơn là gửi lại y hệt bộ cũ.",
+    category: "Khôi phục Facebook",
+    readTime: "6 phút",
+    image: "/article-images/khang-nghi-facebook-180-ngay-bi-yeu-cau-bo-sung-giay-to.svg",
+    keywords: ["kháng nghị facebook 180 ngày bổ sung giấy tờ", "facebook yêu cầu gửi lại giấy tờ xác minh", "kháng nghị đình chỉ 180 ngày xác minh bổ sung", "gửi lại cccd kháng nghị facebook bị trả hồ sơ"],
+    tags: ["Đình chỉ 180 ngày", "Kháng nghị", "Giấy tờ", "Facebook"],
+    intro: [
+      "Nhiều người kháng nghị đình chỉ 180 ngày, gửi CCCD xong vài ngày lại nhận thông báo yêu cầu bổ sung hoặc gửi lại giấy tờ. Phản ứng thường gặp là gửi lại nguyên bộ ảnh cũ, hoặc hoảng loạn gửi thêm đủ loại giấy tờ khác nhau. Cả hai đều làm hồ sơ yếu đi: hệ thống yêu cầu bổ sung vì một điểm cụ thể chưa đạt, gửi lại thứ đã bị trả thì kết quả vẫn vậy.",
+      "Bài này giúp phân biệt ba loại thông báo dễ nhầm — yêu cầu bổ sung thật, thông báo đang xét duyệt và quyết định từ chối — cách đọc đúng yêu cầu, chuẩn bị giấy tờ khớp tên, ngày sinh trên tài khoản, và những lỗi chụp, gửi khiến hồ sơ bị trả lại lần hai, lần ba cho đến khi hết hạn 180 ngày."
+    ],
+    sections: [
+      {
+        heading: "Ba thông báo dễ nhầm và cách phân biệt",
+        bullets: [
+          "Yêu cầu bổ sung: thông báo nêu cần thêm giấy tờ hoặc gửi lại giấy tờ rõ hơn, hồ sơ vẫn đang mở, thường kèm nút tải lên hoặc đường dẫn tiếp tục xác minh. Đây là tín hiệu hồ sơ còn sống, không phải từ chối.",
+          "Đang xét duyệt: không yêu cầu thêm gì, chỉ báo đã nhận và đang xem xét. Việc cần làm là chờ, không gửi thêm giấy tờ qua kênh khác vì không có nơi tiếp nhận và dễ tạo hồ sơ trùng.",
+          "Từ chối, giữ nguyên quyết định đình chỉ: thông báo nêu quyết định không thay đổi, có thể kèm lý do vi phạm. Lúc này gửi bổ sung vào cùng hồ sơ thường không còn tác dụng; cần đánh giá lại toàn bộ căn cứ trước khi tìm đường khác, thay vì bấm gửi lại theo quán tính."
+        ]
+      },
+      {
+        heading: "Đọc yêu cầu bổ sung: hệ thống đang thiếu điểm nào?",
+        paragraphs: [
+          "Yêu cầu bổ sung thường rơi vào vài nhóm: ảnh giấy tờ mờ, cắt góc, chói sáng không đọc được số và ngày sinh; giấy tờ không khớp tên hoặc ngày sinh khai trên tài khoản; giấy tờ hết hạn; hoặc cần thêm bằng chứng cho thấy bạn là chủ tài khoản như ảnh selfie, video selfie theo hướng dẫn trên màn hình. Đọc kỹ câu chữ trong thông báo và trên màn hình tải lên, vì đó là danh sách kiểm tra của vòng này.",
+          "Nếu thông báo chỉ nói chung chung \"cần thêm thông tin\", hãy rà lại bộ đã gửi theo thứ tự: ảnh có rõ bốn góc không, tên trên giấy tờ có trùng tên tài khoản không, ngày sinh có lệch không, giấy tờ còn hạn không. Điểm lệch nào rõ nhất thì sửa điểm đó trước, đừng thay đổi mọi thứ cùng lúc khiến hồ sơ mất nhất quán với lần gửi đầu."
+        ]
+      },
+      {
+        heading: "Chuẩn bị bộ giấy tờ bổ sung cho đúng",
+        bullets: [
+          "Chụp giấy tờ trên nền phẳng, đủ sáng, không flash chói, thấy đủ bốn góc, không che tay lên thông tin; gửi ảnh gốc, không nén qua ứng dụng nhắn tin làm mờ chữ. Nếu giấy tờ có hai mặt và màn hình yêu cầu cả hai, gửi đủ cả hai mặt.",
+          "Tên và ngày sinh: giấy tờ phải khớp thông tin tài khoản ở mức cao nhất có thể. Tên tài khoản là biệt danh, tên rút gọn hoặc ngày sinh khai sai là nguyên nhân trả hồ sơ phổ biến; trường hợp này cần kèm giải thích ngắn gọn, nhất quán và giấy tờ thứ hai hỗ trợ thay vì gửi một giấy tờ lệch hoàn toàn không lời giải thích.",
+          "CCCD hết hạn hoặc đang làm lại: dùng giấy tờ còn hạn khác như hộ chiếu, giấy phép lái xe nếu màn hình chấp nhận; không gửi giấy tờ hết hạn kèm hy vọng hệ thống bỏ qua.",
+          "Selfie, video selfie nếu được yêu cầu: quay theo đúng hướng dẫn trên màn hình, mặt rõ, không đeo kính râm, không dùng ảnh chụp sẵn hoặc ảnh của người khác. Đây là bước đối chiếu người thật với giấy tờ, làm sai là hồ sơ bị trả dù giấy tờ hoàn hảo."
+        ]
+      },
+      {
+        heading: "Lỗi khiến hồ sơ bị trả lại lần hai, lần ba",
+        bullets: [
+          "Gửi lại y hệt ảnh cũ đã bị trả vì mờ, cắt góc: hệ thống vẫn không đọc được, vòng bổ sung lặp lại và thời gian 180 ngày vẫn trôi.",
+          "Mỗi lần gửi một loại giấy tờ khác nhau, tên, ngày sinh không nhất quán giữa các lần: hồ sơ trông như nhiều người khác nhau cùng kháng nghị một tài khoản.",
+          "Nhờ người khác gửi giấy tờ của họ, dùng giấy tờ chỉnh sửa, ảnh chụp màn hình giấy tờ của người khác: đây là lỗi nghiêm trọng nhất, có thể khiến tài khoản bị vô hiệu hóa vĩnh viễn thay vì chỉ đình chỉ.",
+          "Gửi bổ sung qua link lạ nhận qua tin nhắn, email giả danh Meta: kênh bổ sung thật chỉ nằm trong thông báo chính thức khi đăng nhập hoặc email từ địa chỉ của Meta; không bao giờ gửi CCCD, mã xác thực cho tài khoản cá nhân tự xưng hỗ trợ."
+        ]
+      },
+      {
+        heading: "Giới hạn thật và khi nào cần đánh giá lại hồ sơ",
+        paragraphs: [
+          "Bổ sung giấy tờ chỉ giải quyết phần xác minh danh tính. Nếu tài khoản bị đình chỉ vì vi phạm nội dung, quảng cáo hoặc hành vi, giấy tờ hoàn hảo vẫn không tự động mở khóa; quyết định cuối cùng thuộc về Meta theo chính sách của họ, không ai cam kết được kết quả hay thời gian. Điều người kháng nghị kiểm soát được là hồ sơ sạch, nhất quán và gửi đúng hạn.",
+          "Nên đánh giá lại toàn bộ hồ sơ khi: bị yêu cầu bổ sung từ hai lần trở lên mà không rõ lý do, tên, ngày sinh lệch giấy tờ, tài khoản chưa đủ tuổi theo khai báo, hoặc đã nhận quyết định từ chối. Crisis Shield kiểm tra tình trạng và tư vấn hướng đi trước; giá khôi phục tài khoản báo riêng qua tin nhắn sau khi xem hồ sơ, không báo giá chung khi chưa biết tình trạng thật. Không bao giờ cung cấp mật khẩu, mã xác thực cho bất kỳ ai, kể cả người tự xưng hỗ trợ khôi phục."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Bị yêu cầu bổ sung có phải sắp được mở khóa không? Không chắc chắn. Đây là dấu hiệu hồ sơ đang được xét và cần thêm bằng chứng; kết quả phụ thuộc cả phần xác minh lẫn lý do đình chỉ gốc.",
+          "Gửi bổ sung bao lâu có kết quả? Meta không cam kết mốc cố định cho từng hồ sơ. Gửi đúng, đủ ngay lần bổ sung đầu giúp tránh thêm vòng trả hồ sơ, là yếu tố rút ngắn thời gian thực tế nhất.",
+          "Không còn giấy tờ nào khớp tên tài khoản thì sao? Cần đánh giá cụ thể mức lệch: biệt danh gần tên thật khác hẳn tên hoàn toàn khác. Đừng tự tạo giấy tờ giả; đó là đường khiến tài khoản mất vĩnh viễn.",
+          "Hết hạn 180 ngày trong lúc đang bổ sung thì sao? Hạn đình chỉ là mốc tài khoản có thể bị vô hiệu hóa nếu không kháng nghị thành công; vì vậy mỗi vòng bổ sung cần gửi sớm, đúng, thay vì chờ sát hạn mới gửi lại."
+        ]
+      }
+    ],
+    related: ["facebook-dinh-chi-180-ngay-khang-nghi", "giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook", "anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook", "khang-nghi-facebook-bi-tu-choi-con-duong-nao"],
+    serviceLink: {
+      href: "/services/facebook-dinh-chi-180-ngay",
+      label: "Xem dịch vụ hỗ trợ kháng nghị Facebook đình chỉ 180 ngày"
+    }
+  },
+
+  {
+    slug: "go-tai-khoan-dung-anh-dai-dien-gia-mao-vay-tien-lua-ban-be",
+    kind: "huong-dan",
+    publishedAt: "2026-12-27T09:56:00+07:00",
+    title: "Bị lấy ảnh đại diện lập tài khoản giả vay tiền, lừa bạn bè: gỡ tài khoản giả mạo thế nào?",
+    description: "Kẻ gian lấy ảnh đại diện, tên của bạn lập Facebook, Zalo, TikTok giả để nhắn vay tiền, bán hàng, lừa người quen. Cách báo cáo giả mạo đúng kênh, bằng chứng cần chuẩn bị và việc phải làm ngay để bạn bè không chuyển tiền.",
+    excerpt: "Tài khoản giả dùng đúng ảnh và tên của bạn, nhắn cho bạn bè vay tiền hoặc nhờ chuyển khoản. Việc cần làm song song: cảnh báo người quen, báo cáo giả mạo kèm bằng chứng danh tính và xử lý các bản sao trên từng nền tảng.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-tai-khoan-dung-anh-dai-dien-gia-mao-vay-tien-lua-ban-be.svg",
+    keywords: ["bị lấy ảnh đại diện lập tài khoản giả vay tiền", "gỡ tài khoản facebook giả mạo dùng ảnh của mình", "báo cáo tài khoản zalo giả mạo", "tài khoản tiktok giả mạo dùng ảnh đại diện", "giả mạo danh tính nhắn vay tiền bạn bè"],
+    tags: ["Giả mạo", "Gỡ bài viết", "Facebook", "Zalo"],
+    intro: [
+      "Bạn bè nhắn hỏi \"sao tự nhiên vay tiền vậy\" trong khi bạn không hề nhắn. Kiểm tra mới thấy một tài khoản dùng đúng ảnh đại diện, đúng tên, thậm chí sao chép cả ảnh bìa và vài bài viết của bạn, đang nhắn cho danh sách bạn bè vay tiền, nhờ chuyển khoản hộ, bán hàng giá rẻ hoặc gửi link lạ. Đây là dạng giả mạo danh tính gây thiệt hại nhanh nhất vì người bị lừa là người quen tin tưởng bạn.",
+      "Bài này tách rõ ba việc phải làm song song trong giờ đầu tiên: cảnh báo đúng người có nguy cơ chuyển tiền, báo cáo tài khoản giả mạo qua kênh chính thức của từng nền tảng với bằng chứng đủ mạnh, và rà soát xem tài khoản thật của bạn có đang bị chiếm quyền hay chỉ bị sao chép ảnh. Làm thiếu một việc, tài khoản giả bị gỡ xong vẫn có người đã chuyển tiền, hoặc gỡ tài khoản này lại mọc tài khoản khác."
+    ],
+    sections: [
+      {
+        heading: "Giờ đầu tiên: cảnh báo người quen trước, gỡ sau",
+        bullets: [
+          "Đăng thông báo ngắn trên tài khoản thật, ghim đầu trang: nêu rõ bạn chỉ dùng tài khoản này, không vay tiền, không nhờ chuyển khoản qua tin nhắn, ai nhận được tin nhắn vay tiền từ tài khoản mang tên bạn đều là giả mạo. Kèm ảnh chụp tài khoản giả (che số tài khoản ngân hàng nếu có) để bạn bè nhận diện.",
+          "Nhắn trực tiếp cho nhóm người hay liên lạc và người từng chuyển tiền qua lại với bạn: họ là mục tiêu đầu tiên của kẻ giả mạo. Nhờ bạn bè báo cáo tài khoản giả và tuyệt đối không nhắn tin đôi co, không bấm link tài khoản giả gửi.",
+          "Nếu đã có người chuyển tiền: giữ biên lai, số tài khoản nhận, thời gian chuyển và liên hệ ngay ngân hàng của người chuyển để yêu cầu tra soát, phong tỏa nếu còn kịp; đồng thời trình báo cơ quan công an nơi cư trú. Việc gỡ tài khoản giả không thay thế bước này."
+        ]
+      },
+      {
+        heading: "Phân biệt bị sao chép ảnh và bị chiếm tài khoản thật",
+        paragraphs: [
+          "Nếu bạn vẫn đăng nhập bình thường, mật khẩu không đổi, không có thiết bị lạ trong lịch sử đăng nhập, khả năng cao kẻ gian chỉ sao chép ảnh và thông tin công khai để lập tài khoản mới. Việc cần làm là báo cáo giả mạo và siết quyền riêng tư: ẩn danh sách bạn bè, hạn chế người lạ xem ảnh, bật xác thực hai yếu tố.",
+          "Ngược lại, nếu tin nhắn vay tiền gửi đi từ chính tài khoản thật, hoặc bạn bị đăng xuất, đổi mật khẩu, đổi email, số điện thoại: đó là chiếm quyền tài khoản, phải xử lý khôi phục và bảo mật trước, vì báo cáo giả mạo không chạm được vào tài khoản thật đang bị kẻ gian cầm. Hai tình huống nhìn giống nhau nhưng đường xử lý hoàn toàn khác; xác định đúng ngay từ đầu giúp không mất thời gian."
+        ]
+      },
+      {
+        heading: "Báo cáo giả mạo trên Facebook, Zalo, TikTok: bằng chứng quyết định tốc độ",
+        bullets: [
+          "Facebook: mở tài khoản giả, chọn báo cáo trang cá nhân, lý do giả mạo người khác; nếu nền tảng yêu cầu xác minh, chuẩn bị giấy tờ tùy thân khớp tên, ảnh rõ mặt và link tài khoản thật của bạn. Báo cáo kèm xác minh danh tính của chính chủ có trọng lượng hơn nhiều so với báo cáo ẩn danh từ người ngoài.",
+          "Zalo: mở hồ sơ tài khoản giả, dùng chức năng báo cáo với lý do giả mạo, lừa đảo; kèm ảnh chụp tin nhắn vay tiền, số điện thoại hoặc mã QR của tài khoản giả nếu hiển thị. Nhờ thêm bạn bè đã nhận tin nhắn cùng báo cáo từ phía người nhận.",
+          "TikTok: báo cáo tài khoản theo lý do giả mạo danh tính, đính kèm bằng chứng bạn là chủ hình ảnh: link tài khoản chính, ảnh gốc chưa đăng hoặc giấy tờ khi được yêu cầu. Nếu tài khoản giả dùng video của bạn để bán hàng, báo cáo thêm từng video vi phạm.",
+          "Giới hạn thật: nền tảng xét theo chính sách giả mạo của họ; tài khoản chỉ trùng tên, dùng ảnh khác thường khó gỡ hơn tài khoản sao chép nguyên ảnh và nhắn lừa tiền. Bằng chứng tin nhắn vay tiền, số tài khoản nhận tiền là yếu tố khiến hồ sơ được ưu tiên xét vì đã có dấu hiệu lừa đảo, không còn là tranh chấp tên gọi."
+        ]
+      },
+      {
+        heading: "Sau khi gỡ: chặn mọc lại và bảo vệ danh tính",
+        bullets: [
+          "Tìm kiếm định kỳ tên của bạn trên Facebook, Zalo, TikTok trong vài tuần sau đó: kẻ giả mạo thường lập tài khoản mới khi tài khoản cũ bị gỡ, nhất là khi đã lừa được tiền. Lưu sẵn bộ bằng chứng (ảnh chụp, link, giấy tờ) để báo cáo lần sau nhanh hơn.",
+          "Siết quyền riêng tư tài khoản thật: ẩn danh sách bạn bè với người lạ, giới hạn người xem bài viết cũ chứa thông tin cá nhân, không đăng ảnh CCCD, vé máy bay, lịch trình. Bật xác thực hai yếu tố và kiểm tra thiết bị đăng nhập để loại trừ nguy cơ bị chiếm quyền thật.",
+          "Cảnh báo bạn bè một quy tắc đơn giản: mọi yêu cầu chuyển tiền qua tin nhắn đều phải gọi điện xác nhận bằng số quen thuộc trước khi chuyển, kể cả khi tài khoản trông giống hệt người quen."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ, chi phí ra sao?",
+        paragraphs: [
+          "Tự báo cáo phù hợp khi chỉ có một tài khoản giả và chưa ai mất tiền. Nên nhờ hỗ trợ khi tài khoản giả xuất hiện trên nhiều nền tảng, lập lại liên tục sau khi gỡ, đã có người chuyển tiền, hoặc báo cáo tự làm bị từ chối dù đủ bằng chứng.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài, xử lý nội dung giả mạo công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của nền tảng, không hack tài khoản người khác, không báo cáo spam hàng loạt."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Tài khoản giả chặn tôi, không xem được để báo cáo thì sao? Nhờ bạn bè chưa bị chặn lấy link tài khoản và ảnh chụp tin nhắn; báo cáo vẫn gửi được kèm bằng chứng, không cần bạn trực tiếp mở được trang của tài khoản giả.",
+          "Tôi không có giấy tờ khớp tên Facebook thì báo cáo được không? Vẫn báo cáo được bằng bằng chứng hình ảnh và tin nhắn lừa đảo, nhưng hồ sơ yếu hơn. Tên hiển thị lệch giấy tờ là lý do phổ biến khiến báo cáo giả mạo bị từ chối; cần chuẩn bị thêm bằng chứng bạn là người trong ảnh.",
+          "Gỡ xong tài khoản giả có lấy lại được tiền bạn bè đã chuyển không? Không. Gỡ tài khoản chỉ chặn lừa tiếp; tiền đã chuyển phải xử lý qua ngân hàng và cơ quan công an bằng biên lai, số tài khoản nhận.",
+          "Có nên nhắn tin dọa tài khoản giả không? Không nên. Kẻ gian thường xóa dấu vết hoặc đổi tên, đổi ảnh ngay khi bị phát hiện, khiến bằng chứng yếu đi. Giữ bằng chứng và báo cáo lặng lẽ hiệu quả hơn."
+        ]
+      }
+    ],
+    related: ["tai-khoan-gia-mao-thuong-hieu-facebook-tiktok", "facebook-bi-hack-nhan-tin-vay-tien-ban-be", "go-bai-boc-phot-trong-nhom-zalo-telegram", "dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết, xử lý giả mạo, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: "go-bai-boc-phot-trong-nhom-zalo-telegram",
+    kind: "huong-dan",
+    publishedAt: "2026-12-27T09:52:00+07:00",
+    title: "Bị bóc phốt trong nhóm Zalo, Telegram: gỡ bài thế nào khi không phải quản trị viên?",
+    description: "Bài bóc phốt sai sự thật lan trong nhóm Zalo, Telegram kín thì báo cáo ở đâu, cần bằng chứng gì và giới hạn thật khi nền tảng không có nút gỡ như Facebook? Quy trình chính thức và cách chặn lan sang nơi khác.",
+    excerpt: "Nhóm Zalo, Telegram không có cơ chế gỡ bài công khai như Facebook. Người bị bóc phốt vẫn có đường chính thức, nhưng phải đi đúng thứ tự: giữ bằng chứng, làm việc với quản trị nhóm, báo cáo nền tảng và chặn bản sao lan ra ngoài.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-bai-boc-phot-trong-nhom-zalo-telegram.svg",
+    keywords: ["gỡ bài bóc phốt trong nhóm zalo", "bị bóc phốt trong nhóm telegram phải làm sao", "báo cáo tin nhắn sai sự thật zalo", "gỡ nội dung bôi nhọ telegram", "bị đăng ảnh thông tin cá nhân trong nhóm zalo"],
+    tags: ["Gỡ bài viết", "Zalo", "Telegram", "Bóc phốt"],
+    intro: [
+      "Một bài bóc phốt đăng trên Facebook còn có nút báo cáo và đường dẫn công khai để theo dõi. Nhưng khi nội dung sai sự thật nằm trong nhóm Zalo của khu dân cư, nhóm phụ huynh, nhóm đồng nghiệp hay kênh Telegram vài nghìn thành viên, nhiều người lúng túng: không phải quản trị viên, không xóa được tin nhắn của người khác, chụp màn hình gửi đi khắp nơi chỉ làm bài lan thêm.",
+      "Bài này đi theo đúng thứ tự xử lý mà Crisis Shield áp dụng cho các ca nhóm kín: giữ bằng chứng trước khi nội dung bị sửa hoặc thu hồi, làm việc với quản trị nhóm bằng yêu cầu cụ thể, báo cáo qua kênh chính thức của từng nền tảng, và song song chặn các bản sao đã lan sang Facebook, TikTok, Google. Mỗi bước đều có giới hạn thật cần biết trước để không mất thời gian vào đường không có kết quả."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: giữ bằng chứng trước khi yêu cầu gỡ",
+        bullets: [
+          "Chụp màn hình toàn cảnh: tên nhóm, số thành viên, tên và ảnh đại diện tài khoản đăng, thời gian đăng, toàn bộ nội dung và các bình luận, lượt chuyển tiếp nếu thấy. Chụp thêm trang thông tin nhóm và hồ sơ người đăng để xác định đúng tài khoản.",
+          "Quay màn hình ngắn thao tác mở nhóm, cuộn tới bài viết: video liền mạch có giá trị hơn ảnh cắt rời khi cần chứng minh nội dung từng tồn tại trong nhóm đó.",
+          "Lưu link mời nhóm, tên người dùng (username) Telegram hoặc số điện thoại Zalo nếu hiển thị. Nội dung trong nhóm kín có thể bị thu hồi bất cứ lúc nào; không có bằng chứng thì cả quản trị nhóm lẫn nền tảng đều khó xử lý.",
+          "Không tự đăng bài đính chính kèm ảnh chụp vào nhóm khác để \"minh oan\": mỗi lần đăng lại là một bản sao mới, và người xem thường chỉ nhớ nội dung bóc phốt."
+        ]
+      },
+      {
+        heading: "Bước 2: làm việc với quản trị nhóm bằng yêu cầu cụ thể",
+        paragraphs: [
+          "Với nhóm Zalo và nhóm Telegram, quản trị viên là người xóa được tin nhắn và gỡ thành viên nhanh nhất. Hãy nhắn riêng cho quản trị viên, nêu rõ: tin nhắn nào, đăng lúc nào, sai ở điểm nào, bằng chứng đúng sự thật là gì, và yêu cầu cụ thể gồm xóa tin nhắn, gỡ hoặc cảnh cáo tài khoản đăng, ghim thông báo đính chính ngắn nếu nhóm đã đọc rộng.",
+          "Giữ giọng điệu bình tĩnh và ngắn gọn. Quản trị nhóm thường là người quen, trưởng nhóm phụ huynh hoặc admin cộng đồng; một yêu cầu rõ ràng kèm bằng chứng có cơ hội được xử lý trong vài giờ, trong khi tranh cãi công khai trong nhóm thường khiến bài bóc phốt được đẩy lên và chụp lại nhiều hơn. Nếu quản trị viên chính là người đăng hoặc bao che, chuyển thẳng sang bước báo cáo nền tảng và lưu lại việc đã từng yêu cầu gỡ."
+        ]
+      },
+      {
+        heading: "Bước 3: báo cáo qua kênh chính thức của Zalo và Telegram",
+        bullets: [
+          "Zalo: nhấn giữ tin nhắn hoặc mở hồ sơ tài khoản đăng để dùng chức năng báo cáo (report) trong ứng dụng, chọn lý do phù hợp như thông tin sai sự thật, quấy rối hoặc lộ thông tin cá nhân; đồng thời báo cáo cả nhóm nếu nhóm chuyên đăng nội dung bôi nhọ. Zalo xét duyệt theo quy định cộng đồng của nền tảng, không cam kết thời gian phản hồi cho từng báo cáo.",
+          "Telegram: dùng chức năng Report trên tin nhắn, kênh hoặc nhóm, chọn lý do tương ứng; với nội dung lộ thông tin cá nhân, đe dọa hoặc giả mạo, có thể gửi thêm email tới bộ phận lạm dụng của Telegram kèm link tin nhắn (t.me/...) nếu là kênh, nhóm công khai. Nhóm riêng tư không có link công khai thì báo cáo trong ứng dụng là đường chính.",
+          "Giới hạn thật cần biết: cả hai nền tảng đều xét theo chính sách của họ, không theo yêu cầu của người bị hại. Nội dung chỉ là ý kiến chê bai, tranh chấp dân sự hai chiều thường không bị gỡ; nội dung sai sự thật rõ ràng, lộ số điện thoại, CCCD, ảnh riêng tư, đe dọa hoặc giả mạo danh tính có cơ hội xử lý cao hơn nhiều."
+        ]
+      },
+      {
+        heading: "Bước 4: chặn bản sao đã lan ra ngoài nhóm",
+        paragraphs: [
+          "Bài bóc phốt trong nhóm kín hiếm khi dừng trong nhóm: ảnh chụp màn hình thường xuất hiện tiếp trên Facebook, TikTok hoặc bị lập thành bài viết tìm thấy trên Google. Hãy tìm theo tên, số điện thoại và vài cụm từ đặc trưng trong bài để lập danh sách mọi bản sao, rồi xử lý từng nơi theo kênh của nền tảng đó: báo cáo Facebook, TikTok, yêu cầu gỡ thông tin cá nhân khỏi kết quả tìm kiếm Google.",
+          "Thứ tự hợp lý là xử lý nơi có lượt xem lớn nhất trước, đồng thời giữ nguyên bằng chứng gốc trong nhóm. Nếu người đăng tiếp tục đăng lại sau khi bị gỡ, hồ sơ các lần gỡ trước là bằng chứng quan trọng cho lần báo cáo sau và cho việc làm việc với cơ quan chức năng khi nội dung gây thiệt hại nghiêm trọng."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi quản trị nhóm hợp tác và nội dung chưa lan rộng. Nên nhờ hỗ trợ khi: quản trị viên không phản hồi hoặc chính là người đăng, nội dung đã lan sang nhiều nền tảng, có lộ thông tin cá nhân, ảnh riêng tư, hoặc người đăng dùng nhiều tài khoản đăng lại liên tục.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Crisis Shield chỉ đi đường chính thức của nền tảng, không hack, không báo cáo spam, không nhận gỡ nội dung đúng sự thật, bài báo chí hay đánh giá trung thực."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Không ở trong nhóm thì có gỡ được không? Vẫn xử lý được nếu có bằng chứng nội dung, thông tin nhóm và tài khoản đăng; người trong nhóm đáng tin cậy chụp giúp bằng chứng là cách thường dùng, tránh nhờ người lạ đăng nhập tài khoản của bạn.",
+          "Người đăng đã thu hồi tin nhắn thì còn cần làm gì? Nếu nội dung đã bị chụp và lan ra ngoài, vẫn cần xử lý các bản sao; bằng chứng đã lưu từ trước là căn cứ. Nếu chưa lan và đã thu hồi, theo dõi thêm vài ngày thay vì làm lớn chuyện.",
+          "Báo cáo Zalo, Telegram bao lâu có kết quả? Không nền tảng nào cam kết mốc cố định cho từng báo cáo; hồ sơ đủ bằng chứng, chọn đúng lý do thường được xét nhanh hơn. Không gửi báo cáo trùng lặp hàng loạt vì không giúp nhanh hơn.",
+          "Có nên thuê người \"hack xóa nhóm\" không? Không. Đó là đường lừa đảo phổ biến: mất tiền, mất tài khoản, và nội dung vẫn còn. Mọi xử lý bền vững đều qua quản trị nhóm và kênh chính thức của nền tảng."
+        ]
+      }
+    ],
+    related: [
+      "go-bai-boc-phot-trong-nhom-facebook-kin-nhom-rieng-tu",
+      "go-bai-dang-lai-chup-man-hinh-lan-truyen-nhieu-noi-facebook-tiktok",
+      "bi-boc-phot-xuyen-tac-giu-bang-chung",
+      "xoa-thong-tin-ca-nhan-khoi-ket-qua-tim-kiem-google-so-dien-thoai-cccd"
+    ],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
     slug: 'duong-day-gia-danh-shipper-quen-goi-dien-huong-dan-thao-tac-ngan-hang-son-la',
     kind: 'tin-tuc',
     publishedAt: '2026-12-27T07:05:00+07:00',
