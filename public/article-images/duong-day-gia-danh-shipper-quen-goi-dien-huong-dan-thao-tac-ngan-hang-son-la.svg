@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Cuộc gọi giả danh shipper quen hướng dẫn thao tác tài khoản ngân hàng bị gạch chéo cảnh báo">
+  <rect width="1200" height="675" fill="#fff7e6"/>
+  <rect x="0" y="0" width="1200" height="92" fill="#7c2d12"/>
+  <text x="600" y="60" text-anchor="middle" font-family="Arial, sans-serif" font-size="33" font-weight="700" fill="#ffedd5">GIAO HÀNG THẬT KHÔNG CẦN THAO TÁC NGÂN HÀNG</text>
+  <rect x="90" y="150" width="300" height="440" rx="36" fill="#1f2937"/>
+  <rect x="112" y="190" width="256" height="330" rx="18" fill="#fef3c7"/>
+  <circle cx="240" cy="275" r="52" fill="#f59e0b"/>
+  <text x="240" y="292" text-anchor="middle" font-family="Arial, sans-serif" font-size="44" font-weight="700" fill="#7c2d12">S</text>
+  <text x="240" y="372" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#7c2d12">“Shipper quen”</text>
+  <text x="240" y="412" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" fill="#92400e">đang gọi điện…</text>
+  <circle cx="185" cy="478" r="30" fill="#dc2626"/>
+  <circle cx="295" cy="478" r="30" fill="#16a34a"/>
+  <text x="185" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">✕</text>
+  <text x="295" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">✓</text>
+  <rect x="470" y="170" width="640" height="150" rx="24" fill="#ffffff" stroke="#f59e0b" stroke-width="4"/>
+  <text x="510" y="232" font-family="Arial, sans-serif" font-size="30" fill="#7c2d12">“Em từng giao hàng cho mình rồi,</text>
+  <text x="510" y="282" font-family="Arial, sans-serif" font-size="30" fill="#7c2d12">anh/chị mở app ngân hàng giúp em…”</text>
+  <rect x="470" y="360" width="640" height="230" rx="24" fill="#7f1d1d"/>
+  <text x="790" y="445" text-anchor="middle" font-family="Arial, sans-serif" font-size="40" font-weight="700" fill="#fecaca">DỪNG LẠI · CÚP MÁY</text>
+  <text x="790" y="505" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" fill="#fee2e2">Không đọc OTP · Không bấm xác nhận</text>
+  <text x="790" y="548" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" fill="#fee2e2">Tự kiểm tra đơn trên ứng dụng chính thức</text>
+  <line x1="470" y1="360" x2="1110" y2="590" stroke="#dc2626" stroke-width="14" stroke-linecap="round" opacity="0.55"/>
+</svg>

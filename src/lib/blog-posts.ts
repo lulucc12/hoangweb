@@ -35,6 +35,77 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'duong-day-gia-danh-shipper-quen-goi-dien-huong-dan-thao-tac-ngan-hang-son-la',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-27T07:05:00+07:00',
+    sourceLabel: 'VOV (vov.gov.vn), bài “3 anh em ruột cầm đầu đường dây lừa đảo, chiếm đoạt hàng trăm tỷ đồng” đưa thông tin Công an tỉnh Sơn La công bố ngày 19/12/2026: chuyên án triệt phá ngày 17/11/2026 tại Hà Nội và Sơn La, bắt giữ 29 đối tượng giả danh nhân viên giao hàng, thu giữ hơn 6,7 tỷ đồng, 1 xe ô tô và 107 điện thoại di động; nhóm cầm đầu gồm 3 anh em ruột từng làm việc cho các nhóm lừa đảo tại Campuchia, thuê căn hộ chung cư ở Hà Nội, tuyển nhân viên gọi điện giả danh shipper từng giao hàng thành công để tạo lòng tin rồi hướng dẫn bị hại thao tác liên quan tài khoản ngân hàng, chiếm đoạt toàn bộ tiền trong tài khoản; hàng nghìn bị hại trên toàn quốc, số tiền chiếm đoạt ước tính hàng trăm tỷ đồng; ngày 27/11/2026 khởi tố 28 bị can theo Điều 290 Bộ luật Hình sự. ANTV (antv.gov.vn) ngày 22/12/2026 đưa tin biểu dương Ban chuyên án và ghi cơ quan điều tra đã khởi tố 29 bị can theo Điều 290, các quyết định tố tụng được Viện Kiểm sát nhân dân tỉnh Sơn La phê chuẩn',
+    sourceUrl: 'https://vov.gov.vn/3-anh-em-ruot-cam-dau-duong-day-lua-dao-chiem-doat-hang-tram-ty-dong-dtnew-1179392',
+    title: 'Đường dây giả danh “shipper quen” gọi điện hướng dẫn thao tác ngân hàng, vét sạch tài khoản: Công an Sơn La bắt 29 đối tượng, hàng nghìn bị hại, ước tính hàng trăm tỷ đồng — vì sao cuộc gọi giao hàng lại kết thúc bằng thao tác ngân hàng?',
+    description: 'Ngày 19/12/2026, Công an tỉnh Sơn La công bố triệt phá đường dây giả danh nhân viên giao hàng chiếm đoạt tài sản trên không gian mạng: bắt giữ 29 đối tượng, thu giữ hơn 6,7 tỷ đồng, 1 xe ô tô, 107 điện thoại di động; nhóm cầm đầu là 3 anh em ruột từng làm việc cho các nhóm lừa đảo tại Campuchia, tuyển nhân viên gọi điện giả danh shipper từng giao hàng thành công để tạo lòng tin, rồi hướng dẫn bị hại thao tác liên quan tài khoản ngân hàng và chiếm đoạt toàn bộ tiền trong tài khoản. Cơ quan điều tra xác định hàng nghìn bị hại trên toàn quốc, số tiền ước tính hàng trăm tỷ đồng. Crisis Shield phân tích riêng điểm dừng duy nhất cần nhớ: giao hàng thật không bao giờ cần bạn thao tác tài khoản ngân hàng qua điện thoại.',
+    excerpt: 'Cuộc gọi mở đầu bằng một việc rất quen: “anh/chị có đơn hàng, em từng giao cho mình rồi”. Nhưng đích đến không phải kiện hàng — mà là các thao tác trên tài khoản ngân hàng của người nghe. Đó là kịch bản của đường dây vừa bị Công an tỉnh Sơn La triệt phá, với hàng nghìn bị hại trên toàn quốc theo thông tin công bố ngày 19/12/2026.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/duong-day-gia-danh-shipper-quen-goi-dien-huong-dan-thao-tac-ngan-hang-son-la.svg',
+    keywords: ['giả danh shipper gọi điện hướng dẫn thao tác ngân hàng', 'đường dây giả shipper sơn la 29 đối tượng', 'shipper quen gọi điện chiếm đoạt tài khoản ngân hàng', 'lừa đảo giả nhân viên giao hàng hàng nghìn bị hại', 'cuộc gọi giao hàng yêu cầu thao tác ngân hàng'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 19/12/2026, Công an tỉnh Sơn La công bố việc phối hợp triệt phá một đường dây chiếm đoạt tài sản trên không gian mạng bằng thủ đoạn giả danh nhân viên giao hàng (shipper), bắt giữ 29 đối tượng. Thông tin được VOV đưa lại cùng thời điểm; ngày 22/12/2026, ANTV đưa tin Ban Giám đốc Công an tỉnh Sơn La biểu dương Ban chuyên án. Theo thông tin đã công bố, nhóm cầm đầu gồm 3 anh em ruột trú tại xã Hòa Xá, TP Hà Nội, từng làm việc cho các nhóm lừa đảo tại Campuchia; sau khi trở về Việt Nam, nhóm thuê nhiều căn hộ chung cư tại Hà Nội làm địa điểm hoạt động và thường xuyên thay đổi nơi ở sau khi chiếm đoạt được khoản tiền lớn.',
+      'Crisis Shield ghi nhận và phân tích vụ việc này ngày 27/12/2026 vì nó khác các cảnh báo giả shipper gửi link, mã QR mà Crisis Shield đã viết trước đó: ở đây không cần link, không cần mã QR — chỉ một cuộc gọi đóng vai “shipper quen” và việc hướng dẫn nạn nhân tự thao tác trên tài khoản ngân hàng của chính mình. Bài viết ghi lại đúng thông tin cơ quan công an đã công bố, gồm cả điểm chưa thống nhất về số bị can giữa hai nguồn chính thức, rồi tách riêng phần phân tích của Crisis Shield.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố: chuyên án 17/11, bắt 29 đối tượng, thu giữ hơn 6,7 tỷ đồng và 107 điện thoại',
+        bullets: [
+          'Ngày 17/11/2026, Phòng Cảnh sát hình sự Công an tỉnh Sơn La chủ trì, phối hợp Cục Cảnh sát hình sự, Cục Kỹ thuật nghiệp vụ (Bộ Công an), Phòng An ninh mạng Công an tỉnh Sơn La và Công an TP Hà Nội triển khai đồng bộ các biện pháp nghiệp vụ, triệt phá chuyên án tại nhiều địa điểm ở TP Hà Nội và tỉnh Sơn La, bắt giữ 29 đối tượng.',
+          'Khám xét nơi ở của các đối tượng, lực lượng công an thu giữ hơn 6,7 tỷ đồng, 1 xe ô tô và 107 điện thoại di động các loại — những tài sản, phương tiện được xác định có liên quan đến hoạt động phạm tội.',
+          'Kết quả điều tra ban đầu: nhóm cầm đầu gồm 3 anh em ruột, từng làm việc cho các nhóm lừa đảo tại Campuchia. Sau khi về Việt Nam, nhóm thuê nhiều căn hộ chung cư trên địa bàn TP Hà Nội làm địa điểm hoạt động, thường xuyên thay đổi nơi ở sau khi chiếm đoạt được khoản tiền lớn nhằm che giấu hành vi.',
+          'Thủ đoạn: các đối tượng tuyển dụng nhân viên, tổ chức gọi điện cho người dân, giả danh nhân viên giao hàng đã từng giao hàng thành công để tạo lòng tin. Sau đó, chúng hướng dẫn bị hại thực hiện các thao tác liên quan đến tài khoản ngân hàng, từ đó chiếm đoạt toàn bộ số tiền có trong tài khoản.',
+          'Đến thời điểm công bố, cơ quan điều tra xác định đường dây có hàng nghìn bị hại trên phạm vi toàn quốc, tổng số tiền bị chiếm đoạt ước tính lên đến hàng trăm tỷ đồng. Đây là con số ước tính trong quá trình điều tra, chưa phải kết luận cuối cùng của tòa án, và bài viết này giữ nguyên tính chất đó.',
+          'Về tố tụng, hai nguồn chính thức ghi hai mốc khác nhau và Crisis Shield nêu rõ cả hai thay vì tự chọn một: VOV cho biết ngày 27/11/2026, Cơ quan Cảnh sát điều tra Công an tỉnh Sơn La đã khởi tố vụ án, khởi tố 28 bị can về tội “Sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản” theo Điều 290 Bộ luật Hình sự; ANTV ngày 22/12/2026 ghi cơ quan điều tra đã khởi tố 29 bị can theo Điều 290, các quyết định tố tụng đã được Viện Kiểm sát nhân dân tỉnh Sơn La phê chuẩn. Số đối tượng bị bắt giữ được cả hai nguồn ghi là 29.',
+          'Cơ quan Cảnh sát điều tra Công an tỉnh Sơn La đang tiếp tục mở rộng điều tra, đồng thời đề nghị những ai là bị hại trong vụ án khẩn trương liên hệ Cơ quan Cảnh sát điều tra (CSHS) Công an tỉnh Sơn La để trình báo, phối hợp giải quyết theo quy định của pháp luật.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: “shipper quen” nguy hiểm hơn shipper lạ ở điểm nào?',
+        paragraphs: [
+          'Crisis Shield phân tích: phần lớn cảnh báo giả shipper trước đây xoay quanh người lạ gửi link “xác nhận đơn”, mã QR “nhận tiền” hoặc yêu cầu chuyển phí giao hàng. Kịch bản trong vụ việc này bỏ qua cả link lẫn mã QR. Điểm tựa của nó là câu mở đầu đóng vai người đã từng giao hàng thành công cho chính bạn — một chi tiết nghe rất đời thường trong thời mua sắm online, khi gần như ai cũng có đơn đang chờ và không nhớ hết mặt, tên shipper từng giao cho mình. Lòng tin được dựng từ sự quen thuộc giả tạo đó, rồi cuộc gọi trượt dần từ chuyện kiện hàng sang chuyện tài khoản ngân hàng.',
+          'Bước trượt đó chính là toàn bộ vụ lừa. Giao hàng thật chỉ cần ba việc: hẹn thời gian, xác nhận địa chỉ, thu tiền mặt hoặc xác nhận đã thanh toán trên ứng dụng của sàn, đơn vị vận chuyển. Không có bước nào trong quy trình giao hàng thật đòi hỏi người nhận mở ứng dụng ngân hàng, đọc mã xác thực, bấm xác nhận giao dịch hay “thao tác để hoàn phí, nhận lại tiền, xác minh tài khoản” theo hướng dẫn qua điện thoại. Vì vậy điểm dừng không nằm ở việc nhận diện giọng nói hay số điện thoại — hai thứ rất dễ làm giả — mà nằm ở nội dung yêu cầu: hễ cuộc gọi giao hàng chuyển sang thao tác ngân hàng, cuộc gọi đó đã rời khỏi việc giao hàng.',
+          'Quy mô vụ việc cũng cho thấy đây không còn là lừa đảo đơn lẻ: tuyển nhân viên gọi điện, thuê nhiều căn hộ làm điểm hoạt động, thay đổi nơi ở sau các khoản chiếm đoạt lớn, 107 điện thoại bị thu giữ. Crisis Shield lưu ý giới hạn của thông tin đã công bố: cơ quan công an chưa công bố danh sách bị hại, chưa nêu cụ thể các thao tác ngân hàng mà nạn nhân bị hướng dẫn thực hiện, và chưa kết luận số tiền cuối cùng; người đọc không nên tự điền các chi tiết đó từ các vụ việc khác.',
+        ],
+      },
+      {
+        heading: 'Bốn điểm dừng trong một cuộc gọi giao hàng',
+        bullets: [
+          'Người gọi tự xưng shipper từng giao hàng cho bạn nhưng không nêu được đúng mã đơn, mặt hàng, sàn hoặc đơn vị vận chuyển mà bạn có thể tự kiểm tra trên ứng dụng: dừng, tự mở ứng dụng mua sắm, vận chuyển để xem trạng thái đơn thay vì nghe mô tả qua điện thoại.',
+          'Cuộc gọi yêu cầu chuyển khoản trước tiền hàng, phí giao hàng, phí phát sinh vào tài khoản cá nhân: dừng. Đơn thật thu tiền khi giao hoặc thanh toán trong ứng dụng chính thức; phí phát sinh thật cũng có chứng từ trên hệ thống của đơn vị vận chuyển.',
+          'Cuộc gọi hướng dẫn mở ứng dụng ngân hàng, đọc mã OTP, bấm xác nhận, “hoàn tiền”, “xác minh tài khoản”, “hủy đơn, hủy bảo hiểm hàng hóa” bằng thao tác ngân hàng: dừng ngay và cúp máy. Đây là bước chiếm đoạt trong kịch bản Công an Sơn La đã công bố, không phải thủ tục giao hàng.',
+          'Người gọi thúc ép giữ máy, không cho cúp để “kiểm tra với người nhà, ngân hàng, tổng đài”: dừng. Áp lực thời gian là công cụ để nạn nhân không kịp đối chiếu; đơn hàng thật không biến mất chỉ vì bạn cúp máy gọi lại tổng đài chính thức.',
+        ],
+      },
+      {
+        heading: 'Đã thao tác theo hướng dẫn: thứ tự xử lý trong những phút đầu',
+        bullets: [
+          'Liên hệ ngay ngân hàng qua tổng đài chính thức in trên thẻ hoặc trong ứng dụng ngân hàng tự mở, yêu cầu khóa, tạm khóa tài khoản, thẻ, ngân hàng điện tử và đề nghị hỗ trợ ngăn chặn giao dịch đang chờ xử lý. Việc này đi trước mọi việc khác vì tiền chỉ còn cơ hội giữ lại khi chưa rời khỏi hệ thống.',
+          'Lưu giữ số điện thoại gọi đến, thời gian cuộc gọi, tin nhắn, biên lai, lịch sử giao dịch và ảnh chụp màn hình các thao tác đã thực hiện; không xóa lịch sử cuộc gọi hay tin nhắn vì đó là chứng cứ trình báo.',
+          'Trình báo cơ quan công an nơi gần nhất; nếu nghi mình là bị hại của đường dây trong vụ việc trên, liên hệ Cơ quan Cảnh sát điều tra (CSHS) Công an tỉnh Sơn La theo đúng đề nghị cơ quan công an đã công bố.',
+          'Đổi mật khẩu ngân hàng điện tử, Facebook, Zalo, email từ thiết bị sạch nếu đã nhập thông tin vào bất kỳ trang, ứng dụng nào theo hướng dẫn; đăng xuất các phiên đăng nhập lạ và bật xác thực hai yếu tố.',
+          'Không chuyển thêm tiền khi bị đe dọa, không nghe theo “bộ phận hỗ trợ thu hồi tiền” tự liên hệ sau đó — đây là lớp lừa thứ hai thường nhắm vào chính người vừa mất tiền.',
+        ],
+      },
+      {
+        heading: 'Phòng ngừa cho người bán hàng, chủ Fanpage: đừng để khách hàng của bạn thành nạn nhân mang tên thương hiệu của bạn',
+        paragraphs: [
+          'Crisis Shield khuyến nghị người bán hàng online và chủ Fanpage chủ động ghi rõ trên trang bán hàng, tin nhắn xác nhận đơn: đơn vị vận chuyển nào sẽ giao, thu tiền bằng hình thức nào, và câu cảnh báo ngắn “shop không bao giờ gọi điện yêu cầu khách thao tác tài khoản ngân hàng, đọc mã OTP hay chuyển phí vào tài khoản cá nhân”. Khi kẻ xấu giả danh shipper của chính đơn hàng thật, câu cảnh báo đặt sẵn đó là thứ giúp khách dừng lại đúng lúc, đồng thời bảo vệ thương hiệu khỏi bị hiểu nhầm là bên gây thiệt hại.',
+          'Vụ việc Công an tỉnh Sơn La công bố cho thấy thủ đoạn giả danh giao hàng đã được tổ chức thành đường dây có nhân viên gọi điện chuyên nghiệp và thiệt hại ước tính hàng trăm tỷ đồng. Phòng thủ hiệu quả nhất vì vậy không phải là cố nhớ mặt shipper, mà là một nguyên tắc không ngoại lệ trong gia đình và trong shop: giao hàng thì không thao tác ngân hàng qua điện thoại, bất kể người gọi tự xưng quen đến đâu.',
+        ],
+      },
+    ],
+    related: ['fanpage-website-gia-mao-thuong-hieu-mua-sam-tet-binh-luan-ao-gia-shipper-vinh-long', 'gia-danh-nguoi-mua-gui-link-qr-nhan-tien-chiem-tai-khoan-nguoi-ban-xuan-mai', 'bien-lai-chuyen-khoan-gia-ma-qr-thanh-toan-trao-chiem-tai-khoan-ban-hang-livestream-xuan-mai'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản giả mạo, nội dung bôi nhọ sai sự thật' },
+  },
+
+
+  {
     slug: 'ma-doc-gia-tuyen-dung-hoa-don-ban-quyen-danh-cap-cookie-facebook-quang-cao-phu-tho',
     kind: 'tin-tuc',
     publishedAt: '2026-12-27T01:50:00+07:00',
