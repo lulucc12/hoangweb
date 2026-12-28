@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#160b0e"/>
+  <circle cx="1070" cy="60" r="260" fill="#2e1218"/>
+  <circle cx="60" cy="600" r="220" fill="#241016"/>
+  <text x="70" y="115" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fb7185">CẢNH BÁO CHIẾM TÀI KHOẢN</text>
+  <text x="70" y="190" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#fff1f2">Phim ngắn AI và link</text>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#fff1f2">“xem trọn bộ” giả</text>
+  <text x="70" y="325" font-family="Arial, sans-serif" font-size="30" fill="#fda4af">Link trong bình luận có thể dẫn tới</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="30" fill="#fda4af">trang giả mạo, mã độc, mất Facebook</text>
+  <rect x="70" y="420" width="600" height="64" rx="32" fill="#e11d48"/>
+  <text x="370" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">Xem phim trong ứng dụng, đừng đăng nhập lại</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="24" fill="#fb7185">crisisshield.biz.vn</text>
+  <g>
+    <rect x="800" y="100" width="260" height="420" rx="26" fill="#0d0508" stroke="#fb7185" stroke-width="5"/>
+    <circle cx="930" cy="245" r="72" fill="none" stroke="#fff1f2" stroke-width="8"/>
+    <path d="M905 205 L970 245 L905 285 Z" fill="#e11d48"/>
+    <rect x="838" y="355" width="184" height="14" rx="7" fill="#881337"/>
+    <rect x="838" y="385" width="140" height="14" rx="7" fill="#4c0519"/>
+    <rect x="830" y="430" width="200" height="54" rx="16" fill="#e11d48"/>
+    <text x="930" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">TẬP TIẾP THEO?</text>
+    <path d="M825 130 L1035 500" stroke="#fbbf24" stroke-width="10" stroke-linecap="round" opacity="0.85"/>
+  </g>
+</svg>

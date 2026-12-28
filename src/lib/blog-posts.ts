@@ -35,6 +35,78 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'phim-ngan-ai-facebook-tiktok-link-xem-tron-bo-chiem-tai-khoan-quang-ninh',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-28T18:05:00+07:00',
+    sourceLabel: 'Gia đình Online, bài “Cảnh báo bẫy lừa đảo từ trào lưu xem phim ngắn AI trên Facebook, Tiktok” đăng ngày 28/12/2026 lúc 06:30, dẫn cảnh báo của Phòng Cảnh sát hình sự Công an TP Quảng Ninh: các đoạn phim ngắn tạo bằng AI được đăng để thu hút lượt xem, rồi chèn link lạ vào bình luận hoặc bài viết với lời mời xem trọn bộ, xem tập tiếp theo, xem bản đầy đủ không quảng cáo; link có thể dẫn tới website giả mạo hoặc chứa mã độc, khiến người dùng lộ đăng nhập, bị chiếm Facebook, Zalo, thu thập ảnh, danh bạ, thông tin cá nhân',
+    sourceUrl: 'https://giadinhonline.vn/canh-bay-lua-dao-tu-trao-luu-xem-phim-ngan-ai-tren-facebook-tiktok-d215234.html',
+    title: 'Phim ngắn AI trên Facebook, TikTok và link “xem trọn bộ” trong bình luận: công an Quảng Ninh cảnh báo bẫy chiếm tài khoản, thu thập ảnh và danh bạ',
+    description: 'Ngày 28/12/2026, Gia đình Online đăng cảnh báo của Phòng Cảnh sát hình sự Công an TP Quảng Ninh về trào lưu phim ngắn AI trên Facebook, TikTok: đoạn phim kịch tính chỉ là mồi, link “xem trọn bộ tại đây”, “xem tập tiếp theo”, “xem bản đầy đủ không quảng cáo” chèn trong bình luận hoặc bài viết mới là điểm nguy hiểm, có thể dẫn tới website giả mạo hoặc mã độc. Người dùng đăng nhập, tải ứng dụng không rõ nguồn gốc hoặc cấp quyền bất thường có thể bị chiếm Facebook, Zalo, lộ ảnh, danh bạ, rồi bị dùng chính tài khoản đó nhắn vay tiền người thân hoặc cắt ghép ảnh cá nhân để đe dọa, tống tiền. Crisis Shield phân tích riêng vì sao phần bình luận là nơi niềm tin bị vay mượn, và việc cần làm khi đã bấm link hoặc đã đăng nhập.',
+    excerpt: 'Đoạn phim ngắn không lấy được tài khoản của bạn. Câu “xem trọn bộ tại đây” nằm trong bình luận mới làm việc đó, khi bạn tự đăng nhập vào một trang giả hoặc tự cấp quyền cho một ứng dụng lạ.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/phim-ngan-ai-facebook-tiktok-link-xem-tron-bo-chiem-tai-khoan-quang-ninh.svg',
+    keywords: ['phim ngắn ai facebook tiktok link xem trọn bộ lừa đảo', 'bấm link xem tập tiếp theo bị chiếm tài khoản facebook', 'công an quảng ninh cảnh báo phim ngắn ai', 'tải ứng dụng xem phim ngắn cấp quyền danh bạ nguy hiểm', 'facebook bị chiếm nhắn vay tiền người thân xử lý'],
+    tags: ['Lừa đảo', 'Bị hack', 'Fanpage', 'Quyền riêng tư'],
+    intro: [
+      'Ngày 28/12/2026 lúc 06:30, Gia đình Online đăng bài “Cảnh báo bẫy lừa đảo từ trào lưu xem phim ngắn AI trên Facebook, Tiktok”, dẫn cảnh báo của Phòng Cảnh sát hình sự Công an TP Quảng Ninh. Theo bài báo, các bộ phim ngắn tạo dựng bằng trí tuệ nhân tạo với tình tiết kịch tính, hình ảnh bắt mắt đang xuất hiện ngày càng phổ biến trên Facebook, TikTok, và trào lưu này đang bị lợi dụng để lừa đảo, đánh cắp thông tin cá nhân, chiếm đoạt tài khoản mạng xã hội và tài sản của người dùng.',
+      'Điểm đáng chú ý của cảnh báo không nằm ở bản thân đoạn phim, mà ở bước tiếp theo: link lạ được chèn vào phần bình luận hoặc bài viết kèm lời mời xem trọn bộ, xem tập tiếp theo, xem bản đầy đủ không quảng cáo. Bài viết dưới đây ghi lại đúng cảnh báo đã công bố, rồi tách riêng phân tích của Crisis Shield: vì sao một link nằm dưới một video đang hot lại được tin hơn một tin nhắn lạ, vì sao trẻ em và người cao tuổi là nhóm cảnh báo nhắc riêng, và người đã bấm link, đã đăng nhập hoặc đã cài ứng dụng cần xử lý theo thứ tự nào.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố ngày 28/12/2026: từ đoạn phim ngắn tới chiếm tài khoản',
+        bullets: [
+          'Theo Gia đình Online, đối tượng đăng các đoạn phim ngắn AI có nội dung hấp dẫn để thu hút lượng lớn lượt xem, tương tác, lợi dụng tâm lý tò mò, thích khám phá nội dung mới lạ của người dùng.',
+          'Sau đó, đối tượng chèn đường link lạ vào phần bình luận hoặc bài viết, kèm nội dung như “Xem trọn bộ tại đây”, “Bấm vào để xem tập tiếp theo”, “Xem bản đầy đủ không quảng cáo”. Thực chất, đây có thể là đường dẫn tới website giả mạo hoặc chứa mã độc.',
+          'Khi người dùng truy cập, đăng nhập tài khoản, tải ứng dụng không rõ nguồn gốc hoặc cấp các quyền truy cập bất thường, thiết bị và dữ liệu cá nhân có nguy cơ bị xâm phạm. Từ đó đối tượng có thể chiếm quyền kiểm soát tài khoản Facebook, Zalo, thu thập hình ảnh, danh bạ, thông tin cá nhân để tiếp tục lừa đảo.',
+          'Tài khoản bị chiếm đoạt có thể bị dùng để nhắn tin vay tiền người thân, bạn bè; giả danh chính chủ để lừa chuyển khoản; hoặc dùng hình ảnh cá nhân cắt ghép, tạo dựng nội dung giả mạo nhằm đe dọa, tống tiền.',
+          'Nghiêm trọng hơn, nếu người dùng lộ thông tin đăng nhập, mã xác thực hoặc cài phần mềm độc hại có khả năng kiểm soát thiết bị, đối tượng có thể lợi dụng để thực hiện giao dịch trái phép, gây thiệt hại về tài sản.',
+        ],
+        paragraphs: [
+          'Cảnh báo được đăng ngày 28/12/2026 là cảnh báo phòng ngừa về một thủ đoạn đang xuất hiện; bài báo không công bố số vụ, số nạn nhân hay số tiền thiệt hại cụ thể gắn với phim ngắn AI, và bài viết này không suy ra quy mô thiệt hại từ cảnh báo đó.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo đã công bố của Phòng Cảnh sát hình sự Công an TP Quảng Ninh',
+        bullets: [
+          'Tuyệt đối không nhấn vào đường link lạ gắn trong bình luận, tin nhắn hoặc bài đăng với lời mời xem phim trọn bộ, nhận quà, tải ứng dụng không rõ nguồn gốc.',
+          'Không cung cấp mật khẩu, mã OTP, thông tin tài khoản ngân hàng, hình ảnh giấy tờ tùy thân cho bất kỳ cá nhân, tổ chức không xác định nào; không tùy tiện cấp quyền truy cập danh bạ, tin nhắn, dữ liệu cá nhân cho ứng dụng không đáng tin cậy.',
+          'Sử dụng mật khẩu mạnh, bật xác thực hai yếu tố cho các tài khoản mạng xã hội và thường xuyên kiểm tra thiết bị, phiên đăng nhập để kịp thời phát hiện hoạt động bất thường.',
+          'Hướng dẫn trẻ em, người cao tuổi và các thành viên trong gia đình nhận biết đường link giả mạo, không truy cập nội dung không rõ nguồn gốc và không làm theo yêu cầu của người lạ trên mạng xã hội.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: phần bình luận là nơi niềm tin bị vay mượn',
+        paragraphs: [
+          'Thủ đoạn này hoạt động vì nó tách mồi câu khỏi cái bẫy. Đoạn phim ngắn nằm trên Facebook, TikTok thật, trong ứng dụng thật, với lượt xem và bình luận thật của người dùng thật; người xem vì thế mặc định cả khu vực xung quanh đoạn phim cũng thuộc về nền tảng. Nhưng link trong bình luận không phải nội dung của nền tảng: bất kỳ tài khoản nào cũng bình luận được, kể cả tài khoản mới lập chỉ để rải link dưới các video đang hot, và link đó có thể xuất hiện dưới một video hoàn toàn không liên quan tới đối tượng. Người xem kiểm chứng đoạn phim bằng cảm giác “đang ở trong Facebook”, trong khi thứ cần kiểm chứng là đích đến của link, một trang hoàn toàn nằm ngoài Facebook. Quy tắc thực tế rút ra là: độ tin cậy của nơi bạn đang đứng không chuyển sang nơi link dẫn tới. Trước khi đăng nhập ở bất kỳ trang nào mở ra từ bình luận, hãy tự hỏi vì sao xem tiếp một đoạn phim lại cần mật khẩu Facebook, Zalo của bạn, trong khi chính ứng dụng bạn đang dùng không yêu cầu đăng nhập lại.',
+          'Mắt xích thứ hai là khoảng trống tò mò mà phim ngắn cố tình tạo ra. Phim ngắn nhiều tập thường cắt đúng đoạn cao trào, và lời mời “xem tập tiếp theo”, “xem bản đầy đủ không quảng cáo” đến đúng lúc người xem đang muốn biết kết cục nhất, đồng thời hứa hẹn bỏ qua phiền toái quảng cáo. Ở trạng thái đó, một màn hình đăng nhập hay một yêu cầu cài ứng dụng, cấp quyền danh bạ, ảnh, thông báo rất dễ bị bấm qua như một thủ tục nhỏ. Nhưng quyền truy cập danh bạ và thư viện ảnh không phải thủ tục xem phim: đó chính là nguyên liệu cho vòng lừa đảo tiếp theo mà cảnh báo đã nêu, từ nhắn vay tiền đúng tên người thân trong danh bạ tới cắt ghép ảnh cá nhân để đe dọa, tống tiền. Một ứng dụng xem phim xin quyền danh bạ, tin nhắn là dấu hiệu dừng lại, không phải điều kiện để xem tiếp.',
+          'Mắt xích thứ ba là người bị hại tiếp theo không phải người bấm link. Khi tài khoản Facebook, Zalo bị chiếm, đối tượng thừa hưởng toàn bộ uy tín sẵn có của chủ tài khoản: bạn bè, người thân nhận tin nhắn vay tiền từ đúng tài khoản quen, đúng ảnh đại diện, đúng cách xưng hô lấy từ lịch sử trò chuyện. Cảnh báo của công an Quảng Ninh nhắc riêng trẻ em và người cao tuổi cũng vì lý do này: đây là nhóm xem phim ngắn nhiều, ít thói quen kiểm tra đích đến của link, và khi tài khoản của ông bà, cha mẹ bị chiếm, tin nhắn vay tiền gửi cho con cháu có sức thuyết phục cao nhất. Việc hướng dẫn trong gia đình vì vậy nên cụ thể thành một câu dễ nhớ: xem phim thì xem trong ứng dụng, link trong bình luận bảo đăng nhập lại hoặc cài thêm ứng dụng thì dừng, gọi người nhà kiểm tra trước.',
+          'Với chủ Fanpage, kênh TikTok đăng phim ngắn thật: phần bình luận dưới video của bạn có thể bị tài khoản lạ rải link xem trọn bộ giả, và người xem mất tài khoản sẽ quay lại trách kênh của bạn. Hãy ghim bình luận chính thức nêu rõ kênh không đăng link xem phim ngoài nền tảng, bật bộ lọc từ khóa chứa link lạ, ẩn hoặc xóa bình luận rải link, báo cáo tài khoản rải link theo hạng mục lừa đảo và lưu ảnh chụp kèm đường link hồ sơ. Việc này không ngăn được mọi tài khoản mới, nhưng cắt được con đường mà người xem tin rằng link đó do kênh đăng.',
+        ],
+      },
+      {
+        heading: 'Đã bấm link, đã đăng nhập hoặc đã cài ứng dụng thì làm gì ngay?',
+        bullets: [
+          'Nếu mới bấm link nhưng chưa nhập mật khẩu, chưa cài ứng dụng, chưa cấp quyền: đóng trang đó, không quay lại, và kiểm tra nhanh phiên đăng nhập của Facebook, Zalo xem có thiết bị lạ không. Chỉ bấm xem một trang không tự nó lấy được mật khẩu của bạn; rủi ro bắt đầu khi bạn nhập thông tin, tải file hoặc cấp quyền.',
+          'Nếu đã nhập mật khẩu hoặc mã OTP vào trang mở ra từ link: đổi mật khẩu ngay trên ứng dụng chính thức bằng thiết bị sạch, đăng xuất mọi phiên lạ, bật xác thực hai yếu tố, kiểm tra email, số điện thoại khôi phục có bị thay đổi không. Đổi cả mật khẩu email nếu dùng chung một mật khẩu, vì email là chìa khóa đặt lại mọi tài khoản khác.',
+          'Nếu đã cài ứng dụng không rõ nguồn gốc hoặc đã cấp quyền danh bạ, ảnh, tin nhắn: gỡ ứng dụng đó, thu hồi quyền đã cấp trong cài đặt điện thoại, kiểm tra ứng dụng ngân hàng và đổi mật khẩu, mã PIN nếu từng nhập thông tin ngân hàng sau khi cài. Liên hệ ngân hàng ngay nếu thấy giao dịch lạ, đúng tinh thần cảnh báo về giao dịch trái phép khi thiết bị bị phần mềm độc hại kiểm soát.',
+          'Báo cho người thân, bạn bè qua kênh khác rằng tài khoản của bạn có thể đã bị chiếm và mọi tin nhắn vay tiền, nhờ chuyển khoản trong thời gian này cần gọi điện xác minh trực tiếp. Bước này chặn được thiệt hại lớn nhất, vì nạn nhân tiếp theo thường là người thân tin vào tài khoản của bạn.',
+          'Giữ bằng chứng trước khi xóa: chụp màn hình bài đăng, bình luận chứa link, đường link hồ sơ tài khoản rải link, trang đăng nhập giả và ứng dụng đã cài. Nếu đã mất tiền hoặc bị đe dọa bằng ảnh cắt ghép, mang bộ bằng chứng này trình báo cơ quan công an nơi cư trú; không chuyển thêm tiền cho đối tượng đe dọa, vì trả tiền không bảo đảm nội dung bị xóa.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Cảnh báo đăng ngày 28/12/2026 của Phòng Cảnh sát hình sự Công an TP Quảng Ninh, qua Gia đình Online, là khuyến cáo phòng ngừa: cảnh báo không nêu số vụ, không nêu tên một Fanpage, kênh TikTok hay ứng dụng cụ thể nào, và không khẳng định mọi phim ngắn AI hay mọi link xem phim đều là lừa đảo. Nhiều kênh phim ngắn hoạt động bình thường ngay trong nền tảng; điểm phân biệt nằm ở việc link trong bình luận kéo bạn ra ngoài ứng dụng, đòi đăng nhập lại, cài ứng dụng lạ hoặc cấp quyền không liên quan tới việc xem phim.',
+          'Crisis Shield không gỡ được mọi link lừa đảo trên internet và không thay ngân hàng hay cơ quan công an thu hồi tiền đã chuyển. Phần việc của Crisis Shield là kiểm tra miễn phí tình trạng tài khoản Facebook bị chiếm quyền, Fanpage bị rải link, giả mạo, xử lý qua kênh chính thức của nền tảng kèm bằng chứng, báo giá rõ ràng trước khi bắt đầu; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn và không hứa khôi phục được mọi tài khoản trong mọi trường hợp.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'phong-tro-ao-facebook-zalo-lua-tien-coc-hai-phong-hai-vu-an',
     kind: 'tin-tuc',
     publishedAt: '2026-12-28T13:05:00+07:00',
