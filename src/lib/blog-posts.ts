@@ -35,6 +35,81 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'fanpage-thay-tu-vi-phong-thuy-ai-gia-mao-giai-han-so-may-man-dai-phuoc',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-28T08:05:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử xã Đại Phước (Đồng Nai), bài “Công an xã Đại Phước cảnh báo thủ đoạn lừa đảo núp bóng hoạt động tâm linh trên mạng xã hội” đăng ngày 08/12/2026: nhiều tài khoản, hội nhóm, Fanpage trên Facebook, TikTok, Zalo tự xưng “thầy phong thủy”, “chuyên gia tử vi”, “thầy tâm linh”, có thể dùng AI tạo hình ảnh, video, giọng nói giả mạo người nổi tiếng hoặc người có uy tín, thu thập họ tên, ngày tháng năm sinh, địa chỉ, tình trạng gia đình, công việc, rồi phán vận hạn chung chung để dụ mua “số may mắn”, vật phẩm phong thủy hoặc chuyển tiền “giải hạn”, “cắt duyên âm”, “hóa giải vận xấu”, số tiền có thể tăng dần từ vài triệu đến hàng chục, thậm chí hàng trăm triệu đồng. Cảnh báo là khuyến cáo phòng ngừa, không công bố số nạn nhân hay một vụ án cụ thể',
+    sourceUrl: 'https://daiphuoc.dongnai.gov.vn/vi/news/an-ninh-quoc-phong/cong-an-xa-dai-phuoc-canh-bao-thu-doan-lua-dao-nup-bong-hoat-dong-tam-linh-tren-mang-xa-hoi-1949.html',
+    title: 'Fanpage “thầy tử vi, phong thủy” dùng AI giả hình ảnh, giọng nói người uy tín, phán “gặp hạn lớn” rồi bán “số may mắn”, “giải hạn”: Công an xã Đại Phước cảnh báo chuỗi thu thập ngày sinh, ép chuyển tiền và bắt giữ bí mật',
+    description: 'Ngày 08/12/2026, Công an xã Đại Phước (Đồng Nai) cảnh báo thủ đoạn lừa đảo núp bóng hoạt động tâm linh trên Facebook, TikTok, Zalo: Fanpage, tài khoản tự xưng thầy phong thủy, chuyên gia tử vi được đầu tư hình ảnh chuyên nghiệp, có thể dùng AI giả mạo hình ảnh, video, giọng nói của người nổi tiếng, người có uy tín; xem miễn phí để tạo lòng tin, thu thập ngày tháng năm sinh và thông tin gia đình, phán vận hạn chung chung, rồi bán “số may mắn”, bùa, vòng, đá phong thủy hoặc thu tiền làm lễ “giải hạn” với số tiền tăng dần. Crisis Shield phân tích riêng vì sao đây không chỉ là chuyện mất tiền mua vật phẩm: bộ thông tin cá nhân nạn nhân tự khai, áp lực thời gian và yêu cầu giữ bí mật mới là ba mắt xích khiến nạn nhân khó dừng lại và khó được người thân can ngăn kịp.',
+    excerpt: 'Dấu hiệu nguy hiểm nhất không nằm ở lời phán. Nó nằm ở ba yêu cầu đi kèm: khai ngày tháng năm sinh, địa chỉ, chuyện gia đình; chuyển tiền ngay hôm nay vào tài khoản cá nhân hoặc mã QR; và giữ bí mật, không kể với người thân.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/fanpage-thay-tu-vi-phong-thuy-ai-gia-mao-giai-han-so-may-man-dai-phuoc.svg',
+    keywords: ['fanpage thầy tử vi phong thủy lừa đảo giải hạn', 'mua số may mắn số đổi vận trên facebook bị lừa', 'ai giả giọng nói người nổi tiếng xem tử vi lừa đảo', 'bị dụ chuyển tiền giải hạn cắt duyên âm phải làm gì', 'gỡ fanpage giả mạo người nổi tiếng facebook'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage', 'Quyền riêng tư'],
+    intro: [
+      'Ngày 08/12/2026, Cổng thông tin điện tử xã Đại Phước (Đồng Nai) đăng cảnh báo của Công an xã Đại Phước về thủ đoạn lừa đảo núp bóng hoạt động tâm linh trên mạng xã hội. Theo cảnh báo, thời gian gần đây trên Facebook, TikTok, Zalo xuất hiện nhiều tài khoản, hội nhóm, Fanpage tự xưng là “thầy phong thủy”, “chuyên gia tử vi”, “thầy tâm linh” để tiếp cận người dùng, đưa ra lời phán về vận hạn, tài lộc, tình duyên, sức khỏe, gia đạo, từ đó dụ mua “số may mắn”, vật phẩm phong thủy hoặc chuyển tiền thực hiện dịch vụ “giải hạn”, “hóa giải vận xấu” nhằm trục lợi, chiếm đoạt tài sản.',
+      'Điểm đáng chú ý của cảnh báo ngày 08/12/2026 là vai trò của AI trong việc dựng vỏ bọc uy tín: đối tượng có thể sử dụng công nghệ trí tuệ nhân tạo, hình ảnh, video và giọng nói giả mạo, kể cả hình ảnh, giọng nói của người nổi tiếng hoặc người có uy tín, khiến người dân khó phân biệt thật, giả. Bài viết dưới đây ghi lại đúng thủ đoạn, dấu hiệu nhận diện và khuyến cáo đã công bố, rồi tách riêng phân tích của Crisis Shield về phần ít được nhìn thấy nhất: thông tin cá nhân nạn nhân tự khai trong lúc xem tử vi, và cách xử lý Fanpage giả mạo, giữ bằng chứng khi đã chuyển tiền.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố ngày 08/12/2026: từ xem miễn phí đến chuyển tiền tăng dần',
+        bullets: [
+          'Dựng vỏ bọc: đối tượng lập tài khoản mạng xã hội, Fanpage với hình ảnh, video được đầu tư chuyên nghiệp, tự giới thiệu có khả năng xem tử vi, phong thủy hoặc sở hữu khả năng tâm linh đặc biệt; một số trường hợp dùng hình ảnh, giọng nói của người nổi tiếng hoặc người có uy tín để tạo lòng tin.',
+          'Thu thập thông tin rồi phán chung chung: sau khi tiếp cận, đối tượng tìm cách lấy họ tên, ngày tháng năm sinh, địa chỉ, tình trạng gia đình, công việc, rồi đưa ra lời phán dễ tác động tâm lý như “Năm nay gặp hạn lớn”, “Gia đình sắp có chuyện không may”, “Tài chính đang gặp vận xấu” hoặc “Nếu không hóa giải kịp thời sẽ ảnh hưởng đến người thân”.',
+          'Bán giải pháp có thu phí: mua “số may mắn”, “số đổi vận”; mua bùa hộ mệnh, vòng phong thủy, đá phong thủy được quảng cáo đã “trì chú”, “khai quang”; hoặc chuyển tiền làm nghi lễ “giải hạn”, “cắt duyên âm”, “hóa giải vận xấu”. Giá trị các khoản tiền có thể tăng dần từ vài triệu đến hàng chục, thậm chí hàng trăm triệu đồng.',
+          'Tạo lòng tin bằng miễn phí: ban đầu đối tượng có thể cho xem tử vi miễn phí, đưa ra một số nhận định dễ trùng khớp với hoàn cảnh cá nhân, sau đó yêu cầu tham gia gói dịch vụ giá trị cao hơn với lý do phải làm nghi lễ đặc biệt hoặc chuyển thêm tiền mới hoàn tất hóa giải.',
+          'Ép thời gian và cô lập nạn nhân: dùng lời lẽ đe dọa, tạo áp lực như “phải làm lễ ngay hôm nay”, “qua thời điểm này sẽ không hóa giải được”, đồng thời yêu cầu giữ bí mật, không trao đổi với người thân. Sau khi nhận tiền, đối tượng có thể chặn liên lạc, xóa tài khoản hoặc tiếp tục viện lý do để yêu cầu chuyển thêm.',
+        ],
+        paragraphs: [
+          'Cảnh báo ngày 08/12/2026 không công bố số nạn nhân, tổng số tiền thiệt hại hay danh tính một Fanpage cụ thể. Đây là khuyến cáo phòng ngừa theo phương thức, thủ đoạn đã ghi nhận, không phải thông báo kết quả điều tra một vụ án, và không khẳng định mọi tài khoản, Fanpage về tử vi, phong thủy trên mạng xã hội đều là lừa đảo.',
+        ],
+      },
+      {
+        heading: 'Dấu hiệu nhận diện và khuyến cáo chính thức của Công an xã Đại Phước',
+        bullets: [
+          'Người lạ chủ động nhắn tin, gọi điện phán tai họa, vận hạn của bản thân hoặc gia đình, sau đó yêu cầu trả tiền để “giải hạn”, “hóa giải”.',
+          'Quảng cáo bán “số may mắn”, “số đổi vận”, cam kết số lô, đề hoặc cá cược chắc chắn trúng, bảo đảm chính xác 100%.',
+          'Yêu cầu chuyển tiền gấp vào tài khoản cá nhân, tài khoản không rõ danh tính hoặc quét mã QR do đối tượng cung cấp.',
+          'Thông tin về người cung cấp dịch vụ, địa chỉ hoạt động, nguồn gốc vật phẩm không rõ ràng, không thể kiểm chứng; dùng hình ảnh, video, giọng nói người nổi tiếng, người có uy tín nhưng không có căn cứ xác thực.',
+          'Liên tục viện lý do chưa đủ lễ, cần mua thêm vật phẩm, phải bổ sung chi phí để yêu cầu chuyển tiền nhiều lần; yêu cầu giữ bí mật, không kể với người thân.',
+          'Không chuyển tiền mua “số may mắn”, vật phẩm được quảng cáo có khả năng thay đổi vận mệnh hay dịch vụ “giải hạn” theo yêu cầu của tài khoản chưa được xác minh; hạn chế cung cấp thông tin cá nhân, ngày tháng năm sinh, số điện thoại, địa chỉ, thông tin gia đình, hình ảnh và video riêng tư cho tài khoản xem bói, tử vi, phong thủy không rõ nguồn gốc.',
+          'Không quét mã QR, truy cập đường link lạ hoặc thực hiện giao dịch tài chính theo hướng dẫn khi chưa xác minh danh tính và mục đích giao dịch. Khi nhận lời cảnh báo vận hạn hoặc yêu cầu làm lễ có thu phí, bình tĩnh dừng giao dịch, kiểm chứng thông tin và trao đổi với người thân trước khi quyết định; tuyệt đối không tiếp tục chuyển tiền với tâm lý muốn lấy lại số tiền đã mất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: ba mắt xích thật sự giữ nạn nhân lại',
+        paragraphs: [
+          'Mắt xích thứ nhất là bộ hồ sơ nạn nhân tự khai. Để “xem tử vi”, người dùng thường tự nguyện gửi họ tên, ngày tháng năm sinh, số điện thoại, địa chỉ, tình trạng hôn nhân, công việc, thậm chí ảnh chân dung, ảnh gia đình. Từng thông tin riêng lẻ trông vô hại, nhưng gộp lại chúng đủ để đối tượng cá nhân hóa lời phán cho lần sau, mạo danh chính nạn nhân khi liên hệ người thân, hoặc bán, chuyển cho nhóm lừa đảo khác dựng kịch bản đúng hoàn cảnh. Vì vậy thiệt hại của thủ đoạn này không kết thúc ở khoản tiền “giải hạn”: nếu đã khai nhiều thông tin, nạn nhân cần coi đó là một lần lộ dữ liệu cá nhân và cảnh giác các cuộc gọi, tin nhắn nhắc đúng ngày sinh, chuyện gia đình trong thời gian tới — đúng chi tiết không còn chứng minh người gọi là thật.',
+          'Mắt xích thứ hai là tính không thể kiểm chứng của “giải pháp”. Một món hàng có thể đối chiếu giá, một dịch vụ thường có địa chỉ, hóa đơn, điều khoản hoàn tiền; còn “số may mắn”, vật phẩm “đã khai quang”, nghi lễ làm từ xa thì người mua không có cách độc lập nào xác nhận đã thực hiện hay chưa, và mọi kết quả xấu đều có thể bị giải thích là “chưa đủ lễ”, “cần bổ sung”. Chính khoảng trống kiểm chứng đó cho phép yêu cầu chuyển tiền lặp lại nhiều lần mà không cần đưa ra bằng chứng mới. Dấu hiệu phân biệt thực tế nhất vì thế không phải lời phán đúng hay sai, mà là cấu trúc giao dịch: tài khoản nhận tiền cá nhân, không danh tính, không địa chỉ kiểm chứng được, giá tăng dần và không có điểm dừng rõ ràng.',
+          'Mắt xích thứ ba là yêu cầu giữ bí mật. Cảnh báo ngày 08/12/2026 nêu rõ đối tượng yêu cầu nạn nhân không trao đổi với người thân, kèm áp lực “phải làm lễ ngay hôm nay”. Hai yếu tố này cắt đúng cơ chế tự bảo vệ thông thường nhất: hỏi một người ngoài cuộc. Một lời phán nghe rất thuyết phục khi đang lo lắng một mình thường lộ rõ tính chung chung khi kể lại cho người thân. Vì vậy quy tắc dừng an toàn nhất là đảo ngược yêu cầu của đối tượng: càng bị thúc giục chuyển tiền ngay và giữ bí mật, càng phải dừng lại và kể cho ít nhất một người thân trước khi quyết định — việc trì hoãn một ngày không làm mất cơ hội nào có thật, nhưng chuyển tiền vào tài khoản cá nhân thì rất khó lấy lại.',
+          'Về hình ảnh, giọng nói người nổi tiếng, người có uy tín xuất hiện trên Fanpage “thầy” nào đó: cảnh báo cho biết AI có thể tạo hình ảnh, video, giọng nói giả mạo. Người xem không nên tự kết luận một video là thật chỉ vì mặt và giọng giống, cũng không nên kết luận người thật trong video có liên quan. Cách kiểm chứng đúng là tìm thông báo trên kênh chính thức của chính người đó hoặc đơn vị của họ; không có xác nhận ở kênh chính thức thì coi nội dung là chưa xác thực, và báo cáo Fanpage theo hạng mục giả mạo, lừa đảo kèm đường link, ảnh chụp màn hình.',
+        ],
+      },
+      {
+        heading: 'Đã chuyển tiền hoặc đã khai thông tin cá nhân thì làm gì ngay?',
+        bullets: [
+          'Dừng mọi giao dịch, không chuyển thêm tiền dưới bất kỳ hình thức nào, kể cả khi đối tượng nói chỉ còn một khoản cuối để hoàn tất lễ hoặc để được hoàn tiền. Theo khuyến cáo chính thức, nhanh chóng liên hệ ngân hàng hoặc đơn vị cung cấp dịch vụ thanh toán để thông báo, đề nghị hỗ trợ theo quy định.',
+          'Giữ đầy đủ bằng chứng trước khi đối tượng xóa tài khoản: tin nhắn, lịch sử cuộc gọi, đường link, tên tài khoản, Fanpage, số điện thoại, số tài khoản ngân hàng, mã QR, nội dung chuyển khoản và tài liệu liên quan, để cung cấp cho cơ quan công an khi trình báo. Chụp màn hình kèm đường link hồ sơ, không chỉ chụp phần nội dung chat.',
+          'Báo cáo Fanpage, tài khoản trên Facebook, TikTok, Zalo theo đúng hạng mục giả mạo, lừa đảo; nếu Fanpage dùng hình ảnh, giọng nói của bạn, người thân hoặc thương hiệu của bạn, chuẩn bị giấy tờ, bằng chứng quyền sở hữu hình ảnh, thương hiệu để hồ sơ báo cáo có căn cứ.',
+          'Nếu đã khai ngày tháng năm sinh, số điện thoại, địa chỉ, thông tin gia đình: đổi mật khẩu các tài khoản quan trọng nếu mật khẩu có dùng ngày sinh, bật xác thực hai yếu tố, cảnh báo người thân về khả năng có tài khoản giả mạo chính bạn nhắn vay tiền, và không xác thực bất kỳ yêu cầu chuyển tiền nào chỉ bằng chi tiết cá nhân đúng.',
+          'Kể cho người thân ngay, kể cả khi đối tượng đã dặn giữ bí mật và kể cả khi số tiền còn nhỏ. Việc người thân biết sớm giúp chặn khoản chuyển tiếp theo và giúp nạn nhân không tự xoay xở một mình với áp lực “lấy lại tiền đã mất”.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Cảnh báo ngày 08/12/2026 của Công an xã Đại Phước là khuyến cáo phòng ngừa về một phương thức, thủ đoạn; cảnh báo không nêu số vụ, số nạn nhân, tổng thiệt hại và không kết luận về bất kỳ Fanpage, cá nhân cụ thể nào. Khoản tiền “có thể tăng dần từ vài triệu đến hàng chục, thậm chí hàng trăm triệu đồng” là mức cảnh báo về diễn biến thủ đoạn, không phải thống kê thiệt hại đã xác minh tại địa phương.',
+          'Crisis Shield không đánh giá niềm tin tâm linh của bất kỳ ai và không khẳng định mọi dịch vụ tử vi, phong thủy đều là lừa đảo. Phần việc của Crisis Shield nằm ở phía nền tảng: kiểm tra miễn phí hồ sơ Fanpage, tài khoản giả mạo hình ảnh, giọng nói, thương hiệu hoặc đăng nội dung lừa đảo, xử lý qua kênh báo cáo chính thức kèm bằng chứng và báo giá rõ ràng trước khi bắt đầu; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn và không hứa gỡ được mọi Fanpage trong mọi trường hợp.',
+        ],
+      },
+    ],
+    related: ['deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan', 'go-tai-khoan-dung-anh-dai-dien-gia-mao-vay-tien-lua-ban-be', 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý Fanpage, tài khoản giả mạo, nội dung lừa đảo' },
+  },
+
+  {
     slug: 'meta-canh-bao-phu-huynh-instagram-tai-khoan-nghi-tong-tien-anh-rieng-tu-thanh-thieu-nien',
     kind: 'tin-tuc',
     publishedAt: '2026-12-28T03:05:00+07:00',

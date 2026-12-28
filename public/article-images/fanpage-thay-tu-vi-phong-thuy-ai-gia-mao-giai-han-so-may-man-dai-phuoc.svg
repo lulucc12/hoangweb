@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#06231c"/>
+  <circle cx="1050" cy="60" r="260" fill="#0b3d2e"/>
+  <circle cx="90" cy="600" r="220" fill="#083326"/>
+  <text x="70" y="120" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fbbf24">CẢNH BÁO LỪA ĐẢO</text>
+  <text x="70" y="195" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ecfdf5">Fanpage “thầy tử vi”</text>
+  <text x="70" y="260" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ecfdf5">dùng AI giả mạo</text>
+  <text x="70" y="330" font-family="Arial, sans-serif" font-size="30" fill="#a7f3d0">Phán “gặp hạn lớn” → bán số may mắn,</text>
+  <text x="70" y="375" font-family="Arial, sans-serif" font-size="30" fill="#a7f3d0">thu tiền “giải hạn”, bắt giữ bí mật</text>
+  <rect x="70" y="425" width="560" height="64" rx="32" fill="#f59e0b"/>
+  <text x="350" y="467" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#06231c">Càng thúc chuyển tiền, càng phải dừng</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="24" fill="#6ee7b7">crisisshield.biz.vn</text>
+  <g>
+    <rect x="800" y="100" width="240" height="450" rx="34" fill="#04150f" stroke="#fbbf24" stroke-width="5"/>
+    <circle cx="920" cy="255" r="88" fill="#134e4a" stroke="#5eead4" stroke-width="5"/>
+    <path d="M875 225 q45 -38 90 0 q-45 30 -90 0z" fill="#fbbf24"/>
+    <circle cx="920" cy="255" r="16" fill="#ecfdf5"/>
+    <path d="M860 345 h120 l-18 34 h-84z" fill="#f59e0b"/>
+    <rect x="838" y="408" width="164" height="52" rx="16" fill="#dc2626"/>
+    <text x="920" y="443" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#ffffff">GIỮ BÍ MẬT?</text>
+    <circle cx="862" cy="505" r="20" fill="#fbbf24"/><text x="862" y="514" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#06231c">₫</text>
+    <circle cx="920" cy="520" r="20" fill="#f59e0b"/><text x="920" y="529" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#06231c">₫</text>
+    <circle cx="978" cy="505" r="20" fill="#fbbf24"/><text x="978" y="514" text-anchor="middle" font-family="Arial" font-size="22" font-weight="bold" fill="#06231c">₫</text>
+  </g>
+</svg>
