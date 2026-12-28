@@ -35,6 +35,240 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: "facebook-dinh-chi-180-ngay-duoc-mo-lai-lam-gi-ngay",
+    kind: "huong-dan",
+    publishedAt: "2026-12-28T10:00:00+07:00",
+    title: "Facebook đình chỉ 180 ngày được mở lại: việc phải làm ngay trong ngày đầu",
+    description: "Kháng nghị thành công, tài khoản Facebook đình chỉ 180 ngày được mở lại. Kiểm tra gì trong ngày đầu: bảo mật, thiết bị đăng nhập, Fanpage, nhóm, quảng cáo, nội dung vi phạm cũ và lỗi khiến tài khoản bị đình chỉ lại.",
+    excerpt: "Được mở lại sau đình chỉ 180 ngày không có nghĩa mọi thứ trở lại như cũ ngay lập tức. Ngày đầu tiên quyết định tài khoản có ổn định lâu dài hay bị khóa lại: kiểm tra bảo mật, dọn nội dung rủi ro, rà soát Fanpage, quảng cáo và hiểu rõ giới hạn còn lại.",
+    category: "Khôi phục Facebook",
+    readTime: "6 phút",
+    image: "/article-images/facebook-dinh-chi-180-ngay-duoc-mo-lai-lam-gi-ngay.svg",
+    keywords: [
+      "facebook đình chỉ 180 ngày được mở lại làm gì",
+      "kháng nghị 180 ngày thành công tài khoản mở lại",
+      "sau khi mở khóa facebook 180 ngày bị khóa lại",
+      "kiểm tra bảo mật sau khi khôi phục facebook",
+      "facebook mở lại sau đình chỉ còn bị hạn chế không"
+    ],
+    tags: ["Đình chỉ 180 ngày", "Khôi phục Facebook", "Bảo mật", "Facebook"],
+    intro: [
+      "Sau nhiều tuần chờ kháng nghị, bạn đăng nhập được trở lại: thông báo đình chỉ 180 ngày biến mất, trang cá nhân, bạn bè, tin nhắn còn đó. Phản ứng thường gặp là đăng bài ngay, chạy quảng cáo lại, nhắn tin hàng loạt cho khách. Đây cũng là lúc nhiều tài khoản bị hạn chế hoặc đình chỉ lại, vì nguyên nhân gốc chưa được dọn và hệ thống vẫn theo dõi tài khoản vừa qua vòng xét duyệt.",
+      "Bài này liệt kê việc phải làm trong ngày đầu sau khi được mở lại, theo thứ tự: khóa bảo mật trước, kiểm tra trạng thái tài khoản, Fanpage, nhóm, quảng cáo, dọn nội dung và hành vi rủi ro, rồi mới quay lại hoạt động bình thường theo nhịp tăng dần. Mục tiêu không chỉ là vào được tài khoản, mà là giữ được tài khoản."
+    ],
+    sections: [
+      {
+        heading: "Giờ đầu tiên: khóa bảo mật, kiểm tra thiết bị đăng nhập",
+        bullets: [
+          "Đổi mật khẩu mới, mạnh, không trùng mật khẩu nơi khác; bật xác thực hai yếu tố bằng ứng dụng xác thực hoặc khóa bảo mật, lưu mã dự phòng ở nơi an toàn. Đây là việc làm trước mọi việc khác, kể cả trước khi đăng bài thông báo đã trở lại.",
+          "Kiểm tra lịch sử đăng nhập, thiết bị đang hoạt động: đăng xuất mọi thiết bị lạ, thiết bị cũ không còn dùng. Kiểm tra email, số điện thoại khôi phục có đúng của bạn không; kẻ gian từng chiếm tài khoản thường để lại email, số điện thoại của chúng.",
+          "Rà soát ứng dụng, trang web đã kết nối với tài khoản: gỡ quyền truy cập của ứng dụng lạ, công cụ tự động, dịch vụ tăng tương tác. Nhiều vụ đình chỉ bắt nguồn từ công cụ bên thứ ba đăng bài, nhắn tin thay bạn mà bạn không nhớ đã cấp quyền."
+        ]
+      },
+      {
+        heading: "Kiểm tra trạng thái: tài khoản, Fanpage, nhóm, quảng cáo còn hạn chế gì?",
+        bullets: [
+          "Mở phần trạng thái tài khoản, chất lượng tài khoản để xem còn cảnh báo, hạn chế tính năng, nội dung vi phạm nào đang ghi nhận. Tài khoản được mở lại vẫn có thể còn hạn chế đăng bài, livestream, quảng cáo trong một thời gian; biết rõ giới hạn giúp không vô tình vi phạm tiếp.",
+          "Fanpage, nhóm bạn quản trị: kiểm tra quyền quản trị còn đủ không, có quản trị viên lạ nào được thêm trong thời gian đình chỉ không, bài viết hẹn giờ, nội dung chờ duyệt có gì rủi ro không. Tài khoản bán hàng cần kiểm tra thêm đơn hàng, tin nhắn khách trong thời gian bị đình chỉ để xử lý tồn đọng.",
+          "Tài khoản quảng cáo, phương thức thanh toán: kiểm tra chiến dịch có tự chạy lại không, ngân sách, thẻ thanh toán có bị thay đổi không. Không vội bật lại quảng cáo cũ nếu nội dung quảng cáo chính là nguyên nhân đình chỉ; sửa nội dung, trang đích trước khi chạy lại."
+        ]
+      },
+      {
+        heading: "Dọn nguyên nhân gốc: nội dung và hành vi khiến bị đình chỉ",
+        bullets: [
+          "Xem lại nội dung bị gắn vi phạm, bài viết, video, bình luận liên quan tới lý do đình chỉ: xóa hoặc sửa nội dung vi phạm chính sách, kể cả nội dung cũ từ lâu. Để nguyên nội dung đã bị cảnh báo là cách nhanh nhất bị đình chỉ lại với mức nặng hơn.",
+          "Dừng hành vi rủi ro: đăng bài, nhắn tin hàng loạt giống nhau, kết bạn, tham gia nhóm ồ ạt, dùng công cụ tự động, mua bán tài khoản, chạy quảng cáo sản phẩm bị hạn chế. Hệ thống xét cả hành vi sau mở khóa; tài khoản vừa được mở lại mà hoạt động bất thường ngay sẽ bị chú ý.",
+          "Tên, ngày sinh trên tài khoản nên khớp giấy tờ thật từ bây giờ: nếu lần đình chỉ sau cần xác minh lại, hồ sơ nhất quán giúp kháng nghị nhanh hơn nhiều. Không đổi tên, ngày sinh liên tục trong thời gian ngắn."
+        ]
+      },
+      {
+        heading: "Quay lại hoạt động theo nhịp tăng dần",
+        paragraphs: [
+          "Tuần đầu: hoạt động như người dùng bình thường, đăng bài vừa phải, trả lời tin nhắn khách, tránh livestream bán hàng cường độ cao, tránh chạy quảng cáo ngân sách lớn ngay. Tăng dần khi tài khoản ổn định, không còn cảnh báo mới.",
+          "Thông báo cho khách hàng, đối tác tài khoản đã hoạt động lại bằng một bài viết ngắn, ghim đầu trang; đồng thời giữ kênh liên lạc dự phòng (số điện thoại, Zalo, Fanpage phụ) vì không tài khoản nào miễn nhiễm đình chỉ trong tương lai.",
+          "Sao lưu dữ liệu quan trọng: tải bản sao thông tin tài khoản, lưu danh sách khách hàng, nội dung bán hàng ở nơi khác. Bài học lớn nhất sau 180 ngày đình chỉ là đừng để toàn bộ công việc kinh doanh phụ thuộc một tài khoản duy nhất."
+        ]
+      },
+      {
+        heading: "Giới hạn thật và khi nào cần đánh giá lại",
+        paragraphs: [
+          "Được mở lại là quyết định của Meta sau xét duyệt; không ai cam kết tài khoản sẽ không bị đình chỉ lại nếu vi phạm tiếp hoặc nếu hệ thống phát hiện vi phạm cũ chưa xử lý. Điều bạn kiểm soát được là bảo mật sạch, nội dung sạch và hành vi bình thường.",
+          "Cần đánh giá lại ngay khi: mở lại nhưng mất quyền quản trị Fanpage, nhóm; tài khoản quảng cáo vẫn bị vô hiệu hóa; nhận cảnh báo vi phạm mới dù chưa hoạt động; hoặc bị đình chỉ lại trong thời gian ngắn. Crisis Shield kiểm tra tình trạng và tư vấn hướng đi trước; giá khôi phục tài khoản báo riêng qua tin nhắn sau khi xem hồ sơ. Không bao giờ cung cấp mật khẩu, mã xác thực cho bất kỳ ai, kể cả người tự xưng hỗ trợ khôi phục."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Được mở lại rồi có bị khóa lại không? Có thể, nếu nội dung, hành vi vi phạm tiếp tục hoặc vi phạm cũ bị phát hiện thêm. Dọn nội dung rủi ro và hoạt động bình thường trong tuần đầu là cách giảm nguy cơ thực tế nhất.",
+          "Fanpage, nhóm trong thời gian đình chỉ có mất không? Thường vẫn còn nếu không bị xử lý riêng, nhưng quyền quản trị, bài hẹn giờ cần kiểm tra ngay ngày đầu, nhất là khi bạn là quản trị viên duy nhất.",
+          "Bao lâu thì chạy quảng cáo lại được? Phụ thuộc trạng thái tài khoản quảng cáo và nội dung quảng cáo. Kiểm tra chất lượng tài khoản trước; sửa nội dung từng vi phạm rồi chạy lại ngân sách nhỏ, tăng dần.",
+          "Có nên tạo tài khoản dự phòng ngay không? Nên có kênh liên lạc dự phòng cho khách hàng, nhưng tạo nhiều tài khoản giống hệt để né đình chỉ là hành vi vi phạm chính sách và có thể khiến cả cụm tài khoản bị xử lý."
+        ]
+      }
+    ],
+    related: ["facebook-dinh-chi-180-ngay-khang-nghi", "khang-nghi-facebook-180-ngay-bi-yeu-cau-bo-sung-giay-to", "dem-nguoc-180-ngay-facebook-tinh-tu-khi-nao", "facebook-dinh-chi-180-ngay-du-lieu-anh-tin-nhan-co-mat-khong"],
+    serviceLink: {
+      href: "/services/facebook-dinh-chi-180-ngay",
+      label: "Xem dịch vụ hỗ trợ kháng nghị Facebook đình chỉ 180 ngày"
+    }
+  },
+
+  {
+    slug: "anh-cccd-bi-nguoi-khac-dang-cong-khai-facebook-go-the-nao",
+    kind: "huong-dan",
+    publishedAt: "2026-12-28T09:56:00+07:00",
+    title: "Ảnh CCCD của mình bị người khác đăng công khai trên Facebook: gỡ thế nào?",
+    description: "Người khác đăng ảnh CCCD, giấy tờ tùy thân của bạn lên Facebook, Zalo, TikTok để bóc phốt, đòi nợ, đe dọa. Cách báo cáo lộ thông tin cá nhân đúng kênh, bằng chứng cần chuẩn bị, gỡ khỏi Google và việc phải làm để tránh bị mạo danh vay tiền, mở tài khoản.",
+    excerpt: "Ảnh CCCD bị đăng công khai là dạng lộ thông tin nguy hiểm nhất: số định danh, ngày sinh, địa chỉ đủ để kẻ gian mạo danh vay tiền, mở tài khoản, đăng ký dịch vụ. Gỡ bài là việc đầu tiên, nhưng chưa đủ nếu không xử lý bản sao và khóa các đường mạo danh.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/anh-cccd-bi-nguoi-khac-dang-cong-khai-facebook-go-the-nao.svg",
+    keywords: ["ảnh cccd bị đăng công khai facebook gỡ thế nào", "người khác đăng ảnh căn cước của mình lên mạng", "báo cáo lộ thông tin cá nhân cccd facebook", "gỡ ảnh giấy tờ tùy thân bị đăng zalo tiktok", "bị đăng cccd đòi nợ bóc phốt phải làm sao"],
+    tags: ["Gỡ bài viết", "Quyền riêng tư", "CCCD", "Facebook"],
+    intro: [
+      "Bạn phát hiện ảnh CCCD của mình, rõ số định danh, họ tên, ngày sinh, địa chỉ, bị đăng công khai trên Facebook, trong nhóm Zalo hoặc kèm bài bóc phốt, đòi nợ, cảnh báo lừa đảo. Người đăng có thể là người quen cũ, chủ nợ, người bán hàng tranh chấp, hoặc kẻ gian dùng giấy tờ của bạn để dựng uy tín. Mỗi giờ ảnh còn công khai là thêm người chụp lại, lưu về, và nguy cơ mạo danh tăng lên.",
+      "Bài này tách rõ thứ tự xử lý: giữ bằng chứng mà không làm lan thêm, báo cáo lộ thông tin cá nhân qua kênh chính thức của từng nền tảng, gỡ bản sao khỏi kết quả tìm kiếm Google, và các bước khóa đường mạo danh sau khi gỡ. Đây là trường hợp nền tảng thường xử lý nghiêm vì giấy tờ định danh thuộc nhóm thông tin cá nhân nhạy cảm, nhưng hồ sơ vẫn cần đúng bằng chứng và đúng lý do."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: giữ bằng chứng, không tự đăng lại để thanh minh",
+        bullets: [
+          "Chụp màn hình bài đăng: tài khoản đăng, thời gian, nội dung kèm theo, ảnh CCCD hiển thị, bình luận, lượt chia sẻ. Lưu đường dẫn bài viết, đường dẫn tài khoản đăng; nếu trong nhóm kín, chụp cả tên nhóm và số thành viên.",
+          "Không đăng bài đính chính kèm lại ảnh CCCD, không gửi ảnh giấy tờ cho người lạ tự xưng hỗ trợ gỡ bài. Mỗi lần đăng lại là một bản sao mới, và giấy tờ gửi sai người có thể bị dùng để mạo danh chính bạn.",
+          "Ghi lại mọi nơi ảnh đã xuất hiện: Facebook, Zalo, TikTok, trang web, kết quả tìm kiếm Google theo họ tên, số điện thoại. Danh sách này là kế hoạch gỡ của bạn; thiếu một nơi là ảnh vẫn còn đường lan."
+        ]
+      },
+      {
+        heading: "Bước 2: báo cáo lộ thông tin cá nhân trên từng nền tảng",
+        bullets: [
+          "Facebook: báo cáo bài viết theo lý do vi phạm quyền riêng tư, lộ thông tin cá nhân; Meta có kênh riêng cho việc đăng giấy tờ định danh, thông tin tài chính của người khác. Khi được yêu cầu xác minh, chuẩn bị giấy tờ chứng minh bạn là người trong ảnh, gửi qua đúng biểu mẫu chính thức của nền tảng.",
+          "TikTok, Zalo: báo cáo bài đăng, tài khoản theo lý do lộ thông tin cá nhân, quấy rối; đính kèm ảnh chụp bài đăng và nêu rõ đây là giấy tờ định danh của bạn bị đăng không có sự đồng ý.",
+          "Giới hạn thật: nền tảng xét theo chính sách quyền riêng tư của họ. Ảnh CCCD rõ số định danh đăng công khai là trường hợp vi phạm rõ ràng, cơ hội gỡ cao; ảnh đã che mờ một phần, chỉ còn họ tên, số điện thoại thì hồ sơ yếu hơn và cần thêm căn cứ quấy rối, đe dọa, sai sự thật đi kèm."
+        ]
+      },
+      {
+        heading: "Bước 3: gỡ khỏi Google và các bản sao đã lan",
+        bullets: [
+          "Tìm họ tên, số điện thoại, số CCCD trên Google: nếu bài đăng hoặc trang web chứa giấy tờ xuất hiện trong kết quả tìm kiếm, gửi yêu cầu gỡ thông tin cá nhân khỏi kết quả tìm kiếm của Google kèm đường dẫn cụ thể. Gỡ khỏi Google không xóa bài gốc, nhưng cắt đường người lạ tìm thấy.",
+          "Ảnh chụp màn hình thường lan sang nhóm khác, trang bóc phốt, kênh TikTok đọc lại nội dung. Xử lý từng bản sao theo kênh của nền tảng đó, ưu tiên nơi lượt xem lớn nhất trước, giữ nguyên bằng chứng gốc để đối chiếu.",
+          "Nếu người đăng là người quen, chủ nợ: yêu cầu gỡ trực tiếp bằng tin nhắn ngắn, rõ ràng, lưu lại việc đã yêu cầu. Không thỏa thuận bằng cách gửi thêm giấy tờ, tiền bạc ngoài căn cứ pháp lý; nội dung đe dọa, tống tiền, gây thiệt hại nghiêm trọng thì trình báo cơ quan công an kèm bằng chứng đã lưu."
+        ]
+      },
+      {
+        heading: "Bước 4: khóa đường mạo danh sau khi gỡ",
+        bullets: [
+          "Ảnh CCCD đủ để kẻ gian thử mở tài khoản ngân hàng, ví điện tử, đăng ký sim, vay tiền trực tuyến mạo danh. Theo dõi thông báo lạ từ ngân hàng, nhà mạng, ứng dụng tài chính; thấy tài khoản, khoản vay không phải của mình thì liên hệ ngay tổ chức đó và trình báo.",
+          "Siết quyền riêng tư: ẩn số điện thoại, ngày sinh, danh sách bạn bè trên mạng xã hội; bật xác thực hai yếu tố cho email, ngân hàng, Facebook, Zalo. Không gửi ảnh CCCD qua tin nhắn cho người lạ, kể cả người tự xưng nhân viên ngân hàng, công an, hỗ trợ khôi phục tài khoản.",
+          "Tìm kiếm định kỳ họ tên, số điện thoại của mình trong vài tuần sau đó: bài bị gỡ thường được đăng lại bằng tài khoản khác, nhất là trong tranh chấp đòi nợ, bóc phốt. Bộ bằng chứng đã lưu giúp báo cáo lần sau nhanh hơn."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự báo cáo phù hợp khi chỉ có một bài đăng và nền tảng phản hồi tốt. Nên nhờ hỗ trợ khi ảnh lan nhiều nền tảng, đăng lại liên tục sau khi gỡ, kèm đe dọa, tống tiền, hoặc báo cáo tự làm bị từ chối dù giấy tờ rõ ràng.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của nền tảng, không hack, không báo cáo spam, không nhận gỡ nội dung đúng sự thật, bài báo chí hay đánh giá trung thực."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Người đăng nói tôi nợ tiền nên có quyền đăng CCCD, đúng không? Tranh chấp nợ không cho phép đăng giấy tờ định danh của người khác công khai. Việc nợ nần xử lý bằng thỏa thuận, cơ quan chức năng; đăng CCCD vẫn là lộ thông tin cá nhân để báo cáo gỡ.",
+          "Ảnh CCCD đã bị chụp lại nhiều nơi, gỡ bài gốc còn ý nghĩa không? Có. Gỡ bài gốc và các bản sao tìm thấy cắt đường lan chính; kết hợp gỡ khỏi Google và khóa mạo danh là cách giảm thiệt hại thực tế nhất, dù không ai cam kết xóa sạch mọi bản lưu riêng tư.",
+          "Tôi có phải gửi CCCD của mình để chứng minh khi báo cáo không? Chỉ gửi qua biểu mẫu chính thức của nền tảng khi được yêu cầu xác minh, không gửi qua tin nhắn cho tài khoản cá nhân tự xưng hỗ trợ, kể cả người nhận gỡ bài thuê.",
+          "Đăng CCCD của người khác có bị xử lý pháp lý không? Tùy mức độ và hậu quả, hành vi công khai thông tin cá nhân, giấy tờ của người khác có thể bị xử phạt và phải bồi thường. Trường hợp đe dọa, tống tiền, gây thiệt hại lớn nên trình báo cơ quan công an kèm bằng chứng."
+        ]
+      }
+    ],
+    related: [
+      "bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi",
+      "xoa-thong-tin-ca-nhan-khoi-ket-qua-tim-kiem-google-so-dien-thoai-cccd",
+      "dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan",
+      "go-tin-tuyen-dung-gia-dung-ten-cong-ty-facebook-tiktok"
+    ],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết, xử lý lộ thông tin cá nhân, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: "go-tin-tuyen-dung-gia-dung-ten-cong-ty-facebook-tiktok",
+    kind: "huong-dan",
+    publishedAt: "2026-12-28T09:52:00+07:00",
+    title: "Tin tuyển dụng giả dùng tên, logo công ty trên Facebook, TikTok: gỡ thế nào?",
+    description: "Kẻ gian lấy tên, logo, ảnh văn phòng của công ty đăng tin tuyển dụng giả, thu phí hồ sơ, dụ ứng viên chuyển tiền, gửi CCCD. Cách báo cáo giả mạo thương hiệu đúng kênh, bằng chứng doanh nghiệp cần chuẩn bị và cảnh báo ứng viên kịp thời.",
+    excerpt: "Tin tuyển dụng giả không chỉ lừa ứng viên mất phí, mất giấy tờ. Nó còn kéo theo hàng loạt đánh giá xấu, tin nhắn chất vấn đổ về công ty thật. Xử lý đúng gồm ba việc song song: cảnh báo công khai, báo cáo giả mạo kèm bằng chứng thương hiệu và rà soát bản sao trên các nền tảng.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-tin-tuyen-dung-gia-dung-ten-cong-ty-facebook-tiktok.svg",
+    keywords: ["gỡ tin tuyển dụng giả dùng tên công ty", "báo cáo fanpage tuyển dụng giả mạo thương hiệu", "công ty bị lấy tên đăng tin tuyển dụng lừa đảo", "gỡ bài tuyển dụng giả facebook tiktok", "ứng viên bị lừa phí hồ sơ tuyển dụng giả"],
+    tags: ["Gỡ bài viết", "Giả mạo thương hiệu", "Tuyển dụng", "Facebook"],
+    intro: [
+      "Một Fanpage mới lập lấy đúng tên, logo, ảnh văn phòng và cả bài viết của công ty bạn, đăng tin tuyển dụng lương cao, không cần kinh nghiệm, rồi nhắn ứng viên đóng phí hồ sơ, phí đồng phục, phí giữ chỗ hoặc gửi ảnh CCCD hai mặt để \"làm thủ tục\". Ứng viên chuyển tiền xong bị chặn liên lạc, quay sang nhắn tin, đánh giá một sao, đăng bài cảnh báo nhắc tên công ty thật. Bộ phận nhân sự mất nhiều ngày giải thích cho một việc công ty không hề làm.",
+      "Bài này đi theo thứ tự xử lý Crisis Shield áp dụng cho doanh nghiệp bị giả mạo tuyển dụng: giữ bằng chứng trước khi tin bị xóa hoặc đổi tên, cảnh báo ứng viên trên kênh chính thức, báo cáo giả mạo thương hiệu qua kênh của từng nền tảng với bộ bằng chứng đủ mạnh, và xử lý các bản sao trên TikTok, Zalo, trang rao việc. Mỗi bước có giới hạn thật cần biết để không hứa với ban lãnh đạo điều nền tảng không cam kết."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: giữ bằng chứng trước khi tin tuyển dụng giả biến mất",
+        bullets: [
+          "Chụp màn hình toàn cảnh: tên Fanpage, tài khoản đăng, đường dẫn (URL), thời gian đăng, nội dung tin tuyển dụng, mức lương, yêu cầu đóng phí, số điện thoại, Zalo, số tài khoản nhận tiền, mã QR nếu có. Chụp thêm trang giới thiệu của Fanpage giả và các bài viết khác của nó.",
+          "Lưu bằng chứng ứng viên bị lừa: ảnh chụp đoạn chat yêu cầu chuyển tiền, biên lai, số tài khoản nhận. Đây là yếu tố biến hồ sơ từ \"trùng tên thương hiệu\" thành \"giả mạo để lừa đảo\", có trọng lượng xét duyệt cao hơn hẳn.",
+          "Ghi lại danh sách mọi nơi tin giả xuất hiện: nhóm Facebook việc làm, TikTok, Zalo, trang rao vặt. Tin tuyển dụng giả thường đăng cùng một nội dung ở nhiều nơi; gỡ một nơi mà bỏ sót nơi khác thì ứng viên vẫn tiếp tục bị lừa và vẫn quay về chất vấn công ty."
+        ]
+      },
+      {
+        heading: "Bước 2: cảnh báo ứng viên trên kênh chính thức của công ty",
+        paragraphs: [
+          "Đăng thông báo ngắn trên Fanpage, website chính thức và ghim đầu trang: công ty chỉ tuyển dụng qua kênh nào, không thu bất kỳ khoản phí hồ sơ, đồng phục, giữ chỗ nào, không yêu cầu gửi CCCD qua tin nhắn trước khi phỏng vấn. Nêu rõ dấu hiệu nhận diện kênh giả: đường dẫn, số điện thoại, số tài khoản đã ghi nhận.",
+          "Thông báo này có hai tác dụng: ứng viên tìm tên công ty trước khi chuyển tiền sẽ thấy cảnh báo, và khi báo cáo nền tảng, đây là bằng chứng công khai cho thấy công ty không liên quan tới tin giả. Giữ giọng điệu bình tĩnh, không công kích ứng viên đã bị lừa; họ là nạn nhân và cũng là nguồn bằng chứng quan trọng."
+        ]
+      },
+      {
+        heading: "Bước 3: báo cáo giả mạo thương hiệu trên Facebook, TikTok, Zalo",
+        bullets: [
+          "Facebook: báo cáo Fanpage, tài khoản theo lý do giả mạo doanh nghiệp, tổ chức; nếu công ty có quyền sở hữu nhãn hiệu, dùng thêm kênh báo cáo vi phạm quyền sở hữu trí tuệ của Meta kèm giấy chứng nhận đăng ký nhãn hiệu, giấy phép kinh doanh, đường dẫn kênh chính thức. Báo cáo từ phía chủ thương hiệu kèm giấy tờ luôn mạnh hơn báo cáo của người ngoài.",
+          "TikTok: báo cáo tài khoản giả mạo doanh nghiệp và từng video tuyển dụng giả; đính kèm bằng chứng thương hiệu và đoạn chat thu phí nếu có. Zalo: báo cáo tài khoản, nhóm theo lý do giả mạo, lừa đảo, kèm ảnh chụp yêu cầu chuyển tiền.",
+          "Giới hạn thật: nền tảng xét theo chính sách giả mạo và sở hữu trí tuệ của họ. Fanpage chỉ trùng tên, không dùng logo, không thu tiền thường khó gỡ hơn Fanpage sao chép nguyên nhận diện và nhắn thu phí. Không nền tảng nào cam kết thời gian xử lý cho từng báo cáo; hồ sơ đủ giấy tờ thương hiệu và bằng chứng lừa tiền thường được xét nhanh hơn rõ rệt."
+        ]
+      },
+      {
+        heading: "Bước 4: ứng viên đã chuyển tiền, gửi CCCD thì xử lý thế nào?",
+        bullets: [
+          "Hướng dẫn ứng viên giữ biên lai, số tài khoản nhận, thời gian chuyển và liên hệ ngân hàng của họ để yêu cầu tra soát; số tiền lớn hoặc nhiều nạn nhân thì trình báo cơ quan công an. Công ty không có nghĩa vụ hoàn tiền thay kẻ lừa đảo, nhưng hướng dẫn đúng giúp ứng viên bớt bức xúc và giảm đánh giá xấu vô căn cứ.",
+          "Ứng viên đã gửi ảnh CCCD cần được cảnh báo nguy cơ bị dùng mở tài khoản, vay tiền, đăng ký dịch vụ mạo danh: theo dõi thông báo lạ từ ngân hàng, nhà mạng, không gửi thêm giấy tờ, mã xác thực cho bất kỳ ai tự xưng nhân sự công ty.",
+          "Nếu tin giả lan rộng, cân nhắc gửi thông tin cảnh báo tới các nhóm việc làm, trang tuyển dụng nơi tin giả đã đăng để quản trị viên gỡ bài và ghim cảnh báo. Đây là đường hợp lệ và thường nhanh hơn chờ nền tảng xét duyệt."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi chỉ có một Fanpage giả, chưa ai chuyển tiền và công ty đủ giấy tờ thương hiệu. Nên nhờ hỗ trợ khi tin giả xuất hiện trên nhiều nền tảng, lập lại liên tục sau khi gỡ, đã có ứng viên mất tiền, gửi giấy tờ, hoặc báo cáo tự làm bị từ chối dù đủ bằng chứng.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài, xử lý nội dung giả mạo công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của nền tảng, không hack, không báo cáo spam hàng loạt, không nhận gỡ tin tuyển dụng thật của đối thủ."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Công ty chưa đăng ký nhãn hiệu thì báo cáo được không? Vẫn báo cáo giả mạo, lừa đảo được bằng giấy phép kinh doanh, kênh chính thức và bằng chứng thu phí ứng viên; có đăng ký nhãn hiệu thì thêm kênh sở hữu trí tuệ, hồ sơ mạnh hơn.",
+          "Gỡ xong Fanpage giả lại lập cái mới thì sao? Lưu sẵn bộ bằng chứng và mẫu cảnh báo để báo cáo lần sau nhanh hơn; đồng thời duy trì thông báo ghim trên kênh chính thức vì đó là nơi ứng viên kiểm tra trước khi chuyển tiền.",
+          "Có nên nhắn tin dọa Fanpage giả không? Không. Kẻ gian thường xóa bài, đổi tên, đổi số tài khoản ngay khi bị phát hiện, làm bằng chứng yếu đi. Giữ bằng chứng và báo cáo lặng lẽ hiệu quả hơn.",
+          "Ứng viên đăng bài bóc phốt nhầm công ty thật thì sao? Trả lời công khai bằng thông báo cảnh báo và hướng dẫn trình báo; nếu bài viết sai sự thật vẫn không gỡ sau khi đã cung cấp bằng chứng, xử lý theo đường gỡ bài sai sự thật của từng nền tảng."
+        ]
+      }
+    ],
+    related: [
+      "tai-khoan-gia-mao-thuong-hieu-facebook-tiktok",
+      "go-tai-khoan-dung-anh-dai-dien-gia-mao-vay-tien-lua-ban-be",
+      "tuyen-dung-viec-nhe-luong-cao-cho-thue-tai-khoan-mang-xa-hoi-ngan-hang-vinh-long",
+      "bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi"
+    ],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết, xử lý giả mạo thương hiệu, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
     slug: 'fanpage-thay-tu-vi-phong-thuy-ai-gia-mao-giai-han-so-may-man-dai-phuoc',
     kind: 'tin-tuc',
     publishedAt: '2026-12-28T08:05:00+07:00',
