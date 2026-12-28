@@ -35,6 +35,78 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'gia-danh-san-thuong-mai-dien-tu-thu-hoi-hang-loi-hoan-tien-lay-otp-gia-lai',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-28T23:05:00+07:00',
+    sourceLabel: 'Đời sống Pháp luật (Người Đưa Tin), bài “Công an cảnh báo thủ đoạn lừa đảo mới khi mua hàng trực tuyến” đăng ngày 28/12/2026 lúc 07:07, dẫn Cổng thông tin điện tử Công an tỉnh Gia Lai và khuyến cáo của Công an xã Ia Rsai: đối tượng giả danh nhân viên sàn thương mại điện tử, chăm sóc khách hàng hoặc đơn vị vận chuyển, báo sản phẩm vừa nhận thuộc lô hàng bị lỗi, hàng cấm hoặc nguy cơ mất an toàn cần thu hồi khẩn cấp, đọc đúng họ tên người mua, tên sản phẩm, thời điểm giao nhận, rồi yêu cầu kết bạn Zalo, Telegram, Facebook để xác minh, tạo mã thu hồi, hoàn tiền, bồi thường, sau đó gửi link giả mạo, mã QR hoặc hướng dẫn thao tác trên điện thoại để đánh cắp thông tin ngân hàng, mật khẩu, OTP, quyền truy cập thiết bị',
+    sourceUrl: 'http://doisongphapluat.nguoiduatin.vn/cong-an-canh-bao-thu-oan-lua-ao-moi-khi-mua-hang-truc-tuyen-a686234.html',
+    title: 'Giả danh sàn thương mại điện tử gọi “thu hồi hàng lỗi, hoàn tiền”, đọc đúng cả đơn hàng thật: công an Gia Lai cảnh báo bẫy chuyển sang Zalo, Facebook rồi xin OTP',
+    description: 'Ngày 28/12/2026, Đời sống Pháp luật dẫn cảnh báo của Công an tỉnh Gia Lai và Công an xã Ia Rsai về thủ đoạn giả danh nhân viên sàn thương mại điện tử, chăm sóc khách hàng hoặc đơn vị vận chuyển: người gọi báo sản phẩm vừa nhận thuộc lô hàng bị lỗi, hàng cấm hoặc có nguy cơ mất an toàn cần thu hồi khẩn cấp, đọc đúng họ tên, tên sản phẩm, thời điểm giao nhận để tạo lòng tin, rồi yêu cầu kết bạn qua Zalo, Telegram, Facebook với lý do xác minh, tạo mã thu hồi, hoàn tiền hoặc bồi thường. Sau đó là link giả mạo, mã QR hoặc hướng dẫn thao tác trên điện thoại nhằm lấy thông tin ngân hàng, mật khẩu, mã OTP, quyền truy cập thiết bị. Điểm công an nhấn mạnh: đối tượng biết đúng thông tin đơn hàng không có nghĩa cuộc gọi là hợp pháp. Crisis Shield phân tích riêng vì sao dữ liệu đơn hàng thật lại là mồi tin cậy, và quy tắc kiểm chứng ngược trong ứng dụng chính thức.',
+    excerpt: 'Người gọi đọc đúng tên bạn, đúng món hàng, đúng lúc giao. Chính điều đó làm cuộc gọi “thu hồi hàng lỗi” nghe như thật — nhưng dữ liệu đúng không chứng minh được người gọi là ai.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/gia-danh-san-thuong-mai-dien-tu-thu-hoi-hang-loi-hoan-tien-lay-otp-gia-lai.svg',
+    keywords: ['giả danh sàn thương mại điện tử thu hồi hàng lỗi hoàn tiền lừa đảo', 'cuộc gọi báo hàng lỗi thu hồi khẩn cấp xin otp', 'người gọi đọc đúng thông tin đơn hàng có phải lừa đảo', 'kết bạn zalo làm thủ tục hoàn tiền bồi thường mã qr', 'công an gia lai cảnh báo giả danh nhân viên sàn'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bị hack', 'Quyền riêng tư'],
+    intro: [
+      'Ngày 28/12/2026 lúc 07:07, Đời sống Pháp luật đăng bài “Công an cảnh báo thủ đoạn lừa đảo mới khi mua hàng trực tuyến”, dẫn Cổng thông tin điện tử Công an tỉnh Gia Lai, trong bối cảnh nhu cầu mua sắm trực tuyến tăng vào dịp cuối năm. Thủ đoạn được cảnh báo nhắm vào người thường xuyên mua hàng trên các nền tảng thương mại điện tử: đối tượng lợi dụng chính thông tin đơn hàng thật của khách để dựng kịch bản giả danh có tính thuyết phục cao.',
+      'Điểm khác của kịch bản này so với tin nhắn lừa đảo thông thường là người gọi không cần đoán. Họ đọc đúng họ tên người mua, tên sản phẩm, thời điểm giao nhận, rồi mới báo món hàng thuộc lô bị lỗi, hàng cấm hoặc có nguy cơ mất an toàn cần thu hồi khẩn cấp. Bài viết dưới đây ghi lại đúng cảnh báo đã công bố, rồi tách riêng phân tích của Crisis Shield: vì sao “biết đúng đơn hàng” không phải bằng chứng hợp pháp, vì sao bước chuyển sang Zalo, Telegram, Facebook là bước quyết định, và người mua cần kiểm chứng ngược thế nào trước khi làm bất kỳ thao tác nào trên điện thoại.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố ngày 28/12/2026: từ cuộc gọi thu hồi tới link, mã QR lấy OTP',
+        bullets: [
+          'Theo cảnh báo, đối tượng gọi điện cho người mua hàng, tự xưng là nhân viên sàn thương mại điện tử, nhân viên chăm sóc khách hàng hoặc đơn vị vận chuyển, thông báo sản phẩm người dân vừa nhận thuộc lô hàng bị lỗi, hàng cấm hoặc có nguy cơ gây mất an toàn, cần thu hồi khẩn cấp.',
+          'Để tạo lòng tin, đối tượng có thể cung cấp chính xác thông tin đơn hàng như họ tên người mua, tên sản phẩm, thời điểm giao nhận, khiến người mua lầm tưởng đang làm việc với bộ phận chăm sóc khách hàng hoặc đơn vị vận chuyển chính thức.',
+          'Sau khi người mua đồng ý trả hàng, đối tượng yêu cầu kết bạn qua Zalo, Telegram, Facebook hoặc chuyển sang một nền tảng liên lạc khác với lý do xác minh thông tin, tạo mã thu hồi sản phẩm, thực hiện thủ tục hoàn tiền hoặc nhận tiền bồi thường.',
+          'Tiếp đó, đối tượng gửi đường link giả mạo, mã QR hoặc hướng dẫn người dân thực hiện một số thao tác trên điện thoại. Khi làm theo, thông tin tài khoản ngân hàng, mật khẩu, mã xác thực OTP hoặc quyền truy cập thiết bị có thể bị đánh cắp, tạo điều kiện để chiếm đoạt tiền trong tài khoản.',
+        ],
+        paragraphs: [
+          'Cảnh báo đăng ngày 28/12/2026 là cảnh báo phòng ngừa về thủ đoạn đang xuất hiện; bài báo không công bố số vụ, số nạn nhân hay số tiền thiệt hại cụ thể, không nêu tên một sàn thương mại điện tử cụ thể nào bị giả danh, và bài viết này không suy ra quy mô thiệt hại hay nguồn rò rỉ thông tin đơn hàng từ cảnh báo đó.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo đã công bố của Công an xã Ia Rsai, tỉnh Gia Lai',
+        bullets: [
+          'Việc đối tượng biết chính xác thông tin đơn hàng không phải là căn cứ xác định cuộc gọi đó là hợp pháp; không vội vàng tin tưởng các cuộc gọi thông báo thu hồi hàng hóa, hoàn tiền, bồi thường hoặc đổi trả sản phẩm.',
+          'Chủ động kiểm tra thông tin đơn hàng trực tiếp trên ứng dụng, website chính thức của sàn thương mại điện tử hoặc liên hệ bộ phận chăm sóc khách hàng qua kênh được công bố chính thức.',
+          'Tuyệt đối không cung cấp mật khẩu ngân hàng, mã OTP, mã xác thực và các thông tin bảo mật cho bất kỳ ai; không truy cập đường link lạ, không quét mã QR không rõ nguồn gốc, không cài đặt ứng dụng theo hướng dẫn của người gọi điện.',
+          'Không chuyển tiền hoặc thực hiện giao dịch ngân hàng với lý do xác minh đơn hàng, nhận tiền hoàn trả hay tiền bồi thường.',
+          'Khi nghi ngờ bị lừa đảo hoặc đã làm theo hướng dẫn: lập tức dừng giao dịch, liên hệ ngân hàng qua kênh chính thức để hỗ trợ khóa tài khoản, ngăn chặn giao dịch khi cần; lưu giữ tin nhắn, số điện thoại, đường link, mã QR, thông tin tài khoản nhận tiền và lịch sử giao dịch; nhanh chóng trình báo cơ quan công an nơi gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: dữ liệu đúng không chứng minh người gọi đúng',
+        paragraphs: [
+          'Cái bẫy của kịch bản này nằm ở một suy luận rất tự nhiên: chỉ sàn hoặc đơn vị vận chuyển mới biết mình vừa nhận món hàng gì, lúc nào, nên người đọc đúng những thông tin đó phải là người của sàn. Cảnh báo của công an Gia Lai cắt đúng suy luận đó: biết đúng thông tin đơn hàng không đồng nghĩa cuộc gọi hợp pháp. Thông tin đơn hàng đi qua nhiều tay và nhiều nơi — nhãn dán trên kiện hàng, ảnh chụp kiện hàng, tin nhắn xác nhận, người bán, đơn vị giao nhận, các lần mua bán lại dữ liệu — nên nó là dữ liệu có thể bị lộ, bị mua, bị thu thập, chứ không phải một bí mật chỉ hai bên biết. Cách kiểm chứng đúng vì thế không phải hỏi người gọi thêm chi tiết đơn hàng, vì họ đã có sẵn chi tiết đó; cách kiểm chứng là tự mở ứng dụng chính thức của sàn, vào đúng đơn hàng đó xem có thông báo thu hồi, hoàn tiền nào không, hoặc tự gọi số chăm sóc khách hàng công bố trên ứng dụng. Nếu trong ứng dụng không có gì, cuộc gọi ngoài ứng dụng không có giá trị, dù người gọi đọc đúng đến đâu.',
+          'Mắt xích quyết định thứ hai là yêu cầu chuyển nền tảng. Cuộc gọi điện thoại tự nó chưa lấy được gì; thiệt hại bắt đầu khi người mua kết bạn Zalo, Telegram, Facebook với tài khoản lạ, bấm link, quét QR hoặc cài ứng dụng theo hướng dẫn. Việc chuyển nền tảng đưa nạn nhân ra khỏi nơi có thể kiểm chứng — ứng dụng của sàn, nơi lịch sử đơn hàng và kênh hỗ trợ chính thức nằm — sang một cuộc trò chuyện riêng tư do đối tượng kiểm soát hoàn toàn, nơi link giả, QR giả và hướng dẫn từng bước được gửi tới mà không có cảnh báo nào của nền tảng. Quy tắc thực tế: thủ tục thu hồi, hoàn tiền thật của một sàn thương mại điện tử diễn ra trong ứng dụng hoặc website chính thức của sàn đó; bất kỳ ai bảo bạn rời ứng dụng để “tạo mã thu hồi”, “nhận bồi thường” qua tài khoản cá nhân đều đang yêu cầu bạn rời khỏi vùng an toàn, và đó là lúc dừng lại.',
+          'Mắt xích thứ ba là nghịch lý của hoàn tiền: người mua được hứa nhận tiền, nhưng lại bị yêu cầu làm thao tác ngân hàng. Hoàn tiền thật không cần bạn cung cấp OTP, không cần bạn chuyển tiền “xác minh”, không cần bạn quét QR để “nhận” tiền. OTP là mã xác nhận một giao dịch rút hoặc chuyển tiền đi, không phải mã nhận tiền về; bất kỳ hướng dẫn nào kết thúc bằng việc bạn nhập OTP, nhập mật khẩu ngân hàng hay chuyển một khoản tiền trước đều đang biến khoản “bồi thường” thành giao dịch mất tiền thật. Lời hứa bồi thường thêm ngoài giá trị đơn hàng cũng là mồi: nó làm người mua thấy mình đang được lợi nếu làm nhanh, trong khi việc cần làm là chậm lại và kiểm chứng ngược trong ứng dụng.',
+          'Với người bán hàng và chủ Fanpage, kịch bản này còn một mặt nữa: khách của bạn nhận cuộc gọi giả danh “sàn” hoặc giả danh chính shop của bạn báo thu hồi hàng, rồi mất tiền và quay lại trách shop. Hãy chủ động ghim thông báo trên Fanpage và trong tin nhắn xác nhận đơn: shop chỉ xử lý đổi trả, hoàn tiền qua kênh chính thức nào, không bao giờ yêu cầu kết bạn tài khoản cá nhân, quét QR hay cung cấp OTP để hoàn tiền. Khi khách báo có cuộc gọi lạ, xin họ giữ số điện thoại, tài khoản Zalo, Facebook đã liên hệ và đường link, mã QR đã nhận, báo cáo tài khoản giả mạo theo hạng mục lừa đảo, giả mạo và lưu bằng chứng kèm thời gian. Thông báo trước một câu rõ ràng rẻ hơn rất nhiều so với xử lý khủng hoảng niềm tin sau khi khách đã mất tiền.',
+        ],
+      },
+      {
+        heading: 'Nhận cuộc gọi “thu hồi hàng lỗi, hoàn tiền” thì làm gì theo thứ tự?',
+        bullets: [
+          'Không làm theo ngay trong cuộc gọi: không kết bạn Zalo, Telegram, Facebook với tài khoản được giới thiệu, không bấm link, không quét QR, không cài ứng dụng, không đọc OTP. Nói sẽ tự kiểm tra trong ứng dụng rồi cúp máy; người của sàn thật không mất gì khi bạn kiểm chứng, đối tượng lừa đảo thì mất cơ hội.',
+          'Tự mở ứng dụng hoặc website chính thức của sàn, vào đơn hàng được nhắc tới, kiểm tra thông báo thu hồi, đổi trả, hoàn tiền. Nếu cần hỏi, liên hệ chăm sóc khách hàng qua kênh công bố trong ứng dụng, không gọi lại số vừa gọi tới và không dùng số, link người gọi cung cấp.',
+          'Nếu đã kết bạn và nhận link, QR nhưng chưa nhập thông tin, chưa chuyển tiền: dừng tại đó, chụp màn hình cuộc trò chuyện, số điện thoại, tài khoản liên hệ, đường link, mã QR làm bằng chứng, rồi chặn và báo cáo tài khoản đó trên nền tảng.',
+          'Nếu đã nhập mật khẩu, OTP, đã chuyển tiền hoặc đã cài ứng dụng theo hướng dẫn: liên hệ ngân hàng ngay qua số chính thức để khóa, ngăn chặn giao dịch, đúng khuyến cáo đã công bố; đổi mật khẩu ngân hàng, Facebook, Zalo trên thiết bị sạch, đăng xuất phiên lạ, bật xác thực hai yếu tố; gỡ ứng dụng lạ đã cài và thu hồi quyền đã cấp.',
+          'Giữ toàn bộ bằng chứng — số điện thoại gọi tới, tin nhắn, link, QR, thông tin tài khoản nhận tiền, lịch sử giao dịch — và trình báo cơ quan công an nơi gần nhất. Đừng xóa cuộc trò chuyện vì xấu hổ hay vì nghĩ tiền nhỏ; bằng chứng của nhiều người gộp lại mới giúp cơ quan chức năng lần ra đường dây.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Cảnh báo đăng ngày 28/12/2026 của Công an tỉnh Gia Lai và Công an xã Ia Rsai, qua Đời sống Pháp luật, là khuyến cáo phòng ngừa: cảnh báo không nêu số vụ, không nêu tên sàn thương mại điện tử hay đơn vị vận chuyển cụ thể nào bị giả danh, và không kết luận thông tin đơn hàng của người mua bị lộ từ đâu. Bài viết này vì thế không khẳng định sàn nào làm lộ dữ liệu, cũng không khẳng định mọi cuộc gọi thu hồi sản phẩm đều là lừa đảo — thu hồi hàng lỗi thật vẫn xảy ra, nhưng nó kiểm chứng được trong ứng dụng chính thức của sàn.',
+          'Crisis Shield không thay ngân hàng khóa tài khoản hay thay cơ quan công an thu hồi tiền đã chuyển. Phần việc của Crisis Shield là kiểm tra miễn phí tình trạng tài khoản Facebook, Zalo bị chiếm quyền sau khi bấm link, quét QR, Fanpage, thương hiệu bị giả mạo để lừa khách, xử lý qua kênh chính thức của nền tảng kèm bằng chứng, báo giá rõ ràng trước khi bắt đầu; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn và không hứa khôi phục được mọi tài khoản trong mọi trường hợp.',
+        ],
+      },
+    ],
+    related: ['duong-day-gia-danh-shipper-quen-goi-dien-huong-dan-thao-tac-ngan-hang-son-la', 'fanpage-website-gia-mao-thuong-hieu-mua-sam-tet-binh-luan-ao-gia-shipper-vinh-long', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'phim-ngan-ai-facebook-tiktok-link-xem-tron-bo-chiem-tai-khoan-quang-ninh',
     kind: 'tin-tuc',
     publishedAt: '2026-12-28T18:05:00+07:00',

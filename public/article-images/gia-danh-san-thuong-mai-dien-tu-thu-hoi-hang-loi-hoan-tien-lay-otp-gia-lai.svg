@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#06202b"/>
+  <circle cx="1080" cy="40" r="260" fill="#0b3444"/>
+  <circle cx="40" cy="620" r="230" fill="#0a2e3d"/>
+  <text x="70" y="115" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fbbf24">CẢNH BÁO GIẢ DANH SÀN THƯƠNG MẠI</text>
+  <text x="70" y="190" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f0fdff">“Thu hồi hàng lỗi,</text>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f0fdff">hoàn tiền” giả</text>
+  <text x="70" y="325" font-family="Arial, sans-serif" font-size="30" fill="#a5f3fc">Đọc đúng đơn hàng thật vẫn có thể là lừa đảo</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="30" fill="#a5f3fc">Chuyển sang Zalo, quét QR, xin OTP là dấu hiệu dừng</text>
+  <rect x="70" y="420" width="620" height="64" rx="32" fill="#d97706"/>
+  <text x="380" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">Kiểm tra trong ứng dụng chính thức của sàn</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="24" fill="#fbbf24">crisisshield.biz.vn</text>
+  <g>
+    <rect x="800" y="150" width="300" height="230" rx="18" fill="#78350f" stroke="#fbbf24" stroke-width="5"/>
+    <path d="M800 215 L950 150 L1100 215" fill="none" stroke="#fbbf24" stroke-width="6"/>
+    <rect x="845" y="255" width="210" height="86" rx="10" fill="#fffbeb"/>
+    <rect x="865" y="275" width="150" height="13" rx="6" fill="#92400e"/>
+    <rect x="865" y="300" width="110" height="13" rx="6" fill="#b45309"/>
+    <path d="M850 455 A130 130 0 0 1 1040 420" fill="none" stroke="#22d3ee" stroke-width="12" stroke-linecap="round"/>
+    <path d="M1040 385 L1048 438 L998 420 Z" fill="#22d3ee"/>
+    <rect x="820" y="478" width="260" height="56" rx="16" fill="#b91c1c"/>
+    <text x="950" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#ffffff">THU HỒI? KIỂM CHỨNG LẠI</text>
+  </g>
+</svg>
