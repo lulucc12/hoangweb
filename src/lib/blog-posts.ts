@@ -35,6 +35,78 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'fanpage-nha-xe-gia-video-ai-ban-ve-tet-2027-zalo-oa-xac-thuc',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-29T03:55:00+07:00',
+    sourceLabel: 'Báo Lao Động, bài “Cảnh giác lừa đảo vé xe Tết 2027 bằng AI” đăng ngày 26/12/2026 lúc 09:58; Báo Nhân Dân đăng cùng nội dung “Vé xe Tết 2027: Cảnh giác chiêu trò lừa đảo bằng AI”: đối tượng lập tài khoản, Fanpage giả mạo nhà xe uy tín, sao chép tên gọi, logo, hình ảnh đại diện, nội dung bài đăng, dùng phần mềm AI tạo video quảng cáo giả mạo với hình ảnh xe khách, văn phòng, nhân viên tư vấn, rồi gửi link thanh toán giả mạo hoặc yêu cầu chuyển tiền vào tài khoản cá nhân. Nhà xe Văn Minh khuyến cáo không chuyển tiền khi chưa nhận tin nhắn xác nhận lịch trình và thanh toán từ kênh Zalo OA chính thức đã xác minh của Văn Minh Group; Bến xe Mỹ Đình và Bến xe Giáp Bát cho biết chưa có doanh nghiệp nào đề xuất tăng giá vé Tết. Znews ngày 28/12/2026 cũng ghi nhận Cục An ninh mạng đã cảnh báo thủ đoạn giả mạo Fanpage nhà xe để bán vé Tết 2027',
+    sourceUrl: 'https://laodong.vn/ban-doc/canh-giac-lua-dao-ve-xe-tet-2027-bang-ai-1823057.ldo',
+    title: 'Fanpage nhà xe giả dùng video AI dựng cả xe, văn phòng, nhân viên bán vé Tết 2027: nhà xe Văn Minh dặn chỉ chuyển tiền sau xác nhận từ Zalo OA chính thức',
+    description: 'Ngày 26/12/2026 lúc 09:58, Báo Lao Động đăng bài “Cảnh giác lừa đảo vé xe Tết 2027 bằng AI”, Báo Nhân Dân đăng cùng nội dung: đối tượng lập Fanpage giả mạo nhà xe uy tín, sao chép tên, logo, ảnh đại diện, bài đăng, và dùng AI tạo video quảng cáo giả có hình xe khách, văn phòng, nhân viên tư vấn để tạo lòng tin, sau đó gửi link thanh toán giả mạo hoặc yêu cầu chuyển tiền giữ chỗ. Dấu hiệu nhà xe cảnh báo gồm tài khoản lạ chào “vé nội bộ”, giá thấp bất thường so với giá niêm yết, giục “sắp hết vé”, yêu cầu chuyển vào tài khoản ngân hàng tên cá nhân thay vì tài khoản doanh nghiệp. Nhà xe Văn Minh khuyến cáo không chuyển tiền khi chưa có tin nhắn xác nhận lịch trình, thanh toán từ Zalo OA chính thức đã xác minh. Crisis Shield phân tích riêng vì sao video có người thật, xe thật không còn là bằng chứng, và quy tắc xác nhận hai kênh trước khi chuyển tiền vé Tết.',
+    excerpt: 'Trang giả giờ có cả video xe khách, văn phòng và nhân viên tư vấn do AI dựng. Nhìn thấy người, thấy xe không còn chứng minh được đó là nhà xe thật — chỉ xác nhận từ kênh chính thức mới đáng tin.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/fanpage-nha-xe-gia-video-ai-ban-ve-tet-2027-zalo-oa-xac-thuc.svg',
+    keywords: ['fanpage nhà xe giả video ai bán vé tết 2027', 'lừa đảo vé xe tết bằng ai', 'vé nội bộ giá rẻ sắp hết vé chuyển tiền tài khoản cá nhân', 'zalo oa chính thức xác nhận đặt vé nhà xe văn minh', 'cục an ninh mạng cảnh báo giả mạo fanpage nhà xe'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage'],
+    intro: [
+      'Ngày 26/12/2026 lúc 09:58, Báo Lao Động đăng bài “Cảnh giác lừa đảo vé xe Tết 2027 bằng AI”; Báo Nhân Dân cũng đăng nội dung tương tự với tiêu đề “Vé xe Tết 2027: Cảnh giác chiêu trò lừa đảo bằng AI”. Bối cảnh được hai báo nêu rõ: nhu cầu đi lại dịp Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027 tăng cao, nhiều doanh nghiệp vận tải mở bán vé sớm, cam kết giữ ổn định giá niêm yết, trong khi đối tượng lừa đảo lợi dụng giao dịch trực tuyến để giả mạo nhà xe chiếm đoạt tài sản. Znews ngày 28/12/2026 ghi nhận thêm rằng Cục An ninh mạng đã cảnh báo thủ đoạn giả mạo Fanpage nhà xe để bán vé Tết 2027.',
+      'Điểm mới của cảnh báo lần này không nằm ở việc sao chép logo — việc đó đã có từ lâu — mà ở lớp bằng chứng giả mới: video quảng cáo do AI tạo, có hình xe khách, văn phòng làm việc và nhân viên đang tư vấn. Bài viết dưới đây ghi lại đúng cảnh báo đã công bố, rồi tách riêng phân tích của Crisis Shield: vì sao “có video người thật, xe thật” không còn là cách kiểm chứng, vì sao giá rẻ bất thường mùa Tết năm nay càng đáng ngờ khi các bến xe lớn khẳng định chưa ai đề xuất tăng giá, và quy tắc xác nhận hai kênh mà hành khách lẫn nhà xe bị giả mạo cần áp dụng trước khi tiền rời tài khoản.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố ngày 26/12/2026: từ Fanpage sao chép tới video AI và link thanh toán giả',
+        bullets: [
+          'Theo Lao Động và Nhân Dân, đối tượng lập tài khoản, Fanpage giả mạo các nhà xe có thương hiệu, sao chép gần như nguyên vẹn tên gọi, hình ảnh đại diện, logo và nội dung bài đăng, khiến người mua khó phân biệt nếu không kiểm tra kỹ.',
+          'Không chỉ sao chép hình ảnh, đối tượng còn sử dụng phần mềm AI tạo video quảng cáo giả mạo với hình ảnh xe khách, văn phòng làm việc, thậm chí nhân viên nhà xe đang tư vấn cho khách hàng, tạo cảm giác đây là hoạt động chính thức của doanh nghiệp.',
+          'Sau khi tạo được lòng tin, đối tượng gửi đường link thanh toán giả mạo, dụ người mua cung cấp thông tin tài khoản ngân hàng hoặc chuyển tiền để giữ chỗ, chiếm đoạt tài sản.',
+          'Dấu hiệu bất thường các nhà xe cảnh báo: tài khoản lạ chủ động nhắn tin chào mời “vé nội bộ”; vé rao bán giá thấp bất thường so với giá niêm yết chính thức; người bán liên tục tạo áp lực “sắp hết vé” để thúc giục chuyển tiền gấp; yêu cầu chuyển khoản vào tài khoản ngân hàng mang tên cá nhân thay vì tài khoản doanh nghiệp.',
+          'Ông Vương Duy Dũng, Phó Giám đốc Bến xe Mỹ Đình, và ông Nguyễn Hoàng Tùng, Giám đốc Bến xe Giáp Bát, cho biết đến thời điểm bài báo đăng chưa có doanh nghiệp vận tải nào đề xuất tăng giá vé, mới chỉ có một số đơn vị đề xuất tăng chuyến; nhiều nhà xe cam kết giữ ổn định giá đã niêm yết.',
+        ],
+        paragraphs: [
+          'Các bài báo ngày 26/12/2026 là cảnh báo phòng ngừa trước mùa cao điểm; bài báo không công bố số vụ, số nạn nhân hay số tiền thiệt hại cụ thể của thủ đoạn video AI này, và bài viết này không suy ra quy mô thiệt hại từ cảnh báo đó.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo đã công bố của nhà xe, bến xe và hiệp hội vận tải',
+        bullets: [
+          'Nhà xe Văn Minh (tuyến Hà Nội – Nghệ An – Hà Tĩnh) khuyến cáo hành khách không chuyển tiền khi chưa nhận được tin nhắn xác nhận lịch trình và thanh toán từ kênh Zalo OA chính thức đã được xác minh của Văn Minh Group.',
+          'Bến xe Mỹ Đình khuyến cáo người dân nên đến trực tiếp bến xe mua vé; nếu đặt qua ứng dụng hoặc kênh trực tuyến, cần lựa chọn nhà xe uy tín, kiểm tra kỹ thông tin trước khi thanh toán.',
+          'Hiệp hội Vận tải Hà Nội lưu ý hành khách chỉ nên mua vé qua website có tên miền rõ ràng, ứng dụng di động chính thức, tổng đài hoặc văn phòng của nhà xe, đồng thời đối chiếu thông tin trên mạng xã hội với kênh chính thức do doanh nghiệp công bố.',
+          'Không nhấp vào đường link lạ gửi qua Zalo, Messenger; không chuyển tiền vào tài khoản cá nhân không rõ nguồn gốc; kiểm tra kỹ tên tài khoản nhận tiền, thông tin chuyến đi và xác nhận đặt vé trước khi chuyển khoản.',
+          'Nếu phát hiện dấu hiệu nghi vấn hoặc đã chuyển tiền cho đối tượng lừa đảo: nhanh chóng liên hệ đường dây nóng của ngân hàng để đề nghị ngăn chặn giao dịch, lưu giữ số tài khoản nhận tiền, tin nhắn, nhật ký cuộc gọi, biên lai chuyển tiền và sớm trình báo cơ quan công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: video không còn là bằng chứng, xác nhận mới là bằng chứng',
+        paragraphs: [
+          'Suốt nhiều năm, cách kiểm chứng quen thuộc của người mua vé là nhìn: trang có logo đúng, ảnh xe thật, video văn phòng, nhân viên tư vấn nói năng lưu loát thì chắc là nhà xe thật. Cảnh báo ngày 26/12/2026 cho thấy lớp kiểm chứng bằng mắt đó đã hết hạn. Logo, ảnh, bài đăng sao chép được trong vài phút; video xe khách, văn phòng, nhân viên tư vấn giờ cũng dựng được bằng AI mà không cần một chiếc xe hay một nhân viên thật nào. Thứ duy nhất trang giả không sao chép được là kênh xác nhận nằm ngoài tầm kiểm soát của chúng: tin nhắn từ Zalo OA chính thức đã xác minh như nhà xe Văn Minh yêu cầu, website và ứng dụng do doanh nghiệp công bố, tổng đài in trên vé cũ hoặc tại bến xe, và tài khoản nhận tiền mang tên doanh nghiệp. Vì vậy câu hỏi đúng không còn là “trang này trông có thật không” mà là “xác nhận đặt vé của tôi đến từ kênh nào, và kênh đó tôi tự tìm thấy hay người bán đưa cho”.',
+          'Chi tiết giá vé trong bài báo cũng là một công cụ kiểm chứng mà ít người để ý. Khi Bến xe Mỹ Đình và Bến xe Giáp Bát cùng khẳng định chưa doanh nghiệp nào đề xuất tăng giá, nhiều nhà xe cam kết giữ giá niêm yết, thì một Fanpage rao vé Tết rẻ bất thường kèm lời chào “vé nội bộ” đang mâu thuẫn trực tiếp với mặt bằng giá chính thức của mùa Tết năm nay. Vé rẻ hơn hẳn giá niêm yết trong mùa cao điểm không phải cơ hội, mà là mồi: đối tượng không có vé để bán nên giá nào cũng “bán” được, miễn là bạn chuyển tiền trước. Cộng thêm áp lực “sắp hết vé” và yêu cầu chuyển vào tài khoản cá nhân, đó là ba dấu hiệu đi cùng nhau trong cảnh báo của chính các nhà xe — gặp đủ ba, dừng giao dịch, tự gọi tổng đài hoặc ra bến kiểm chứng, đừng thương lượng thêm với người bán.',
+          'Với nhà xe và doanh nghiệp vận tải bị giả mạo, bài học nằm ở câu dặn của Văn Minh: công bố trước một quy tắc xác nhận duy nhất, dễ nhớ, để khách tự kiểm tra mà không cần hỏi lại trang đang nhắn tin với họ. Hãy ghim trên Fanpage chính thức, website và tại quầy vé: kênh Zalo OA, số tổng đài, tên tài khoản nhận tiền của doanh nghiệp, và câu khẳng định rõ ràng rằng doanh nghiệp không bán “vé nội bộ” qua tài khoản cá nhân, không nhận tiền vào tài khoản tên cá nhân. Khi phát hiện Fanpage giả, cố định bằng chứng gồm đường link trang, ảnh chụp bài đăng, video AI, số điện thoại, tài khoản nhận tiền mà trang giả đưa ra, rồi báo cáo giả mạo thương hiệu, lừa đảo trên nền tảng kèm hồ sơ sở hữu thương hiệu; đồng thời đăng cảnh báo trên kênh chính thức để hành khách đã nhắn tin với trang giả biết đường dừng lại. Trang giả bị gỡ rồi có thể lập lại, nhưng quy tắc xác nhận đã ghim sẵn thì khách nào cũng dùng được.',
+        ],
+      },
+      {
+        heading: 'Mua vé xe Tết trực tuyến thì kiểm chứng theo thứ tự nào?',
+        bullets: [
+          'Tự tìm kênh chính thức trước khi nhắn tin mua: website, ứng dụng, tổng đài, Fanpage, Zalo OA do nhà xe công bố tại bến xe, trên vé cũ hoặc kênh bạn đã dùng trước đây. Đừng bấm vào trang quảng cáo, link trong bình luận hay tài khoản lạ chủ động nhắn chào “vé nội bộ”.',
+          'Đối chiếu giá: so giá được chào với giá niêm yết của nhà xe. Giá thấp bất thường mùa cao điểm, kèm giục “sắp hết vé”, là dấu hiệu dừng lại kiểm chứng qua tổng đài, không phải lý do chuyển tiền nhanh hơn.',
+          'Yêu cầu xác nhận từ kênh chính thức trước khi chuyển tiền, đúng cách nhà xe Văn Minh khuyến cáo: tin nhắn xác nhận lịch trình và thanh toán phải đến từ Zalo OA chính thức đã xác minh hoặc hệ thống đặt vé của doanh nghiệp, không phải ảnh chụp màn hình người bán tự gửi.',
+          'Kiểm tra tên chủ tài khoản nhận tiền: phải là tài khoản doanh nghiệp của nhà xe. Yêu cầu chuyển vào tài khoản tên cá nhân, link thanh toán lạ gửi qua Zalo, Messenger, hoặc yêu cầu cung cấp thông tin ngân hàng, mã OTP đều là điểm dừng tuyệt đối.',
+          'Nếu đã chuyển tiền mà không nhận được xác nhận hợp lệ: liên hệ ngay đường dây nóng ngân hàng đề nghị hỗ trợ ngăn chặn, tra soát giao dịch; lưu giữ tin nhắn, đường link Fanpage giả, số tài khoản nhận tiền, biên lai, nhật ký cuộc gọi và trình báo cơ quan công an gần nhất; đồng thời báo cho nhà xe thật qua tổng đài để họ cảnh báo hành khách khác.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Cảnh báo trên Lao Động và Nhân Dân ngày 26/12/2026, cùng ghi nhận của Znews ngày 28/12/2026 về cảnh báo của Cục An ninh mạng, là khuyến cáo phòng ngừa trước mùa Tết 2027: các bài báo không công bố số vụ hay số tiền thiệt hại cụ thể, không nêu tên Fanpage giả cụ thể nào, và thông tin “chưa có đề xuất tăng giá” là ghi nhận tại Bến xe Mỹ Đình, Bến xe Giáp Bát ở thời điểm bài báo đăng, không phải cam kết giá cho mọi nhà xe trên cả nước. Bài viết này vì thế không khẳng định mọi trang bán vé giá rẻ đều là lừa đảo; điều khẳng định được là vé thật luôn kiểm chứng được qua kênh chính thức của nhà xe trước khi chuyển tiền.',
+          'Crisis Shield không thay ngân hàng ngăn chặn giao dịch hay thay cơ quan công an thu hồi tiền đã chuyển. Phần việc của Crisis Shield là kiểm tra miễn phí Fanpage, thương hiệu nhà xe, doanh nghiệp bị giả mạo để bán vé, lừa khách, xử lý báo cáo giả mạo, lừa đảo qua kênh chính thức của nền tảng kèm bằng chứng sở hữu, báo giá rõ ràng trước khi bắt đầu; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn và không hứa gỡ được mọi trang giả trong mọi trường hợp.',
+        ],
+      },
+    ],
+    related: ['gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho', 'gia-mao-fanpage-zalo-co-so-luu-tru-festival-hoa-da-lat-tet-phu-thuy-canh-bao', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/mat-quyen-quan-tri-fanpage', label: 'Xem dịch vụ xử lý Fanpage bị giả mạo, mất quyền quản trị' },
+  },
+
+  {
     slug: 'gia-danh-san-thuong-mai-dien-tu-thu-hoi-hang-loi-hoan-tien-lay-otp-gia-lai',
     kind: 'tin-tuc',
     publishedAt: '2026-12-28T23:05:00+07:00',
