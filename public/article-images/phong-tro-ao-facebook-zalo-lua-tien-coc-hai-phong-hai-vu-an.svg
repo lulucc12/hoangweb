@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1a1033"/>
+  <circle cx="1060" cy="70" r="250" fill="#2b1a52"/>
+  <circle cx="80" cy="590" r="210" fill="#241445"/>
+  <text x="70" y="115" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fbbf24">CẢNH BÁO LỪA ĐẢO</text>
+  <text x="70" y="190" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f5f3ff">“Phòng trọ ảo”</text>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f5f3ff">trên Facebook, Zalo</text>
+  <text x="70" y="325" font-family="Arial, sans-serif" font-size="30" fill="#c4b5fd">Ảnh đẹp tải trên mạng, giá rẻ, thúc cọc</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="30" fill="#c4b5fd">giữ chỗ rồi chặn liên lạc, đổi tên</text>
+  <rect x="70" y="420" width="580" height="64" rx="32" fill="#f59e0b"/>
+  <text x="360" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#1a1033">Chưa xem phòng thật, chưa chuyển cọc</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="24" fill="#a78bfa">crisisshield.biz.vn</text>
+  <g>
+    <rect x="800" y="110" width="260" height="400" rx="26" fill="#120a26" stroke="#fbbf24" stroke-width="5"/>
+    <path d="M845 260 L930 185 L1015 260" fill="none" stroke="#f5f3ff" stroke-width="14" stroke-linecap="round"/>
+    <rect x="865" y="260" width="130" height="105" fill="none" stroke="#c4b5fd" stroke-width="10"/>
+    <rect x="905" y="300" width="50" height="65" fill="#f59e0b"/>
+    <path d="M830 150 L1030 420" stroke="#ef4444" stroke-width="16" stroke-linecap="round"/>
+    <rect x="838" y="425" width="184" height="52" rx="16" fill="#dc2626"/>
+    <text x="930" y="460" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#ffffff">CỌC 1 TRIỆU?</text>
+  </g>
+</svg>

@@ -35,6 +35,79 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'phong-tro-ao-facebook-zalo-lua-tien-coc-hai-phong-hai-vu-an',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-28T13:05:00+07:00',
+    sourceLabel: 'Báo Văn Hóa, bài “Cảnh giác bẫy phòng trọ ảo trên mạng xã hội, mất tiền cọc” đăng ngày 28/12/2026 lúc 08:40: tại Hải Phòng, các đối tượng lập tài khoản ảo trên Facebook, Zalo, đăng ảnh phòng đẹp tải trên mạng, rao giá rẻ, kéo người thuê sang Zalo rồi thúc chuyển tiền cọc giữ chỗ và chặn liên lạc. Bài báo nêu hai vụ đã xét xử tại Tòa án Nhân dân khu vực 3 - Hải Phòng: một vụ lừa 17 người, chiếm đoạt 15,4 triệu đồng trong quý 1/2026, bị tuyên 12 tháng tù ngày 12/08/2026; một vụ chiếm đoạt 23,85 triệu đồng của 4 nạn nhân từ cuối năm 2025 đến giữa năm 2026, bị tuyên 12 tháng tù ngày 26/11/2026',
+    sourceUrl: 'https://baovanhoa.vn/canh-giac-bay-lua-tien-coc-tu-nhung-phong-tro-ao-gia-re-tren-mang-xa-hoi.html',
+    title: '“Phòng trọ ảo” trên Facebook, Zalo ở Hải Phòng: ảnh đẹp tải trên mạng, giá 1,8 triệu đồng, thúc cọc 1 triệu giữ chỗ rồi đổi tên tài khoản — hai vụ đã tuyên án 12 tháng tù',
+    description: 'Ngày 28/12/2026, Báo Văn Hóa đăng bài cảnh giác bẫy “phòng trọ ảo” trên mạng xã hội tại Hải Phòng, nêu hai vụ lừa tiền cọc đã bị Tòa án Nhân dân khu vực 3 - Hải Phòng xét xử: một đối tượng lập nhiều tài khoản ảo, dùng tên giả rao phòng 1,8 triệu đồng/tháng trong nhóm sinh viên, kéo người thuê sang Zalo, thúc chuyển 1 triệu đồng cọc giữ chỗ rồi chặn liên lạc, bị bóc phốt thì đổi tên tài khoản để lừa tiếp, tổng cộng lừa 17 người với 15,4 triệu đồng; vụ thứ hai dùng ảnh nhà đẹp trên mạng, giảm giá nếu thanh toán trước, chiếm đoạt 23,85 triệu đồng của 4 nạn nhân. Crisis Shield phân tích riêng vì sao số tiền cọc nhỏ lại là điểm yếu của người thuê, và vì sao kiểm chứng phải nằm ngoài cuộc trò chuyện với người rao tin.',
+    excerpt: 'Mốc nguy hiểm không phải lúc xem ảnh phòng. Nó là câu “chuyển cọc ngay kẻo người khác thuê mất”, kèm yêu cầu rời nhóm Facebook sang Zalo riêng — nơi không còn người ngoài nhìn thấy cuộc trao đổi.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/phong-tro-ao-facebook-zalo-lua-tien-coc-hai-phong-hai-vu-an.svg',
+    keywords: ['phòng trọ ảo facebook zalo lừa tiền cọc', 'thuê phòng trọ online bị lừa tiền cọc giữ chỗ', 'rao cho thuê phòng giá rẻ facebook lừa đảo hải phòng', 'chuyển tiền cọc thuê nhà rồi bị chặn liên lạc phải làm gì', 'gỡ tài khoản rao thuê phòng giả mạo facebook'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage', 'Quyền riêng tư'],
+    intro: [
+      'Ngày 28/12/2026 lúc 08:40, Báo Văn Hóa đăng bài “Cảnh giác bẫy phòng trọ ảo trên mạng xã hội, mất tiền cọc”, ghi nhận tại Hải Phòng nhiều đối tượng dựng “phòng trọ ảo” trên Facebook, Zalo để nhắm vào sinh viên, người lao động từ nơi khác đến tìm phòng gần trường học, nơi làm việc với chi phí tiết kiệm. Chỉ bằng vài bức ảnh đẹp tải trên mạng cùng lời mời chào hấp dẫn, đối tượng thúc ép người thuê chuyển tiền đặt cọc giữ chỗ rồi lập tức cắt đứt liên lạc.',
+      'Khác với một cảnh báo phòng ngừa chung, bài báo ngày 28/12/2026 nêu hai vụ cụ thể đã bị đưa ra xét xử, với số nạn nhân, số tiền chiếm đoạt và mức án rõ ràng. Bài viết dưới đây ghi lại đúng thông tin đã công bố, rồi tách riêng phân tích của Crisis Shield: vì sao khoản cọc “chỉ 1 triệu” khiến người thuê hạ cảnh giác, vì sao việc bị kéo từ nhóm công khai sang Zalo riêng làm mất lớp kiểm chứng của cộng đồng, và người đã chuyển tiền cần giữ bằng chứng gì trước khi tài khoản đổi tên hoặc biến mất.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố ngày 28/12/2026: hai vụ phòng trọ ảo đã xét xử tại Hải Phòng',
+        bullets: [
+          'Vụ thứ nhất: theo Báo Văn Hóa, tại phường Gia Viên, cơ quan công an làm rõ hành vi của một đối tượng lập nhiều tài khoản ảo, chuyên rao cho thuê phòng trọ “ma” trong các nhóm sinh viên. Cuối tháng 3/2026, đối tượng dùng tên giả đăng tin cho thuê phòng tại một địa chỉ cụ thể ở Hải Phòng với giá chỉ 1,8 triệu đồng/tháng.',
+          'Khi có người liên hệ, đối tượng kéo sang Zalo trò chuyện rồi hối thúc chuyển 1 triệu đồng tiền cọc giữ chỗ; tiền vừa vào tài khoản thì lập tức chặn liên lạc. Bị nạn nhân đăng bài bóc phốt, đối tượng đổi tên tài khoản để tiếp tục lừa, chiếm đoạt thêm tiền của một sinh viên khác vào ngày 01/04/2026.',
+          'Tổng cộng trong quý 1/2026, đối tượng này lừa 17 người với số tiền 15,4 triệu đồng và nhận bản án 12 tháng tù ngày 12/08/2026 của Tòa án Nhân dân khu vực 3 - Hải Phòng.',
+          'Vụ thứ hai nhắm vào phân khúc căn hộ, homestay: đối tượng dùng tài khoản ẩn danh tiếp cận khách, lấy ảnh nhà đẹp trên mạng gửi qua Zalo để tạo vỏ bọc uy tín, tung chiêu giảm giá nếu thanh toán trước hoặc đòi thêm phí bảo quản tài sản. Từ cuối năm 2025 đến giữa năm 2026, đối tượng chiếm đoạt 23,85 triệu đồng của 4 nạn nhân và bị Tòa án Nhân dân khu vực 3 - Hải Phòng tuyên phạt 12 tháng tù về tội lừa đảo chiếm đoạt tài sản ngày 26/11/2026.',
+          'Theo thẩm phán được bài báo trích dẫn, điểm chung của các vụ án này là đối tượng khai thác sự thiếu cảnh giác và tâm lý sợ mất cơ hội thuê phòng tốt của nạn nhân; người dân được nhắc tuyệt đối không chuyển tiền chỉ dựa trên lời hứa hẹn hay hình ảnh ảo trên không gian mạng.',
+        ],
+        paragraphs: [
+          'Hai vụ việc trên là vụ án đã xét xử với bản án cụ thể, không phải ước tính thiệt hại toàn thành phố. Bài báo ngày 28/12/2026 cũng nêu trong năm 2026 Tòa án Nhân dân hai cấp thành phố Hải Phòng đã giải quyết 3.051/3.066 vụ án hình sự, nhưng con số đó là tổng số vụ án hình sự nói chung, không phải số vụ lừa đảo phòng trọ; bài viết này không dùng con số đó để suy ra quy mô của thủ đoạn phòng trọ ảo.',
+        ],
+      },
+      {
+        heading: 'Dấu hiệu nhận diện và khuyến cáo đã công bố',
+        bullets: [
+          'Phòng giá rẻ bất thường so với mặt bằng khu vực; ảnh minh họa đẹp nhưng xuất hiện ở nhiều địa chỉ khác nhau khi tra cứu ngược.',
+          'Tài khoản đăng tin thiếu minh bạch, mới lập, ít lịch sử, hoặc thường xuyên đổi số điện thoại, đổi tên sau khi bị phản ánh.',
+          'Đòn tâm lý hối thúc “chuyển khoản ngay kẻo người khác thuê mất”, giảm giá nếu thanh toán trước, hoặc phát sinh thêm phí bảo quản tài sản, phí giữ chỗ ngoài thỏa thuận ban đầu.',
+          'Người thuê cần đến tận nơi kiểm tra thực tế và gặp trực tiếp chủ nhà, hoặc xác minh kỹ giấy ủy quyền nếu người cho thuê không phải chủ nhà. Trước khi giao tiền, cần có văn bản đặt cọc rõ ràng ghi đủ thông tin người nhận, địa chỉ, số tiền, thời hạn và điều kiện hoàn trả; chưa kiểm chứng được tính xác thực thì tốt nhất dừng giao dịch.',
+          'Nếu đã trở thành nạn nhân: nhanh chóng lưu lại toàn bộ bằng chứng gồm tin nhắn, bài đăng, đường dẫn tài khoản, hóa đơn chuyển tiền, số tài khoản ngân hàng của đối tượng, đồng thời báo ngay cho ngân hàng và cơ quan công an để được hỗ trợ xử lý.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao cọc nhỏ và Zalo riêng là hai mắt xích quyết định',
+        paragraphs: [
+          'Mắt xích thứ nhất là kích thước khoản tiền. Một khoản cọc 1 triệu đồng nằm dưới ngưỡng khiến nhiều người thuê sẵn sàng “thử một lần” để giữ phòng giá rẻ, nhất là sinh viên mới đến thành phố, chưa có mạng lưới người quen tại chỗ. Nhưng với đối tượng, chính số tiền nhỏ mới là mô hình: vụ thứ nhất lừa 17 người trong một quý để thu 15,4 triệu đồng, tức mỗi nạn nhân mất một khoản đủ nhỏ để nhiều người ngại trình báo, ngại theo đuổi, trong khi đối tượng chỉ cần đổi tên tài khoản sau mỗi lần bị bóc phốt là tiếp tục được. Người thuê vì vậy không nên đo rủi ro bằng số tiền cọc, mà bằng khả năng kiểm chứng người nhận: cọc nhỏ cho một người không xác minh được danh tính vẫn là tiền chuyển vào tài khoản cá nhân không rõ chủ, rất khó thu hồi.',
+          'Mắt xích thứ hai là việc rời khỏi không gian công khai. Tin rao nằm trong nhóm sinh viên, nơi người khác có thể bình luận cảnh báo, nhưng cuộc thương lượng bị kéo sang Zalo riêng, nơi chỉ còn hai người và không ai nhìn thấy lời thúc giục. Khi nạn nhân quay lại nhóm bóc phốt, đối tượng đã đổi tên tài khoản, và bài cảnh báo gắn với một cái tên không còn tồn tại. Cách tự vệ tương ứng là giữ kiểm chứng ở ngoài cuộc trò chuyện: tự đến địa chỉ phòng theo địa chỉ đã rao mà không cần người rao dẫn đường, hỏi người dân, bảo vệ, chủ nhà xung quanh xem phòng có thật cho thuê không, tra ngược ảnh phòng để xem ảnh có xuất hiện ở địa chỉ khác không, và đối chiếu tên chủ tài khoản nhận cọc với tên người cho thuê trong văn bản đặt cọc. Bốn kiểm tra này không cần đối tượng hợp tác, nên đối tượng không thể dựng sẵn đáp án.',
+          'Mắt xích thứ ba là địa chỉ thật bị dùng làm mồi. Trong vụ thứ nhất, tin rao gắn với một địa chỉ cụ thể, điều khiến người thuê tin phòng tồn tại. Nhưng địa chỉ tồn tại không chứng minh người rao có quyền cho thuê địa chỉ đó. Đây là điểm phân biệt quan trọng với nhiều thủ đoạn giả mạo khác: bằng chứng “có thật” mà đối tượng đưa ra — ảnh phòng thật, địa chỉ thật, thậm chí ảnh nhà đẹp thật của người khác — chỉ chứng minh vật được rao tồn tại ở đâu đó, không chứng minh người đang nhắn tin với bạn là chủ của nó. Quyền cho thuê mới là thứ cần kiểm chứng, bằng gặp trực tiếp tại phòng, giấy tờ nhà hoặc ủy quyền, và văn bản đặt cọc ghi rõ người nhận.',
+          'Với chủ nhà, chủ homestay, quản lý tòa nhà thật: ảnh phòng của bạn có thể đang bị lấy để rao lừa ở nơi khác, và nạn nhân mất tiền sẽ tìm đến địa chỉ thật của bạn. Nếu phát hiện tin rao dùng ảnh, địa chỉ của mình, hãy chụp màn hình kèm đường link tài khoản, đăng cảnh báo trên kênh chính thức của mình, báo cáo tài khoản, bài đăng theo hạng mục lừa đảo, giả mạo và lưu hồ sơ. Việc gỡ một tài khoản rao giả không bảo đảm đối tượng không lập tài khoản mới, nhưng cảnh báo công khai trên kênh chính thức giúp người thuê kiểm chứng được đâu là đầu mối thật trước khi chuyển cọc.',
+        ],
+      },
+      {
+        heading: 'Đã chuyển tiền cọc rồi thì làm gì ngay?',
+        bullets: [
+          'Dừng mọi khoản chuyển tiếp theo, kể cả khi đối tượng nói cần thêm phí bảo quản tài sản, phí xác nhận hoặc khoản cuối để giữ phòng. Liên hệ ngay ngân hàng của bạn, cung cấp thời gian, số tiền, số tài khoản nhận và đề nghị hỗ trợ tra soát theo quy định; việc liên hệ sớm quan trọng hơn việc tranh luận thêm với đối tượng.',
+          'Giữ bằng chứng trước khi tài khoản đổi tên hoặc biến mất: chụp màn hình bài đăng kèm tên nhóm và đường link tài khoản, toàn bộ tin nhắn Facebook, Zalo, số điện thoại, số tài khoản ngân hàng nhận tiền, biên lai chuyển khoản. Chụp kèm đường link hồ sơ, không chỉ chụp nội dung chat, vì tên hiển thị có thể thay đổi như trong vụ việc đã công bố.',
+          'Trình báo cơ quan công an nơi bạn cư trú hoặc nơi xảy ra việc chuyển tiền, mang theo bộ bằng chứng trên. Số tiền nhỏ không có nghĩa là không trình báo được: chính nhiều nạn nhân cùng trình báo mới giúp cơ quan chức năng nối các vụ việc của cùng một đối tượng, như vụ 17 người trong một quý đã được làm rõ.',
+          'Đăng cảnh báo trong nhóm nơi bạn thấy tin rao, ghi rõ số tài khoản ngân hàng, số điện thoại đã dùng để nhận cọc — đây là thông tin khó đổi hơn tên tài khoản — nhưng không đăng thông tin cá nhân của người khác khi chưa chắc chắn, tránh biến cảnh báo thành bóc phốt sai người.',
+          'Báo cáo tài khoản, bài đăng trên Facebook, Zalo theo hạng mục lừa đảo. Nếu bạn là chủ nhà bị lấy ảnh, địa chỉ để rao giả, chuẩn bị giấy tờ chứng minh quyền sở hữu, quản lý nhà và ảnh gốc để hồ sơ báo cáo có căn cứ.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài báo ngày 28/12/2026 của Báo Văn Hóa nêu hai vụ án đã xét xử tại Hải Phòng với số nạn nhân và số tiền cụ thể của từng vụ; bài báo không công bố tổng số vụ phòng trọ ảo trên cả nước và bài viết này không suy rộng hai vụ việc thành thống kê toàn quốc. Mức án 12 tháng tù là bản án của hai vụ cụ thể, không phải khung hình phạt áp dụng cho mọi trường hợp.',
+          'Crisis Shield không môi giới thuê nhà và không xác minh được mọi tin rao phòng trên mạng xã hội. Phần việc của Crisis Shield nằm ở phía nền tảng: kiểm tra miễn phí hồ sơ tài khoản, Fanpage rao thuê giả mạo ảnh, địa chỉ, thương hiệu của chủ nhà, doanh nghiệp, xử lý qua kênh báo cáo chính thức kèm bằng chứng và báo giá rõ ràng trước khi bắt đầu; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn và không hứa gỡ được mọi tài khoản trong mọi trường hợp, cũng không thay ngân hàng hay cơ quan công an thu hồi tiền cọc đã chuyển.',
+        ],
+      },
+    ],
+    related: ['gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking', 'gia-mao-fanpage-zalo-co-so-luu-tru-festival-hoa-da-lat-tet-phu-thuy-canh-bao', 'go-bai-boc-phot-sai-su-that-facebook'],
+    serviceLink: { href: '/services/defamation', label: 'Xem dịch vụ xử lý tài khoản, Fanpage giả mạo, nội dung lừa đảo' },
+  },
+
+  {
     slug: "facebook-dinh-chi-180-ngay-duoc-mo-lai-lam-gi-ngay",
     kind: "huong-dan",
     publishedAt: "2026-12-28T10:00:00+07:00",
