@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#04241f"/>
+  <circle cx="1090" cy="30" r="250" fill="#07332b"/>
+  <circle cx="30" cy="620" r="220" fill="#06302a"/>
+  <text x="70" y="115" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fbbf24">VỤ VIỆC HƯNG YÊN · 28/12/2026</text>
+  <text x="70" y="190" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ecfdf5">Suýt chuyển hơn</text>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#ecfdf5">600 triệu cho người lạ</text>
+  <text x="70" y="325" font-family="Arial, sans-serif" font-size="30" fill="#99f6e4">Bị thao túng, thúc ép — vẫn tin người lạ tại quầy</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="30" fill="#99f6e4">Công an và ngân hàng kiên trì dừng giao dịch</text>
+  <rect x="70" y="420" width="640" height="64" rx="32" fill="#b45309"/>
+  <text x="390" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">Ai yêu cầu chuyển tiền: dừng, gọi lại người thân</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="24" fill="#fbbf24">crisisshield.biz.vn</text>
+  <g>
+    <path d="M820 150 L1080 150 L950 90 Z" fill="#0f766e" stroke="#5eead4" stroke-width="5"/>
+    <rect x="835" y="165" width="230" height="20" fill="#5eead4"/>
+    <rect x="855" y="205" width="34" height="150" fill="#ccfbf1"/>
+    <rect x="933" y="205" width="34" height="150" fill="#ccfbf1"/>
+    <rect x="1011" y="205" width="34" height="150" fill="#ccfbf1"/>
+    <rect x="830" y="375" width="240" height="24" fill="#5eead4"/>
+    <circle cx="950" cy="490" r="62" fill="#b91c1c" stroke="#fecaca" stroke-width="6"/>
+    <rect x="905" y="478" width="90" height="24" rx="12" fill="#ffffff"/>
+    <rect x="820" y="565" width="260" height="44" rx="14" fill="#134e4a"/>
+    <text x="950" y="594" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#99f6e4">DỪNG GIAO DỊCH</text>
+  </g>
+</svg>

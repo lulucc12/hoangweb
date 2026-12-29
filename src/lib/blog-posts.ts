@@ -35,6 +35,306 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: "facebook-mo-lai-sau-180-ngay-fanpage-quang-cao-van-bi-han-che",
+    kind: "huong-dan",
+    publishedAt: "2026-12-29T10:00:00+07:00",
+    title: "Facebook mở lại sau đình chỉ 180 ngày nhưng Fanpage, quảng cáo vẫn bị hạn chế: vì sao?",
+    description: "Tài khoản cá nhân được mở lại sau kháng nghị 180 ngày nhưng Fanpage vẫn bị giảm đề xuất, tài khoản quảng cáo vẫn vô hiệu hóa, tính năng livestream, kiếm tiền chưa trở lại. Cách kiểm tra từng lớp trạng thái và kháng nghị riêng cho từng tài sản.",
+    excerpt: "Đăng nhập lại được sau 180 ngày, nhiều người tưởng mọi thứ đã xong, cho tới khi mở Fanpage thấy vẫn bị hạn chế đề xuất, tài khoản quảng cáo vẫn đỏ, nút livestream, kiếm tiền chưa trở lại. Tài khoản cá nhân, Fanpage, tài khoản quảng cáo và tính năng kiếm tiền là các lớp trạng thái riêng; mở một lớp không tự mở các lớp còn lại.",
+    category: "Khôi phục Facebook",
+    readTime: "6 phút",
+    image: "/article-images/facebook-mo-lai-sau-180-ngay-fanpage-quang-cao-van-bi-han-che.svg",
+    keywords: ["facebook mở lại fanpage vẫn bị hạn chế", "tài khoản quảng cáo vẫn bị khóa sau khi mở 180 ngày", "kháng nghị thành công fanpage vẫn giảm đề xuất", "facebook mở lại không livestream được", "chất lượng tài khoản fanpage bị hạn chế xử lý"],
+    tags: ["Đình chỉ 180 ngày", "Khôi phục Facebook", "Fanpage", "Quảng cáo"],
+    intro: [
+      "Kháng nghị thành công, tài khoản cá nhân đăng nhập lại bình thường sau thời gian đình chỉ 180 ngày. Nhưng khi quay lại công việc: Fanpage vẫn hiện cảnh báo chất lượng, bài đăng gần như không có đề xuất, tài khoản quảng cáo vẫn bị vô hiệu hóa, tính năng livestream hoặc kiếm tiền chưa dùng được. Nhiều người kết luận \"Meta mở chưa hết\" hoặc vội tạo tài khoản quảng cáo mới, Fanpage mới, khiến tình trạng rối thêm.",
+      "Thực tế, Meta quản lý trạng thái theo từng lớp tài sản: tài khoản cá nhân, Fanpage, tài khoản quảng cáo, Business Manager và từng tính năng kiếm tiền đều có hồ sơ vi phạm, hạn chế riêng. Bài này giúp bạn kiểm tra đúng từng lớp, hiểu lớp nào tự hồi phục theo thời gian, lớp nào phải kháng nghị riêng, và lỗi nào khiến hạn chế kéo dài hoặc nặng thêm."
+    ],
+    sections: [
+      {
+        heading: "Vì sao tài khoản mở lại mà Fanpage, quảng cáo vẫn bị hạn chế?",
+        bullets: [
+          "Đình chỉ 180 ngày áp lên tài khoản cá nhân vì nghi ngờ danh tính, tính xác thực hoặc vi phạm của cá nhân. Trong thời gian đó, Fanpage, tài khoản quảng cáo bạn quản trị có thể bị ghi nhận vi phạm riêng: nội dung quảng cáo, bài đăng bị báo cáo, chính sách thương mại, hoặc đơn giản là bị khóa theo quản trị viên.",
+          "Khi kháng nghị cá nhân thành công, Meta khôi phục lớp tài khoản cá nhân. Các hạn chế ghi trên Fanpage, tài khoản quảng cáo không tự biến mất theo, vì chúng thuộc hồ sơ chất lượng của từng tài sản và cần được xét, kháng nghị theo kênh của chính tài sản đó.",
+          "Một số hạn chế có thời hạn tự hết, ví dụ giảm đề xuất, hạn chế tính năng trong một số ngày, tuần sau vi phạm. Số khác, như tài khoản quảng cáo bị vô hiệu hóa, Fanpage bị gỡ khỏi đề xuất, thường cần kháng nghị chủ động kèm sửa nguyên nhân gốc."
+        ]
+      },
+      {
+        heading: "Bước 1: kiểm tra trạng thái từng lớp, ghi lại nguyên văn cảnh báo",
+        bullets: [
+          "Kiểm tra lần lượt: trạng thái tài khoản cá nhân, chất lượng Fanpage, chất lượng tài khoản quảng cáo và Business Manager, trạng thái kiếm tiền nếu có. Ghi lại nguyên văn mỗi cảnh báo, ngày ghi nhận, nội dung bị gắn vi phạm, thời hạn hạn chế nếu hiển thị.",
+          "Phân biệt ba nhóm: hạn chế có ngày hết hạn rõ ràng, hạn chế chờ kháng nghị, và vô hiệu hóa vĩnh viễn có nút yêu cầu xem xét lại. Ba nhóm này có cách xử lý khác nhau; kháng nghị dồn dập cho hạn chế sắp tự hết không giúp nhanh hơn.",
+          "Kiểm tra quyền quản trị: bạn còn là quản trị viên đầy đủ của Fanpage, Business Manager không, có quản trị viên lạ nào xuất hiện trong thời gian đình chỉ không. Mất quyền quản trị là vấn đề riêng, phải xử lý trước khi bàn tới hạn chế."
+        ]
+      },
+      {
+        heading: "Bước 2: dọn nguyên nhân gốc trước khi kháng nghị từng tài sản",
+        bullets: [
+          "Xem nội dung bị gắn vi phạm trên Fanpage, trong tài khoản quảng cáo: bài viết, video, mẫu quảng cáo, trang đích. Xóa hoặc sửa nội dung vi phạm chính sách, kể cả nội dung cũ. Kháng nghị khi nội dung vi phạm vẫn còn nguyên là lỗi khiến hồ sơ bị từ chối nhanh nhất.",
+          "Với quảng cáo: kiểm tra sản phẩm, cam kết trong mẫu quảng cáo, trang đích, phương thức thanh toán. Quảng cáo từng bị từ chối nhiều lần, trang đích chứa nội dung gây hiểu lầm, thẻ thanh toán không khớp chủ tài khoản đều là nguyên nhân thường gặp khiến tài khoản quảng cáo bị khóa riêng.",
+          "Không tạo tài khoản quảng cáo mới, Fanpage mới giống hệt để né hạn chế trong lúc hồ sơ cũ chưa xử lý. Hành vi né tránh có thể khiến cả cụm tài sản bị liên đới, và tài sản mới cũng không thừa hưởng được lịch sử, khách hàng của tài sản cũ."
+        ]
+      },
+      {
+        heading: "Bước 3: kháng nghị riêng cho từng lớp, theo thứ tự ưu tiên",
+        bullets: [
+          "Ưu tiên tài sản ảnh hưởng doanh thu trực tiếp nhất: thường là tài khoản quảng cáo hoặc Fanpage bán hàng. Dùng nút yêu cầu xem xét lại ngay tại cảnh báo của tài sản đó, trình bày ngắn gọn: nguyên nhân đã sửa, nội dung vi phạm đã gỡ, cam kết tuân thủ. Một hồ sơ rõ ràng cho mỗi tài sản, không gửi trùng lặp nhiều lần trong ngày.",
+          "Với Fanpage bị giảm đề xuất, gỡ khỏi đề xuất: sau khi dọn nội dung vi phạm, kiểm tra mục chất lượng Fanpage để kháng nghị từng nội dung bị gắn sai nếu có. Đề xuất thường hồi phục dần sau khi trạng thái sạch, không bật lại ngay trong một ngày.",
+          "Với tính năng kiếm tiền, livestream: kiểm tra điều kiện riêng của từng chương trình, vì ngoài trạng thái tài khoản còn có tiêu chí nội dung gốc, lịch sử vi phạm, thông tin thanh toán. Đủ điều kiện lại không đồng nghĩa được duyệt ngay; cần theo dõi trạng thái xét duyệt trong mục kiếm tiền."
+        ]
+      },
+      {
+        heading: "Giới hạn thật và khi nào cần đánh giá lại",
+        paragraphs: [
+          "Không ai ngoài Meta quyết định gỡ hạn chế cho Fanpage, tài khoản quảng cáo. Điều kiểm soát được là hồ sơ sạch: nội dung vi phạm đã dọn, kháng nghị đúng kênh từng tài sản, không né tránh bằng tài sản mới. Hạn chế có thời hạn thì chờ đúng hạn; vô hiệu hóa thì kháng nghị kèm bằng chứng đã sửa.",
+          "Cần đánh giá lại ngay khi: tài khoản cá nhân mở lại nhưng mất quyền quản trị Fanpage, Business Manager; tài khoản quảng cáo vô hiệu hóa không có nút kháng nghị; Fanpage bị hạn chế vì nội dung bạn không đăng; hoặc bị đình chỉ lại trong thời gian ngắn sau khi mở. Crisis Shield kiểm tra tình trạng từng lớp và tư vấn hướng đi trước; giá khôi phục báo riêng qua tin nhắn sau khi xem hồ sơ. Không bao giờ cung cấp mật khẩu, mã xác thực cho bất kỳ ai, kể cả người tự xưng hỗ trợ khôi phục."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Tài khoản mở lại rồi, bao lâu Fanpage hết hạn chế? Phụ thuộc loại hạn chế: loại có thời hạn tự hết theo ngày hiển thị; loại do vi phạm nội dung cần dọn nội dung và kháng nghị, đề xuất hồi phục dần sau khi trạng thái sạch. Không có mốc chung cho mọi Fanpage.",
+          "Tạo tài khoản quảng cáo mới chạy tiếp có được không? Rủi ro cao. Nếu tài khoản cũ bị khóa vì vi phạm, tạo mới để né có thể bị liên đới khóa tiếp và ảnh hưởng Business Manager. Xử lý kháng nghị tài khoản cũ trước; chỉ tạo mới khi có lý do vận hành chính đáng và hồ sơ cũ đã rõ trạng thái.",
+          "Fanpage bị hạn chế vì bài đăng của nhân viên cũ, kháng nghị thế nào? Gỡ nội dung vi phạm, rà soát lại quyền quản trị, thu hồi quyền người không còn làm việc, rồi kháng nghị nêu rõ đã dọn nội dung và siết quản trị. Bằng chứng đã sửa quan trọng hơn giải thích ai là người đăng.",
+          "Kháng nghị tài sản bị từ chối thì còn đường nào? Kiểm tra lý do từ chối, sửa đúng điểm đó rồi mới gửi lại nếu hệ thống cho phép; gửi lại nguyên hồ sơ cũ thường nhận cùng kết quả. Trường hợp không còn nút kháng nghị cần đánh giá riêng từng hồ sơ trước khi quyết định hướng đi."
+        ]
+      }
+    ],
+    related: [
+      "facebook-dinh-chi-180-ngay-duoc-mo-lai-lam-gi-ngay",
+      "tai-khoan-quang-cao-bi-han-che-bm-bi-khoa",
+      "facebook-dinh-chi-180-ngay-dang-chay-quang-cao-chien-dich-co-tiep-tuc-khong",
+      "facebook-dinh-chi-180-ngay-tien-kiem-tien-thanh-toan-bi-giu"
+    ],
+    serviceLink: {
+      href: "/services/facebook-dinh-chi-180-ngay",
+      label: "Xem dịch vụ hỗ trợ kháng nghị Facebook đình chỉ 180 ngày"
+    }
+  },
+
+  {
+    slug: "anh-video-nhay-cam-da-go-bi-dang-lai-tai-khoan-khac-xu-ly",
+    kind: "huong-dan",
+    publishedAt: "2026-12-29T09:56:00+07:00",
+    title: "Ảnh, video nhạy cảm đã gỡ bị đăng lại bằng tài khoản khác: xử lý thế nào cho dứt?",
+    description: "Ảnh, video riêng tư đã được Facebook, TikTok gỡ nhưng lại xuất hiện trên tài khoản khác, nhóm kín, kênh khác. Cách dùng lại hồ sơ cũ, đăng ký dấu vân tay số StopNCII, rà soát bản sao và giới hạn thật của việc gỡ nội dung nhạy cảm bị đăng lại.",
+    excerpt: "Gỡ được bài gốc chưa phải hết chuyện: vài tuần sau, cùng ảnh, video đó xuất hiện lại dưới tên tài khoản khác, trong nhóm kín hoặc kênh TikTok mới. Xử lý đăng lại cần một quy trình khác lần đầu: tái sử dụng hồ sơ đã được chấp nhận, tạo dấu vân tay số để nền tảng tự chặn và rà soát có hệ thống thay vì chạy theo từng đường dẫn.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/anh-video-nhay-cam-da-go-bi-dang-lai-tai-khoan-khac-xu-ly.svg",
+    keywords: ["ảnh nhạy cảm đã gỡ bị đăng lại", "video riêng tư bị đăng lại tài khoản khác", "gỡ ảnh nhạy cảm bị reup facebook tiktok", "stopncii đăng ký dấu vân tay ảnh", "nội dung nhạy cảm gỡ rồi xuất hiện lại"],
+    tags: ["Gỡ bài viết", "Quyền riêng tư", "Ảnh nhạy cảm", "Facebook"],
+    intro: [
+      "Bạn đã báo cáo và nền tảng đã gỡ ảnh, video nhạy cảm bị đăng không đồng ý. Tưởng đã xong, nhưng vài tuần sau một người quen gửi đường dẫn mới: cùng nội dung đó, tài khoản khác, có khi cắt ngắn, che mặt một phần, đăng trong nhóm kín hoặc kèm lời lẽ bôi nhọ. Cảm giác bất lực lúc này rất thật, và câu hỏi thường gặp nhất là: gỡ một lần rồi, sao nền tảng không tự chặn luôn?",
+      "Câu trả lời nằm ở cách hệ thống vận hành: gỡ một bài đăng không đồng nghĩa nội dung bị cấm vĩnh viễn ở mọi tài khoản, nhất là khi bản đăng lại đã bị cắt, chỉnh sửa, đổi định dạng. Bài này hướng dẫn quy trình xử lý đăng lại cho dứt điểm nhất có thể: dùng lại quyết định gỡ cũ làm căn cứ, đăng ký dấu vân tay số qua StopNCII để các nền tảng tham gia tự đối chiếu, rà soát bản sao theo lịch và xử lý kẻ đăng lại khi có đe dọa, tống tiền."
+    ],
+    sections: [
+      {
+        heading: "Vì sao đã gỡ một lần vẫn bị đăng lại được?",
+        bullets: [
+          "Mỗi bài đăng là một đối tượng riêng trong hệ thống. Khi nền tảng gỡ bài gốc, tài khoản khác đăng lại cùng tệp có thể lọt qua nếu bản mới đã bị nén lại, cắt khung, thêm chữ, quay màn hình hoặc đổi tốc độ, khiến dấu vân tay tự động không khớp hoàn toàn.",
+          "Nội dung lan sang nền tảng khác cũng là đường riêng: Facebook đã gỡ không tự động gỡ trên TikTok, Telegram, trang web khác. Mỗi nền tảng xét hồ sơ của chính họ, dù căn cứ vi phạm giống nhau.",
+          "Nhóm kín, nhóm riêng tư, kênh chat khó phát hiện hơn vì không xuất hiện trong tìm kiếm công khai. Phần lớn bản đăng lại được phát hiện nhờ người quen báo, không phải hệ thống tự tìm thấy. Vì vậy quy trình rà soát chủ động quan trọng không kém báo cáo."
+        ]
+      },
+      {
+        heading: "Bước 1: dùng lại hồ sơ cũ, báo cáo bản đăng lại kèm quyết định đã gỡ",
+        bullets: [
+          "Giữ toàn bộ hồ sơ lần gỡ đầu: đường dẫn bài gốc, thời gian báo cáo, phản hồi, email xác nhận gỡ của nền tảng, ảnh chụp màn hình. Khi báo cáo bản đăng lại, nêu rõ nội dung này đã từng bị gỡ vì vi phạm quyền riêng tư, hình ảnh thân mật không đồng ý, kèm mã hồ sơ hoặc thời gian quyết định cũ nếu có.",
+          "Chụp bằng chứng bản đăng lại trước khi báo cáo: đường dẫn, tài khoản đăng, thời gian, lượt xem, bình luận, nội dung bôi nhọ kèm theo. Nếu bản đăng lại kèm thông tin cá nhân, số điện thoại, nơi làm việc, ghi riêng các yếu tố đó vì đây là căn cứ vi phạm cộng thêm.",
+          "Báo cáo đúng chuyên mục hình ảnh thân mật không đồng ý, quyền riêng tư của từng nền tảng thay vì báo cáo chung chung \"nội dung không phù hợp\". Đúng chuyên mục giúp hồ sơ vào đúng hàng xét duyệt và được ưu tiên hơn."
+        ]
+      },
+      {
+        heading: "Bước 2: đăng ký dấu vân tay số để nền tảng tự chặn bản sao",
+        bullets: [
+          "StopNCII.org là chương trình miễn phí dành cho người trưởng thành bị đe dọa hoặc đã bị đăng ảnh, video thân mật không đồng ý. Bạn tạo dấu vân tay số (hash) của ảnh, video ngay trên thiết bị của mình; tệp gốc không bị tải lên máy chủ của chương trình.",
+          "Dấu vân tay được chia sẻ với các nền tảng tham gia chương trình để đối chiếu với nội dung người dùng đăng lên. Khi khớp, nền tảng có thể chặn hoặc xét duyệt trước khi nội dung lan rộng, kể cả khi tài khoản đăng là tài khoản mới.",
+          "Giới hạn thật: StopNCII chỉ hiệu quả trên các nền tảng tham gia và với nội dung khớp dấu vân tay đủ gần; bản đã chỉnh sửa mạnh, quay lại màn hình có thể không khớp. Đây là lớp phòng thủ dài hạn rất đáng làm, nhưng không thay thế báo cáo từng bản đăng lại cụ thể, nhất là trên nền tảng ngoài chương trình như Telegram, trang web lạ."
+        ]
+      },
+      {
+        heading: "Bước 3: rà soát bản sao có hệ thống, xử lý kẻ đăng lại",
+        bullets: [
+          "Đặt lịch rà soát định kỳ trong vài tháng đầu: tìm họ tên, số điện thoại, tên tài khoản cũ trên Google, Facebook, TikTok, YouTube; nhờ người tin cậy báo khi thấy nội dung xuất hiện trong nhóm kín. Mỗi bản sao tìm thấy xử lý bằng bộ hồ sơ mẫu đã chuẩn bị, không phải soạn lại từ đầu.",
+          "Nếu kẻ đăng lại là người quen cũ, người yêu cũ: mọi liên lạc yêu cầu gỡ nên bằng văn bản, ngắn gọn, lưu lại. Kèm đe dọa đăng tiếp, đòi tiền, đòi quay lại quan hệ là dấu hiệu tống tiền, cưỡng ép; giữ bằng chứng và trình báo cơ quan công an thay vì thương lượng riêng, chuyển tiền.",
+          "Siết quyền riêng tư song song: ẩn số điện thoại, ngày sinh, danh sách bạn bè, giới hạn người gắn thẻ, rà soát ảnh cũ trên tài khoản của mình. Kẻ đăng lại thường khai thác thêm thông tin từ chính trang cá nhân của nạn nhân để bôi nhọ, mạo danh."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi bản đăng lại ít và nền tảng phản hồi tốt. Nên nhờ hỗ trợ khi nội dung lan nhiều nền tảng, đăng lại liên tục sau mỗi lần gỡ, kèm tống tiền, mạo danh, hoặc nạn nhân không còn đủ sức tự theo dõi từng đường dẫn.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá, xử lý kín đáo, không yêu cầu gửi ảnh, video nhạy cảm gốc qua tin nhắn. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Không ai cam kết xóa sạch mọi bản lưu riêng tư trên thiết bị của người khác; cam kết đúng là gỡ các bản công khai tìm thấy và dựng lớp chặn đăng lại."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Đã gỡ ở Facebook, TikTok có tự gỡ theo không? Không. Mỗi nền tảng xét riêng. Tuy nhiên quyết định gỡ của nền tảng trước là căn cứ tham khảo tốt khi báo cáo ở nền tảng sau, và dấu vân tay StopNCII giúp các nền tảng tham gia đối chiếu tự động.",
+          "Bản đăng lại đã che mặt, cắt ngắn thì báo cáo được không? Được, nếu vẫn nhận diện được người trong ảnh qua bối cảnh, hình xăm, giọng nói, chú thích bôi nhọ kèm tên. Nêu rõ các yếu tố nhận diện đó trong hồ sơ thay vì chỉ nói \"đây là tôi\".",
+          "Có phải gửi ảnh, video gốc cho người nhận gỡ bài không? Không gửi qua tin nhắn cho tài khoản cá nhân. Với StopNCII, dấu vân tay tạo ngay trên thiết bị của bạn. Nền tảng chỉ yêu cầu bằng chứng qua biểu mẫu chính thức khi cần xác minh.",
+          "Đăng lại ảnh nhạy cảm của người khác có bị xử lý pháp lý không? Tùy mức độ, hành vi đăng hình ảnh riêng tư không đồng ý, kèm bôi nhọ, tống tiền có thể bị xử phạt, truy cứu và bồi thường. Trường hợp đe dọa, đòi tiền nên trình báo cơ quan công an kèm bằng chứng đã lưu."
+        ]
+      }
+    ],
+    related: [
+      "bi-dang-anh-nhay-cam-rieng-tu-khong-dong-y-go-khan-cap-facebook-tiktok",
+      "go-bai-dang-lai-chup-man-hinh-lan-truyen-nhieu-noi-facebook-tiktok",
+      "xoa-thong-tin-ca-nhan-khoi-ket-qua-tim-kiem-google-so-dien-thoai-cccd",
+      "anh-cccd-bi-nguoi-khac-dang-cong-khai-facebook-go-the-nao"
+    ],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết, ảnh nhạy cảm, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: "go-danh-gia-1-sao-gia-fanpage-facebook-khong-phai-khach-hang",
+    kind: "huong-dan",
+    publishedAt: "2026-12-29T09:52:00+07:00",
+    title: "Đánh giá 1 sao giả trên Fanpage Facebook, không phải khách hàng: gỡ thế nào?",
+    description: "Fanpage bị loạt đánh giá 1 sao từ tài khoản không mua hàng, nội dung sao chép, kèm đe dọa. Cách phân biệt đánh giá giả với khách thật không hài lòng, bằng chứng cần giữ, kênh báo cáo của Meta và giới hạn thật khi xin gỡ.",
+    excerpt: "Một đêm Fanpage tụt từ 4,8 xuống 3,9 sao vì hàng chục đánh giá 1 sao không có nội dung, tài khoản mới lập, không từng nhắn tin hay đặt hàng. Báo cáo từng đánh giá theo cảm tính thường bị từ chối. Cần chứng minh được mẫu hành vi giả mạo, không chỉ khẳng định \"đây không phải khách của tôi\".",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-danh-gia-1-sao-gia-fanpage-facebook-khong-phai-khach-hang.svg",
+    keywords: ["gỡ đánh giá 1 sao giả fanpage facebook", "đánh giá ảo fanpage không phải khách hàng", "báo cáo review giả facebook", "fanpage bị đánh giá 1 sao hàng loạt", "đối thủ đánh giá xấu fanpage xử lý"],
+    tags: ["Gỡ bài viết", "Đánh giá giả", "Fanpage", "Facebook"],
+    intro: [
+      "Chủ shop mở Fanpage buổi sáng thấy điểm đánh giá tụt mạnh: hàng chục đánh giá 1 sao xuất hiện trong vài giờ, phần lớn không có chữ nào, số còn lại sao chép cùng một câu chê bai, tài khoản đánh giá mới lập, ảnh đại diện trống, không từng nhắn tin, bình luận hay đặt hàng. Vài ngày sau có tin nhắn nặc danh gợi ý \"muốn gỡ thì liên hệ\". Đây là mẫu tấn công đánh giá giả khá điển hình, khác hẳn một khách thật bức xúc viết dài về trải nghiệm của họ.",
+      "Bài này hướng dẫn cách xử lý theo đúng thứ tự: giữ bằng chứng mẫu hành vi trước khi đánh giá bị sửa hoặc xóa, phân loại đánh giá giả và đánh giá thật, báo cáo qua kênh của Meta kèm căn cứ cụ thể, đồng thời bảo vệ điểm số bằng phản hồi công khai đúng mực. Điểm cần hiểu ngay từ đầu: Meta không gỡ đánh giá chỉ vì chủ Fanpage nói người đó không mua hàng; hồ sơ phải cho thấy dấu hiệu giả mạo, quấy rối hoặc tống tiền rõ ràng."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: giữ bằng chứng mẫu hành vi, đừng báo cáo vội từng cái",
+        bullets: [
+          "Chụp màn hình từng đánh giá 1 sao: tên tài khoản, thời gian, nội dung, đường dẫn hồ sơ người đánh giá. Chụp thêm trang đánh giá tổng thể cho thấy mật độ bất thường trong thời gian ngắn và điểm số trước, sau khi bị tấn công nếu còn dữ liệu.",
+          "Ghi lại điểm chung của loạt đánh giá: tài khoản mới lập, không ảnh thật, không bạn bè, nội dung trùng lặp từng chữ, đánh giá nhiều Fanpage cùng ngành trong một ngày, không có lịch sử tương tác nào với shop. Chính mẫu chung này là bằng chứng mạnh nhất, không phải từng đánh giá riêng lẻ.",
+          "Lưu mọi tin nhắn đe dọa, gợi ý trả tiền để gỡ, yêu cầu chuyển khoản kèm cam kết xóa đánh giá. Nếu có yếu tố tống tiền, đây là căn cứ riêng rất mạnh khi báo cáo và là lý do nên trình báo cơ quan công an khi số tiền, mức đe dọa lớn. Tuyệt đối không trả tiền cho kẻ tấn công: trả một lần thường kéo theo lần hai với giá cao hơn."
+        ]
+      },
+      {
+        heading: "Bước 2: tách đánh giá giả khỏi khách thật không hài lòng",
+        bullets: [
+          "Đánh giá thật thường có chi tiết kiểm chứng được: sản phẩm cụ thể, thời điểm mua, ảnh chụp, nội dung bức xúc nhưng nhất quán, tài khoản có lịch sử hoạt động bình thường. Loại này không nên báo cáo gỡ; cách xử lý đúng là phản hồi công khai, nhận lỗi nếu shop sai, đề nghị hỗ trợ đổi trả, hoàn tiền theo chính sách.",
+          "Đánh giá có dấu hiệu giả: không nội dung hoặc nội dung sao chép, tài khoản trống, xuất hiện đồng loạt trong thời gian ngắn, nhắc tới sản phẩm, dịch vụ shop không bán, địa điểm shop không có, hoặc kèm lời lẽ đe dọa, xúc phạm, thông tin cá nhân của nhân viên.",
+          "Việc phân loại này quyết định uy tín của hồ sơ báo cáo. Gửi báo cáo gỡ cả những đánh giá thật chỉ vì điểm thấp khiến nền tảng đánh giá thấp độ tin cậy của các báo cáo còn lại. Chỉ báo cáo nhóm có dấu hiệu giả mạo rõ ràng, kèm bảng tổng hợp mẫu hành vi."
+        ]
+      },
+      {
+        heading: "Bước 3: báo cáo qua kênh chính thức của Meta",
+        bullets: [
+          "Với từng đánh giá vi phạm rõ ràng (đe dọa, xúc phạm, lộ thông tin cá nhân, nội dung sao chép hàng loạt), dùng nút báo cáo ngay tại đánh giá và chọn đúng lý do: quấy rối, thông tin sai sự thật hoặc hành vi giả mạo tùy lựa chọn hiển thị. Ghi ngắn gọn căn cứ: tài khoản không phải khách hàng, xuất hiện đồng loạt, nội dung trùng lặp.",
+          "Với cả loạt tấn công, gửi thêm yêu cầu qua kênh hỗ trợ doanh nghiệp của Meta nếu Fanpage đủ điều kiện, đính kèm bảng tổng hợp: thời gian bắt đầu, số lượng đánh giá bất thường, đặc điểm chung của tài khoản, tin nhắn tống tiền nếu có. Một hồ sơ tổng hợp mẫu hành vi thuyết phục hơn hàng chục báo cáo rời rạc giống hệt nhau.",
+          "Giới hạn thật: Meta xét theo chính sách của họ, không theo thiệt hại doanh thu của shop. Đánh giá 1 sao không nội dung, tài khoản trông bình thường là loại khó gỡ nhất. Đánh giá kèm đe dọa, tống tiền, thông tin cá nhân, nội dung sao chép hàng loạt có cơ hội cao hơn rõ rệt. Không ai cam kết gỡ được mọi đánh giá, và dịch vụ nào hứa \"xóa sạch 1 sao trong 24 giờ\" đều đáng ngờ."
+        ]
+      },
+      {
+        heading: "Bước 4: bảo vệ điểm số trong lúc chờ xét duyệt",
+        paragraphs: [
+          "Phản hồi công khai từng đánh giá giả bằng một mẫu ngắn, lịch sự, không tranh cãi: cảm ơn góp ý, shop không tìm thấy đơn hàng tương ứng, mời liên hệ trực tiếp để kiểm tra. Khách thật đọc phản hồi này sẽ hiểu tình hình; kẻ tấn công không có thêm cớ leo thang.",
+          "Mời khách thật đã mua hàng để lại đánh giá trung thực, đúng trải nghiệm. Tuyệt đối không mua đánh giá 5 sao, không nhờ người quen chưa mua hàng đánh giá tốt để \"cân điểm\": đó là hành vi thao túng đánh giá, có thể khiến Fanpage bị hạn chế tính năng đánh giá hoặc nặng hơn.",
+          "Ghim một bài viết ngắn thông báo Fanpage đang bị đánh giá bất thường, cam kết xử lý mọi phản hồi thật qua tin nhắn, số điện thoại. Minh bạch sớm giúp khách không hiểu lầm điểm số tụt là do chất lượng thật."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi số đánh giá giả ít, dấu hiệu rõ ràng. Nên nhờ hỗ trợ khi bị tấn công hàng loạt, kèm tống tiền, đánh giá lan sang Google Maps, TikTok, hoặc báo cáo tự làm bị từ chối nhiều lần dù mẫu hành vi rõ.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của nền tảng, không mua đánh giá ảo, không báo cáo spam, không nhận gỡ đánh giá trung thực của khách thật."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Người đánh giá không mua hàng, Meta có gỡ không? Chỉ riêng điều đó thường chưa đủ. Cần thêm dấu hiệu giả mạo: tài khoản mới, nội dung sao chép, xuất hiện đồng loạt, đe dọa hoặc tống tiền. Hồ sơ càng cho thấy mẫu hành vi có tổ chức, cơ hội gỡ càng cao.",
+          "Có nên tắt tính năng đánh giá trên Fanpage không? Tắt đánh giá dừng được đợt tấn công mới nhưng cũng mất luôn đánh giá tốt tích lũy và khiến khách nghi ngờ. Chỉ nên cân nhắc tạm thời khi tấn công đang diễn ra dữ dội và hồ sơ báo cáo đã gửi.",
+          "Đối thủ thuê người đánh giá xấu, xử lý pháp lý được không? Cần bằng chứng liên kết đối thủ với loạt đánh giá, việc này khó hơn báo cáo gỡ trên nền tảng. Trước mắt tập trung gỡ đánh giá, giữ toàn bộ bằng chứng; thiệt hại lớn, có đe dọa tống tiền thì trình báo cơ quan công an.",
+          "Trả tiền cho người nhắn tin đòi tiền gỡ đánh giá có hết không? Thường không. Kẻ tấn công biết shop chịu trả sẽ quay lại, hoặc bán thông tin shop cho nhóm khác. Giữ tin nhắn làm bằng chứng báo cáo tống tiền thay vì chuyển khoản."
+        ]
+      }
+    ],
+    related: ["go-danh-gia-google-maps-1-sao-ao-khong-phai-khach-that", "go-review-xau-danh-gia-ao", "go-tin-tuyen-dung-gia-dung-ten-cong-ty-facebook-tiktok", "tai-khoan-gia-mao-thuong-hieu-facebook-tiktok"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết, đánh giá giả, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: 'cu-ba-72-tuoi-suyt-chuyen-hon-600-trieu-nguoi-la-hung-yen-cong-an-ngan-hang-chan',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-29T09:05:00+07:00',
+    sourceLabel: 'CafeF, bài “Cụ bà 72 tuổi suýt mất hơn 600 triệu đồng vì bị thao túng tâm lý” đăng ngày 28/12/2026 lúc 20:04, dẫn thông tin Công an tỉnh Hưng Yên: ngày 28/12/2026, tại Ngân hàng NCB – Chi nhánh Thái Bình, bà B.T.H. (sinh năm 1952, phường Trần Hưng Đạo, tỉnh Hưng Yên) có biểu hiện bất thường khi làm thủ tục chuyển hơn 600 triệu đồng vào tài khoản do người lạ cung cấp, có dấu hiệu bị thao túng tâm lý, gây áp lực, dụ dỗ, thúc ép chuyển tiền và vẫn tin tưởng yêu cầu của người lạ; Công an phường Trần Hưng Đạo phối hợp ngân hàng xác minh, kiên trì giải thích thủ đoạn lừa đảo giúp bà dừng giao dịch, toàn bộ số tiền được bảo toàn. Công an phường khuyến cáo cảnh giác cuộc gọi, tin nhắn bất thường, không cung cấp thông tin cá nhân, tài khoản ngân hàng, mã OTP cho người lạ, không chuyển tiền khi chưa xác minh danh tính và mục đích, và cơ quan công an không yêu cầu chuyển tiền vào tài khoản cá nhân hay tài khoản khác để phục vụ điều tra, xác minh',
+    sourceUrl: 'https://cafef.vn/cu-ba-72-tuoi-suyt-mat-hon-600-trieu-dong-vi-bi-thao-tung-tam-ly-188261228191345915.chn',
+    title: 'Cụ bà 72 tuổi suýt chuyển hơn 600 triệu đồng cho người lạ ở Hưng Yên: công an và ngân hàng chặn ở quầy — điểm dừng cuối cùng trước khi tiền rời tài khoản',
+    description: 'Ngày 28/12/2026 lúc 20:04, CafeF dẫn thông tin Công an tỉnh Hưng Yên: bà B.T.H. (sinh năm 1952, phường Trần Hưng Đạo) đến Ngân hàng NCB – Chi nhánh Thái Bình làm thủ tục chuyển hơn 600 triệu đồng vào tài khoản do người lạ cung cấp, có dấu hiệu bị thao túng tâm lý, gây áp lực, thúc ép và vẫn tin tưởng yêu cầu của người lạ. Công an phường Trần Hưng Đạo phối hợp ngân hàng kiên trì giải thích thủ đoạn lừa đảo, giúp bà dừng giao dịch, bảo toàn toàn bộ số tiền. Bài báo không nêu đối tượng giả danh ai, liên lạc qua kênh nào. Crisis Shield phân tích riêng vì sao người bị thao túng thường không tự dừng được, vì sao quầy ngân hàng là điểm chặn cuối, và quy tắc gia đình cần thống nhất trước với cha mẹ lớn tuổi.',
+    excerpt: 'Bà cụ đã ra tới quầy ngân hàng, vẫn tin người lạ và định chuyển tiếp hơn 600 triệu đồng. Thứ cứu được số tiền không phải một lời cảnh báo trên mạng, mà là người thật ở quầy nhận ra dấu hiệu bất thường và kiên trì dừng giao dịch.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/cu-ba-72-tuoi-suyt-chuyen-hon-600-trieu-nguoi-la-hung-yen-cong-an-ngan-hang-chan.svg',
+    keywords: ['cụ bà 72 tuổi suýt mất hơn 600 triệu thao túng tâm lý hưng yên', 'công an ngân hàng chặn giao dịch lừa đảo người cao tuổi', 'bị thúc ép chuyển tiền cho người lạ phải làm gì', 'công an không yêu cầu chuyển tiền phục vụ điều tra xác minh', 'quy tắc gia đình phòng lừa đảo cha mẹ lớn tuổi chuyển tiền'],
+    tags: ['Lừa đảo', 'Bảo mật tài khoản', 'Quyền riêng tư'],
+    intro: [
+      'Ngày 28/12/2026 lúc 20:04, CafeF đăng bài “Cụ bà 72 tuổi suýt mất hơn 600 triệu đồng vì bị thao túng tâm lý”, dẫn thông tin từ Công an tỉnh Hưng Yên. Vụ việc xảy ra ngay tại quầy giao dịch của Ngân hàng NCB – Chi nhánh Thái Bình: bà B.T.H., sinh năm 1952, trú tại phường Trần Hưng Đạo, tỉnh Hưng Yên, làm thủ tục chuyển hơn 600 triệu đồng vào tài khoản do người lạ cung cấp, với biểu hiện bất thường. Lực lượng chức năng nhận thấy bà có dấu hiệu bị thao túng tâm lý, bị gây áp lực, dụ dỗ và thúc ép chuyển tiền; dù giao dịch tiềm ẩn nguy cơ mất tài sản lớn, bà vẫn tin tưởng vào yêu cầu của người lạ và có ý định tiếp tục chuyển.',
+      'Công an phường Trần Hưng Đạo đã phân công cán bộ đến ngân hàng phối hợp xác minh, kiên trì giải thích, phân tích phương thức, thủ đoạn lừa đảo cho đến khi bà nhận thức rõ nguy cơ và dừng giao dịch. Toàn bộ số tiền hơn 600 triệu đồng được bảo toàn. Bài viết dưới đây ghi lại đúng thông tin đã công bố, rồi tách riêng phân tích của Crisis Shield: vì sao người đang bị thao túng thường không tự dừng lại được dù đã nghe cảnh báo nhiều lần, vì sao quầy ngân hàng và người thân là hai điểm chặn cuối cùng, và mỗi gia đình nên thống nhất trước điều gì với cha mẹ lớn tuổi trước khi cuộc gọi, tin nhắn lạ tìm đến.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin đã công bố ngày 28/12/2026: giao dịch hơn 600 triệu đồng bị dừng ngay tại quầy',
+        bullets: [
+          'Theo Công an tỉnh Hưng Yên qua CafeF, trong quá trình giao dịch tại Ngân hàng NCB – Chi nhánh Thái Bình, bà B.T.H. (sinh năm 1952) có biểu hiện bất thường khi thực hiện thủ tục chuyển hơn 600 triệu đồng vào tài khoản do người lạ cung cấp.',
+          'Lực lượng chức năng nhận thấy bà H. có dấu hiệu bị các đối tượng thao túng tâm lý, gây áp lực, dụ dỗ và thúc ép chuyển tiền. Dù nguy cơ mất tài sản lớn, bà vẫn tin tưởng vào yêu cầu của người lạ và có ý định tiếp tục chuyển tiền.',
+          'Nhận định vụ việc có dấu hiệu lừa đảo chiếm đoạt tài sản, lãnh đạo Công an phường Trần Hưng Đạo phân công cán bộ đến ngân hàng phối hợp xác minh, hỗ trợ; bằng việc kiên trì giải thích, phân tích phương thức, thủ đoạn lừa đảo, cán bộ công an giúp bà H. nhận thức rõ nguy cơ và dừng giao dịch.',
+          'Toàn bộ số tiền hơn 600 triệu đồng được bảo toàn, không bị chuyển vào tài khoản do các đối tượng chỉ định. Gia đình bà H. gửi lời cảm ơn Công an phường Trần Hưng Đạo; Ngân hàng NCB – Chi nhánh Thái Bình ghi nhận sự phối hợp kịp thời.',
+          'Sau vụ việc, Công an phường Trần Hưng Đạo còn tuyên truyền, cảnh báo thủ đoạn lừa đảo đến cán bộ, nhân viên ngân hàng và khách hàng có mặt, khuyến khích ngân hàng chủ động phối hợp với công an khi phát hiện dấu hiệu nghi vấn.',
+        ],
+        paragraphs: [
+          'Bài báo ngày 28/12/2026 không nêu đối tượng đã giả danh ai, liên lạc với bà H. qua cuộc gọi, tin nhắn, Zalo, Facebook hay kênh nào, không nêu thời gian thao túng kéo dài bao lâu và không công bố thông tin tài khoản nhận tiền. Bài viết này vì thế không suy ra kịch bản cụ thể của vụ việc; điều khẳng định được chỉ là dấu hiệu thao túng, thúc ép và niềm tin của nạn nhân vào người lạ tại thời điểm giao dịch, đúng như công an đã công bố.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo đã công bố của Công an phường Trần Hưng Đạo',
+        bullets: [
+          'Cảnh giác trước các cuộc gọi, tin nhắn có dấu hiệu bất thường; tuyệt đối không cung cấp thông tin cá nhân, thông tin tài khoản ngân hàng, mã OTP cho người lạ.',
+          'Không chuyển tiền theo yêu cầu khi chưa xác minh rõ danh tính người nhận và mục đích giao dịch.',
+          'Cơ quan công an không yêu cầu người dân chuyển tiền vào tài khoản cá nhân hoặc tài khoản khác để phục vụ công tác điều tra, xác minh.',
+          'Khi nhận thấy dấu hiệu nghi vấn: bình tĩnh, dừng ngay giao dịch và thông báo cho cơ quan công an gần nhất để được hỗ trợ.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: người bị thao túng không thiếu cảnh báo, họ thiếu một điểm dừng bên ngoài',
+        paragraphs: [
+          'Chi tiết đáng chú ý nhất trong vụ việc không phải số tiền, mà là trạng thái của nạn nhân tại quầy: bà H. đã nghe, đã được can ngăn, nhưng vẫn tin người lạ và định chuyển tiếp. Đó là đặc điểm cốt lõi của thao túng tâm lý: đối tượng không cần nạn nhân thiếu thông tin, họ cần nạn nhân tin rằng trường hợp của mình là ngoại lệ — rằng người đang liên lạc là thật, việc chuyển tiền là cần thiết và phải làm ngay, và những người ngăn cản chỉ là chưa hiểu chuyện. Khi niềm tin đó đã hình thành qua nhiều cuộc gọi, tin nhắn, một lời cảnh báo chung chung kiểu “đừng chuyển tiền cho người lạ” không xuyên qua được, vì trong đầu nạn nhân, người kia không còn là “người lạ” nữa. Thứ xuyên qua được, như vụ việc cho thấy, là một người thật, ở ngay trước mặt, kiên trì phân tích cụ thể thủ đoạn, không bỏ cuộc sau lần từ chối đầu tiên, và có ngân hàng cùng phối hợp để giao dịch không thể hoàn tất trong lúc tranh luận.',
+          'Vì vậy điểm chặn hiệu quả nhất không nằm trong điện thoại của nạn nhân mà nằm ở hai nơi bên ngoài: quầy ngân hàng và gia đình. Quầy ngân hàng là nơi cuối cùng tiền còn ở lại được — một khi lệnh chuyển đã đi, việc thu hồi phụ thuộc vào tốc độ phong tỏa và tài khoản nhận còn tiền hay không, không ai hứa chắc được. Nhân viên giao dịch vì thế cần được khuyến khích, như cách Công an phường Trần Hưng Đạo đã làm sau vụ việc, chủ động hỏi thêm khi thấy khách lớn tuổi chuyển số tiền lớn cho người không quen, có biểu hiện lo lắng, nghe điện thoại liên tục, hoặc không giải thích rõ được mục đích; và khách hàng cần hiểu câu hỏi đó là bảo vệ mình, không phải gây khó dễ. Với gia đình, bài học là phải thống nhất quy tắc trước khi sự việc xảy ra, lúc cha mẹ còn bình tĩnh: bất kỳ yêu cầu chuyển tiền nào từ cuộc gọi, tin nhắn lạ — dù xưng là công an, ngân hàng, bệnh viện hay người thân gặp nạn — đều phải dừng lại, gọi lại cho con cháu qua số điện thoại đã lưu từ trước, và không chuyển trong cùng ngày. Quy tắc đặt trước lúc bình tĩnh mới có cơ hội thắng áp lực đặt ra lúc hoảng loạn.',
+          'Một điểm nữa cần nói rõ để tránh hiểu sai: vụ việc này được chặn vì giao dịch diễn ra tại quầy, có người thật quan sát được biểu hiện bất thường. Nếu cùng số tiền đó được chuyển bằng ứng dụng ngân hàng trên điện thoại, ở nhà một mình, theo hướng dẫn từng bước của đối tượng qua Zalo hay Facebook, sẽ không có điểm chặn nào tương tự. Đó là lý do các khuyến cáo về cuộc gọi, tin nhắn bất thường, mã OTP và xác minh danh tính vẫn là lớp phòng thủ đầu tiên, còn hạn mức chuyển tiền trên ứng dụng, xác thực hai yếu tố cho Facebook, Zalo, email và việc không để cha mẹ lớn tuổi tự xử lý các yêu cầu tiền bạc qua mạng một mình là lớp phòng thủ thứ hai. Và nguyên tắc công an đã nêu cần được nhắc lại nguyên văn trong mỗi gia đình: cơ quan công an không yêu cầu chuyển tiền vào tài khoản cá nhân hay tài khoản khác để phục vụ điều tra, xác minh — ai yêu cầu điều đó, dù xưng danh gì, đều không phải công an.',
+        ],
+      },
+      {
+        heading: 'Gia đình nên thống nhất trước điều gì với cha mẹ lớn tuổi?',
+        bullets: [
+          'Một câu quy tắc duy nhất, dễ nhớ: “Ai gọi, nhắn tin yêu cầu chuyển tiền cũng phải dừng, gọi lại cho con qua số đã lưu, không chuyển trong ngày hôm đó.” Không có ngoại lệ cho công an, ngân hàng, bệnh viện, tòa án hay người thân gặp nạn, vì chính các danh xưng đó là vỏ bọc thường dùng nhất.',
+          'Thống nhất một kênh kiểm chứng cố định: số điện thoại của con cháu đã lưu sẵn trong danh bạ, gọi lại bằng số đó, không gọi số người lạ cung cấp, không nhắn tin qua tài khoản Zalo, Facebook mới kết bạn. Nếu người thân thật sự gặp nạn, họ kiểm chứng được qua kênh cũ; đối tượng giả mạo thì không.',
+          'Giảm thiệt hại tối đa nếu vẫn bị thuyết phục: đặt hạn mức chuyển tiền hằng ngày trên ứng dụng ngân hàng ở mức vừa đủ sinh hoạt, tắt hoặc hạn chế chuyển tiền nhanh số lớn nếu không cần, bật xác thực hai yếu tố cho Facebook, Zalo, email của cha mẹ và lưu số đường dây nóng ngân hàng, công an phường, xã vào danh bạ với tên dễ tìm.',
+          'Dặn rõ ba điều không bao giờ làm theo hướng dẫn của người lạ: không đọc mã OTP, không cài ứng dụng ngoài kho chính thức, không giữ bí mật với gia đình vì “đang điều tra” hay “nói ra sẽ hỏng việc” — yêu cầu giữ bí mật chính là dấu hiệu thao túng, không phải dấu hiệu vụ việc thật.',
+          'Nếu phát hiện cha mẹ đang bị thúc ép chuyển tiền: đến trực tiếp hoặc gọi ngay cho ngân hàng nơi giao dịch đề nghị tạm dừng, liên hệ công an gần nhất như cách vụ việc ở Hưng Yên đã được xử lý; giữ lại số điện thoại, tin nhắn, tài khoản nhận tiền làm bằng chứng. Đừng chỉ gọi điện khuyên ngăn từ xa nếu nạn nhân đang ở quầy hoặc đang thao tác trên ứng dụng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Thông tin vụ việc đến từ Công an tỉnh Hưng Yên qua bài báo CafeF ngày 28/12/2026: bài báo không nêu danh tính đối tượng, không nêu kênh liên lạc, kịch bản giả danh hay thời gian thao túng, và không cho biết vụ việc có liên quan đến tài khoản mạng xã hội nào hay không. Bài viết này vì thế không khẳng định đây là lừa đảo qua Facebook, Zalo; phần phân tích về thao túng, điểm chặn tại ngân hàng và quy tắc gia đình là phân tích của Crisis Shield dựa trên dấu hiệu đã công bố, áp dụng cho cả cuộc gọi lẫn tin nhắn mạng xã hội.',
+          'Crisis Shield không thay ngân hàng dừng giao dịch hay thay cơ quan công an điều tra, thu hồi tiền đã chuyển. Phần việc của Crisis Shield là kiểm tra miễn phí tình trạng tài khoản Facebook, Zalo bị chiếm quyền rồi dùng để nhắn tin vay tiền, giả mạo người thân, thương hiệu bị giả mạo để lừa khách, xử lý qua kênh chính thức của nền tảng kèm bằng chứng, báo giá rõ ràng trước khi bắt đầu; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn và không hứa khôi phục được mọi tài khoản trong mọi trường hợp.',
+        ],
+      },
+    ],
+    related: ['gia-danh-cong-an-huong-dan-vneid-zalo-link-dich-vu-cong-gia-gia-lai-mat-hon-15-ty', 'deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Xem dịch vụ khôi phục Facebook bị hack, chiếm quyền' },
+  },
+
+  {
     slug: 'fanpage-nha-xe-gia-video-ai-ban-ve-tet-2027-zalo-oa-xac-thuc',
     kind: 'tin-tuc',
     publishedAt: '2026-12-29T03:55:00+07:00',
