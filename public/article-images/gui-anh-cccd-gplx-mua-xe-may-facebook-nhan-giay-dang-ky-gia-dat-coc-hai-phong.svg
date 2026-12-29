@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2b0f0f"/>
+  <circle cx="1120" cy="30" r="270" fill="#451a1a"/>
+  <circle cx="10" cy="630" r="240" fill="#3a1414"/>
+  <text x="70" y="115" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fca5a5">CẢNH BÁO · HẢI PHÒNG · 29/12/2026</text>
+  <text x="70" y="190" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#fff7ed">Gửi ảnh CCCD mua xe,</text>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#fff7ed">nhận giấy đăng ký giả</text>
+  <text x="70" y="325" font-family="Arial, sans-serif" font-size="30" fill="#fecaca">Giấy tờ khớp tên mình chưa chắc là thật</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="30" fill="#fecaca">Công an tra cứu: giả mạo, chặn cọc 2,5 triệu</text>
+  <rect x="70" y="420" width="640" height="64" rx="32" fill="#991b1b"/>
+  <text x="390" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">Không gửi giấy tờ tùy thân cho người lạ</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="24" fill="#fca5a5">crisisshield.biz.vn</text>
+  <g>
+    <rect x="790" y="110" width="330" height="210" rx="18" fill="#fff7ed"/>
+    <rect x="790" y="110" width="330" height="54" rx="18" fill="#b45309"/>
+    <circle cx="855" cy="235" r="38" fill="#d6d3d1"/>
+    <rect x="920" y="205" width="165" height="24" rx="12" fill="#78716c"/>
+    <rect x="920" y="245" width="130" height="24" rx="12" fill="#a8a29e"/>
+    <rect x="820" y="285" width="265" height="20" rx="10" fill="#d6d3d1"/>
+    <line x1="800" y1="330" x2="1110" y2="100" stroke="#dc2626" stroke-width="18" stroke-linecap="round"/>
+    <circle cx="860" cy="470" r="52" fill="none" stroke="#fdba74" stroke-width="14"/>
+    <circle cx="1060" cy="470" r="52" fill="none" stroke="#fdba74" stroke-width="14"/>
+    <path d="M860 470 L945 380 L1060 470 M945 380 L1010 380" fill="none" stroke="#ffedd5" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

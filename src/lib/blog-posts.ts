@@ -35,6 +35,69 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'gui-anh-cccd-gplx-mua-xe-may-facebook-nhan-giay-dang-ky-gia-dat-coc-hai-phong',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-29T19:05:00+07:00',
+    sourceLabel: 'Báo Dân trí ngày 29/12/2026, dẫn thông tin Công an xã Khúc Thừa Dụ (Hải Phòng): người mua xe máy trên Facebook được yêu cầu gửi ảnh căn cước công dân và giấy phép lái xe, sau đó nhận hình ảnh giấy đăng ký xe, biển số trùng khớp thông tin của chính mình và bị yêu cầu chuyển trước 2,5 triệu đồng đặt cọc; công an kiểm tra, tra cứu và xác định giấy tờ người bán cung cấp là giả mạo, hướng dẫn gia đình không chuyển tiền, dừng giao dịch. Công an khuyến cáo không cung cấp ảnh căn cước công dân, giấy phép lái xe, thông tin cá nhân cho người không rõ lai lịch và không chuyển tiền đặt cọc khi chưa xác minh danh tính người bán, nguồn gốc tài sản, tính hợp pháp của giấy tờ',
+    sourceUrl: 'https://dantri.com.vn/phap-luat/nguoi-dan-ong-o-hai-phong-suyt-bi-lua-tien-khi-mua-xe-may-qua-mang-xa-hoi-20261229100129973.htm',
+    title: 'Mua xe máy trên Facebook, gửi ảnh CCCD và giấy phép lái xe rồi nhận giấy đăng ký giả mang đúng tên mình: chiêu lấy giấy tờ trước, đòi cọc sau',
+    description: 'Ngày 29/12/2026, Dân trí dẫn thông tin Công an xã Khúc Thừa Dụ (Hải Phòng): người tìm mua xe máy trong hội nhóm Facebook được chào xe 12,5 triệu đồng, bị yêu cầu gửi ảnh căn cước công dân và giấy phép lái xe; 1-2 ngày sau, người bán gửi ảnh giấy đăng ký xe và biển số có thông tin trùng khớp với người mua, rồi yêu cầu chuyển trước 2,5 triệu đồng đặt cọc. Công an tra cứu, xác định giấy tờ là giả mạo và ngăn gia đình chuyển tiền. Crisis Shield phân tích vì sao giấy tờ khớp tên mình lại là dấu hiệu nguy hiểm chứ không phải bằng chứng đáng tin, và cách mua bán tài sản trên mạng xã hội mà không trao giấy tờ tùy thân cho người lạ.',
+    excerpt: 'Giấy đăng ký xe mang đúng tên, đúng thông tin của người mua nghe như đã sang tên sẵn. Nhưng thông tin đó lấy từ chính ảnh CCCD người mua vừa gửi — khớp tên không chứng minh giấy tờ thật, nó chỉ chứng minh người bán đã có dữ liệu của bạn.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/gui-anh-cccd-gplx-mua-xe-may-facebook-nhan-giay-dang-ky-gia-dat-coc-hai-phong.svg',
+    keywords: ['mua xe máy trên facebook gửi ảnh cccd giấy phép lái xe lừa đảo đặt cọc', 'giấy đăng ký xe giả mạo thông tin trùng khớp người mua hải phòng', 'không gửi ảnh cccd cho người bán hàng trên mạng xã hội', 'lừa đảo đặt cọc mua xe qua hội nhóm facebook dấu hiệu', 'đã gửi ảnh cccd cho người lạ trên facebook phải làm gì'],
+    tags: ['Lừa đảo', 'Rò rỉ dữ liệu', 'Quyền riêng tư', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 29/12/2026, báo Dân trí dẫn thông tin từ Công an xã Khúc Thừa Dụ (Hải Phòng) về một vụ lừa đảo mua bán xe máy qua mạng xã hội vừa được ngăn chặn kịp thời. Theo trình báo, sau khi đăng tin tìm mua xe trong các hội, nhóm trên mạng xã hội, người mua được một tài khoản Facebook chào bán xe với giá 12,5 triệu đồng. Người bán yêu cầu người mua cung cấp hình ảnh căn cước công dân và giấy phép lái xe để thực hiện giao dịch.',
+      'Khoảng 1-2 ngày sau, tài khoản này gửi lại hình ảnh giấy đăng ký xe và biển số có thông tin trùng khớp với người mua, đồng thời yêu cầu chuyển trước 2,5 triệu đồng tiền đặt cọc, cam kết giao xe và giấy tờ tận nơi, phần còn lại thanh toán khi nhận xe. Gia đình nhận thấy dấu hiệu bất thường nên trình báo công an để xác minh. Công an kiểm tra, tra cứu thông tin giấy đăng ký xe do người bán cung cấp và xác định giấy tờ này là giả mạo, hướng dẫn gia đình không chuyển tiền đặt cọc, dừng giao dịch với tài khoản trên. Bài viết này tách rõ phần thông tin chính thức trên với phân tích của Crisis Shield về chiêu thức lấy giấy tờ tùy thân trước, đòi tiền cọc sau.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức ngày 29/12/2026: trình tự vụ việc tại Hải Phòng',
+        bullets: [
+          'Người mua đăng tin tìm mua xe máy trong hội, nhóm trên mạng xã hội và được một tài khoản Facebook chào bán xe giá 12,5 triệu đồng.',
+          'Người bán yêu cầu người mua gửi hình ảnh căn cước công dân và giấy phép lái xe, với lý do để thực hiện giao dịch.',
+          'Khoảng 1-2 ngày sau, người bán gửi hình ảnh giấy đăng ký xe và biển số có thông tin trùng khớp với người mua, yêu cầu chuyển trước 2,5 triệu đồng đặt cọc, hứa giao xe và giấy tờ tận nơi.',
+          'Gia đình trình báo Công an xã Khúc Thừa Dụ; công an kiểm tra, tra cứu và xác định giấy đăng ký xe do người bán cung cấp là giả mạo, hướng dẫn không chuyển tiền, dừng giao dịch.',
+          'Khuyến cáo của công an: không cung cấp hình ảnh căn cước công dân, giấy phép lái xe và thông tin cá nhân cho người không rõ lai lịch; không chuyển tiền đặt cọc khi chưa xác minh rõ danh tính người bán, nguồn gốc tài sản và tính hợp pháp của giấy tờ; khi có dấu hiệu nghi vấn, báo công an gần nhất.',
+        ],
+        paragraphs: [
+          'Giới hạn của thông tin hiện có: bài báo không nêu danh tính tài khoản Facebook người bán, không cho biết giấy tờ giả được làm bằng cách nào và không khẳng định ảnh căn cước công dân, giấy phép lái xe của người mua đã bị dùng vào việc gì khác ngoài vụ việc này. Vì vậy bài viết không suy đoán thêm về đối tượng, mà tập trung vào điểm người đọc kiểm chứng được: giấy tờ khớp thông tin cá nhân không đồng nghĩa giấy tờ thật, nhất là khi chính bạn vừa gửi thông tin đó cho phía bên kia.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao giấy tờ khớp tên mình lại là dấu hiệu nguy hiểm?',
+        paragraphs: [
+          'Chiêu thức này đảo ngược logic kiểm chứng thông thường. Người mua xin xem giấy tờ để chắc chắn xe có thật, giấy tờ hợp lệ; kẻ lừa đảo biến chính yêu cầu đó thành cái bẫy: xin ảnh căn cước công dân và giấy phép lái xe trước, rồi trả lại một hình ảnh giấy đăng ký xe mang đúng họ tên, thông tin của người mua. Cảm giác đầu tiên là yên tâm — xe như đã đứng tên mình, chỉ còn chuyển cọc là xong. Nhưng thông tin khớp đó không đến từ cơ quan đăng ký xe; nó đến từ dữ liệu người mua vừa tự tay gửi đi. Khớp tên trong trường hợp này chỉ chứng minh người bán đã nhận và sử dụng được giấy tờ của bạn, không chứng minh chiếc xe tồn tại hay giấy đăng ký là thật.',
+          'Khoảng chờ 1-2 ngày cũng là một phần của kịch bản. Nó tạo cảm giác giao dịch đang được xử lý nghiêm túc, giấy tờ đang được chuẩn bị, đồng thời cho đối tượng thời gian dựng hình ảnh giấy tờ giả. Sau đó yêu cầu chuyển trước 2,5 triệu đồng — khoảng một phần năm giá xe — được đưa ra kèm cam kết giao xe tận nơi, thanh toán phần còn lại khi nhận xe, nghe rất hợp lý và ít rủi ro. Đây là mẫu chung của lừa đảo đặt cọc trên mạng xã hội: số tiền cọc đủ nhỏ để người mua dám chuyển, đủ lớn để kẻ lừa đảo có lãi, và mọi bằng chứng trấn an đều là hình ảnh do chính kẻ lừa đảo gửi.',
+          'Thiệt hại tiềm ẩn không dừng ở tiền cọc. Ảnh căn cước công dân và giấy phép lái xe chứa họ tên, ngày sinh, số giấy tờ, địa chỉ, ảnh chân dung — bộ dữ liệu có thể bị dùng lại để mạo danh trong các giao dịch khác, lập tài khoản giả, hoặc dựng thêm giấy tờ giả như vụ việc này. Người mua trong vụ việc tại Hải Phòng may mắn ở chỗ gia đình dừng lại, báo công an xác minh trước khi chuyển tiền. Nhưng ảnh giấy tờ đã gửi đi thì không thu hồi được; đó là lý do nguyên tắc đúng phải là không gửi ngay từ đầu, thay vì gửi rồi mới kiểm chứng.',
+        ],
+      },
+      {
+        heading: 'Mua bán tài sản trên mạng xã hội: cách làm không trao giấy tờ cho người lạ',
+        bullets: [
+          'Không gửi ảnh căn cước công dân, giấy phép lái xe, hộ chiếu cho người bán, người mua không rõ lai lịch trên Facebook, Zalo, TikTok, kể cả khi họ nói cần để làm giấy tờ, giữ hàng hay xác minh. Giao dịch mua bán thông thường không cần bạn trao giấy tờ tùy thân qua tin nhắn trước khi gặp mặt.',
+          'Xem xe, xem giấy tờ gốc trực tiếp hoặc qua người quen tin cậy tại địa phương; đối chiếu số khung, số máy trên xe với giấy đăng ký gốc, không chỉ xem ảnh chụp giấy tờ gửi qua tin nhắn — ảnh chụp là thứ dễ dựng nhất.',
+          'Không chuyển tiền đặt cọc khi chưa xác minh danh tính người bán, nguồn gốc tài sản và tính hợp pháp của giấy tờ, đúng khuyến cáo của Công an xã Khúc Thừa Dụ; giá rẻ bất thường, thúc giục chuyển nhanh, hứa giao tận nơi là các dấu hiệu cần dừng lại kiểm chứng.',
+          'Nếu buộc phải đặt cọc, chỉ chuyển sau khi đã gặp người bán, xem tài sản thật, có biên nhận ghi rõ họ tên, số giấy tờ của người nhận, số tiền, điều kiện hoàn cọc; tránh chuyển vào tài khoản cá nhân không liên quan đến người đang giao dịch.',
+          'Đã lỡ gửi ảnh giấy tờ tùy thân: lưu lại toàn bộ tin nhắn, link tài khoản, số điện thoại, số tài khoản ngân hàng của đối phương; cảnh giác các cuộc gọi, tin nhắn mạo danh cơ quan chức năng, ngân hàng, đơn vị giao hàng dùng đúng thông tin của bạn; không cung cấp mã OTP, mật khẩu cho bất kỳ ai; nếu có dấu hiệu bị mạo danh hoặc mất tiền, trình báo công an và liên hệ ngân hàng ngay.',
+          'Khi phát hiện tài khoản bán hàng có dấu hiệu lừa đảo, báo cáo tài khoản, bài đăng qua công cụ chính thức của Facebook kèm bằng chứng, đồng thời cảnh báo trong hội nhóm nơi giao dịch bắt đầu để người khác không lặp lại.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên thông tin báo Dân trí công bố ngày 29/12/2026 dẫn nguồn Công an xã Khúc Thừa Dụ (Hải Phòng). Phần trình tự vụ việc và khuyến cáo là thông tin chính thức; phần giải thích vì sao giấy tờ khớp tên vẫn nguy hiểm và cách mua bán an toàn là phân tích, khuyến nghị của Crisis Shield. Bài viết không khẳng định danh tính đối tượng, không kết luận ảnh giấy tờ của người mua đã bị dùng vào việc khác và không thay thế hướng dẫn của cơ quan công an trong từng vụ việc cụ thể.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản, Fanpage bị mạo danh, thông tin cá nhân bị lộ hoặc bị đăng tải trái phép trên mạng xã hội, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, và không hứa thu hồi được tiền đã chuyển cho kẻ lừa đảo — việc đó thuộc về ngân hàng và cơ quan công an.',
+        ],
+      },
+    ],
+    related: ['dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan', 'bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'gia-mao-fanpage-khach-san-resort-5-sao-lua-dat-coc-booking'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản bị mạo danh, thông tin cá nhân bị lộ trên Facebook' },
+  },
+
+  {
     slug: 'phan-tich-eu-meta-quang-cao-lua-dao-gia-mao-thuong-hieu-fanpage-viet-nam-can-lam-gi',
     kind: 'tin-tuc',
     publishedAt: '2026-12-29T14:50:00+07:00',
