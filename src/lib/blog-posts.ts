@@ -35,6 +35,70 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'gia-danh-nhan-vien-ngan-hang-ho-tro-vay-von-facebook-hai-zalo-hon-100-nguoi-dong-nai',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-29T23:58:00+07:00',
+    sourceLabel: 'CafeBiz ngày 29/12/2026 lúc 21:00, dẫn thông tin Công an thành phố Đồng Nai: Phòng An ninh mạng phát hiện, bắt giữ đối tượng sinh năm 1989 dùng Facebook quảng cáo hỗ trợ vay vốn ngân hàng, khi có người liên hệ thì dùng hai tài khoản Zalo với danh tính khác nhau, một đóng vai người giới thiệu, một giả danh nhân viên ngân hàng; yêu cầu chuyển tiền phí thẩm định giá tài sản thế chấp rồi không thẩm định, không làm hồ sơ, tự tạo tài liệu tương tự báo cáo thẩm định tài sản để kéo dài thời gian; bước đầu xác định lừa hơn 100 người, chiếm đoạt khoảng 300 triệu đồng. Công an khuyến cáo liên hệ ngân hàng qua trụ sở, website hoặc số điện thoại chính thức, không chuyển tiền vào tài khoản cá nhân nộp phí khi chưa xác minh, không cung cấp căn cước công dân, giấy tờ nhà đất, mật khẩu, mã OTP cho người không rõ danh tính',
+    sourceUrl: 'https://cafebiz.vn/dieu-tra-giao-dich-chuyen-khoan-cua-hon-100-nguoi-cong-an-canh-bao-thu-doan-lua-dao-bat-nguon-tu-2-tai-khoan-zalo-17626122919294097.chn',
+    title: 'Quảng cáo hỗ trợ vay vốn trên Facebook, hai tài khoản Zalo đóng hai vai người giới thiệu và nhân viên ngân hàng: hơn 100 người bị lừa phí thẩm định, báo cáo thẩm định cũng là tài liệu tự tạo',
+    description: 'Ngày 29/12/2026, CafeBiz dẫn thông tin Công an thành phố Đồng Nai: đối tượng dùng Facebook quảng cáo hỗ trợ vay vốn ngân hàng, rồi dùng hai tài khoản Zalo với danh tính khác nhau, một đóng vai người giới thiệu, một giả danh nhân viên ngân hàng, yêu cầu chuyển tiền phí thẩm định giá tài sản thế chấp. Sau khi nhận tiền, đối tượng không thẩm định, không làm hồ sơ, tự tạo tài liệu tương tự báo cáo thẩm định để kéo dài thời gian; bước đầu xác định lừa hơn 100 người, chiếm đoạt khoảng 300 triệu đồng. Crisis Shield phân tích vì sao hai người cùng xác nhận một câu chuyện vẫn có thể là một người, và cách kiểm chứng khoản vay, khoản phí trước khi chuyển tiền hay gửi giấy tờ nhà đất.',
+    excerpt: 'Người giới thiệu xác nhận nhân viên ngân hàng, nhân viên ngân hàng gửi cả báo cáo thẩm định — nghe như một quy trình thật có nhiều khâu. Nhưng theo công an, cả hai tài khoản Zalo và tài liệu thẩm định đều do cùng một đối tượng dựng lên.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/gia-danh-nhan-vien-ngan-hang-ho-tro-vay-von-facebook-hai-zalo-hon-100-nguoi-dong-nai.svg',
+    keywords: ['giả danh nhân viên ngân hàng hỗ trợ vay vốn facebook zalo lừa đảo', 'phí thẩm định giá tài sản thế chấp chuyển khoản cá nhân lừa đảo', 'hai tài khoản zalo đóng vai người giới thiệu nhân viên ngân hàng', 'báo cáo thẩm định tài sản giả vay vốn ngân hàng', 'vay vốn ngân hàng qua mạng xã hội kiểm chứng thế nào'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Rò rỉ dữ liệu', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 29/12/2026, CafeBiz dẫn thông tin từ Công an thành phố Đồng Nai về một thủ đoạn lừa đảo nhắm vào người có nhu cầu vay vốn ngân hàng, mong muốn được giải ngân nhanh. Theo cơ quan công an, Phòng An ninh mạng Công an thành phố Đồng Nai phát hiện, bắt giữ một đối tượng sinh năm 1989, cư trú tại phường Quy Nhơn Nam, tỉnh Gia Lai, sử dụng Facebook đăng tải thông tin quảng cáo hỗ trợ vay vốn ngân hàng để tìm kiếm người có nhu cầu vay tiền.',
+      'Khi có người liên hệ, đối tượng sử dụng hai tài khoản Zalo với danh tính khác nhau: một tài khoản đóng vai người giới thiệu, tài khoản còn lại giả danh nhân viên ngân hàng để tạo lòng tin. Sau đó, người vay bị yêu cầu chuyển tiền phí thẩm định giá tài sản thế chấp; nhận tiền xong, đối tượng không thực hiện thẩm định, không làm hồ sơ vay vốn, còn tự tạo tài liệu có hình thức tương tự báo cáo thẩm định tài sản gửi cho người bị hại để kéo dài thời gian. Bước đầu, cơ quan công an xác định đối tượng đã lừa đảo hơn 100 người, chiếm đoạt tổng số tiền khoảng 300 triệu đồng. Bài viết này tách rõ phần thông tin chính thức trên với phân tích của Crisis Shield về cách một quy trình vay vốn giả được dựng đủ nhiều vai, nhiều giấy tờ để trông như thật.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức ngày 29/12/2026: một người, hai vai Zalo, một báo cáo thẩm định tự tạo',
+        bullets: [
+          'Đối tượng dùng Facebook đăng quảng cáo hỗ trợ vay vốn ngân hàng, đánh vào tâm lý cần tiền, ngại thủ tục và mong giải ngân nhanh của người vay.',
+          'Khi có người liên hệ, đối tượng dùng hai tài khoản Zalo với danh tính khác nhau: một đóng vai người giới thiệu, một giả danh nhân viên ngân hàng.',
+          'Người vay bị yêu cầu chuyển tiền phí thẩm định giá tài sản thế chấp; sau khi nhận tiền, đối tượng không thẩm định, không làm hồ sơ vay vốn mà dùng tiền vào mục đích cá nhân.',
+          'Khi bị hỏi tiến độ, đối tượng đưa lý do ngân hàng chưa có hạn mức giải ngân, hồ sơ đang chờ phê duyệt hoặc yêu cầu lập thêm hồ sơ, đồng thời tự tạo tài liệu tương tự báo cáo thẩm định tài sản để tạo lòng tin và kéo dài thời gian.',
+          'Bước đầu xác định hơn 100 người bị lừa, tổng số tiền chiếm đoạt khoảng 300 triệu đồng; Phòng An ninh mạng Công an thành phố Đồng Nai đã phát hiện, bắt giữ đối tượng.',
+          'Khuyến cáo của công an: liên hệ ngân hàng qua trụ sở giao dịch, website hoặc số điện thoại chính thức; không giao dịch với người lạ trên mạng xã hội khi chưa xác minh danh tính; không chuyển tiền vào tài khoản cá nhân để nộp phí khi chưa xác minh với ngân hàng; tuyệt đối không cung cấp căn cước công dân, giấy tờ nhà đất, mật khẩu, mã OTP, thông tin tài khoản ngân hàng cho người không rõ danh tính; khi nghi vấn hoặc đã bị lừa, liên hệ ngân hàng, lưu giữ bằng chứng và trình báo công an gần nhất.',
+        ],
+        paragraphs: [
+          'Giới hạn của thông tin hiện có: bài báo không nêu tên ngân hàng bị giả danh, không công bố số tiền phí thẩm định mỗi người đã chuyển, không cho biết người bị hại có gửi giấy tờ nhà đất, căn cước công dân hay không và vụ việc đang ở giai đoạn điều tra ban đầu. Vì vậy bài viết không suy đoán thêm về từng nạn nhân, mà tập trung vào cơ chế kiểm chứng được: nhiều tài khoản cùng xác nhận một câu chuyện không có nghĩa câu chuyện đó đã được kiểm chứng độc lập.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao hai người cùng nói một điều vẫn chưa phải bằng chứng?',
+        paragraphs: [
+          'Điểm tinh vi của thủ đoạn này không nằm ở lời quảng cáo vay vốn nhanh, mà ở cấu trúc hai vai. Người vay thường tự nhủ: nếu chỉ một người lạ trên Facebook thì chưa tin, nhưng có người giới thiệu, rồi được chuyển sang nhân viên ngân hàng trao đổi riêng, lại nhận được tài liệu thẩm định thì chắc là quy trình thật. Theo thông tin công an công bố, cả ba lớp trấn an đó đều xuất phát từ cùng một đối tượng: tài khoản quảng cáo, hai tài khoản Zalo và tài liệu thẩm định tự tạo. Đây là dạng xác nhận vòng tròn — mỗi vai xác nhận cho vai còn lại, nhưng không vai nào nằm ngoài tay kẻ lừa đảo để kiểm chứng độc lập.',
+          'Khoản phí thẩm định cũng được chọn khéo. Nó nghe như một khoản phí kỹ thuật bắt buộc trong hồ sơ vay có tài sản thế chấp, đủ hợp lý để người vay không thấy bất thường, và thường nhỏ hơn nhiều so với số tiền vay kỳ vọng nên dễ được chuyển trước để hồ sơ chạy. Sau khi tiền đã đi, các lý do trì hoãn như chưa có hạn mức giải ngân, hồ sơ chờ phê duyệt, phải lập thêm hồ sơ đều là những câu nghe rất giống ngôn ngữ ngân hàng thật, khiến người bị hại chờ thêm thay vì báo ngân hàng, báo công an ngay. Tài liệu tương tự báo cáo thẩm định đóng vai bằng chứng tiến độ: có giấy tờ gửi về thì cảm giác hồ sơ đang tiến triển, dù giấy tờ đó do chính người nhận tiền tự tạo.',
+          'Rủi ro còn nằm ở dữ liệu đi kèm hồ sơ vay. Để làm hồ sơ thế chấp, người vay dễ bị yêu cầu gửi ảnh căn cước công dân, giấy tờ nhà đất, thông tin tài khoản ngân hàng — đúng nhóm dữ liệu công an khuyến cáo tuyệt đối không cung cấp cho người không rõ danh tính. Bài báo không khẳng định các nạn nhân trong vụ này đã gửi những giấy tờ đó, nhưng về nguyên tắc, một khi bộ giấy tờ này lọt ra ngoài, nó có thể bị dùng lại để mạo danh, dựng hồ sơ giả hoặc lừa tiếp chính chủ giấy tờ bằng các kịch bản khác. Mất phí thẩm định là thiệt hại nhìn thấy; mất bộ giấy tờ là thiệt hại có thể kéo dài sau khi vụ lừa đã kết thúc.',
+        ],
+      },
+      {
+        heading: 'Vay vốn an toàn: kiểm chứng ngoài vòng tròn người giới thiệu',
+        bullets: [
+          'Tự liên hệ ngân hàng qua trụ sở giao dịch, website hoặc số điện thoại chính thức in trên thẻ, trên website của ngân hàng — không dùng số điện thoại, link, mã QR do người giới thiệu trên Facebook, Zalo gửi, vì kiểm chứng qua kênh của chính người cần kiểm chứng thì không còn độc lập.',
+          'Hỏi thẳng ngân hàng ba điều: có chương trình, sản phẩm vay như quảng cáo không; phí thẩm định tài sản thế chấp thu bằng cách nào, nộp vào tài khoản nào, có biên lai, hóa đơn không; nhân viên đang trao đổi với bạn có thuộc chi nhánh nào, mã nhân viên là gì. Câu trả lời phải đến từ kênh chính thức, không phải từ tài khoản Zalo tự xưng.',
+          'Không chuyển tiền phí vào tài khoản cá nhân khi chưa xác minh với ngân hàng, đúng khuyến cáo của Công an thành phố Đồng Nai; khoản phí hợp lệ của ngân hàng phải truy vết được tới ngân hàng, không dừng ở một cá nhân không rõ danh tính.',
+          'Không gửi ảnh căn cước công dân, giấy tờ nhà đất, mật khẩu, mã OTP, thông tin tài khoản ngân hàng qua Zalo, Messenger cho người chưa xác minh; hồ sơ vay thật nộp tại quầy hoặc qua ứng dụng, website chính thức của ngân hàng.',
+          'Cảnh giác lời hứa giải ngân nhanh, thủ tục đơn giản, bỏ qua điều kiện vay; nhu cầu tiền gấp trước Tết càng dễ khiến người vay bỏ qua bước kiểm chứng, và đó chính là tâm lý thủ đoạn này khai thác.',
+          'Đã chuyển tiền hoặc đã gửi giấy tờ: liên hệ ngay ngân hàng qua kênh chính thức để đề nghị hỗ trợ xử lý giao dịch, lưu giữ tin nhắn, hình ảnh, số điện thoại, thông tin tài khoản nhận tiền, đồng thời trình báo cơ quan công an nơi gần nhất; báo cáo tài khoản quảng cáo, tài khoản Zalo giả mạo qua công cụ chính thức của nền tảng kèm bằng chứng.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên thông tin CafeBiz công bố ngày 29/12/2026 dẫn nguồn Công an thành phố Đồng Nai. Phần trình tự vụ việc, số người bị lừa, số tiền chiếm đoạt bước đầu và khuyến cáo là thông tin chính thức; phần giải thích cơ chế xác nhận vòng tròn và cách kiểm chứng khoản vay là phân tích, khuyến nghị của Crisis Shield. Bài viết không khẳng định tên ngân hàng bị giả danh, không kết luận người bị hại đã lộ giấy tờ gì và không thay thế thông báo của cơ quan điều tra trong quá trình xử lý vụ việc.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản, Fanpage bị mạo danh thương hiệu, thông tin cá nhân bị lộ hoặc bị đăng tải trái phép trên mạng xã hội, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, và không hứa thu hồi được tiền đã chuyển cho kẻ lừa đảo — việc đó thuộc về ngân hàng và cơ quan công an.',
+        ],
+      },
+    ],
+    related: ['bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản, Fanpage bị mạo danh, thông tin cá nhân bị lộ trên Facebook' },
+  },
+
+  {
     slug: 'gui-anh-cccd-gplx-mua-xe-may-facebook-nhan-giay-dang-ky-gia-dat-coc-hai-phong',
     kind: 'tin-tuc',
     publishedAt: '2026-12-29T19:05:00+07:00',
