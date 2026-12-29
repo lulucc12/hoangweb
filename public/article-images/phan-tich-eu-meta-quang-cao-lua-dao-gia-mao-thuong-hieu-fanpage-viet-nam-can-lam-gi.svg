@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1a1033"/>
+  <circle cx="1100" cy="40" r="260" fill="#2a1a52"/>
+  <circle cx="20" cy="620" r="230" fill="#241547"/>
+  <text x="70" y="115" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#fbbf24">PHÂN TÍCH · EU IP/26/2670 · 03/12/2026</text>
+  <text x="70" y="190" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f5f3ff">Quảng cáo giả mạo</text>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#f5f3ff">vẫn lọt bộ lọc Meta</text>
+  <text x="70" y="325" font-family="Arial, sans-serif" font-size="30" fill="#c4b5fd">EU: kết luận sơ bộ, Meta còn quyền trả lời</text>
+  <text x="70" y="370" font-family="Arial, sans-serif" font-size="30" fill="#c4b5fd">Chủ Fanpage, BM: tự giám sát, chuẩn hồ sơ</text>
+  <rect x="70" y="420" width="660" height="64" rx="32" fill="#7c2d12"/>
+  <text x="400" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">Đừng chờ nền tảng quét sạch quảng cáo giả</text>
+  <text x="70" y="560" font-family="Arial, sans-serif" font-size="24" fill="#fbbf24">crisisshield.biz.vn</text>
+  <g>
+    <rect x="800" y="120" width="300" height="200" rx="18" fill="#312e81" stroke="#a78bfa" stroke-width="5"/>
+    <rect x="800" y="120" width="300" height="52" rx="18" fill="#4338ca"/>
+    <circle cx="840" cy="146" r="12" fill="#fbbf24"/>
+    <rect x="868" y="134" width="150" height="24" rx="12" fill="#e0e7ff"/>
+    <rect x="830" y="200" width="240" height="26" rx="13" fill="#c7d2fe"/>
+    <rect x="830" y="242" width="180" height="26" rx="13" fill="#a5b4fc"/>
+    <rect x="830" y="284" width="210" height="26" rx="13" fill="#818cf8"/>
+    <circle cx="950" cy="420" r="78" fill="none" stroke="#fbbf24" stroke-width="14"/>
+    <line x1="1005" y1="475" x2="1085" y2="555" stroke="#fbbf24" stroke-width="20" stroke-linecap="round"/>
+    <path d="M905 420 L940 455 L1000 385" fill="none" stroke="#34d399" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
