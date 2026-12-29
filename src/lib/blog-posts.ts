@@ -35,6 +35,70 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'de-lai-so-dien-thoai-dia-chi-duoi-livestream-ban-hang-lo-thong-tin-ca-nhan-bac-ninh',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-30T05:00:00+07:00',
+    sourceLabel: 'VTV.vn ngày 29/12/2026 lúc 13:52, dẫn cảnh báo của Công an TP Bắc Ninh: ảnh căn cước gửi qua Zalo, mã OTP đọc qua điện thoại hay địa chỉ, số điện thoại để lại dưới phiên livestream bán hàng đều có thể trở thành chìa khóa để kẻ gian chiếm đoạt tài sản. Các đối tượng thu thập thông tin từ mạng xã hội, bình luận mua hàng, đường link giả mạo hoặc mua bán dữ liệu trái phép; khi nắm họ tên, số căn cước, địa chỉ, chúng giả danh công an, cán bộ bảo hiểm, ngân hàng đọc đúng thông tin để tạo lòng tin rồi yêu cầu mã QR định danh, mã OTP hoặc cài ứng dụng chứa mã độc, chiếm quyền tài khoản mạng xã hội để nhắn tin vay tiền, dùng AI giả khuôn mặt, giọng nói, hoặc mạo danh thương hiệu thông báo trúng thưởng, hoàn tiền dẫn tới trang web giả. Bài cũng dẫn Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 1/1/2026 nghiêm cấm mua, bán, chiếm đoạt, cố ý làm lộ dữ liệu cá nhân, và khuyến cáo không để lại thông tin dưới bình luận mua hàng, không công khai số điện thoại, địa chỉ, giấy tờ, lịch trình trên mạng xã hội',
+    sourceUrl: 'https://vtv.vn/canh-bao-lo-thong-tin-ca-nhan-khi-xem-livestream-ban-hang-100261229133137303.htm',
+    title: 'Để lại số điện thoại, địa chỉ dưới livestream bán hàng: Công an TP Bắc Ninh cảnh báo thông tin đó đủ để giả danh cơ quan chức năng, chiếm tài khoản và giả mạo thương hiệu hoàn tiền',
+    description: 'Ngày 29/12/2026, VTV.vn dẫn cảnh báo của Công an TP Bắc Ninh: các đối tượng thu thập thông tin từ mạng xã hội, bình luận mua hàng dưới livestream, đường link giả mạo hoặc mua bán dữ liệu trái phép. Khi đã nắm họ tên, số căn cước, địa chỉ, chúng giả danh công an, ngân hàng đọc đúng thông tin để tạo lòng tin, chiếm quyền tài khoản mạng xã hội nhắn tin vay tiền, dùng AI giả khuôn mặt, giọng nói, hoặc mạo danh thương hiệu báo trúng thưởng, hoàn tiền. Crisis Shield phân tích vì sao bình luận chốt đơn tưởng vô hại lại là điểm bắt đầu của nhiều kịch bản lừa đảo, và cách mua hàng livestream mà không phơi thông tin cá nhân.',
+    excerpt: 'Một bình luận chốt đơn kèm số điện thoại, địa chỉ dưới livestream tưởng chỉ để shop giao hàng. Theo Công an TP Bắc Ninh, đó cũng là nguyên liệu để kẻ gian giả danh cơ quan chức năng đọc đúng tên, địa chỉ của bạn, hoặc mạo danh thương hiệu báo hoàn tiền.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/de-lai-so-dien-thoai-dia-chi-duoi-livestream-ban-hang-lo-thong-tin-ca-nhan-bac-ninh.svg',
+    keywords: ['để lại số điện thoại địa chỉ dưới livestream bán hàng lộ thông tin', 'bình luận mua hàng livestream lộ thông tin cá nhân lừa đảo', 'giả danh công an ngân hàng đọc đúng thông tin cá nhân', 'mạo danh thương hiệu trúng thưởng hoàn tiền trang web giả', 'luật bảo vệ dữ liệu cá nhân mua bán dữ liệu trái phép'],
+    tags: ['Lừa đảo', 'Rò rỉ dữ liệu', 'Giả mạo thương hiệu', 'Bảo mật tài khoản', 'Quyền riêng tư'],
+    intro: [
+      'Ngày 29/12/2026, VTV.vn đăng cảnh báo của Công an TP Bắc Ninh về việc lộ thông tin cá nhân khi xem livestream bán hàng. Theo cơ quan công an, một tấm ảnh căn cước gửi qua Zalo, một mã OTP đọc qua điện thoại hay vài dòng địa chỉ, số điện thoại để lại dưới phiên livestream bán hàng đều có thể trở thành chìa khóa để kẻ gian chiếm đoạt tài sản.',
+      'Các đối tượng thu thập thông tin từ mạng xã hội, bình luận mua hàng, đường link giả mạo hoặc mua bán dữ liệu trái phép. Khi nắm được họ tên, số căn cước, địa chỉ, chúng thường giả danh công an, cán bộ bảo hiểm, ngân hàng, đọc đúng thông tin của nạn nhân để tạo lòng tin rồi yêu cầu gửi mã QR định danh, mã OTP hoặc cài ứng dụng chứa mã độc; chiếm quyền sử dụng tài khoản mạng xã hội để nhắn tin vay tiền người thân, bạn bè, dùng AI giả khuôn mặt, giọng nói; hoặc mạo danh thương hiệu thông báo trúng thưởng, hoàn tiền, dẫn dụ nạn nhân nhập thông tin ngân hàng vào trang web giả. Bài viết này tách rõ cảnh báo chính thức trên với phân tích của Crisis Shield về vì sao bình luận mua hàng công khai lại nguy hiểm hơn nhiều người nghĩ.',
+    ],
+    sections: [
+      {
+        heading: 'Cảnh báo chính thức ngày 29/12/2026: ba kịch bản bắt đầu từ thông tin bị lộ',
+        bullets: [
+          'Nguồn thu thập thông tin gồm mạng xã hội, bình luận mua hàng dưới livestream, đường link giả mạo và mua bán dữ liệu trái phép.',
+          'Kịch bản một: giả danh công an, cán bộ bảo hiểm, ngân hàng, đọc đúng họ tên, số căn cước, địa chỉ của nạn nhân để tạo lòng tin, rồi yêu cầu gửi mã QR định danh, mã OTP hoặc cài ứng dụng chứa mã độc.',
+          'Kịch bản hai: chiếm quyền sử dụng tài khoản mạng xã hội để nhắn tin vay tiền người thân, bạn bè; dùng AI giả khuôn mặt, giọng nói của chủ tài khoản.',
+          'Kịch bản ba: mạo danh thương hiệu thông báo trúng thưởng, hoàn tiền, dẫn dụ nạn nhân nhập thông tin ngân hàng vào trang web giả.',
+          'Về pháp lý, bài báo dẫn Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 có hiệu lực từ 1/1/2026: Điều 7 nghiêm cấm mua, bán dữ liệu cá nhân trừ trường hợp luật có quy định khác, nghiêm cấm chiếm đoạt, cố ý làm lộ, làm mất dữ liệu cá nhân; Điều 8 nêu người vi phạm có thể bị xử phạt hành chính hoặc truy cứu trách nhiệm hình sự, gây thiệt hại thì phải bồi thường.',
+          'Khuyến cáo của Công an TP Bắc Ninh: không cung cấp ảnh căn cước, mã QR định danh, mật khẩu, mã OTP, thông tin tài khoản ngân hàng cho bất kỳ ai qua điện thoại hay mạng xã hội; không bấm đường link, quét mã QR, cài ứng dụng không rõ nguồn gốc; không công khai số điện thoại, địa chỉ, giấy tờ, lịch trình, thông tin con em trên mạng xã hội, không để lại thông tin dưới bình luận mua hàng; đặt mật khẩu khác nhau cho từng tài khoản và bật xác thực hai lớp; gặp cuộc gọi tự xưng cơ quan chức năng hay tin nhắn vay tiền, nhận ưu đãi thì dừng lại kiểm tra; đã lộ thông tin hoặc đã chuyển tiền thì liên hệ ngay ngân hàng để khóa tài khoản, đổi mật khẩu, lưu giữ bằng chứng và trình báo công an gần nhất hoặc tố giác qua ứng dụng VNeID.',
+        ],
+        paragraphs: [
+          'Giới hạn của thông tin hiện có: đây là cảnh báo phòng ngừa của Công an TP Bắc Ninh được VTV.vn đăng lại, không phải thông báo về một vụ việc cụ thể, không nêu số nạn nhân hay số tiền thiệt hại. Vì vậy bài viết không suy đoán thêm về vụ án nào, mà tập trung vào cơ chế kiểm chứng được: thông tin cá nhân công khai dưới bình luận mua hàng có thể bị bất kỳ ai thu thập, kể cả người không liên quan gì tới shop bán hàng.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao bình luận chốt đơn là điểm yếu?',
+        paragraphs: [
+          'Khi xem livestream bán hàng, người mua thường để lại số điện thoại, địa chỉ ngay dưới bình luận để shop gọi chốt đơn, giao hàng. Thói quen này tiện cho cả hai phía nhưng có một điểm mù: bình luận dưới livestream là công khai, không chỉ shop nhìn thấy. Bất kỳ ai theo dõi phiên live, chụp màn hình hoặc quét bình luận đều thu được họ tên hiển thị, số điện thoại, địa chỉ, món hàng vừa mua và thời điểm mua — một bộ dữ liệu đủ để dựng kịch bản lừa đảo cá nhân hóa. Kẻ gian không cần hack tài khoản của bạn trước; chúng chỉ cần đọc bình luận của bạn.',
+          'Giá trị của bộ dữ liệu này nằm ở khả năng tạo lòng tin. Một cuộc gọi giả danh ngân hàng mà người gọi đọc đúng họ tên, địa chỉ, thậm chí món hàng bạn vừa đặt sẽ nghe rất khác một cuộc gọi lừa đảo chung chung — nạn nhân dễ tin rằng đây là người của hệ thống thật đang nắm hồ sơ của mình, từ đó làm theo yêu cầu gửi mã OTP, mã QR định danh hay cài ứng dụng. Tương tự, tin nhắn mạo danh thương hiệu báo hoàn tiền cho đúng đơn hàng vừa mua dễ được bấm vào hơn hẳn tin trúng thưởng vô cớ. Thông tin càng khớp, bước kiểm chứng càng dễ bị bỏ qua, và đó chính là điều Công an TP Bắc Ninh cảnh báo.',
+          'Rủi ro còn kéo dài sau phiên live. Số điện thoại, địa chỉ đã công khai có thể bị lưu lại, ghép với dữ liệu từ nơi khác và mua bán trái phép — hành vi mà Luật Bảo vệ dữ liệu cá nhân đã nghiêm cấm nhưng người dùng không tự kiểm soát được một khi đã đăng công khai. Xóa bình luận sau khi chốt đơn giúp giảm phơi bày về sau, nhưng không thu hồi được bản chụp màn hình hay dữ liệu đã bị quét trong lúc livestream đang diễn ra. Phòng ngừa hiệu quả nhất vì vậy nằm ở thời điểm để lại thông tin, không phải sau đó.',
+        ],
+      },
+      {
+        heading: 'Mua hàng livestream mà không phơi thông tin cá nhân',
+        bullets: [
+          'Không để lại số điện thoại, địa chỉ đầy đủ dưới bình luận công khai của livestream; chỉ bình luận mã sản phẩm, size, màu theo hướng dẫn của shop, rồi gửi thông tin giao hàng qua tin nhắn riêng cho đúng Fanpage, tài khoản chính thức của shop.',
+          'Trước khi nhắn tin riêng, kiểm tra kỹ Fanpage: đúng tên, đúng đường dẫn từng mua, có lịch sử đăng bài, đánh giá thật; Fanpage giả mạo thương hiệu thường sao chép hình ảnh, chạy quảng cáo và nhắn tin trước cho người vừa bình luận chốt đơn.',
+          'Cảnh giác mọi tin nhắn, cuộc gọi tự xưng shop, đơn vị vận chuyển, ngân hàng báo hoàn tiền, trúng thưởng, giao hàng lỗi sau khi bạn chốt đơn; tự liên hệ lại shop qua kênh chính thức thay vì bấm link, quét mã QR trong tin nhắn lạ.',
+          'Không gửi ảnh căn cước, mã QR định danh, mật khẩu, mã OTP, thông tin tài khoản ngân hàng cho bất kỳ ai qua điện thoại, Zalo, Messenger, đúng khuyến cáo của Công an TP Bắc Ninh; shop bán hàng thật không cần các thông tin này để giao một đơn hàng.',
+          'Đặt mật khẩu khác nhau cho từng tài khoản, bật xác thực hai lớp cho Facebook, Zalo, ngân hàng; thông tin cá nhân bị lộ kết hợp mật khẩu dùng chung là đường ngắn nhất tới chiếm quyền tài khoản.',
+          'Đã để lại thông tin công khai hoặc đã bấm link lạ: xóa bình luận chứa số điện thoại, địa chỉ, đổi mật khẩu, kiểm tra phiên đăng nhập lạ, liên hệ ngân hàng khóa tài khoản nếu đã nhập thông tin ngân hàng, lưu giữ bằng chứng và trình báo công an gần nhất hoặc tố giác qua VNeID.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên cảnh báo của Công an TP Bắc Ninh do VTV.vn đăng ngày 29/12/2026. Phần ba kịch bản lừa đảo, nội dung dẫn luật và khuyến cáo là thông tin chính thức được bài báo nêu; phần giải thích vì sao bình luận chốt đơn công khai tạo điều kiện cho lừa đảo cá nhân hóa là phân tích, khuyến nghị của Crisis Shield. Bài viết không khẳng định một vụ việc cụ thể nào và không thay thế thông báo của cơ quan chức năng.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản, Fanpage bị mạo danh thương hiệu, thông tin cá nhân bị lộ hoặc bị đăng tải trái phép trên mạng xã hội, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, và không hứa xóa được mọi dữ liệu đã bị sao chép ra ngoài nền tảng.',
+        ],
+      },
+    ],
+    related: ['bi-lo-so-dien-thoai-cccd-tren-mang-xa-hoi-phai-lam-gi', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dang-anh-cccd-ve-may-bay-lich-trinh-facebook-zalo-lo-thong-tin-ca-nhan'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản bị chiếm quyền, Fanpage mạo danh, thông tin cá nhân bị lộ trên Facebook' },
+  },
+
+  {
     slug: 'gia-danh-nhan-vien-ngan-hang-ho-tro-vay-von-facebook-hai-zalo-hon-100-nguoi-dong-nai',
     kind: 'tin-tuc',
     publishedAt: '2026-12-29T23:58:00+07:00',
