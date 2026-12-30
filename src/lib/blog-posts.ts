@@ -35,6 +35,68 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'deepfake-ai-gia-mao-danh-tinh-24295-vu-lua-dao-mang-2020-2025-antv',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-30T19:52:00+07:00',
+    sourceLabel: 'Truyền hình Công an nhân dân (ANTV), bài “Nhận diện tội phạm sử dụng công nghệ cao Deepfake, AI” đăng ngày 29/12/2026 lúc 21:33: sáng 29/12/2026 tại Hà Nội, Học viện Cảnh sát nhân dân tổ chức tọa đàm khoa học về nhận diện, đấu tranh với tội phạm sử dụng công nghệ cao, deepfake, AI để gây án và tội phạm liên quan tiền điện tử, tiền mã hóa. Theo thông tin nêu tại tọa đàm, giai đoạn 2020–2025 cả nước ghi nhận 24.295 vụ lừa đảo chiếm đoạt tài sản trên không gian mạng, thiệt hại gần 40.000 tỷ đồng; thủ đoạn phổ biến là dùng deepfake, AI giả mạo hình ảnh, giọng nói, danh tính cá nhân, cơ quan, tổ chức để lừa đảo chiếm đoạt tài sản, đồng thời dùng tiền điện tử, tiền mã hóa để rửa tiền, che giấu nguồn gốc và tẩu tán tài sản. Các tham luận tập trung nhận diện đặc điểm, phương thức, thủ đoạn, dự báo xu hướng, điểm nghẽn thể chế, pháp luật, hạ tầng công nghệ và đổi mới đào tạo cán bộ phòng ngừa, phát hiện, điều tra tội phạm dùng AI, deepfake, tiền mã hóa',
+    sourceUrl: 'https://antv.gov.vn/xa-hoi-4/hoi-nghi-tap-huan-cac-bo-luat-luat-thong-qua-tai-ki-hop-2-quoc-hoi-khoa-16--A822FA294.html',
+    title: 'Deepfake, AI giả mạo hình ảnh, giọng nói, danh tính: 24.295 vụ lừa đảo trên mạng giai đoạn 2020–2025 nói gì với người dùng Facebook, Zalo?',
+    description: 'Ngày 29/12/2026, ANTV đưa tin tọa đàm khoa học tại Học viện Cảnh sát nhân dân về tội phạm deepfake, AI: giai đoạn 2020–2025, cả nước ghi nhận 24.295 vụ lừa đảo chiếm đoạt tài sản trên không gian mạng, thiệt hại gần 40.000 tỷ đồng, trong đó thủ đoạn phổ biến là giả mạo hình ảnh, giọng nói, danh tính cá nhân, cơ quan, tổ chức. Crisis Shield phân tích vì sao khuôn mặt, giọng nói trên video call không còn là bằng chứng xác minh đủ mạnh, và quy tắc kiểm chứng ngoài kênh cần áp dụng trước khi chuyển tiền hay gửi giấy tờ.',
+    excerpt: 'Một khuôn mặt quen, một giọng nói quen trên màn hình điện thoại: theo thông tin tại tọa đàm ngày 29/12/2026, deepfake và AI đang được dùng để giả mạo đúng những dấu hiệu đó, trong bối cảnh 24.295 vụ lừa đảo trên không gian mạng giai đoạn 2020–2025 gây thiệt hại gần 40.000 tỷ đồng.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/deepfake-ai-gia-mao-danh-tinh-24295-vu-lua-dao-mang-2020-2025-antv.svg',
+    keywords: ['deepfake giả mạo giọng nói hình ảnh lừa đảo', '24295 vụ lừa đảo trên mạng 2020 2025', 'video call giả mạo người thân chuyển tiền', 'ai giả mạo danh tính cơ quan tổ chức facebook zalo', 'cách xác minh người gọi video có phải deepfake'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bảo mật tài khoản', 'Quyền riêng tư', 'Facebook'],
+    intro: [
+      'Ngày 29/12/2026, Truyền hình Công an nhân dân (ANTV) đưa tin: sáng cùng ngày tại Hà Nội, Học viện Cảnh sát nhân dân tổ chức tọa đàm khoa học về nhận diện và đấu tranh với tội phạm sử dụng công nghệ cao, deepfake, AI để gây án, cùng tội phạm liên quan tiền điện tử, tiền mã hóa. Con số được nêu tại tọa đàm là: giai đoạn 2020–2025, cả nước ghi nhận 24.295 vụ lừa đảo chiếm đoạt tài sản trên không gian mạng, gây thiệt hại gần 40.000 tỷ đồng.',
+      'Trong các thủ đoạn được nêu, thủ đoạn phổ biến là sử dụng công nghệ deepfake, AI giả mạo hình ảnh, giọng nói, danh tính cá nhân, cơ quan, tổ chức để lừa đảo chiếm đoạt tài sản. Bài viết này tách rõ thông tin chính thức trên với phân tích của Crisis Shield: vì sao việc “nhìn thấy mặt, nghe thấy giọng” trên Facebook, Zalo không còn đủ để xác minh người ở đầu dây bên kia, và người dùng cần kiểm chứng bằng cách nào trước khi chuyển tiền, gửi giấy tờ hay cung cấp mã OTP.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức: tọa đàm 29/12/2026 nêu những gì?',
+        bullets: [
+          'Thời gian, địa điểm: sáng 29/12/2026 tại Hà Nội, Học viện Cảnh sát nhân dân tổ chức tọa đàm khoa học “Nhận diện và đấu tranh với tội phạm sử dụng công nghệ cao, deepfake, AI để gây án, tội phạm liên quan đến tiền điện tử, tiền mã hóa”, theo ANTV đăng 21:33 cùng ngày.',
+          'Quy mô được nêu: giai đoạn 2020–2025, cả nước ghi nhận 24.295 vụ lừa đảo chiếm đoạt tài sản trên không gian mạng, thiệt hại gần 40.000 tỷ đồng. Cần đọc đúng phạm vi: đây là tổng số vụ lừa đảo trên không gian mạng trong 6 năm, không phải riêng số vụ deepfake.',
+          'Thủ đoạn phổ biến được chỉ rõ: dùng deepfake, AI giả mạo hình ảnh, giọng nói, danh tính cá nhân, cơ quan, tổ chức để lừa đảo chiếm đoạt tài sản; dùng tiền điện tử, tiền mã hóa để rửa tiền, che giấu nguồn gốc và tẩu tán tài sản do phạm tội mà có.',
+          'Nội dung thảo luận gồm nhận diện đặc điểm, phương thức, thủ đoạn và dự báo xu hướng của tội phạm lợi dụng AI, deepfake; đánh giá thực trạng phòng ngừa, điều tra, xử lý; nhận diện điểm nghẽn về thể chế, pháp luật và hạ tầng công nghệ; đổi mới đào tạo cán bộ phòng ngừa, phát hiện, điều tra loại tội phạm này.',
+        ],
+        paragraphs: [
+          'Giới hạn của thông tin hiện có: bài ANTV không công bố số vụ deepfake riêng, số tiền thiệt hại riêng do deepfake, hay danh sách tài khoản, Fanpage cụ thể. Giá trị kiểm chứng được của tin này nằm ở hai điểm: cơ quan đào tạo của lực lượng Công an đã đưa deepfake, AI giả mạo danh tính thành chủ đề khoa học riêng, và quy mô lừa đảo trên không gian mạng 2020–2025 đủ lớn để người dùng không thể coi giả mạo khuôn mặt, giọng nói là chuyện hiếm.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao mặt quen, giọng quen không còn là bằng chứng?',
+        paragraphs: [
+          'Trước đây, người dùng dựa vào hai dấu hiệu để tin một cuộc gọi trên mạng xã hội: nhìn thấy khuôn mặt người thân, lãnh đạo, nhân viên ngân hàng và nghe đúng giọng của họ. Deepfake tấn công đúng hai dấu hiệu đó. Khi hình ảnh, giọng nói có thể bị giả mạo, “tôi đã gọi video thấy mặt rồi” không còn là bước xác minh, mà chỉ là một phần của kịch bản lừa đảo — nhất là khi cuộc gọi ngắn, hình mờ, người gọi viện lý do sóng yếu, camera hỏng, đang họp, đang ở nước ngoài để tránh tương tác dài.',
+          'Rủi ro tăng thêm khi tài khoản thật bị chiếm quyền hoặc Fanpage thật bị mất quản trị: kẻ lừa đảo có sẵn danh sách bạn bè, lịch sử trò chuyện, ảnh, video giọng nói thật của chủ tài khoản để dựng nội dung giả mạo thuyết phục hơn và nhắn đúng người, đúng ngữ cảnh. Giả mạo danh tính vì vậy không chỉ là tài khoản mới lập giống tên, mà còn là tài khoản thật bị chiếm, Fanpage thật bị đổi tên, đổi nội dung sau khi mất quyền quản trị.',
+          'Điểm yếu thứ ba là tốc độ ra quyết định. Các kịch bản deepfake thường gắn với yêu cầu khẩn: chuyển tiền ngay, giữ bí mật, không gọi lại số cũ, bấm vào đường link xác minh, gửi ảnh căn cước, đọc mã OTP. Khi người nhận bị đặt vào trạng thái vội, họ bỏ qua bước kiểm chứng đơn giản nhất là liên hệ lại qua kênh độc lập. Phân tích của Crisis Shield là: phòng thủ hiệu quả nhất không nằm ở việc cố nhận diện video giả bằng mắt, mà nằm ở quy tắc không ra quyết định tiền bạc, giấy tờ trong cùng cuộc gọi, cùng đoạn chat đã đưa ra yêu cầu.',
+        ],
+      },
+      {
+        heading: 'Quy tắc kiểm chứng ngoài kênh trước khi chuyển tiền, gửi giấy tờ, đọc OTP',
+        bullets: [
+          'Dừng cuộc gọi, đoạn chat đang yêu cầu tiền hoặc thông tin, rồi tự liên hệ lại bằng số điện thoại, kênh liên hệ đã lưu từ trước của người thân, lãnh đạo, cơ quan, ngân hàng. Không gọi lại số, không bấm đường link do chính người đang yêu cầu cung cấp.',
+          'Thống nhất trước trong gia đình, cơ quan một câu hỏi hoặc mật khẩu xác minh chỉ người thật biết, dùng khi có yêu cầu chuyển tiền bất thường qua mạng xã hội; không đăng mật khẩu này lên Facebook, Zalo, TikTok.',
+          'Không chuyển tiền vào tài khoản cá nhân lạ chỉ vì người gọi video trông giống người quen, mang danh cơ quan, tổ chức; yêu cầu thông tin tài khoản, lý do chuyển bằng văn bản qua kênh chính thức và kiểm tra lại với người thứ hai trong gia đình, đơn vị.',
+          'Tuyệt đối không cung cấp mật khẩu, mã OTP, ảnh căn cước công dân, thông tin tài khoản ngân hàng trong cuộc gọi, đoạn chat tự xưng cơ quan nhà nước, ngân hàng, sàn thương mại điện tử; các cơ quan, tổ chức thật không xác minh khách hàng bằng cách xin OTP qua tin nhắn mạng xã hội.',
+          'Bảo vệ tài khoản gốc để kẻ lừa đảo không có sẵn dữ liệu giả mạo: bật xác thực hai yếu tố, rà soát thiết bị đăng nhập, quyền quản trị Fanpage và Business Manager, gỡ quản trị viên lạ, không cài ứng dụng, tệp lạ gửi qua Messenger, Zalo.',
+          'Khi phát hiện tài khoản, Fanpage, video giả mạo danh tính cá nhân, thương hiệu, cơ quan, tổ chức: chụp màn hình, lưu đường dẫn, thời gian, nội dung yêu cầu tiền; báo cáo trên nền tảng theo mục giả mạo, lừa đảo. Nếu đã chuyển tiền, liên hệ ngay ngân hàng đề nghị hỗ trợ tra soát và trình báo cơ quan công an nơi gần nhất, giữ nguyên tin nhắn, biên lai, thông tin tài khoản nhận tiền.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên tin ANTV đăng ngày 29/12/2026 về tọa đàm tại Học viện Cảnh sát nhân dân. Phần thời gian, con số 24.295 vụ, thiệt hại gần 40.000 tỷ đồng giai đoạn 2020–2025 và thủ đoạn deepfake, AI giả mạo hình ảnh, giọng nói, danh tính là thông tin được nguồn chính thức nêu; phần giải thích vì sao mặt quen, giọng quen không còn đủ để xác minh và quy tắc kiểm chứng ngoài kênh là phân tích, khuyến nghị của Crisis Shield. Bài viết không kết luận bất kỳ tài khoản, video cụ thể nào là deepfake và không thay thế thông báo của cơ quan chức năng.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản, Fanpage giả mạo danh tính, thương hiệu, nội dung lừa đảo và tài khoản bị chiếm quyền trên Facebook, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, và không hứa thu hồi được tiền đã chuyển cho đối tượng lừa đảo — việc đó thuộc về cơ quan điều tra và ngân hàng.',
+        ],
+      },
+    ],
+    related: ['deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan', 'fanpage-nha-xe-gia-video-ai-ban-ve-tet-2027-zalo-oa-xac-thuc', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản, Fanpage giả mạo danh tính, lừa đảo trên Facebook' },
+  },
+
+  {
     slug: 'phao-hoa-bo-cong-an-gia-mao-mang-xa-hoi-tet-2027-hung-yen-canh-bao',
     kind: 'tin-tuc',
     publishedAt: '2026-12-30T14:48:00+07:00',
