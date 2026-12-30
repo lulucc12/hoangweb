@@ -35,6 +35,75 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'lien-ket-vneid-tai-khoan-mang-xa-hoi-viet-nam-moc-31-12-2026-nghi-dinh-320',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-31T05:48:00+07:00',
+    sourceLabel: 'Trang thông tin điện tử xã Mường Ang, tỉnh Điện Biên (muongang.dienbien.gov.vn), bài “12 lĩnh vực có tài khoản giao dịch điện tử bắt buộc liên kết, xác thực với tài khoản định danh điện tử” tóm tắt Nghị định số 320/2026/NĐ-CP ngày 13/8/2026, hiệu lực từ 28/9/2026; đối chiếu phân tích của LuậtVietnam ngày 28/12/2026 về việc chưa ghi nhận quy định xử phạt riêng, áp dụng chung đối với người dân chỉ vì chưa liên kết đúng thời hạn',
+    sourceUrl: 'https://muongang.dienbien.gov.vn/TINTUC-SUKIEN/?UserKey=12-linh-vuc-co-tai-khoan-giao-dich-dien-tu-bat-buoc-lien-ket-xac-thuc-voi-tai-khoan-dinh-',
+    title: 'Mốc 31/12/2026 liên kết VNeID cho tài khoản mạng xã hội tại Việt Nam: ai thuộc diện bắt buộc, và vì sao chưa có căn cứ nói sẽ bị phạt hay khóa hàng loạt?',
+    description: 'Nghị định 320/2026/NĐ-CP quy định tài khoản giao dịch điện tử thuộc 11 lĩnh vực, trong đó có mạng xã hội tại Việt Nam, đã tạo lập trước 28/9/2026 phải liên kết, xác thực với tài khoản định danh điện tử chậm nhất trước 31/12/2026; riêng ngân hàng hạn trước 30/6/2027. Crisis Shield phân tích phạm vi áp dụng, điểm khác với dịch vụ xuyên biên giới như Facebook, TikTok, và rủi ro lừa đảo mạo danh hướng dẫn liên kết VNeID để xin mật khẩu, mã OTP đúng dịp cận mốc.',
+    excerpt: 'Hôm nay 31/12/2026 là mốc trong Nghị định 320/2026/NĐ-CP. Điều cần phân biệt: quy định nói về tài khoản mạng xã hội tại Việt Nam, không đồng nghĩa mọi tài khoản trên mọi dịch vụ Internet đều thuộc diện bắt buộc, và nghị định không tự quy định mức phạt cho người dân chậm liên kết.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/lien-ket-vneid-tai-khoan-mang-xa-hoi-viet-nam-moc-31-12-2026-nghi-dinh-320.svg',
+    keywords: ['liên kết vneid tài khoản mạng xã hội 31/12/2026', 'nghị định 320/2026 liên kết xác thực vneid', 'facebook tiktok có phải liên kết vneid không', 'chưa liên kết vneid có bị phạt khóa tài khoản không', 'lừa đảo giả mạo hướng dẫn liên kết vneid xin otp'],
+    tags: ['Bảo mật tài khoản', 'Lừa đảo', 'Giả mạo thương hiệu', 'Quyền riêng tư', 'Facebook'],
+    intro: [
+      'Ngày 31/12/2026 là mốc thời hạn được nêu trong Nghị định số 320/2026/NĐ-CP của Chính phủ ban hành ngày 13/8/2026, sửa đổi, bổ sung một số điều của Nghị định số 69/2024/NĐ-CP về định danh và xác thực điện tử, có hiệu lực thi hành từ ngày 28/9/2026. Theo tóm tắt trên trang thông tin điện tử xã Mường Ang, tỉnh Điện Biên, tài khoản giao dịch điện tử trên các nền tảng số thuộc 12 lĩnh vực phải được liên kết, xác thực với tài khoản định danh điện tử, trong đó có lĩnh vực mạng xã hội tại Việt Nam.',
+      'Điểm dễ gây hiểu nhầm nhất nằm ở phạm vi và hệ quả. Trang thông tin của cơ quan nhà nước nêu rõ: quy định với lĩnh vực mạng xã hội áp dụng đối với tài khoản giao dịch điện tử trên các nền tảng mạng xã hội tại Việt Nam, không đồng nghĩa mọi tài khoản trên các dịch vụ Internet đều thuộc diện bắt buộc. Bài viết này ghi đúng nội dung nghị định qua nguồn chính thức, đối chiếu phân tích pháp lý của LuậtVietnam ngày 28/12/2026, rồi tách riêng phân tích của Crisis Shield về rủi ro bị mạo danh hướng dẫn liên kết VNeID để chiếm tài khoản đúng dịp cận mốc.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức: 12 lĩnh vực, hai mốc thời hạn khác nhau',
+        bullets: [
+          'Theo khoản 9 Điều 40 Nghị định 69/2024/NĐ-CP được bổ sung tại Điều 19 Nghị định 320/2026/NĐ-CP, 12 lĩnh vực có tài khoản giao dịch điện tử phải liên kết, xác thực với tài khoản định danh điện tử gồm: giáo dục; bình dân học vụ số; chứng khoán; viễn thông; ngân hàng; thương mại điện tử; hóa đơn điện tử; kinh doanh vận tải; kinh doanh du lịch; kinh doanh dược; khám bệnh, chữa bệnh; và mạng xã hội tại Việt Nam.',
+          'Theo khoản 3 Điều 20 Nghị định 320/2026/NĐ-CP, tài khoản thuộc diện bắt buộc đã tạo lập trước ngày 28/9/2026 phải hoàn thành liên kết, xác thực chậm nhất trước ngày 31/12/2026 đối với 11 lĩnh vực không bao gồm ngân hàng; riêng lĩnh vực ngân hàng, hạn là chậm nhất trước ngày 30/6/2027.',
+          'Các nền tảng số quốc gia cũng phải tích hợp việc sử dụng tài khoản định danh điện tử trong quá trình xác thực, đăng nhập và thực hiện giao dịch chậm nhất trước ngày 31/12/2026.',
+          'Về phạm vi, nguồn chính thức lưu ý riêng hai điểm: với thương mại điện tử, đối tượng gồm người bán hàng, người livestream bán hàng và người tiếp thị liên kết theo Luật Thương mại điện tử, không đồng nghĩa mọi tài khoản người mua hàng thông thường đều thuộc diện bắt buộc; với mạng xã hội, quy định áp dụng cho tài khoản trên các nền tảng mạng xã hội tại Việt Nam.',
+          'Với lĩnh vực quốc phòng, an ninh và dịch vụ xuyên biên giới, việc liên kết, xác thực được thực hiện trước khi sử dụng, khi các nền tảng số đáp ứng đủ điều kiện và được kết nối với nền tảng định danh và xác thực điện tử. Đây là câu chữ của nguồn chính thức, và là lý do không nên tự suy ra rằng mọi tài khoản Facebook, TikTok cá nhân đều phải tự liên kết VNeID trước mốc 31/12/2026.',
+          'Liên kết, xác thực tài khoản giao dịch điện tử với tài khoản định danh điện tử không phải là tích hợp giấy tờ cá nhân như giấy phép lái xe, thẻ bảo hiểm y tế, giấy khai sinh trên ứng dụng VNeID; đây là hai nội dung khác nhau, không áp dụng chung thời hạn nêu trên.',
+        ],
+      },
+      {
+        heading: 'Chưa liên kết đúng mốc thì có bị phạt, bị khóa không?',
+        paragraphs: [
+          'Theo phân tích của LuậtVietnam ngày 28/12/2026, Điều 19 và khoản 3 Điều 20 Nghị định 320/2026/NĐ-CP quy định yêu cầu và thời hạn liên kết, xác thực nhưng không quy định mức phạt đối với hành vi không hoàn thành việc liên kết đúng thời hạn. Tính đến ngày 28/12/2026, chưa ghi nhận quy định xử phạt riêng, áp dụng chung đối với người dân chỉ vì chưa liên kết 11 loại tài khoản với VNeID đúng thời hạn; việc xử phạt, nếu có, phải căn cứ hành vi vi phạm, chủ thể chịu trách nhiệm và quy định pháp luật chuyên ngành có hiệu lực tại thời điểm vi phạm.',
+          'Cũng theo phân tích đó, nghị định chưa quy định việc tự động khóa hoặc đình chỉ tất cả tài khoản chưa được liên kết sau thời hạn, và việc chưa liên kết tài khoản giao dịch điện tử không phải căn cứ tự động khóa tài khoản VNeID. Tuy nhiên, người dùng vẫn có thể gặp gián đoạn khi từng nền tảng triển khai yêu cầu xác thực danh tính, ví dụ người bán hàng trực tuyến phải bổ sung thông tin định danh để tiếp tục dùng tính năng kinh doanh. Phạm vi hạn chế, nếu có, phụ thuộc quy định chuyên ngành và phương án triển khai của từng nền tảng.',
+          'Crisis Shield lưu ý giới hạn của phần này: đây là phân tích pháp lý của LuậtVietnam tại thời điểm 28/12/2026, không phải văn bản hướng dẫn của cơ quan nhà nước về từng nền tảng cụ thể. Người dùng nên theo thông báo chính thức trong chính ứng dụng, nền tảng mình đang dùng thay vì tin nhắn, cuộc gọi tự xưng cơ quan chức năng.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: mốc thời hạn thật là vỏ bọc tốt cho lừa đảo giả mạo',
+        paragraphs: [
+          'Một mốc thời hạn có thật trong văn bản pháp luật tạo ra đúng điều kẻ lừa đảo cần: cảm giác vội và sợ bị khóa tài khoản. Crisis Shield đã ghi nhận trước đó thủ đoạn giả danh công an hướng dẫn tích hợp giấy tờ VNeID, kết bạn Zalo rồi gửi đường link dịch vụ công giả để chiếm đoạt tài sản. Khi người dùng nghe thêm thông tin “trước 31/12/2026 phải liên kết”, một cuộc gọi, tin nhắn giả mạo hướng dẫn liên kết sẽ nghe hợp lý hơn nhiều, nhất là nếu người gọi đọc đúng họ tên, số điện thoại hoặc dọa tài khoản sắp bị khóa, bị phạt.',
+          'Điểm phân biệt nằm ở kênh thao tác. Khuyến cáo trong nguồn chính thức là: rà soát tài khoản thuộc diện bắt buộc, kiểm tra tình trạng tài khoản định danh điện tử, theo dõi thông báo và thực hiện liên kết, xác thực theo hướng dẫn chính thức của cơ quan, tổ chức, đơn vị cung cấp nền tảng số; không cung cấp mật khẩu, mã OTP cho người khác; cảnh giác trước đường dẫn, cuộc gọi hoặc tin nhắn giả mạo hướng dẫn liên kết tài khoản với VNeID. Nói cách khác, việc liên kết thật diễn ra trong ứng dụng, nền tảng chính thức do chính người dùng mở, không diễn ra qua đường link người lạ gửi hay qua việc đọc mã OTP cho người ở đầu dây.',
+          'Với chủ Fanpage, người bán hàng, người livestream bán hàng, rủi ro còn chồng thêm một lớp: tài khoản thương mại điện tử thuộc diện được nêu riêng trong nghị định, nên nhóm này dễ bị nhắm tới bằng tin nhắn giả mạo sàn, giả mạo cơ quan quản lý yêu cầu xác thực danh tính gấp. Nếu tài khoản gốc bị chiếm quyền trong lúc “xác thực”, kẻ gian có thể dùng chính Fanpage, gian hàng uy tín đó để lừa khách tiếp theo.',
+        ],
+      },
+      {
+        heading: 'Việc cần làm quanh mốc 31/12/2026',
+        bullets: [
+          'Rà soát các tài khoản giao dịch điện tử đang dùng thuộc 11 lĩnh vực có mốc trước 31/12/2026, đặc biệt tài khoản mạng xã hội tại Việt Nam và tài khoản thương mại điện tử nếu bạn là người bán, livestream bán hàng hoặc tiếp thị liên kết; kiểm tra tình trạng tài khoản định danh điện tử và số điện thoại đăng ký VNeID còn chính chủ hay không.',
+          'Chỉ thực hiện liên kết, xác thực theo hướng dẫn chính thức hiển thị trong ứng dụng, nền tảng bạn tự mở. Không bấm đường link, không quét mã QR, không cài ứng dụng do cuộc gọi, tin nhắn, tài khoản mạng xã hội lạ gửi tới nhân danh việc liên kết VNeID.',
+          'Tuyệt đối không cung cấp mật khẩu, mã OTP, mã xác thực cho bất kỳ ai, kể cả người tự xưng cán bộ công an, nhân viên nền tảng hay nhân viên ngân hàng; yêu cầu đọc OTP qua điện thoại là dấu hiệu giả mạo, không phải bước liên kết chính thức.',
+          'Không chuyển tiền “phí xác thực”, “phí giữ tài khoản”, “tiền phạt chậm liên kết” vào tài khoản cá nhân theo hướng dẫn trong cuộc gọi, đoạn chat. Nếu có nghĩa vụ tài chính thật, nó phải kiểm chứng được qua kênh chính thức của cơ quan, nền tảng.',
+          'Bảo vệ tài khoản gốc trước khi xác thực bất cứ thứ gì: bật xác thực hai yếu tố, rà soát thiết bị đang đăng nhập, gỡ quản trị viên Fanpage, Business Manager lạ, đổi mật khẩu nếu từng nhập thông tin vào trang lạ.',
+          'Nếu đã bấm link giả, nhập mật khẩu, OTP hoặc chuyển tiền: dừng giao dịch, liên hệ ngân hàng qua kênh chính thức để đề nghị hỗ trợ khóa tài khoản, tra soát khi cần; đổi mật khẩu từ thiết bị sạch; lưu giữ số điện thoại, tin nhắn, đường link, thông tin tài khoản nhận tiền và trình báo cơ quan công an nơi gần nhất.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên tóm tắt Nghị định 320/2026/NĐ-CP trên trang thông tin điện tử xã Mường Ang, tỉnh Điện Biên và phân tích của LuậtVietnam ngày 28/12/2026. Phần 12 lĩnh vực, hai mốc thời hạn, phạm vi mạng xã hội tại Việt Nam và dịch vụ xuyên biên giới là nội dung được nguồn chính thức nêu; phần chưa ghi nhận mức phạt riêng, chưa có quy định khóa hàng loạt là phân tích pháp lý của LuậtVietnam tính đến 28/12/2026; phần rủi ro mạo danh hướng dẫn liên kết là phân tích, khuyến nghị của Crisis Shield. Bài viết không thay thế văn bản pháp luật, thông báo của từng nền tảng và không khẳng định bất kỳ tài khoản cụ thể nào sẽ bị khóa hay không bị khóa sau mốc 31/12/2026.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản, Fanpage giả mạo danh tính, thương hiệu, nội dung lừa đảo và tài khoản bị chiếm quyền trên Facebook, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['gia-danh-cong-an-huong-dan-vneid-zalo-link-dich-vu-cong-gia-gia-lai-mat-hon-15-ty', 'website-gia-mao-cong-dich-vu-cong-quet-cccd-camera-qr-ngan-hang', 'tin-nhan-gia-danh-facebook-doa-xoa-trang-ca-nhan-link-xac-minh-chiem-tai-khoan-can-tho'],
+    serviceLink: { href: '/services/xac-minh-danh-tinh-facebook', label: 'Kiểm tra miễn phí tình trạng xác minh danh tính, tài khoản Facebook bị giả mạo, chiếm quyền' },
+  },
+
+  {
     slug: '109-bi-cao-mao-danh-cong-an-thue-lua-3602-bi-hai-270-ty-tuyen-quang',
     kind: 'tin-tuc',
     publishedAt: '2026-12-31T00:48:00+07:00',
