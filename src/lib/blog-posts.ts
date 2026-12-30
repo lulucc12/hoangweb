@@ -35,6 +35,70 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: '109-bi-cao-mao-danh-cong-an-thue-lua-3602-bi-hai-270-ty-tuyen-quang',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-31T00:48:00+07:00',
+    sourceLabel: 'Báo Tiền Phong (qua Báo Mới), bài “109 bị cáo lĩnh án trong vụ mạo danh công an, nhân viên thuế lừa hơn 3.600 người” đăng ngày 30/12/2026 lúc 19:15: ngày 30/12/2026, Tòa án nhân dân tỉnh Tuyên Quang cho biết đã kết thúc xét xử 109 bị cáo trong vụ án “Sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản”. Phiên tòa diễn ra tại Trại tạm giam số 1 Công an tỉnh Tuyên Quang từ ngày 24 đến 29/12/2026; ngày 29/12/2026, Hội đồng xét xử tuyên phạt các bị cáo mức án từ 2 năm 6 tháng đến 18 năm tù theo Điều 290 Bộ luật Hình sự. Theo hồ sơ vụ án, từ giữa năm 2024, Han Qing (quốc tịch Trung Quốc) tổ chức, điều hành đường dây dưới danh nghĩa Công ty “DC” tại tỉnh Svay Rieng, Campuchia, tuyển người Việt Nam sang làm việc tại các khu Tam Thái Tử, Titan và Kim Sa 3; các đối tượng chia thành ba tuyến, giả danh cán bộ công an, nhân viên ngành thuế, bảo hiểm, điện lực để yêu cầu người dân làm theo hướng dẫn, một bộ phận khác tiếp nhận, luân chuyển tiền qua tài khoản ngân hàng tại Việt Nam và mua tiền mã hóa USDT. Theo kết quả điều tra, từ ngày 10/3/2025 đến 11/1/2026, đường dây đã chiếm đoạt hơn 270,7 tỷ đồng; cơ quan điều tra xác định thông tin của 3.602 người bị hại trên cả nước, trong đó đã ghi lời khai 232 người',
+    sourceUrl: 'https://baomoi.com/c56886448.epi',
+    title: '109 bị cáo mạo danh công an, nhân viên thuế lừa 3.602 người, chiếm đoạt hơn 270,7 tỷ đồng: bản án ngày 29/12/2026 nói gì về cuộc gọi “cơ quan chức năng”?',
+    description: 'Ngày 30/12/2026, Báo Tiền Phong đưa tin Tòa án nhân dân tỉnh Tuyên Quang đã tuyên án 109 bị cáo trong đường dây mạo danh cán bộ công an, nhân viên thuế, bảo hiểm, điện lực, chiếm đoạt hơn 270,7 tỷ đồng của 3.602 người bị hại trên cả nước, mức án từ 2 năm 6 tháng đến 18 năm tù. Crisis Shield phân tích vì sao mạo danh cơ quan chức năng vẫn là kịch bản hiệu quả nhất, và quy tắc dừng – xác minh ngoài kênh cần áp dụng khi nhận cuộc gọi, tin nhắn tự xưng cơ quan nhà nước qua điện thoại, Facebook, Zalo.',
+    excerpt: 'Ba tuyến phân công tiếp cận, dẫn dụ, chiếm đoạt; vỏ bọc là cán bộ công an, nhân viên thuế, bảo hiểm, điện lực; tiền bị hại chuyển vào tài khoản ngân hàng tại Việt Nam rồi chuyển thành USDT. Ngày 29/12/2026, 109 bị cáo trong đường dây này bị tuyên án tại Tuyên Quang.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/109-bi-cao-mao-danh-cong-an-thue-lua-3602-bi-hai-270-ty-tuyen-quang.svg',
+    keywords: ['mạo danh công an nhân viên thuế lừa đảo 3602 bị hại', '109 bị cáo tuyên quang lừa đảo 270 tỷ', 'cuộc gọi giả danh công an yêu cầu chuyển tiền', 'giả danh cơ quan chức năng facebook zalo lừa đảo', 'cách xác minh cuộc gọi tự xưng công an thuế'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bảo mật tài khoản', 'Quyền riêng tư', 'Facebook'],
+    intro: [
+      'Ngày 30/12/2026, Báo Tiền Phong đưa tin: Tòa án nhân dân tỉnh Tuyên Quang cho biết đã kết thúc xét xử 109 bị cáo trong vụ án “Sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản”. Đây được mô tả là vụ án lừa đảo xuyên quốc gia có tính chất phức tạp, với 109 bị cáo và hơn 3.600 bị hại trên cả nước. Phiên tòa diễn ra tại Trại tạm giam số 1 Công an tỉnh Tuyên Quang từ ngày 24 đến 29/12/2026, và ngày 29/12/2026 Hội đồng xét xử đã tuyên mức án từ 2 năm 6 tháng đến 18 năm tù.',
+      'Con số cần đọc đúng là: theo kết quả điều tra được bài báo dẫn, từ ngày 10/3/2025 đến 11/1/2026 đường dây đã chiếm đoạt hơn 270,7 tỷ đồng, cơ quan điều tra xác định thông tin của 3.602 người bị hại, trong đó đã ghi lời khai 232 người. Bài viết này tách rõ thông tin chính thức trên với phân tích của Crisis Shield: vì sao chỉ cần một danh xưng “cán bộ công an”, “nhân viên thuế” là đủ khiến nhiều người làm theo hướng dẫn của người lạ, và cần kiểm chứng thế nào trước khi chuyển tiền, gửi giấy tờ hay cung cấp mã OTP.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức: đường dây vận hành và bị tuyên án ra sao?',
+        bullets: [
+          'Theo hồ sơ vụ án được Báo Tiền Phong dẫn, từ giữa năm 2024, Han Qing (quốc tịch Trung Quốc) tổ chức, điều hành đường dây dưới danh nghĩa Công ty “DC” tại tỉnh Svay Rieng, Campuchia. Đường dây tuyển người Việt Nam sang làm việc tại các khu Tam Thái Tử, Titan và Kim Sa 3.',
+          'Các đối tượng chia thành ba tuyến, phân công người tiếp cận, dẫn dụ và chiếm đoạt tài sản. Để tạo lòng tin, chúng giả danh cán bộ công an, nhân viên ngành thuế, bảo hiểm, điện lực, yêu cầu người dân thực hiện theo hướng dẫn.',
+          'Một bộ phận khác đảm nhiệm việc tiếp nhận, luân chuyển tiền qua các tài khoản ngân hàng tại Việt Nam và mua tiền mã hóa USDT — tức tiền của bị hại không nằm yên trong tài khoản nhận đầu tiên mà được chuyển tiếp, chuyển đổi để khó truy vết, thu hồi.',
+          'Ngày 29/12/2026, Hội đồng xét xử tuyên phạt 109 bị cáo về tội “Sử dụng mạng máy tính, mạng viễn thông, phương tiện điện tử thực hiện hành vi chiếm đoạt tài sản” theo Điều 290 Bộ luật Hình sự, mức án thấp nhất 2 năm 6 tháng, cao nhất 18 năm tù.',
+          'Khuyến cáo của cơ quan chức năng qua vụ án: cảnh giác với các cuộc gọi tự xưng là cán bộ công an, nhân viên thuế, bảo hiểm hoặc điện lực; không làm theo hướng dẫn khi chưa xác minh được danh tính người gọi. Người lao động cũng cần tìm hiểu kỹ đơn vị tuyển dụng, địa điểm làm việc, nội dung công việc và hợp đồng trước khi nhận lời đi làm ở nước ngoài, đặc biệt với lời mời “việc nhẹ, lương cao” không nêu rõ công việc cụ thể.',
+        ],
+        paragraphs: [
+          'Giới hạn của thông tin hiện có: bài báo không nêu kịch bản chi tiết từng cuộc gọi, số tài khoản ngân hàng trung gian hay số tiền đã thu hồi được cho bị hại. Vì vậy bài viết này không suy đoán bị hại đã được bồi thường bao nhiêu, và không kết luận bất kỳ cuộc gọi, tài khoản cụ thể nào ngoài vụ án là lừa đảo. Điểm kiểm chứng được là cấu trúc đường dây: mạo danh cơ quan chức năng để dẫn dụ, tài khoản ngân hàng trong nước để luân chuyển tiền, USDT để chuyển đổi tài sản.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao danh xưng cơ quan chức năng vẫn “mở khóa” được nạn nhân?',
+        paragraphs: [
+          'Mạo danh thương hiệu khiến người dùng còn có kênh đối chiếu: trang chính thức, hotline, địa chỉ cửa hàng. Mạo danh cơ quan chức năng thì ngược lại: người nhận cuộc gọi thường không có thói quen, cũng không biết cách kiểm chứng một “cán bộ” đang nói chuyện với mình, trong khi tâm lý sợ liên quan pháp luật, sợ bị khóa tài khoản, sợ nợ thuế, nợ tiền điện khiến họ muốn xử lý ngay trong cuộc gọi. Kẻ lừa đảo chỉ cần giữ nạn nhân ở trạng thái vội và sợ, không cho họ thời gian hỏi người thứ hai.',
+          'Cấu trúc ba tuyến trong vụ án này cho thấy đây không phải vài cuộc gọi tự phát. Khi việc tiếp cận, dẫn dụ và luân chuyển tiền được phân công riêng, kịch bản có thể được lặp lại hàng nghìn lần với cùng một vỏ bọc cơ quan chức năng — 3.602 người bị hại được xác định là kết quả của một quy trình, không phải những lần “xui rủi” riêng lẻ. Với người dùng Facebook, Zalo, rủi ro tương tự xuất hiện khi tài khoản giả mạo cơ quan, doanh nghiệp nhắn tin yêu cầu xác minh, hoặc khi tài khoản thật của người quen bị chiếm quyền rồi dùng để dẫn dụ tiếp.',
+          'Chi tiết tiền được luân chuyển qua tài khoản ngân hàng tại Việt Nam rồi mua USDT cũng giải thích vì sao tốc độ phản ứng của bị hại quyết định khả năng thu hồi: tiền rời tài khoản nhận đầu tiên càng nhanh, việc tra soát, phong tỏa càng khó. Phân tích của Crisis Shield là: phòng thủ hiệu quả nhất nằm trước khi chuyển tiền — ở quy tắc không ra quyết định tiền bạc, giấy tờ, mã OTP trong cùng cuộc gọi, cùng đoạn chat đã đưa ra yêu cầu, bất kể người ở đầu dây tự xưng là ai.',
+        ],
+      },
+      {
+        heading: 'Nhận cuộc gọi, tin nhắn tự xưng công an, thuế, bảo hiểm, điện lực thì làm gì?',
+        bullets: [
+          'Dừng cuộc gọi, đoạn chat đang yêu cầu tiền, giấy tờ hoặc thông tin, rồi tự liên hệ lại cơ quan, đơn vị qua số điện thoại, kênh chính thức bạn tự tra cứu được. Không gọi lại số, không bấm đường link, không quét mã QR do chính người đang yêu cầu cung cấp.',
+          'Tuyệt đối không cung cấp mật khẩu, mã OTP, ảnh căn cước công dân, thông tin tài khoản ngân hàng cho người tự xưng cơ quan nhà nước qua điện thoại, Facebook, Zalo; cơ quan công an, ngân hàng không yêu cầu cung cấp OTP hoặc chuyển tiền vào tài khoản cá nhân để “xác minh”, “giải quyết công việc”.',
+          'Không chuyển tiền vào tài khoản cá nhân lạ theo hướng dẫn trong cuộc gọi, kể cả khi người gọi đọc đúng họ tên, địa chỉ, thông tin của bạn — thông tin cá nhân có thể đã bị thu thập từ mạng xã hội, bình luận mua hàng, livestream hoặc dữ liệu bị mua bán trái phép.',
+          'Kiểm chứng với người thứ hai trước mọi quyết định tiền bạc bất thường: người thân, đồng nghiệp, hoặc trực tiếp tại trụ sở cơ quan, ngân hàng. Yêu cầu giữ bí mật, không được hỏi ai, phải làm ngay là dấu hiệu kịch bản lừa đảo, không phải quy trình của cơ quan nhà nước.',
+          'Bảo vệ tài khoản gốc để không bị dùng làm vỏ bọc tiếp theo: bật xác thực hai yếu tố, rà soát thiết bị đăng nhập và quyền quản trị Fanpage, Business Manager, gỡ quản trị viên lạ, không cài ứng dụng, tệp lạ gửi qua Messenger, Zalo.',
+          'Nếu đã chuyển tiền hoặc cung cấp thông tin: liên hệ ngay ngân hàng qua kênh chính thức đề nghị hỗ trợ tra soát, khóa tài khoản khi cần; lưu giữ số điện thoại, tin nhắn, đường link, thông tin tài khoản nhận tiền, biên lai chuyển khoản và trình báo cơ quan công an nơi gần nhất càng sớm càng tốt.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên tin Báo Tiền Phong đăng ngày 30/12/2026 về phiên tòa tại Tuyên Quang. Phần số bị cáo, số bị hại, số tiền chiếm đoạt, cấu trúc đường dây và mức án là thông tin được nguồn báo chí chính thống dẫn từ hồ sơ vụ án, cơ quan điều tra và Tòa án; phần giải thích vì sao mạo danh cơ quan chức năng hiệu quả và quy tắc dừng – xác minh ngoài kênh là phân tích, khuyến nghị của Crisis Shield. Bài viết không thay thế thông báo của cơ quan chức năng và không hứa thu hồi được tiền đã chuyển cho đối tượng lừa đảo — việc đó thuộc về cơ quan điều tra và ngân hàng.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản, Fanpage giả mạo danh tính, thương hiệu, nội dung lừa đảo và tài khoản bị chiếm quyền trên Facebook, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['deepfake-ai-gia-mao-danh-tinh-24295-vu-lua-dao-mang-2020-2025-antv', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản, Fanpage giả mạo danh tính, lừa đảo trên Facebook' },
+  },
+
+
+  {
     slug: 'deepfake-ai-gia-mao-danh-tinh-24295-vu-lua-dao-mang-2020-2025-antv',
     kind: 'tin-tuc',
     publishedAt: '2026-12-30T19:52:00+07:00',
