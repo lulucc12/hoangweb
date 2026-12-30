@@ -35,6 +35,351 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'phao-hoa-bo-cong-an-gia-mao-mang-xa-hoi-tet-2027-hung-yen-canh-bao',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-30T14:48:00+07:00',
+    sourceLabel: 'Công an tỉnh Hưng Yên, bài “Nâng cao cảnh giác trước các thủ đoạn lừa đảo trên không gian mạng dịp Tết Dương lịch 2027 và Tết Nguyên đán Đinh Mùi” đăng ngày 29/12/2026 lúc 09:26, cập nhật 10:46 cùng ngày: Phòng An ninh mạng Công an tỉnh Hưng Yên cảnh báo 8 nhóm thủ đoạn dịp Tết, trong đó có lập tài khoản mạng xã hội, website giả mạo cửa hàng, doanh nghiệp uy tín để bán hàng Tết giá rẻ, yêu cầu chuyển tiền, đặt cọc; giả mạo cán bộ Công an, cơ quan thuế, bảo hiểm xã hội, ngân hàng để yêu cầu cung cấp thông tin cá nhân, mật khẩu, mã OTP hoặc truy cập đường dẫn giả mạo; giả mạo trang bán vé, đặt phòng dùng hình ảnh, logo doanh nghiệp uy tín. Khuyến cáo chính thức: chỉ giao dịch tại đơn vị uy tín, kiểm tra người bán, địa chỉ, số điện thoại; tuyệt đối không cung cấp mật khẩu, OTP, mã PIN; cơ quan Công an, ngân hàng không yêu cầu cung cấp OTP hoặc chuyển tiền vào tài khoản cá nhân để xác minh; không truy cập link lạ, không cài ứng dụng không rõ nguồn gốc, không quét mã QR không rõ nguồn phát hành. Nguồn bổ sung: Báo Hải Phòng dẫn TTXVN (trang nguồn không hiện ngày đăng, ghi nhận ngày 30/12/2026) về tài khoản mạng xã hội chào bán “Pháo hoa Bộ Công an”, “Giàn phun sao Bộ Công an”, “Hàng nội bộ”, dùng logo, biểu tượng, hình ảnh lực lượng Công an nhân dân để tạo lòng tin; theo Nghị định số 58/2026/NĐ-CP ngày 13/02/2026, nghiên cứu, sản xuất, kinh doanh pháo hoa phải do tổ chức, doanh nghiệp thuộc Bộ Công an, Bộ Quốc phòng thực hiện đúng nhiệm vụ được giao và đáp ứng điều kiện pháp luật, và đến thời điểm cảnh báo Bộ Công an chưa cấp giấy chứng nhận đủ điều kiện về an ninh, trật tự cho tổ chức, doanh nghiệp thuộc Bộ Công an để kinh doanh pháo hoa',
+    sourceUrl: 'https://congan.hungyen.gov.vn/nang-cao-canh-giac-truoc-cac-thu-doan-lua-dao-tren-khong-gian-mang-dip-tet-duong-lich-2027-va-tet-ng-c244132.html',
+    title: '“Pháo hoa Bộ Công an”, “hàng nội bộ” rao bán trên mạng xã hội dịp Tết 2027: logo cơ quan nhà nước không chứng minh được người bán là thật',
+    description: 'Ngày 29/12/2026, Công an tỉnh Hưng Yên cảnh báo các thủ đoạn lừa đảo dịp Tết Dương lịch 2027 và Tết Nguyên đán Đinh Mùi, trong đó có tài khoản, website giả mạo doanh nghiệp uy tín và giả mạo cán bộ Công an để xin mật khẩu, mã OTP. Báo Hải Phòng dẫn TTXVN cũng cảnh báo các tài khoản mạng xã hội chào bán “Pháo hoa Bộ Công an”, “Giàn phun sao Bộ Công an”, “Hàng nội bộ”, dùng logo, biểu tượng lực lượng Công an nhân dân để tạo lòng tin, trong khi Bộ Công an chưa cấp giấy chứng nhận đủ điều kiện an ninh, trật tự cho tổ chức, doanh nghiệp thuộc Bộ để kinh doanh pháo hoa. Crisis Shield phân tích vì sao giả mạo cơ quan nhà nước là lớp vỏ khó kiểm chứng nhất với người mua dịp Tết, và cách tự kiểm tra trước khi đặt cọc.',
+    excerpt: 'Một logo công an trên ảnh sản phẩm, hai chữ “nội bộ” trong bài rao bán: theo cảnh báo của cơ quan công an, đó là vỏ bọc đang được dùng để bán “pháo hoa Bộ Công an” trên mạng xã hội dịp Tết, dù chưa có đơn vị thuộc Bộ được cấp giấy chứng nhận đủ điều kiện kinh doanh mặt hàng này.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/phao-hoa-bo-cong-an-gia-mao-mang-xa-hoi-tet-2027-hung-yen-canh-bao.svg',
+    keywords: ['pháo hoa bộ công an bán trên mạng có thật không', 'tài khoản giả mạo bán pháo hoa tết 2027', 'hàng nội bộ pháo hoa lừa đảo đặt cọc', 'giả mạo logo công an bán hàng mạng xã hội', 'công an hưng yên cảnh báo lừa đảo dịp tết 2027'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bảo mật tài khoản', 'Quyền riêng tư', 'Facebook'],
+    intro: [
+      'Ngày 29/12/2026, Công an tỉnh Hưng Yên đăng khuyến cáo của Phòng An ninh mạng về các thủ đoạn lừa đảo trên không gian mạng dịp Tết Dương lịch 2027 và Tết Nguyên đán Đinh Mùi. Trong 8 nhóm thủ đoạn được nêu, hai nhóm liên quan trực tiếp tới người mua hàng Tết là: lập tài khoản mạng xã hội, website giả mạo cửa hàng, doanh nghiệp uy tín để quảng cáo giá rẻ bất thường, yêu cầu chuyển tiền, đặt cọc hoặc thanh toán trước; và giả mạo cán bộ Công an, cơ quan thuế, bảo hiểm xã hội, ngân hàng để yêu cầu cung cấp thông tin cá nhân, mật khẩu, mã OTP hoặc truy cập đường dẫn giả mạo.',
+      'Một ví dụ cụ thể của lớp vỏ giả mạo cơ quan nhà nước được Báo Hải Phòng dẫn TTXVN nêu: trên không gian mạng xuất hiện nhiều website, tài khoản mạng xã hội chào bán sản phẩm với tên gọi “Pháo hoa Bộ Công an”, “Giàn phun sao Bộ Công an”, “Pháo hoa chính hãng”, “Hàng nội bộ”, kèm logo, biểu tượng, hình ảnh liên quan đến lực lượng Công an nhân dân để người mua lầm tưởng đây là sản phẩm chính hãng do đơn vị thuộc Bộ Công an phân phối. Bài viết này tách rõ thông tin chính thức trên với phân tích của Crisis Shield về vì sao giả mạo cơ quan nhà nước khó kiểm chứng hơn giả mạo thương hiệu thông thường.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức: chưa có đơn vị thuộc Bộ Công an được cấp giấy chứng nhận kinh doanh pháo hoa',
+        bullets: [
+          'Theo Nghị định số 58/2026/NĐ-CP ngày 13/02/2026 của Chính phủ được bài báo dẫn, hoạt động nghiên cứu, sản xuất và kinh doanh pháo hoa phải do các tổ chức, doanh nghiệp thuộc Bộ Công an, Bộ Quốc phòng thực hiện theo đúng nhiệm vụ được giao và đáp ứng đầy đủ điều kiện pháp luật quy định.',
+          'Đến thời điểm cảnh báo, Bộ Công an chưa cấp giấy chứng nhận đủ điều kiện về an ninh, trật tự cho tổ chức, doanh nghiệp thuộc Bộ Công an để kinh doanh pháo hoa. Nói cách khác, một tài khoản mạng xã hội tự nhận bán “pháo hoa Bộ Công an”, “hàng nội bộ” không có căn cứ pháp lý nào để người mua tin là kênh phân phối chính thức.',
+          'Khuyến cáo của cơ quan công an trong cảnh báo pháo hoa: không tin quảng cáo thiếu căn cứ, không mua pháo hoa từ tài khoản, website không rõ nguồn gốc, không chuyển tiền đặt cọc khi chưa xác minh được đơn vị kinh doanh và tính hợp pháp của sản phẩm; tuyệt đối không cung cấp thông tin cá nhân, mật khẩu, mã OTP, thông tin tài khoản ngân hàng cho người không rõ danh tính.',
+          'Khuyến cáo chung dịp Tết của Công an tỉnh Hưng Yên ngày 29/12/2026: chỉ mua sắm, đặt vé, đặt phòng tại website, ứng dụng, cửa hàng uy tín; kiểm tra kỹ người bán, địa chỉ, số điện thoại, chính sách giao dịch trước khi thanh toán; cơ quan Công an, ngân hàng không yêu cầu cung cấp mã OTP hoặc chuyển tiền vào tài khoản cá nhân để xác minh, giải quyết công việc; không truy cập link lạ, không cài ứng dụng không rõ nguồn gốc, không quét mã QR không rõ nguồn phát hành.',
+        ],
+        paragraphs: [
+          'Giới hạn của thông tin hiện có: cảnh báo pháo hoa không nêu tên tài khoản cụ thể, số người đã đặt cọc hay số tiền thiệt hại, và trang Báo Hải Phòng không hiện ngày đăng nên bài viết ghi rõ ngày ghi nhận 30/12/2026 thay vì suy đoán. Điểm kiểm chứng được và đủ để hành động là: điều kiện pháp lý để kinh doanh pháo hoa rất chặt, giấy chứng nhận cho đơn vị thuộc Bộ Công an chưa được cấp, trong khi tài khoản rao bán “hàng nội bộ” lại xuất hiện công khai trên mạng xã hội.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao giả mạo cơ quan nhà nước khó kiểm chứng hơn giả mạo thương hiệu?',
+        paragraphs: [
+          'Khi một Fanpage giả mạo thương hiệu bán hàng, người mua còn có kênh đối chiếu: trang chính thức của hãng, website, hotline, địa chỉ cửa hàng. Với giả mạo cơ quan nhà nước, người mua gần như không có thói quen kiểm chứng tương đương: ít ai gọi tới cơ quan công an để hỏi một tài khoản bán hàng có phải “nội bộ” hay không, và chính hai chữ “nội bộ” lại giải thích sẵn cho mọi điểm bất thường — không có cửa hàng, không hóa đơn, giao dịch qua tài khoản cá nhân, số lượng có hạn, phải đặt cọc giữ hàng. Lớp vỏ này biến những dấu hiệu lừa đảo điển hình thành lý do để tin.',
+          'Logo, biểu tượng, hình ảnh lực lượng Công an nhân dân trong bài rao bán đóng vai trò bằng chứng giả. Người mua nhìn thấy biểu tượng quen thuộc và tự suy ra sản phẩm đã được cơ quan nhà nước bảo chứng, trong khi sao chép một logo lên ảnh sản phẩm chỉ mất vài phút và không chứng minh được bất kỳ quan hệ nào với cơ quan đó. Đây là cùng cơ chế với Fanpage giả mạo doanh nghiệp uy tín mà Công an tỉnh Hưng Yên cảnh báo: hình ảnh, logo thật bị lấy để bán một giao dịch giả.',
+          'Rủi ro không dừng ở tiền đặt cọc. Người mua pháo hoa qua tài khoản giả thường để lại số điện thoại, địa chỉ nhận hàng, ảnh căn cước nếu bị yêu cầu “xác minh người mua”, và có thể bị dẫn sang đường link thanh toán giả mạo xin mật khẩu, mã OTP như các kịch bản giả mạo cơ quan nhà nước khác trong cùng khuyến cáo ngày 29/12/2026. Một giao dịch mua hàng Tết vì vậy có thể mở ra cả ba thiệt hại: mất cọc, lộ thông tin cá nhân, và bị chiếm tài khoản ngân hàng hoặc mạng xã hội.',
+        ],
+      },
+      {
+        heading: 'Gặp tài khoản rao bán hàng “nội bộ”, “chính hãng cơ quan nhà nước” dịp Tết thì kiểm tra thế nào?',
+        bullets: [
+          'Dừng lại ở câu hỏi pháp lý trước câu hỏi giá: mặt hàng này ai được phép kinh doanh, đơn vị bán có giấy phép, giấy chứng nhận gì, kiểm chứng ở đâu. Với pháo hoa, cảnh báo chính thức đã trả lời sẵn: chưa có tổ chức, doanh nghiệp thuộc Bộ Công an được cấp giấy chứng nhận đủ điều kiện an ninh, trật tự để kinh doanh, nên mọi lời rao “pháo hoa Bộ Công an” trên mạng xã hội đều thiếu căn cứ.',
+          'Không chuyển tiền đặt cọc vào tài khoản cá nhân cho tài khoản không rõ danh tính, không có địa chỉ giao dịch kiểm chứng được, dù người bán thúc giục hết hàng, hết suất nội bộ. Thúc giục cộng đặt cọc là cặp dấu hiệu lặp lại trong hầu hết cảnh báo lừa đảo dịp Tết của Công an tỉnh Hưng Yên.',
+          'Không gửi ảnh căn cước công dân, không cung cấp mật khẩu, mã OTP, thông tin tài khoản ngân hàng để “xác minh người mua” hay “kích hoạt đơn hàng”; cơ quan Công an, ngân hàng không yêu cầu các thông tin này qua tin nhắn mạng xã hội.',
+          'Báo cáo tài khoản, bài quảng cáo giả mạo cơ quan nhà nước, thương hiệu trên nền tảng theo mục giả mạo, lừa đảo, kèm ảnh chụp bài rao bán và đoạn chat yêu cầu cọc; báo cáo sớm giúp tài khoản bị gỡ trước khi thêm người chuyển tiền trong những ngày giáp Tết.',
+          'Nếu đã chuyển cọc: giữ nguyên tin nhắn, đường dẫn tài khoản, số điện thoại, biên lai và thông tin tài khoản nhận tiền; liên hệ ngay ngân hàng đề nghị hỗ trợ tra soát, đồng thời trình báo cơ quan công an nơi gần nhất. Không chuyển thêm tiền cho bất kỳ ai hứa lấy lại tiền đã mất.',
+          'Cảnh báo người thân, đặc biệt người lớn tuổi và người ít tiếp cận thông tin an ninh mạng, về nguyên tắc đơn giản: logo cơ quan nhà nước trên bài bán hàng không chứng minh người bán là thật, và hàng “nội bộ” rao công khai trên mạng xã hội tự nó đã là dấu hiệu bất thường.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên khuyến cáo của Phòng An ninh mạng Công an tỉnh Hưng Yên đăng ngày 29/12/2026 và cảnh báo về “pháo hoa Bộ Công an” do Báo Hải Phòng dẫn TTXVN, ghi nhận ngày 30/12/2026. Phần thủ đoạn, điều kiện pháp lý kinh doanh pháo hoa và khuyến cáo phòng ngừa là thông tin chính thức được các nguồn trên nêu; phần giải thích cơ chế “hàng nội bộ”, bằng chứng giả bằng logo và checklist kiểm tra là phân tích, khuyến nghị của Crisis Shield. Bài viết không kết luận về bất kỳ tài khoản bán hàng cụ thể nào và không thay thế thông báo của cơ quan chức năng.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản, Fanpage giả mạo cơ quan nhà nước, thương hiệu, nội dung lừa đảo và thông tin cá nhân bị đăng tải trái phép trên mạng xã hội, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, và không hứa thu hồi được tiền đặt cọc đã chuyển cho đối tượng lừa đảo — việc đó thuộc về cơ quan điều tra và ngân hàng.',
+        ],
+      },
+    ],
+    related: ['fanpage-website-gia-mao-thuong-hieu-mua-sam-tet-binh-luan-ao-gia-shipper-vinh-long', 'gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản giả mạo cơ quan nhà nước, thương hiệu, lừa đảo trên Facebook' },
+  },
+
+  {
+    slug: 'cong-an-thanh-hoa-tim-bi-hai-tai-khoan-facebook-zalo-bua-yeu-se-duyen-phep-yeu',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-30T10:10:00+07:00',
+    sourceLabel: 'Tuổi Trẻ Online ngày 29/12/2026 lúc 18:32 GMT+7: ngày 29-12, Công an tỉnh Thanh Hóa cho biết đang tìm bị hại của vụ án “lợi dụng mê tín dị đoan để lừa đảo, chiếm đoạt tài sản” xảy ra năm 2026 tại Thanh Hóa, Ninh Bình và một số tỉnh, thành phố khác, sau khi Cơ quan Cảnh sát điều tra khởi tố vụ án ngày 9-12. Theo Công an tỉnh Thanh Hóa, hai nghi phạm đã tạo lập, sử dụng các tài khoản Facebook “Bùa yêu cô Vi Hoa”, “Bùa Yêu - Bùa Phép Tài Lộc May Mắn” và tài khoản Zalo “Se duyên phép yêu”, “Tâm linh” mang yếu tố tâm linh để tiếp cận bị hại, đưa thông tin gian dối, dàn dựng bối cảnh làm bùa phép, lễ cúng bái hàn gắn tình duyên, cầu tình duyên hoặc cắt duyên; khi bị hại chuyển tiền làm bùa phép thì chiếm đoạt, bị hại hỏi kết quả thì đưa thêm thông tin gian dối yêu cầu chuyển thêm tiền hoặc cắt đứt liên lạc. Công an tỉnh Thanh Hóa đề nghị bị hại nhanh chóng liên hệ Phòng Cảnh sát hình sự, đại lộ Nguyễn Hoàng, phường Hạc Thành, tỉnh Thanh Hóa; điều tra viên Đỗ Xuân Hùng 0834.550.113, Mai Minh Tâm 0931.368.905',
+    sourceUrl: 'https://tuoitre.vn/print/cong-an-thanh-hoa-tim-bi-hai-cua-cac-tai-khoan-mang-xa-hoi-bua-yeu-co-vi-hoa-se-duyen-phep-yeu-100261229175508849.htm',
+    title: 'Công an Thanh Hóa tìm bị hại của tài khoản Facebook, Zalo “Bùa yêu cô Vi Hoa”, “Se duyên phép yêu”: dàn dựng lễ cúng qua mạng, nhận tiền rồi yêu cầu chuyển thêm hoặc cắt liên lạc',
+    description: 'Ngày 29/12/2026, Tuổi Trẻ Online dẫn thông tin Công an tỉnh Thanh Hóa đang tìm bị hại của vụ án lợi dụng mê tín dị đoan để lừa đảo, chiếm đoạt tài sản xảy ra năm 2026 tại Thanh Hóa, Ninh Bình và một số tỉnh, thành phố khác. Theo cơ quan công an, các tài khoản Facebook “Bùa yêu cô Vi Hoa”, “Bùa Yêu - Bùa Phép Tài Lộc May Mắn” và Zalo “Se duyên phép yêu”, “Tâm linh” được dùng để tiếp cận bị hại, dàn dựng bối cảnh làm bùa phép, lễ cúng bái qua mạng; bị hại chuyển tiền thì bị chiếm đoạt, hỏi kết quả thì bị yêu cầu chuyển thêm hoặc bị cắt đứt liên lạc. Crisis Shield phân tích vì sao nhân vật tâm linh giả trên mạng xã hội dễ tạo lòng tin, và bị hại cần giữ bằng chứng, trình báo ra sao.',
+    excerpt: 'Một tài khoản Facebook, Zalo mang tên tâm linh, vài hình ảnh lễ cúng dàn dựng và lời hứa hàn gắn tình duyên: theo Công an tỉnh Thanh Hóa, đó là vỏ bọc của vụ lừa đảo đang được tìm bị hại trên nhiều tỉnh, thành.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/cong-an-thanh-hoa-tim-bi-hai-tai-khoan-facebook-zalo-bua-yeu-se-duyen-phep-yeu.svg',
+    keywords: ['công an thanh hóa tìm bị hại bùa yêu cô vi hoa', 'tài khoản facebook zalo bùa yêu lừa đảo', 'se duyên phép yêu zalo lừa đảo chiếm đoạt', 'lợi dụng mê tín dị đoan lừa đảo mạng xã hội', 'bị lừa chuyển tiền làm bùa phép trình báo ở đâu'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bảo mật tài khoản', 'Quyền riêng tư', 'Facebook'],
+    intro: [
+      'Ngày 29/12/2026, Tuổi Trẻ Online đăng thông tin Công an tỉnh Thanh Hóa đang tìm bị hại của vụ án “lợi dụng mê tín dị đoan để lừa đảo, chiếm đoạt tài sản” xảy ra năm 2026 tại tỉnh Thanh Hóa, Ninh Bình và một số tỉnh, thành phố khác. Trước đó, ngày 9-12, Cơ quan Cảnh sát điều tra Công an tỉnh Thanh Hóa đã khởi tố vụ án hình sự này.',
+      'Theo Công an tỉnh Thanh Hóa, hai nghi phạm đã tạo lập, sử dụng các tài khoản Facebook “Bùa yêu cô Vi Hoa”, “Bùa Yêu - Bùa Phép Tài Lộc May Mắn” cùng tài khoản Zalo “Se duyên phép yêu”, “Tâm linh” mang yếu tố tâm linh để tiếp cận bị hại. Họ đưa ra thông tin gian dối, dàn dựng bối cảnh làm bùa phép, lễ cúng bái để hàn gắn tình duyên, cầu tình duyên hoặc cắt duyên; khi bị hại tin tưởng chuyển tiền làm bùa phép thì chiếm đoạt. Nếu bị hại tiếp tục liên hệ hỏi kết quả, các nghi phạm đưa thêm thông tin gian dối yêu cầu chuyển thêm tiền, hoặc cắt đứt liên lạc. Bài viết này tách rõ thông tin chính thức trên với phân tích của Crisis Shield về cơ chế tạo lòng tin của nhân vật tâm linh giả trên mạng xã hội.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức ngày 29/12/2026: vụ án đã khởi tố, đang tìm bị hại',
+        bullets: [
+          'Vụ án “lợi dụng mê tín dị đoan để lừa đảo, chiếm đoạt tài sản” xảy ra năm 2026 tại Thanh Hóa, Ninh Bình và một số tỉnh, thành phố khác; Cơ quan Cảnh sát điều tra Công an tỉnh Thanh Hóa khởi tố vụ án ngày 9-12.',
+          'Các tài khoản được xác định gồm Facebook “Bùa yêu cô Vi Hoa”, “Bùa Yêu - Bùa Phép Tài Lộc May Mắn” và Zalo “Se duyên phép yêu”, “Tâm linh”, đều mang yếu tố tâm linh để tiếp cận bị hại.',
+          'Thủ đoạn theo cơ quan công an: đưa thông tin gian dối, dàn dựng bối cảnh làm bùa phép, lễ cúng bái hàn gắn tình duyên, cầu tình duyên hoặc cắt duyên; bị hại chuyển tiền làm bùa phép thì bị chiếm đoạt.',
+          'Khi bị hại hỏi kết quả, các nghi phạm đưa thêm thông tin gian dối yêu cầu chuyển thêm tiền, hoặc cắt đứt liên lạc với bị hại.',
+          'Công an tỉnh Thanh Hóa đề nghị ai là bị hại nhanh chóng liên hệ để được giải quyết; trong thời hạn điều tra, nếu bị hại không đến trình báo, cơ quan điều tra sẽ kết thúc điều tra và xử lý các nghi phạm theo quy định pháp luật.',
+          'Nơi tiếp nhận thông tin: Phòng Cảnh sát hình sự Công an tỉnh Thanh Hóa, đại lộ Nguyễn Hoàng, phường Hạc Thành, tỉnh Thanh Hóa; điều tra viên Đỗ Xuân Hùng, số điện thoại 0834.550.113; Mai Minh Tâm, số điện thoại 0931.368.905.',
+        ],
+        paragraphs: [
+          'Giới hạn của thông tin hiện có: bài báo không nêu số bị hại, tổng số tiền chiếm đoạt hay kết quả điều tra cuối cùng, và hai người liên quan vẫn là nghi phạm trong vụ án đang điều tra. Bài viết vì vậy không suy đoán thêm về con số thiệt hại, mà tập trung vào điều kiểm chứng được: một nhân vật tâm linh dựng bằng tài khoản Facebook, Zalo và bối cảnh lễ cúng dàn dựng đã đủ để nhiều người chuyển tiền, rồi bị yêu cầu chuyển thêm hoặc bị cắt liên lạc.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao nhân vật tâm linh giả dễ được tin?',
+        paragraphs: [
+          'Khác với tài khoản giả mạo thương hiệu sao chép logo, trang bán hàng, nhân vật tâm linh giả bán một thứ khó kiểm chứng hơn: niềm tin vào khả năng can thiệp chuyện tình cảm. Người tìm tới các tài khoản “bùa yêu”, “se duyên” thường đang ở trạng thái tổn thương, muốn hàn gắn hoặc cắt đứt một mối quan hệ, nên lời hứa hẹn càng đúng nỗi đau càng dễ được tin và càng ít bị kiểm chứng như khi mua một món hàng. Tên tài khoản, hình ảnh lễ cúng, lời lẽ tâm linh tạo cảm giác đây là một “thầy” có thật, trong khi thực chất chỉ là một tài khoản mạng xã hội ai cũng lập được.',
+          'Bối cảnh dàn dựng là lớp vỏ thứ hai. Ảnh, video lễ cúng, bùa phép gửi qua tin nhắn khiến bị hại cảm thấy nghi lễ đang diễn ra thật cho riêng mình, từ đó việc chuyển tiền được hiểu là chi phí làm lễ chứ không phải khoản tiền đưa cho người lạ. Khi kết quả không đến, kịch bản trong vụ án này theo cơ quan công an là đưa thêm thông tin gian dối để yêu cầu chuyển thêm — một vòng leo thang quen thuộc: đã bỏ tiền một lần, bị hại càng khó dừng lại vì sợ mất trắng khoản trước, cho tới khi đối tượng cắt đứt liên lạc.',
+          'Rủi ro còn nằm ở thông tin riêng tư bị hại tự kể trong lúc tư vấn: chuyện tình cảm, mâu thuẫn gia đình, hình ảnh cá nhân, ngày tháng năm sinh của mình và người liên quan. Những dữ liệu này, một khi đã gửi cho tài khoản giả, có thể bị giữ lại để gây áp lực, đe dọa công khai hoặc dùng cho kịch bản lừa đảo khác. Đây là lý do Crisis Shield xếp các tài khoản tâm linh giả vào nhóm giả mạo nhân vật nguy hiểm không kém giả mạo thương hiệu: thiệt hại không chỉ là tiền đã chuyển.',
+        ],
+      },
+      {
+        heading: 'Đã chuyển tiền cho tài khoản tâm linh trên Facebook, Zalo thì làm gì?',
+        bullets: [
+          'Dừng chuyển thêm tiền dù đối tượng hứa hẹn kết quả sắp đến hay dọa lễ bị phá, duyên bị cắt; yêu cầu chuyển thêm sau khi đã nhận tiền là dấu hiệu điển hình của kịch bản chiếm đoạt mà Công an tỉnh Thanh Hóa đã nêu.',
+          'Giữ nguyên toàn bộ bằng chứng: chụp màn hình trang cá nhân, đường dẫn tài khoản Facebook, Zalo, lịch sử trò chuyện, hình ảnh lễ cúng được gửi, biên lai và thông tin tài khoản ngân hàng nhận tiền; không xóa đoạn chat, không chặn tài khoản trước khi lưu đủ bằng chứng.',
+          'Nếu thuộc diện bị hại của vụ án trên, liên hệ Phòng Cảnh sát hình sự Công an tỉnh Thanh Hóa theo địa chỉ, số điện thoại điều tra viên đã công bố; ở địa phương khác, trình báo công an nơi gần nhất kèm bằng chứng đã lưu.',
+          'Báo cáo tài khoản giả mạo, lừa đảo trên Facebook, Zalo qua kênh chính thức của nền tảng để hạn chế tài khoản tiếp cận thêm bị hại, đồng thời cảnh báo người thân nếu đã chia sẻ thông tin cá nhân nhạy cảm trong lúc tư vấn.',
+          'Kiểm tra lại bảo mật tài khoản của chính mình: đổi mật khẩu nếu từng gửi giấy tờ, ảnh cá nhân qua tin nhắn, bật xác thực hai lớp, rà soát phiên đăng nhập lạ trên Facebook, Zalo.',
+          'Với bất kỳ dịch vụ tâm linh, tử vi, phong thủy nào trên mạng xã hội: không chuyển tiền đặt cọc lớn cho tài khoản không rõ danh tính, không gửi ảnh giấy tờ tùy thân, và nhớ rằng hình ảnh lễ cúng gửi qua tin nhắn không chứng minh được điều gì về người nhận tiền.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên thông tin Công an tỉnh Thanh Hóa do Tuổi Trẻ Online đăng ngày 29/12/2026. Phần tên tài khoản, thủ đoạn dàn dựng, việc tìm bị hại và địa chỉ tiếp nhận là thông tin chính thức được bài báo nêu; phần giải thích cơ chế tạo lòng tin, rủi ro thông tin riêng tư và checklist xử lý là phân tích, khuyến nghị của Crisis Shield. Bài viết không kết luận về trách nhiệm hình sự của bất kỳ cá nhân nào và không thay thế thông báo của cơ quan điều tra.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản, Fanpage giả mạo nhân vật, thương hiệu, nội dung lừa đảo và thông tin cá nhân bị đăng tải trái phép trên mạng xã hội, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, và không hứa thu hồi được tiền đã chuyển cho đối tượng lừa đảo — việc đó thuộc về cơ quan điều tra và ngân hàng.',
+        ],
+      },
+    ],
+    related: ['fanpage-thay-tu-vi-phong-thuy-ai-gia-mao-giai-han-so-may-man-dai-phuoc', 'go-tai-khoan-dung-anh-dai-dien-gia-mao-vay-tien-lua-ban-be', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản giả mạo nhân vật, lừa đảo, thông tin cá nhân bị lộ trên Facebook' },
+  },
+
+  {
+    slug: "facebook-mo-lai-sau-180-ngay-bi-dinh-chi-lai-vi-sao",
+    kind: "huong-dan",
+    publishedAt: "2026-12-30T10:00:00+07:00",
+    title: "Facebook vừa mở lại sau 180 ngày đã bị đình chỉ tiếp: nguyên nhân và cách tránh vòng lặp",
+    description: "Kháng nghị 180 ngày thành công, đăng nhập lại được vài ngày thì Facebook đình chỉ tiếp, thậm chí nặng hơn. Nguyên nhân thường gặp: nguyên nhân gốc chưa dọn, đăng nhập thiết bị lạ, hoạt động dồn dập, nội dung cũ bị xét lại. Cách kiểm tra và kháng nghị lần hai cho đúng.",
+    excerpt: "Mở lại được sau 180 ngày chưa phải hết rủi ro: không ít tài khoản bị đình chỉ tiếp chỉ sau vài ngày, lần sau khó kháng nghị hơn lần trước. Vòng lặp này thường không phải ngẫu nhiên; nó đến từ nguyên nhân gốc chưa được xử lý hoặc cách dùng tài khoản ngay sau khi mở lại.",
+    category: "Khôi phục Facebook",
+    readTime: "6 phút",
+    image: "/article-images/facebook-mo-lai-sau-180-ngay-bi-dinh-chi-lai-vi-sao.svg",
+    keywords: ["facebook mở lại sau 180 ngày bị đình chỉ lại", "kháng nghị thành công rồi bị khóa tiếp", "facebook bị đình chỉ lần hai sau khi mở", "tài khoản mở lại vài ngày bị khóa lại", "tránh bị đình chỉ lại sau 180 ngày"],
+    tags: ["Đình chỉ 180 ngày", "Khôi phục Facebook", "Kháng nghị", "Facebook"],
+    intro: [
+      "Sau nhiều tuần chờ đợi, kháng nghị thành công, tài khoản đăng nhập lại bình thường. Nhưng chỉ vài ngày sau, thông báo đình chỉ xuất hiện trở lại, đôi khi kèm thời hạn mới, đôi khi không còn nút kháng nghị rõ ràng như lần đầu. Cảm giác lúc này là hoang mang: đã chứng minh danh tính rồi, sao vẫn bị khóa tiếp?",
+      "Đình chỉ lại sau khi mở thường có nguyên nhân cụ thể: hồ sơ vi phạm cũ chưa được dọn, nội dung cũ bị hệ thống xét lại, đăng nhập từ thiết bị, mạng lạ, hoặc hoạt động dồn dập ngay sau khi mở khiến hệ thống gắn cờ bất thường. Bài này giúp bạn nhận diện đúng nhóm nguyên nhân của mình, kháng nghị lần hai khác gì lần đầu và cách dùng tài khoản trong những tuần đầu để không rơi vào vòng lặp."
+    ],
+    sections: [
+      {
+        heading: "Vì sao mở lại rồi vẫn bị đình chỉ tiếp?",
+        bullets: [
+          "Nguyên nhân gốc chưa dọn: kháng nghị 180 ngày chủ yếu chứng minh bạn là chủ tài khoản thật. Nếu tài khoản từng đăng nội dung vi phạm, tham gia nhóm, trang vi phạm, chạy quảng cáo sai chính sách hoặc bị người khác dùng vào việc xấu, các dấu vết đó vẫn còn và có thể bị xét lại bất cứ lúc nào.",
+          "Hoạt động bất thường ngay sau khi mở: đăng nhập nhiều thiết bị, đổi mật khẩu, email, số điện thoại liên tục, kết bạn, nhắn tin, đăng bài hàng loạt để \"bù\" thời gian bị khóa. Với hệ thống tự động, đây là mẫu hành vi giống tài khoản bị chiếm quyền hoặc tài khoản ảo.",
+          "Liên đới tài sản và tài khoản khác: Fanpage, tài khoản quảng cáo, Business Manager từng vi phạm; tài khoản phụ bạn tạo trong thời gian đình chỉ; thiết bị, mạng từng dùng cho tài khoản vi phạm. Đình chỉ lại đôi khi đến từ liên đới chứ không phải hành vi mới của chính tài khoản."
+        ]
+      },
+      {
+        heading: "Bước 1: đọc đúng thông báo lần hai, đừng kháng nghị theo mẫu lần đầu",
+        bullets: [
+          "Chụp màn hình toàn bộ thông báo đình chỉ lần hai: lý do hiển thị, thời hạn, nút kháng nghị còn hay không, yêu cầu giấy tờ, video selfie hay chỉ thông báo quyết định. Lý do lần hai có thể khác hẳn lần đầu, ví dụ từ nghi ngờ danh tính chuyển sang vi phạm tiêu chuẩn cộng đồng.",
+          "Đối chiếu với lịch sử tài khoản: nội dung nào từng bị gắn vi phạm, Fanpage, nhóm nào bạn quản trị, quảng cáo nào từng bị từ chối, có ai khác từng đăng nhập tài khoản không. Ghi lại dòng thời gian từ lúc mở lại tới lúc bị đình chỉ tiếp: bạn đã làm gì, trên thiết bị nào.",
+          "Không tạo thêm tài khoản mới, không mượn tài khoản người khác để \"dùng tạm\" trong lúc chờ. Tài khoản tạo trong thời gian đình chỉ là một trong những nguyên nhân liên đới khiến hồ sơ lần hai nặng hơn và khó giải thích."
+        ]
+      },
+      {
+        heading: "Bước 2: kháng nghị lần hai — bổ sung phần lần đầu chưa có",
+        bullets: [
+          "Nếu hệ thống còn nút kháng nghị, hồ sơ lần hai cần trả lời đúng lý do lần hai: vi phạm nội dung thì nêu nội dung đã gỡ, đã rà soát; nghi ngờ danh tính thì giấy tờ phải khớp tuyệt đối tên, ngày sinh trên tài khoản; hoạt động bất thường thì trình bày ngắn gọn đó là chính bạn sử dụng sau thời gian đình chỉ.",
+          "Chuẩn bị giấy tờ, ảnh chụp rõ nét, đủ góc, không cắt, không chói sáng; video selfie quay đúng hướng dẫn, đủ sáng, không đeo kính, mũ che mặt. Hồ sơ mờ, thiếu góc là lý do bị từ chối rất phổ biến và mỗi lần từ chối làm lần sau khó hơn.",
+          "Chỉ gửi một hồ sơ đầy đủ qua kênh chính thức, không gửi trùng lặp nhiều lần trong ngày, không nhờ nhiều người cùng gửi thay. Gửi dồn dập không tăng cơ hội, ngược lại có thể khiến hồ sơ bị gắn cờ spam."
+        ]
+      },
+      {
+        heading: "Bước 3: những tuần đầu sau khi mở lại — dùng tài khoản thế nào cho an toàn?",
+        bullets: [
+          "Đăng nhập ổn định trên thiết bị, mạng quen thuộc; bật xác thực hai yếu tố, kiểm tra email, số điện thoại khôi phục là của bạn, rà soát phiên đăng nhập lạ và đăng xuất hết. Đổi mật khẩu một lần cho chắc, không đổi liên tục nhiều lần.",
+          "Rà soát và dọn nội dung cũ rủi ro: bài đăng, video, bình luận từng bị cảnh báo; rời nhóm, trang vi phạm; thu hồi quyền quản trị của người lạ trên Fanpage, Business Manager. Việc dọn dẹp này nên làm ngay tuần đầu, trước khi đăng nội dung mới.",
+          "Tăng hoạt động từ từ: đăng bài, nhắn tin, kết bạn ở nhịp bình thường như trước khi bị khóa. Tránh gửi tin nhắn hàng loạt, gắn thẻ hàng loạt, chạy quảng cáo ngân sách lớn ngay ngày đầu. Tài khoản vừa qua vòng xét duyệt cần một giai đoạn hoạt động sạch, ổn định để hệ thống hạ mức theo dõi."
+        ]
+      },
+      {
+        heading: "Giới hạn thật và khi nào cần đánh giá lại hồ sơ",
+        paragraphs: [
+          "Không ai ngoài Meta quyết định mở lại tài khoản, và đình chỉ lần hai thường khó hơn lần đầu, nhất là khi lý do chuyển sang vi phạm nội dung hoặc không còn nút kháng nghị. Điều kiểm soát được là hồ sơ đúng lý do, giấy tờ khớp, nguyên nhân gốc đã dọn và không tạo thêm liên đới mới.",
+          "Cần đánh giá lại ngay khi: thông báo lần hai không có nút kháng nghị, kháng nghị bị từ chối, tài khoản bị đình chỉ lại nhiều lần trong thời gian ngắn, hoặc Fanpage, tài khoản quảng cáo, tiền kiếm tiền bị ảnh hưởng theo. Crisis Shield kiểm tra tình trạng và tư vấn hướng đi trước; giá khôi phục báo riêng qua tin nhắn sau khi xem hồ sơ. Không bao giờ cung cấp mật khẩu, mã xác thực cho bất kỳ ai, kể cả người tự xưng hỗ trợ khôi phục."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Bị đình chỉ lại có phải vì kháng nghị lần đầu dùng giấy tờ không khớp không? Có thể là một phần nếu tên, ngày sinh trên tài khoản vẫn lệch giấy tờ. Sau khi mở lại, nên rà soát thông tin cá nhân trên tài khoản cho khớp giấy tờ thật để lần xét duyệt sau không vướng lại điểm cũ.",
+          "Mở lại rồi tạo tài khoản phụ dự phòng có sao không? Rủi ro. Tài khoản phụ tạo cùng thiết bị, cùng thông tin có thể bị coi là né tránh hoặc tài khoản ảo, và khi một tài khoản bị xét, tài khoản còn lại dễ liên đới. Một tài khoản chính sạch, bảo mật tốt an toàn hơn nhiều tài khoản phụ.",
+          "Bao lâu sau khi mở lại thì dùng bình thường được? Không có mốc chung. Nguyên tắc an toàn là vài tuần đầu hoạt động ở nhịp bình thường, dọn nội dung cũ, tránh hành vi dồn dập; khi trạng thái tài khoản sạch và không còn cảnh báo, tăng dần hoạt động như trước.",
+          "Kháng nghị lần hai bị từ chối thì còn đường nào? Kiểm tra lý do từ chối, sửa đúng điểm đó trước khi gửi lại nếu hệ thống cho phép. Gửi lại nguyên hồ sơ cũ thường nhận cùng kết quả. Trường hợp không còn kênh kháng nghị cần đánh giá riêng từng hồ sơ trước khi quyết định hướng đi tiếp theo."
+        ]
+      }
+    ],
+    related: ["facebook-dinh-chi-180-ngay-duoc-mo-lai-lam-gi-ngay", "facebook-mo-lai-sau-180-ngay-fanpage-quang-cao-van-bi-han-che", "khang-nghi-facebook-bi-tu-choi-con-duong-nao", "khoi-phuc-tai-khoan-facebook-bi-khoa"],
+    serviceLink: {
+      href: "/services/facebook-dinh-chi-180-ngay",
+      label: "Xem dịch vụ hỗ trợ kháng nghị Facebook đình chỉ 180 ngày"
+    }
+  },
+
+  {
+    slug: "go-tai-khoan-tiktok-gia-mao-ca-nhan-ban-hang-lua-khach",
+    kind: "huong-dan",
+    publishedAt: "2026-12-30T09:56:00+07:00",
+    title: "Tài khoản TikTok giả mạo cá nhân bán hàng, lấy ảnh và video của bạn lừa khách: gỡ thế nào?",
+    description: "Kẻ gian lấy ảnh, video, tên và giọng nói của bạn lập TikTok giả, livestream bán hàng, nhận cọc rồi biến mất, khách quay lại tố bạn. Cách giữ bằng chứng mạo danh, báo cáo TikTok đúng chuyên mục, cảnh báo khách và xử lý bản sao khi tài khoản giả lập lại liên tục.",
+    excerpt: "Khách nhắn tin tố bạn nhận cọc không giao hàng, trong khi bạn chưa từng bán trên TikTok. Một tài khoản lấy nguyên ảnh, video cũ của bạn, đổi tên gần giống, livestream bán hàng giá rẻ và thu tiền cọc. Xử lý mạo danh cá nhân cần bằng chứng bạn là người thật và tài khoản kia đang dùng danh tính của bạn để lừa đảo.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-tai-khoan-tiktok-gia-mao-ca-nhan-ban-hang-lua-khach.svg",
+    keywords: ["tài khoản tiktok giả mạo cá nhân bán hàng", "gỡ tiktok giả mạo lấy ảnh video của mình", "báo cáo mạo danh tiktok bán hàng lừa cọc", "người khác dùng ảnh của tôi bán hàng tiktok", "tiktok giả mạo livestream nhận cọc"],
+    tags: ["Gỡ bài viết", "Giả mạo", "TikTok", "Mạo danh"],
+    intro: [
+      "Bạn nhận được tin nhắn giận dữ từ người lạ: đã chuyển cọc mua hàng qua livestream TikTok của \"bạn\", hàng không tới, số điện thoại liên hệ không được. Kiểm tra lại, đó là tài khoản TikTok lấy nguyên ảnh đại diện, video cũ, tên gần giống tên bạn, thậm chí cắt ghép giọng nói trong video để bán hàng, nhận cọc qua tài khoản ngân hàng của người khác.",
+      "Mạo danh cá nhân để bán hàng nguy hiểm ở hai phía: khách mất tiền, còn bạn mất uy tín và có thể bị tố ngược. Bài này hướng dẫn cách giữ bằng chứng trước khi tài khoản giả xóa dấu vết, báo cáo TikTok theo đúng chuyên mục mạo danh, cảnh báo khách trên kênh chính thức và xử lý khi tài khoản giả bị gỡ rồi lập lại bằng tên khác."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: giữ bằng chứng mạo danh trước khi tài khoản giả biến mất",
+        bullets: [
+          "Chụp màn hình, quay màn hình tài khoản giả: tên hiển thị, tên người dùng, ảnh đại diện, số người theo dõi, các video lấy từ bạn, buổi livestream bán hàng, thông tin nhận cọc, số điện thoại, tài khoản ngân hàng hiển thị trong video hoặc bình luận. Ghi lại đường dẫn từng video, thời gian đăng.",
+          "Lưu bằng chứng bạn là chủ danh tính thật: tài khoản chính thức của bạn trên các nền tảng, video gốc đăng trước tài khoản giả, giấy tờ tùy thân khi nền tảng yêu cầu qua biểu mẫu chính thức. Điểm mấu chốt là chứng minh nội dung gốc thuộc về bạn và đăng trước.",
+          "Lưu cả tin nhắn của khách bị lừa gửi cho bạn: biên lai chuyển cọc, đoạn chat với tài khoản giả nếu khách chia sẻ. Đây là bằng chứng tài khoản giả không chỉ sao chép hình ảnh mà còn gây thiệt hại tiền thật, giúp hồ sơ được xét ở mức nghiêm trọng hơn."
+        ]
+      },
+      {
+        heading: "Bước 2: báo cáo TikTok đúng chuyên mục mạo danh",
+        bullets: [
+          "Báo cáo trực tiếp tại hồ sơ tài khoản giả và từng video bán hàng, chọn lý do mạo danh, giả mạo danh tính nếu hệ thống hiển thị. Nêu ngắn gọn: tài khoản này dùng ảnh, video của tôi, tên gần giống tôi, đang bán hàng, nhận cọc, tôi không liên quan.",
+          "Nếu báo cáo trong ứng dụng bị từ chối hoặc tài khoản giả vẫn hoạt động, gửi thêm yêu cầu qua biểu mẫu hỗ trợ, báo cáo vi phạm của TikTok trên web, đính kèm bằng chứng tài khoản chính thức, video gốc và thiệt hại của khách. Một hồ sơ tổng hợp đầy đủ thường hiệu quả hơn báo cáo từng video rời rạc.",
+          "Giới hạn thật: TikTok xét theo chính sách của họ; tài khoản chỉ giống tên nhưng không dùng ảnh, video của bạn, không gây nhầm lẫn rõ ràng thì khó gỡ hơn. Tài khoản lấy nguyên hình ảnh, video, bán hàng, nhận cọc là nhóm có căn cứ mạnh nhất. Không ai cam kết thời gian gỡ cố định, và gỡ một tài khoản không tự động chặn kẻ gian lập tài khoản mới."
+        ]
+      },
+      {
+        heading: "Bước 3: cảnh báo khách trên kênh chính thức, cắt đường lừa đảo",
+        bullets: [
+          "Đăng bài, video cảnh báo trên tài khoản thật của bạn ở mọi nền tảng bạn đang hoạt động: nêu rõ bạn chỉ bán hàng qua kênh nào, số điện thoại, tài khoản ngân hàng chính thức nào, mọi tài khoản TikTok dùng ảnh của bạn nhận cọc đều là giả mạo. Ghim bài cảnh báo ở vị trí dễ thấy.",
+          "Nhờ khách bị lừa giữ biên lai và trình báo ngân hàng, cơ quan công an nơi họ cư trú; thiệt hại tiền thật là vụ việc lừa đảo, không chỉ là vi phạm chính sách nền tảng. Bạn cung cấp thêm bằng chứng mạo danh nếu cơ quan chức năng yêu cầu.",
+          "Rà soát dấu vết số của chính bạn: ảnh, video công khai có thể bị lấy lại; cân nhắc chèn tên kênh, dấu bản quyền lên video gốc từ nay, hạn chế đăng ảnh giấy tờ, thông tin cá nhân. Không đăng số căn cước, địa chỉ nhà lên mạng xã hội vì bất kỳ lý do nào."
+        ]
+      },
+      {
+        heading: "Bước 4: tài khoản giả lập lại liên tục thì xử lý theo vòng",
+        bullets: [
+          "Kẻ gian thường chuẩn bị sẵn nhiều tài khoản, bị gỡ một cái lại dùng cái khác, đổi vài ký tự trong tên. Chuẩn bị sẵn bộ hồ sơ mẫu: bằng chứng danh tính, video gốc, mẫu nội dung báo cáo, ảnh chụp tài khoản giả trước. Mỗi tài khoản mới chỉ cần bổ sung đường dẫn và ảnh chụp mới.",
+          "Đặt lịch rà soát định kỳ: tìm tên bạn, tên gần giống, ảnh của bạn trên TikTok và các nền tảng khác, nhất là sau mỗi đợt cảnh báo. Phát hiện sớm khi tài khoản giả chưa kịp livestream bán hàng giúp thiệt hại dừng ở mức thấp.",
+          "Nếu mạo danh kèm đe dọa, tống tiền, đăng thông tin cá nhân của bạn, hoặc số tiền khách bị lừa lớn, trình báo cơ quan công an kèm toàn bộ hồ sơ. Báo cáo nền tảng gỡ tài khoản, còn xử lý hành vi lừa đảo thuộc về cơ quan chức năng."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi chỉ một tài khoản giả và TikTok phản hồi tốt. Nên nhờ hỗ trợ khi tài khoản giả lập lại nhiều lần, lan sang Facebook, Zalo, YouTube, kèm quảng cáo chạy tiền, hoặc báo cáo tự làm bị từ chối dù bằng chứng rõ.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của nền tảng, không thuê người tấn công ngược tài khoản giả."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Tôi không dùng TikTok, báo cáo mạo danh được không? Được. Bạn không cần có tài khoản TikTok chính thức mới báo cáo được tài khoản dùng ảnh, video, danh tính của mình; bằng chứng danh tính và nội dung gốc trên nền tảng khác vẫn có giá trị.",
+          "Tài khoản giả chỉ lấy video của tôi đăng lại, chưa bán hàng, có gỡ được không? Có căn cứ báo cáo mạo danh và vi phạm bản quyền nội dung gốc. Mức ưu tiên xét duyệt thường thấp hơn trường hợp đang bán hàng, nhận cọc gây thiệt hại tiền thật, nên hồ sơ nên nêu rõ nguy cơ lừa đảo nếu có dấu hiệu.",
+          "Khách bị lừa quay lại đòi tôi bồi thường thì sao? Giải thích rõ đó là tài khoản giả, cung cấp bài cảnh báo, hướng dẫn khách trình báo ngân hàng và công an kèm biên lai. Giữ thái độ hỗ trợ, không tranh cãi, vì khách cũng là nạn nhân và lời chứng của họ giúp hồ sơ mạo danh mạnh hơn.",
+          "Có nên nhắn tin trực tiếp đe dọa tài khoản giả gỡ xuống không? Không nên. Kẻ gian thường xóa dấu vết, đổi tên, chặn bạn ngay khi bị phát hiện, khiến bằng chứng mất trước khi bạn kịp lưu. Giữ bằng chứng và báo cáo nền tảng trước, mọi liên lạc sau đó đều không cần thiết."
+        ]
+      }
+    ],
+    related: ["tai-khoan-gia-mao-thuong-hieu-facebook-tiktok", "bao-ve-thuong-hieu-tiktok", "go-video-tiktok-youtube-dang-hinh-anh-khong-xin-phep", "bi-boc-phot-xuyen-tac-giu-bang-chung"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ tài khoản giả mạo, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: "go-bai-to-shop-sau-khi-da-hoan-tien-khach-van-dang-boc-phot",
+    kind: "huong-dan",
+    publishedAt: "2026-12-30T09:52:00+07:00",
+    title: "Đã hoàn tiền cho khách nhưng bài tố shop vẫn không gỡ: xử lý thế nào?",
+    description: "Shop đã hoàn tiền, đổi hàng, xin lỗi nhưng bài bóc phốt vẫn treo trên Facebook, TikTok, nhóm mua bán và khách còn đòi thêm tiền mới gỡ. Cách giữ bằng chứng đã khắc phục, thương lượng đúng mực, báo cáo nền tảng và giới hạn thật khi bài tố vẫn còn sự thật một phần.",
+    excerpt: "Hoàn tiền xong tưởng vụ việc khép lại, nhưng bài tố vẫn nằm trên nhóm mua bán, được chia sẻ tiếp, thậm chí khách nhắn: muốn gỡ thì chuyển thêm. Lúc này shop cần phân biệt rõ: phần nào là trải nghiệm thật khách có quyền kể, phần nào đã sai lệch sau khi hoàn tiền, và phần nào đã thành đe dọa, tống tiền.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-bai-to-shop-sau-khi-da-hoan-tien-khach-van-dang-boc-phot.svg",
+    keywords: ["đã hoàn tiền khách vẫn đăng bài tố shop", "gỡ bài bóc phốt shop sau khi hoàn tiền", "khách đòi tiền mới gỡ bài tố", "bài tố shop sai sự thật sau hoàn tiền", "xử lý bài phốt shop đã giải quyết xong"],
+    tags: ["Gỡ bài viết", "Bóc phốt", "Shop bán hàng", "Facebook"],
+    intro: [
+      "Một đơn hàng lỗi, giao chậm hoặc không đúng mô tả. Shop đã liên hệ, xin lỗi, hoàn tiền đầy đủ hoặc đổi hàng mới, khách xác nhận đã nhận. Nhưng bài tố trên nhóm mua bán, trang cá nhân, TikTok vẫn còn nguyên, tiêu đề vẫn là \"shop lừa đảo\", bình luận vẫn tiếp tục, và khi shop đề nghị gỡ bài, khách trả lời: \"Hoàn tiền là việc của shop, bài tôi để cảnh báo người khác\" — hoặc tệ hơn: \"Chuyển thêm thì tôi gỡ\".",
+      "Đây là tình huống nhiều shop gặp nhưng xử lý sai cách: hoặc tranh cãi công khai khiến bài càng lan, hoặc chuyển tiền theo yêu cầu rồi bị đòi tiếp. Bài này hướng dẫn thứ tự đúng: giữ bằng chứng đã khắc phục, rà soát nội dung bài tố còn đúng tới đâu sau khi hoàn tiền, thương lượng bằng văn bản, báo cáo nền tảng theo đúng căn cứ và nhận diện ranh giới tống tiền để trình báo khi cần."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: giữ trọn hồ sơ đã khắc phục trước khi nói chuyện gỡ bài",
+        bullets: [
+          "Lưu toàn bộ chuỗi xử lý: đơn hàng, nội dung khiếu nại ban đầu, tin nhắn shop nhận lỗi, biên lai hoàn tiền hoặc vận đơn đổi hàng, tin nhắn khách xác nhận đã nhận tiền, đã nhận hàng. Chụp màn hình kèm thời gian, giữ cả đường dẫn bài tố, số lượt chia sẻ, bình luận tại thời điểm kiểm tra.",
+          "Ghi lại nguyên văn yêu cầu phát sinh sau hoàn tiền nếu có: đòi thêm tiền, đòi tặng hàng, đe dọa đăng tiếp lên nhiều nhóm, đe dọa đánh giá 1 sao hàng loạt. Đây là bằng chứng phân biệt khiếu nại chính đáng với hành vi ép buộc; đừng xóa tin nhắn dù nội dung khó chịu.",
+          "Đừng sửa, xóa tin nhắn cũ, đừng nhắn thêm những câu nóng giận. Mọi trao đổi từ lúc này nên ngắn, lịch sự, bằng văn bản, vì toàn bộ hồ sơ có thể trở thành căn cứ báo cáo nền tảng hoặc làm việc với cơ quan chức năng."
+        ]
+      },
+      {
+        heading: "Bước 2: rà soát bài tố — phần nào còn đúng, phần nào đã sai lệch?",
+        bullets: [
+          "Khách có quyền kể trải nghiệm thật: hàng lỗi, giao chậm, thái độ nhân viên chưa tốt. Phần này, kể cả đã hoàn tiền, nền tảng thường không gỡ chỉ vì shop đã khắc phục. Cố báo cáo gỡ toàn bộ bài có phần sự thật thường bị từ chối và làm yếu các căn cứ còn lại.",
+          "Phần có căn cứ xử lý là nội dung sai lệch hoặc đã lỗi thời gây hiểu lầm nghiêm trọng: khẳng định \"shop không hoàn tiền, chiếm tiền\" trong khi đã hoàn đủ; bịa thêm tình tiết không có trong đơn hàng; đăng số điện thoại, địa chỉ nhà, ảnh cá nhân của nhân viên; kêu gọi tấn công, đe dọa; hoặc bài đăng kèm điều kiện trả thêm tiền mới gỡ.",
+          "Tách bài tố thành từng câu, từng đoạn và đối chiếu với hồ sơ đơn hàng. Hồ sơ báo cáo mạnh là hồ sơ chỉ rõ: câu này sai ở đâu, bằng chứng ngược lại là gì, phần nào shop thừa nhận và đã khắc phục. Sự trung thực này thuyết phục nền tảng hơn nhiều so với khẳng định chung chung \"bài này bôi nhọ shop\"."
+        ]
+      },
+      {
+        heading: "Bước 3: thương lượng gỡ, sửa bài bằng văn bản, không chuyển tiền theo điều kiện",
+        bullets: [
+          "Nhắn khách một tin nhắn duy nhất, rõ ràng: shop đã hoàn tiền ngày nào, số tiền bao nhiêu, mong khách cập nhật hoặc gỡ bài vì nội dung hiện tại không còn phản ánh đúng kết quả xử lý, shop sẵn sàng hỗ trợ thêm nếu còn vướng mắc thật về sản phẩm. Đề nghị cụ thể: sửa tiêu đề, thêm dòng cập nhật đã hoàn tiền, hoặc gỡ bài.",
+          "Nếu khách đòi thêm tiền ngoài khoản đã hoàn để gỡ bài, không chuyển. Trả lời lịch sự rằng shop đã khắc phục đầy đủ theo đơn hàng, không thể chi thêm ngoài chính sách, và giữ nguyên tin nhắn đòi tiền. Chuyển tiền một lần theo điều kiện gỡ bài thường dẫn tới yêu cầu thứ hai, hoặc bài được đăng lại bằng tài khoản khác.",
+          "Song song, đăng phản hồi công khai ngắn ngay dưới bài tố hoặc trên Fanpage: thừa nhận sự cố, nêu đã hoàn tiền, đổi hàng ngày nào, mời khách liên hệ nếu còn chưa hài lòng. Phản hồi này không nhằm thắng tranh luận với người đăng, mà để khách khác đọc được bức tranh đầy đủ. Không công kích cá nhân, không đăng ngược thông tin của khách."
+        ]
+      },
+      {
+        heading: "Bước 4: báo cáo nền tảng theo đúng căn cứ, kèm bằng chứng đã hoàn tiền",
+        bullets: [
+          "Báo cáo từng nội dung vi phạm cụ thể: thông tin sai sự thật kèm biên lai hoàn tiền, thông tin cá nhân bị đăng công khai, đe dọa, quấy rối, hoặc hành vi tống tiền nếu có tin nhắn đòi tiền. Chọn đúng chuyên mục báo cáo của Facebook, TikTok thay vì báo cáo chung chung.",
+          "Đính kèm hoặc nêu rõ mốc thời gian: bài đăng ngày nào, hoàn tiền ngày nào, nội dung nào trong bài không còn đúng sau mốc đó. Nền tảng xét trên bằng chứng; một hồ sơ có trình tự rõ ràng luôn mạnh hơn nhiều báo cáo rời rạc cùng một lý do.",
+          "Giới hạn thật: nếu bài tố chủ yếu là trải nghiệm thật, không sai lệch, không lộ thông tin cá nhân, khả năng gỡ thấp kể cả đã hoàn tiền. Kết quả thực tế khi đó là bài được cập nhật, giảm lan truyền nhờ phản hồi công khai tốt và đánh giá thật từ khách khác. Dịch vụ nào hứa gỡ mọi bài tố bất kể nội dung đều đáng ngờ."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi bài tố ít, khách còn thiện chí. Nên nhờ hỗ trợ khi bài lan nhiều nhóm, nhiều nền tảng, kèm đòi tiền, đe dọa, đăng thông tin cá nhân nhân viên, hoặc báo cáo tự làm bị từ chối dù có bằng chứng sai lệch rõ.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức, không báo cáo spam, không nhận gỡ bài phản ánh đúng sự thật."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Đã hoàn tiền rồi, khách có nghĩa vụ gỡ bài không? Không có quy định chung buộc khách gỡ bài kể trải nghiệm thật. Nhưng nội dung khẳng định sai sự thật, như nói chưa được hoàn tiền khi đã hoàn đủ, là căn cứ báo cáo và yêu cầu đính chính. Thỏa thuận hoàn tiền kèm cam kết gỡ bài bằng văn bản từ đầu sẽ giúp shop nhiều hơn về sau.",
+          "Khách đòi thêm tiền mới gỡ, có phải tống tiền không? Đòi tiền ngoài quyền lợi chính đáng kèm đe dọa giữ, đăng thêm bài gây hại có dấu hiệu ép buộc, tống tiền tùy mức độ. Giữ toàn bộ tin nhắn, không chuyển tiền, cân nhắc trình báo cơ quan công an khi số tiền lớn hoặc đe dọa leo thang.",
+          "Có nên nhờ người quen vào bình luận bênh shop, báo cáo bài hàng loạt không? Không. Bình luận dàn dựng và báo cáo spam dễ bị nền tảng nhận diện, làm giảm uy tín hồ sơ thật và khiến bài tố trông đáng tin hơn trong mắt người đọc.",
+          "Bài tố đã gỡ nhưng ảnh chụp màn hình bị đăng lại nơi khác thì sao? Xử lý từng bản đăng lại bằng chính hồ sơ đã chuẩn bị: bằng chứng hoàn tiền, quyết định gỡ trước nếu có. Chuẩn bị sẵn một bộ hồ sơ mẫu giúp xử lý bản sao nhanh hơn nhiều so với soạn lại từ đầu."
+        ]
+      }
+    ],
+    related: ["go-bai-boc-phot-sai-su-that-facebook", "bao-cao-noi-dung-sai-su-that-tren-facebook", "lap-vi-bang-noi-dung-boc-phot-facebook", "go-review-xau-danh-gia-ao"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết bóc phốt, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
     slug: 'de-lai-so-dien-thoai-dia-chi-duoi-livestream-ban-hang-lo-thong-tin-ca-nhan-bac-ninh',
     kind: 'tin-tuc',
     publishedAt: '2026-12-30T05:00:00+07:00',
