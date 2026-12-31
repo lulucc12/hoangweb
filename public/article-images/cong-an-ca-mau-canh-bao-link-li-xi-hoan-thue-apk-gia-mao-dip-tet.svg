@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2a0a0a"/>
+  <circle cx="1150" cy="-40" r="300" fill="#450a0a"/>
+  <circle cx="-60" cy="660" r="280" fill="#3b0d0d"/>
+  <g stroke="#fbbf24" stroke-width="3" opacity="0.55">
+    <path d="M70 60 q30 40 0 80 q-30 40 0 80" fill="none"/>
+    <path d="M130 40 q30 40 0 80 q-30 40 0 80" fill="none"/>
+  </g>
+  <g>
+    <rect x="800" y="70" width="300" height="480" rx="46" fill="#fff7ed"/>
+    <rect x="832" y="122" width="236" height="330" rx="22" fill="#450a0a"/>
+    <rect x="892" y="158" width="116" height="150" rx="12" fill="#dc2626"/>
+    <rect x="892" y="158" width="116" height="34" rx="12" fill="#b91c1c"/>
+    <circle cx="950" cy="242" r="27" fill="#fbbf24"/>
+    <text x="950" y="255" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#7f1d1d">₫</text>
+    <rect x="868" y="332" width="164" height="20" rx="10" fill="#fecaca"/>
+    <rect x="892" y="366" width="116" height="16" rx="8" fill="#fca5a5"/>
+    <rect x="872" y="472" width="156" height="40" rx="20" fill="#dc2626"/>
+    <text x="950" y="499" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#ffffff">NHẬN LÌ XÌ?</text>
+    <line x1="795" y1="555" x2="1105" y2="75" stroke="#f59e0b" stroke-width="14" stroke-linecap="round" stroke-dasharray="28 18"/>
+    <circle cx="1082" cy="492" r="52" fill="#fbbf24"/>
+    <path d="M1058 492 l17 17 34 -36" stroke="#450a0a" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="70" y="110" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#fbbf24">CÔNG AN CÀ MAU · 31/12/2026</text>
+  <text x="70" y="188" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#fff7ed">Link lì xì, hoàn thuế,</text>
+  <text x="70" y="256" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#fff7ed">file APK dịp Tết</text>
+  <text x="70" y="330" font-family="Arial, sans-serif" font-size="31" fill="#fecaca">Không bấm link lạ qua Zalo, Facebook</text>
+  <text x="70" y="376" font-family="Arial, sans-serif" font-size="31" fill="#fecaca">Không đọc OTP, không chuyển “tài khoản an toàn”</text>
+  <rect x="70" y="424" width="640" height="64" rx="32" fill="#fbbf24"/>
+  <text x="390" y="466" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#450a0a">Dừng lại, gọi số chính thức để xác minh</text>
+  <text x="70" y="562" font-family="Arial, sans-serif" font-size="24" fill="#fbbf24">crisisshield.biz.vn</text>
+</svg>

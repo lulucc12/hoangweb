@@ -35,6 +35,383 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'cong-an-quang-ninh-canh-bao-goi-ai-livestream-ban-hang-lua-dao-nhom-kin',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-31T15:50:00+07:00',
+    sourceLabel: 'Báo Người Đưa Tin, bài “Cảnh giác thủ đoạn lừa đảo mời chào sử dụng AI để kinh doanh qua mạng” đăng ngày 31/12/2026 lúc 04:00 giờ Việt Nam, dẫn Cổng thông tin điện tử Công an TP Quảng Ninh và khuyến cáo của Phòng Cảnh sát hình sự Công an TP Quảng Ninh',
+    sourceUrl: 'https://www.nguoiduatin.vn/canh-giac-thu-doan-lua-dao-moi-chao-su-dung-ai-de-kinh-doanh-qua-mang-204261230145517964.htm',
+    title: 'Công an Quảng Ninh cảnh báo “gói AI” livestream bán hàng trên Facebook, TikTok: vì sao rút được tiền nhỏ ban đầu vẫn là dấu hiệu lừa đảo?',
+    description: 'Ngày 31/12/2026, Báo Người Đưa Tin dẫn cảnh báo của Công an TP Quảng Ninh về quảng cáo “AI tự động livestream bán hàng, không cần xuất hiện trước camera”, đưa người quan tâm vào nhóm kín Facebook, Zalo, Telegram, dùng hình ảnh, giọng nói AI giả danh chuyên gia, người nổi tiếng, bán “gói AI” từ vài triệu đến hàng chục triệu đồng rồi chặn rút tiền bằng phí xác minh, phí thuế, phí chống rửa tiền, phí mở khóa. Crisis Shield phân tích vì sao khoản rút nhỏ ban đầu không chứng minh mô hình thật, và rủi ro tài khoản, Fanpage bị báo cáo lừa đảo khi người tham gia giới thiệu thêm người mới.',
+    excerpt: '“AI tự livestream, hệ thống tự chốt đơn, mỗi ngày vài trăm nghìn đến vài triệu đồng” — lời quảng cáo nghe đúng nhu cầu người bán hàng dịp Tết. Cảnh báo của Công an Quảng Ninh ngày 31/12/2026 chỉ ra chuỗi phía sau: nhóm kín, doanh thu trưng bày, gói nâng cấp và hàng loạt khoản phí khi muốn rút tiền.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/cong-an-quang-ninh-canh-bao-goi-ai-livestream-ban-hang-lua-dao-nhom-kin.svg',
+    keywords: ['công an quảng ninh cảnh báo gói ai livestream bán hàng lừa đảo', 'ai tự động livestream bán hàng không cần xuất hiện lừa đảo', 'mua gói ai kinh doanh qua mạng phí mở khóa rút tiền', 'nhóm kín facebook zalo telegram đầu tư ai giả danh chuyên gia', 'quảng cáo ai chốt đơn facebook tiktok dấu hiệu lừa đảo'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bảo mật tài khoản', 'Facebook', 'Fanpage'],
+    intro: [
+      'Ngày 31/12/2026 lúc 04:00 giờ Việt Nam, Báo Người Đưa Tin đăng bài “Cảnh giác thủ đoạn lừa đảo mời chào sử dụng AI để kinh doanh qua mạng”, dẫn thông tin từ Cổng thông tin điện tử Công an TP Quảng Ninh. Theo cảnh báo, lợi dụng sự phát triển của trí tuệ nhân tạo và xu hướng livestream bán hàng trên Facebook, TikTok, các đối tượng lừa đảo đăng bài, chạy quảng cáo với nội dung như “AI tự động livestream bán hàng, không cần xuất hiện trước camera”, “không cần tìm khách, hệ thống tự chốt đơn”, “mỗi ngày thu nhập từ vài trăm nghìn đến vài triệu đồng”.',
+      'Bài viết này ghi đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield: vì sao việc rút được một khoản tiền nhỏ trong giai đoạn đầu không chứng minh mô hình kinh doanh là thật, vì sao “phí mở khóa, phí chống rửa tiền” khi rút tiền là điểm dừng bắt buộc, và vì sao người đã tham gia còn đối mặt thêm rủi ro với chính tài khoản Facebook, Fanpage của mình nếu tiếp tục giới thiệu người mới để nhận hoa hồng.',
+    ],
+    sections: [
+      {
+        heading: 'Cảnh báo chính thức của Công an Quảng Ninh ngày 31/12/2026',
+        bullets: [
+          'Để tạo lòng tin, các đối tượng thường đưa người quan tâm vào nhóm kín trên Facebook, Zalo, Telegram; đăng tải hình ảnh doanh thu, số dư tài khoản, video livestream và những lời giới thiệu về người được cho là “đã kiếm được hàng chục triệu đồng mỗi tháng”.',
+          'Một số trường hợp sử dụng hình ảnh, giọng nói hoặc video được tạo, chỉnh sửa bằng AI để giả danh chuyên gia, doanh nhân, người nổi tiếng nhằm tăng mức độ tin cậy.',
+          'Sau khi tiếp cận, đối tượng giới thiệu các “gói AI” với nhiều mức giá, từ vài triệu đến hàng chục triệu đồng, cam kết gói càng cao thì thu nhập càng lớn. Sau khi nạn nhân chuyển tiền, hệ thống có thể hiển thị doanh thu hoặc lợi nhuận tăng lên từng ngày; thậm chí trong giai đoạn đầu, người tham gia có thể rút được một khoản tiền nhỏ nhằm tạo tâm lý tin tưởng.',
+          'Khi nạn nhân muốn đầu tư thêm, đối tượng đưa ra lời mời “nâng cấp tài khoản”, “mở rộng hệ thống”, “tăng công suất livestream”. Khi số tiền đầu tư đã lớn, việc rút tiền phát sinh hàng loạt lý do như phải đóng phí xác minh, phí thuế, phí chống rửa tiền, phí mở khóa hoặc yêu cầu nạp thêm tiền để hoàn tất giao dịch.',
+          'Đến khi nạn nhân nghi ngờ, yêu cầu hoàn tiền hoặc không còn khả năng nạp thêm tiền, đối tượng sẽ chặn liên lạc, đóng nhóm hoặc xóa website, tài khoản mạng xã hội.',
+          'Một số mô hình còn khuyến khích người tham gia giới thiệu thêm người mới để nhận hoa hồng, khiến nạn nhân vừa có nguy cơ mất tiền vừa vô tình trở thành người quảng bá cho đường dây lừa đảo.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo của Phòng Cảnh sát hình sự Công an TP Quảng Ninh',
+        bullets: [
+          'Cảnh giác với các mô hình có dấu hiệu: cam kết thu nhập cao, ổn định hoặc “không có rủi ro”; quảng cáo “AI tự làm tất cả”, người tham gia không cần kinh nghiệm nhưng vẫn có thu nhập lớn; yêu cầu chuyển tiền để mua “gói AI”, “gói đầu tư” hoặc “gói nâng cấp”.',
+          'Tuyệt đối không cung cấp thông tin cá nhân, tài khoản ngân hàng, mã OTP cho người lạ trên mạng Internet.',
+          'Hạn chế chia sẻ công khai thông tin cá nhân trên mạng xã hội để tránh bị các đối tượng lợi dụng.',
+          'Khi phát hiện dấu hiệu nghi vấn hoặc đã bị lừa đảo, nhanh chóng trình báo cơ quan công an nơi gần nhất để được hỗ trợ, hướng dẫn và xử lý kịp thời theo quy định.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: khoản rút nhỏ ban đầu là chi phí mua niềm tin',
+        paragraphs: [
+          'Điểm khiến nhiều người mất cảnh giác nhất trong cảnh báo này là chi tiết “rút được một khoản tiền nhỏ”. Trong một mô hình kinh doanh thật, tiền rút ra phải đến từ doanh thu bán hàng có thể đối chiếu: đơn hàng nào, khách nào, sàn hoặc kênh nào ghi nhận, tiền về qua tài khoản nào. Trong mô hình bị cảnh báo, con số doanh thu hiển thị trên hệ thống do chính bên vận hành tự vẽ ra; khoản tiền nhỏ trả lại ban đầu chỉ là một phần rất nhỏ so với số tiền nạn nhân sẽ nạp thêm sau đó khi đã tin. Rút được tiền một lần vì vậy không trả lời được câu hỏi quan trọng nhất: tiền đó từ đâu ra.',
+          'Nhóm kín là lớp vỏ thứ hai. Khi mọi trao đổi bị kéo khỏi quảng cáo công khai vào nhóm Facebook, Zalo, Telegram kín, người tham gia chỉ còn thấy ảnh doanh thu, số dư và lời giới thiệu do bên vận hành chọn lọc đăng lên. Người thắc mắc, người không rút được tiền có thể bị loại khỏi nhóm, bị chặn liên lạc, và bằng chứng cũng biến mất theo khi nhóm bị đóng, website, tài khoản bị xóa như cảnh báo đã nêu. Hình ảnh, giọng nói, video AI giả danh chuyên gia, người nổi tiếng càng làm lớp vỏ này dày hơn: khuôn mặt quen thuộc không còn chứng minh người đó thật sự đứng ra bảo chứng cho mô hình.',
+          'Chuỗi phí khi rút tiền là điểm nhận diện rõ nhất. Phí xác minh, phí thuế, phí chống rửa tiền, phí mở khóa, nạp thêm để “hoàn tất giao dịch” — mỗi khoản phí đều yêu cầu người đã bỏ tiền vào phải bỏ thêm tiền mới lấy được tiền của chính mình. Đây là cấu trúc ngược với giao dịch thật: nghĩa vụ thuế, phí hợp lệ, nếu có, phải kiểm chứng được qua kênh chính thức và thường được khấu trừ, thông báo minh bạch, không xuất hiện dồn dập đúng lúc rút tiền qua hướng dẫn trong nhóm chat. Gặp chuỗi phí này, việc đúng là dừng nạp thêm, không phải cố nạp nốt để “mở khóa” khoản tiền lớn hơn.',
+          'Rủi ro riêng với chủ shop, chủ Fanpage nằm ở hoa hồng giới thiệu người mới. Khi một người dùng chính tài khoản Facebook, Fanpage bán hàng của mình để mời khách, bạn bè vào mô hình, uy tín tích lũy của shop trở thành bảo chứng cho đường dây. Khi mô hình sập, người được giới thiệu sẽ tìm đến người đã mời họ, bài đăng, tin nhắn mời chào còn lưu trên tài khoản thật; đồng thời nội dung quảng cáo cam kết thu nhập, lừa đảo tài chính cũng là nhóm nội dung bị nền tảng xử lý, khiến tài khoản, Fanpage có thể bị báo cáo, hạn chế hoặc đình chỉ đúng lúc cần bán hàng nhất. Nạn nhân vì vậy có thể mất tiền hai lần: tiền đã nạp và kênh bán hàng của chính mình.',
+        ],
+      },
+      {
+        heading: 'Checklist kiểm chứng trước khi chuyển tiền mua “gói AI”',
+        bullets: [
+          'Hỏi doanh thu đến từ đâu và đối chiếu được ở đâu: đơn hàng thật trên sàn, kênh bán hàng nào, khách hàng nào, chứng từ nào. Chỉ có ảnh chụp số dư, doanh thu trong nhóm kín thì chưa phải bằng chứng.',
+          'Kiểm tra pháp nhân đứng sau mô hình: tên doanh nghiệp, địa chỉ, hợp đồng, hóa đơn, điều khoản hoàn tiền có công khai và tra cứu được ngoài nhóm chat hay không. Tiền chuyển vào tài khoản cá nhân lạ là dấu hiệu dừng lại.',
+          'Bất kỳ cam kết thu nhập cao, ổn định, “không có rủi ro”, “AI tự làm tất cả, không cần kinh nghiệm” đều thuộc đúng nhóm dấu hiệu Phòng Cảnh sát hình sự Công an TP Quảng Ninh đã khuyến cáo cảnh giác.',
+          'Không cung cấp thông tin cá nhân, tài khoản ngân hàng, mã OTP cho người lạ; không cài ứng dụng, không đăng nhập tài khoản Facebook, TikTok, ngân hàng qua đường link do nhóm kín gửi để “kích hoạt hệ thống AI”.',
+          'Thử rút toàn bộ tiền gốc trước khi nạp thêm bất kỳ khoản nâng cấp nào. Nếu việc rút tiền gốc phát sinh phí xác minh, phí thuế, phí chống rửa tiền, phí mở khóa, dừng ngay tại đó và lưu lại toàn bộ yêu cầu đóng phí làm bằng chứng.',
+          'Không giới thiệu người mới, không đăng bài, livestream quảng bá mô hình khi chưa tự kiểm chứng được dòng tiền. Hoa hồng giới thiệu không bù được rủi ro mất uy tín, bị báo cáo lừa đảo và mất Fanpage.',
+        ],
+      },
+      {
+        heading: 'Nếu đã chuyển tiền hoặc đã giới thiệu người khác vào mô hình',
+        bullets: [
+          'Dừng nạp thêm mọi khoản phí, nâng cấp. Số tiền đã nạp không lấy lại được bằng cách nạp tiếp; mỗi khoản “phí mở khóa” chỉ làm tổng thiệt hại lớn hơn.',
+          'Lưu giữ bằng chứng trước khi nhóm bị đóng, tài khoản bị xóa: ảnh chụp quảng cáo, đoạn chat, nhóm kín, thông tin tài khoản nhận tiền, biên lai chuyển khoản, yêu cầu đóng phí, hình ảnh, video giả danh chuyên gia, người nổi tiếng.',
+          'Liên hệ ngân hàng qua kênh chính thức để đề nghị hỗ trợ tra soát, ngăn chặn giao dịch khi còn có thể, đồng thời trình báo cơ quan công an nơi gần nhất đúng khuyến cáo của Công an Quảng Ninh.',
+          'Chủ động thông báo cho những người mình đã giới thiệu rằng mô hình có dấu hiệu lừa đảo theo cảnh báo của công an, khuyên họ dừng nạp tiền và lưu bằng chứng. Việc thông báo sớm, rõ ràng giúp giảm thiệt hại cho người khác và cho thấy thiện chí của chính bạn.',
+          'Gỡ hoặc chỉnh sửa các bài đăng, video quảng bá mô hình trên tài khoản, Fanpage của mình, kèm thông báo đính chính nếu đã có khách hàng nhìn thấy; rà soát lại quyền quản trị Fanpage, bật xác thực hai yếu tố nếu từng đăng nhập qua link lạ.',
+          'Báo cáo quảng cáo, tài khoản, nhóm lừa đảo qua kênh chính thức của Facebook, TikTok kèm bằng chứng đã lưu, để nền tảng xét duyệt theo chính sách gian lận, lừa đảo và giả mạo.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên bài đăng của Báo Người Đưa Tin ngày 31/12/2026 lúc 04:00 giờ Việt Nam, dẫn Cổng thông tin điện tử Công an TP Quảng Ninh và khuyến cáo của Phòng Cảnh sát hình sự Công an TP Quảng Ninh. Phần thủ đoạn “gói AI”, nhóm kín, giả danh bằng AI, khoản rút nhỏ ban đầu, chuỗi phí khi rút tiền và hoa hồng giới thiệu người mới là nội dung cảnh báo chính thức; phần giải thích khoản rút nhỏ là chi phí mua niềm tin, rủi ro với Fanpage khi giới thiệu người mới và checklist kiểm chứng là phân tích, khuyến nghị của Crisis Shield. Cảnh báo không nêu tên một mô hình, doanh nghiệp, Fanpage cụ thể, không công bố số vụ hay số tiền thiệt hại, và không khẳng định mọi công cụ AI hỗ trợ livestream, bán hàng đều là lừa đảo — điểm phân biệt nằm ở cam kết thu nhập không rủi ro, dòng tiền không đối chiếu được và yêu cầu nạp thêm tiền để rút tiền.',
+          'Crisis Shield kiểm tra miễn phí quảng cáo, Fanpage, tài khoản giả mạo thương hiệu, giả danh chuyên gia, người nổi tiếng và nội dung lừa đảo trên Facebook, TikTok, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['deepfake-ai-gia-mao-danh-tinh-24295-vu-lua-dao-mang-2020-2025-antv', 'meta-go-245000-tai-khoan-lua-dao-trung-tam-myanmar', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết, quảng cáo lừa đảo giả mạo — kiểm tra ca miễn phí' },
+  },
+
+  {
+    slug: "go-danh-gia-google-maps-sau-khi-da-xu-ly-khach-khong-sua",
+    kind: "huong-dan",
+    publishedAt: "2026-12-31T09:52:00+07:00",
+    title: "Đã xử lý xong với khách nhưng đánh giá 1 sao Google Maps vẫn còn: gỡ thế nào cho đúng?",
+    description: "Khách đã được hoàn tiền, đổi hàng hoặc xin lỗi nhưng đánh giá 1 sao trên Google Maps không sửa, không xóa. Phân biệt đánh giá thật đã hòa giải với đánh giá vi phạm chính sách Google, cách lưu bằng chứng xử lý, trả lời công khai và báo cáo đúng kênh để tăng cơ hội gỡ.",
+    excerpt: "Nhiều chủ shop, quán ăn đã xử lý xong khiếu nại, khách cũng nguôi giận, nhưng đánh giá 1 sao vẫn nằm nguyên trên Google Maps kéo điểm trung bình xuống mỗi ngày. Vấn đề là Google không gỡ đánh giá chỉ vì hai bên đã hòa giải; hồ sơ phải đi đúng căn cứ chính sách.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-danh-gia-google-maps-sau-khi-da-xu-ly-khach-khong-sua.svg",
+    keywords: ["gỡ đánh giá google maps sau khi đã xử lý", "khách không xóa đánh giá 1 sao google", "xóa đánh giá google maps đã hòa giải", "báo cáo đánh giá google maps vi phạm chính sách", "đánh giá 1 sao kéo điểm google maps"],
+    tags: ["Gỡ bài viết", "Google Maps", "Đánh giá ảo", "Uy tín thương hiệu"],
+    intro: [
+      "Tình huống rất thường gặp dịp cuối năm: khách mua hàng Tết, giao chậm hoặc hàng lỗi, khách lên Google Maps đánh giá 1 sao kèm lời lẽ nặng. Shop liên hệ xử lý, hoàn tiền hoặc đổi hàng, khách đồng ý cho qua, thậm chí nhắn tin cảm ơn. Nhưng đánh giá 1 sao vẫn còn nguyên, vì khách quên xóa, không biết cách sửa, hoặc cố tình để lại. Điểm trung bình của địa điểm bị kéo xuống đúng mùa khách tìm kiếm nhiều nhất.",
+      "Điểm cần hiểu rõ: Google không có nút 'đã hòa giải nên gỡ giúp'. Đánh giá của khách thật, kể cả khi sự việc đã xử lý xong, vẫn được coi là trải nghiệm thật tại thời điểm đó. Muốn gỡ được phải xác định đúng căn cứ: đánh giá vi phạm chính sách nội dung của Google, đánh giá không đúng địa điểm, hoặc khách tự sửa, tự xóa. Bài này phân biệt từng trường hợp và thứ tự làm để không mất cơ hội."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: phân loại đánh giá trước khi báo cáo",
+        bullets: [
+          "Khách thật, trải nghiệm thật, lời lẽ bình thường: đây là nhóm khó gỡ nhất. Google thường giữ lại vì không vi phạm chính sách, dù bạn đã hoàn tiền. Đường chính là nhờ khách sửa hoặc xóa, kèm trả lời công khai cho thấy đã xử lý xong để khách sau đọc được cả hai phía.",
+          "Đánh giá có yếu tố vi phạm: chửi bới, xúc phạm, đe dọa, tiết lộ số điện thoại, địa chỉ cá nhân, nội dung kỳ thị, quảng cáo cho đối thủ, hoặc nhắc tên nhân viên kèm thông tin riêng tư. Đây là nhóm có căn cứ báo cáo theo chính sách nội dung do người dùng tạo của Google.",
+          "Đánh giá sai địa điểm hoặc không liên quan: khách đánh giá nhầm chi nhánh, nhầm thương hiệu trùng tên, hoặc nội dung không liên quan trải nghiệm tại địa điểm. Nhóm này báo cáo theo lý do không liên quan, kèm bằng chứng địa điểm của bạn không có giao dịch đó.",
+          "Đánh giá có dấu hiệu dàn dựng: nhiều đánh giá 1 sao cùng thời điểm, tài khoản mới, nội dung giống nhau, đòi tiền để gỡ. Nhóm này cần hồ sơ riêng về hành vi thao túng, khác hẳn ca khách thật đã hòa giải."
+        ]
+      },
+      {
+        heading: "Bước 2: lưu bằng chứng xử lý xong trước khi làm bất cứ điều gì",
+        bullets: [
+          "Lưu toàn bộ trao đổi với khách: tin nhắn, email, biên lai hoàn tiền, phiếu đổi hàng, thời điểm xử lý. Nếu khách từng hứa sửa hoặc xóa đánh giá, chụp lại đúng câu hứa đó kèm thời gian.",
+          "Chụp màn hình đánh giá hiện tại gồm tên tài khoản, số sao, nội dung, thời gian đăng và đường dẫn địa điểm. Đánh giá có thể bị sửa hoặc xóa bất cứ lúc nào; không có bản chụp thì hồ sơ báo cáo thiếu mốc đối chiếu.",
+          "Ghi lại dòng thời gian ngắn gọn: ngày khách mua, ngày đánh giá, ngày shop xử lý, ngày khách xác nhận hài lòng. Hồ sơ rõ ràng theo thời gian giúp người xét duyệt hiểu đây là sự việc đã khép lại, không phải tranh chấp đang diễn ra."
+        ]
+      },
+      {
+        heading: "Bước 3: nhờ khách sửa trước, trả lời công khai song song",
+        bullets: [
+          "Nhắn khách một lần, lịch sự, kèm hướng dẫn ngắn cách sửa hoặc xóa đánh giá trên Google Maps. Nhiều khách không xóa chỉ vì không biết thao tác, không phải cố tình. Không đề nghị tặng tiền, tặng quà đổi lấy việc sửa đánh giá: đó là hành vi bị Google cấm và có thể khiến địa điểm bị phạt nặng hơn.",
+          "Trả lời công khai dưới đánh giá bằng giọng bình tĩnh: cảm ơn góp ý, nêu đã liên hệ và xử lý xong vào ngày nào, mời khách liên hệ lại nếu còn vướng. Câu trả lời này không gỡ được đánh giá, nhưng là thứ khách tương lai đọc và là bằng chứng thiện chí trong hồ sơ.",
+          "Không tranh cãi, không đổ lỗi cho khách trong phần trả lời công khai, không tiết lộ thông tin cá nhân của khách để 'minh oan'. Một câu trả lời nóng giận ở lại lâu hơn chính đánh giá 1 sao."
+        ]
+      },
+      {
+        heading: "Bước 4: báo cáo đúng kênh, đúng lý do",
+        bullets: [
+          "Báo cáo từ chính hồ sơ doanh nghiệp trên Google (Google Business Profile) hoặc trực tiếp trên đánh giá, chọn đúng lý do vi phạm tương ứng với nội dung thật của đánh giá. Chọn sai lý do, ví dụ báo 'spam' cho một đánh giá khách thật chỉ vì không thích, gần như chắc chắn bị từ chối.",
+          "Nếu bị từ chối lần đầu, dùng quyền kháng nghị trong hồ sơ doanh nghiệp và bổ sung bằng chứng: nội dung vi phạm cụ thể nằm ở câu nào, thông tin cá nhân nào bị lộ, hoặc bằng chứng đánh giá sai địa điểm. Gửi lại nguyên văn hồ sơ cũ thường nhận cùng kết quả.",
+          "Không thuê dịch vụ 'xóa mọi đánh giá 1 sao trong 24 giờ' bằng cách báo cáo hàng loạt, tạo đánh giá 5 sao ảo để bù điểm. Đánh giá ảo bị Google quét theo đợt và địa điểm có thể bị hạn chế hiển thị, mất điểm uy tín lâu dài."
+        ]
+      },
+      {
+        heading: "Giới hạn thật và khi nào cần hỗ trợ",
+        paragraphs: [
+          "Không ai ngoài Google quyết định gỡ đánh giá, và đánh giá khách thật không vi phạm chính sách thì khả năng gỡ thấp dù đã hòa giải. Điều kiểm soát được là phân loại đúng, bằng chứng đầy đủ, lý do báo cáo khớp nội dung và phần trả lời công khai chuyên nghiệp trong lúc chờ.",
+          "Cần đánh giá hồ sơ ngay khi: đánh giá kèm đe dọa, đòi tiền, lộ thông tin cá nhân; nhiều đánh giá 1 sao xuất hiện dồn dập bất thường; hoặc báo cáo, kháng nghị đã bị từ chối mà điểm địa điểm vẫn bị kéo xuống mùa cao điểm. Crisis Shield kiểm tra miễn phí từng đánh giá trước khi nhận ca, chỉ đi đường chính thức của Google, không tạo đánh giá ảo, không hứa gỡ 100%. Giá gỡ bài đã công khai theo nền tảng, cọc 50% và hoàn cọc 100% nếu không gỡ được trong 30 ngày theo điều khoản đã duyệt; ca gấp, ca dễ thường xử lý trong 30 phút đến vài giờ, ca khó vài ngày."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Khách hứa xóa nhưng mãi không xóa thì sao? Nhắc lại một lần kèm hướng dẫn thao tác, sau đó chuyển sang trả lời công khai và xét căn cứ báo cáo. Nhắn dồn dập nhiều lần dễ khiến khách khó chịu và sửa đánh giá nặng hơn.",
+          "Hoàn tiền rồi mà Google vẫn không gỡ có bất công không? Theo chính sách của Google, đánh giá phản ánh trải nghiệm tại thời điểm đăng. Việc xử lý tốt sau đó thể hiện qua câu trả lời của doanh nghiệp và đánh giá mới của khách khác, không tự động xóa đánh giá cũ.",
+          "Có nên xin khách hài lòng đánh giá 5 sao để kéo điểm lên không? Được phép mời khách thật chia sẻ trải nghiệm thật, nhưng không tặng quà, giảm giá đổi lấy đánh giá tích cực và không lọc chỉ mời khách hài lòng. Vi phạm có thể khiến toàn bộ đánh giá bị ẩn.",
+          "Đánh giá 1 sao cũ từ lâu còn báo cáo được không? Còn, nếu nội dung vi phạm chính sách hiện hành. Thời gian đăng không làm mất quyền báo cáo, nhưng bằng chứng xử lý càng cũ càng cần lưu trữ đầy đủ."
+        ]
+      }
+    ],
+    related: ["go-danh-gia-google-maps-1-sao-ao-khong-phai-khach-that", "go-review-xau-danh-gia-ao", "go-bai-to-shop-sau-khi-da-hoan-tien-khach-van-dang-boc-phot", "xu-ly-thong-tin-tieu-cuc-fb"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết, đánh giá xấu — kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: "go-tai-khoan-zalo-gia-mao-shop-nhan-coc-khach",
+    kind: "huong-dan",
+    publishedAt: "2026-12-31T09:56:00+07:00",
+    title: "Tài khoản Zalo giả mạo shop nhắn khách chuyển cọc: báo cáo gỡ thế nào trước khi mất thêm khách?",
+    description: "Kẻ gian lập Zalo trùng tên, trùng ảnh đại diện của shop, chủ động nhắn khách đặt hàng Tết yêu cầu chuyển cọc vào tài khoản cá nhân. Cách phân biệt Zalo chính thức, lưu bằng chứng, cảnh báo khách đúng chỗ và báo cáo tài khoản giả mạo qua kênh chính thức của Zalo.",
+    excerpt: "Khách đặt hàng qua Fanpage, vài phút sau có một tài khoản Zalo trùng tên shop nhắn riêng xin chuyển cọc giữ hàng Tết. Tiền vào tài khoản cá nhân lạ, hàng không bao giờ đến, và khách quay lại trách shop thật. Đây là giả mạo bán hàng qua Zalo đang tăng mạnh dịp cuối năm.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-tai-khoan-zalo-gia-mao-shop-nhan-coc-khach.svg",
+    keywords: ["zalo giả mạo shop nhận cọc", "gỡ tài khoản zalo giả mạo", "báo cáo zalo giả mạo bán hàng", "khách chuyển cọc zalo giả mạo shop", "zalo trùng tên shop lừa cọc tết"],
+    tags: ["Gỡ bài viết", "Giả mạo thương hiệu", "Zalo", "Lừa đảo"],
+    intro: [
+      "Kịch bản quen thuộc mùa Tết: khách bình luận đặt hàng, để lại số điện thoại dưới bài đăng hoặc livestream. Kẻ gian theo dõi bình luận, lập tài khoản Zalo lấy đúng tên shop, đúng ảnh đại diện, rồi chủ động kết bạn, nhắn tin riêng cho khách trước cả shop thật. Nội dung thường là hàng sắp hết, cần chuyển cọc ngay để giữ suất, kèm số tài khoản cá nhân và mã QR.",
+      "Khách chuyển tiền xong mới phát hiện bị lừa, và người bị trách đầu tiên là shop thật. Xử lý ca này có hai việc song song: chặn dòng khách tiếp theo bị lừa ngay hôm nay, và báo cáo gỡ tài khoản giả mạo qua kênh chính thức của Zalo với hồ sơ đủ mạnh. Bài này đi theo đúng thứ tự đó."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: xác minh và lưu bằng chứng tài khoản giả",
+        bullets: [
+          "Chụp màn hình đầy đủ: trang cá nhân Zalo giả (tên, ảnh, số điện thoại hiển thị nếu có), đoạn chat yêu cầu chuyển cọc, số tài khoản ngân hàng, mã QR, thời gian nhắn. Nhờ khách bị lừa gửi lại bản chụp gốc, không chỉ kể lại.",
+          "Đối chiếu điểm khác với Zalo chính thức của shop: số điện thoại đăng ký, lịch sử bài đăng Nhật ký, số bạn chung, thời gian tạo tài khoản. Ghi rõ các điểm khác này trong hồ sơ, đây là phần chứng minh giả mạo.",
+          "Lưu đường dẫn, mã QR kết bạn của tài khoản giả nếu lấy được, và danh sách khách đã bị nhắn. Mỗi khách bị nhắn là một bằng chứng hành vi, không chỉ là một tài khoản trùng tên vô hại."
+        ]
+      },
+      {
+        heading: "Bước 2: cảnh báo khách ngay, đúng chỗ khách nhìn thấy",
+        bullets: [
+          "Đăng cảnh báo ghim đầu Fanpage, đầu nhóm bán hàng và trong tin nhắn chào tự động: shop chỉ dùng một số Zalo duy nhất (ghi rõ số), chỉ nhận cọc vào tài khoản mang tên gì, mọi tài khoản khác nhắn xin cọc đều là giả mạo.",
+          "Nhắn trực tiếp cho khách vừa đặt hàng, vừa để lại số điện thoại trong 24 đến 48 giờ gần nhất, vì nhóm này là mục tiêu kẻ gian đang nhắm. Một tin nhắn chủ động của shop thật thường đến trước hoặc ngay sau tin của kẻ giả.",
+          "Dặn khách không chuyển cọc cho bất kỳ tài khoản nào tự xưng shop mà không gọi lại số chính thức để xác nhận. Quy tắc đơn giản này chặn được phần lớn ca lừa cọc, kể cả khi tài khoản giả chưa bị gỡ."
+        ]
+      },
+      {
+        heading: "Bước 3: báo cáo tài khoản giả mạo qua kênh chính thức của Zalo",
+        bullets: [
+          "Báo cáo ngay trong ứng dụng Zalo tại trang cá nhân của tài khoản giả, chọn lý do giả mạo, lừa đảo và đính kèm bằng chứng đã lưu: ảnh chụp chat xin cọc, số tài khoản nhận tiền, đối chiếu với Zalo chính thức của shop.",
+          "Nhờ khách bị lừa hoặc bị nhắn cùng báo cáo từ tài khoản của họ, kèm bằng chứng của chính họ. Nhiều báo cáo độc lập từ người bị hại thật có trọng lượng hơn một báo cáo duy nhất của shop.",
+          "Nếu thiệt hại tiền lớn hoặc có nhiều nạn nhân, trình báo cơ quan công an nơi xảy ra vụ việc kèm toàn bộ bằng chứng, đồng thời thông báo ngân hàng nhận tiền về giao dịch lừa đảo. Báo cáo gỡ tài khoản và trình báo hình sự là hai đường khác nhau, làm song song."
+        ]
+      },
+      {
+        heading: "Bước 4: bịt đường kẻ gian quay lại",
+        bullets: [
+          "Ẩn hoặc hạn chế hiển thị số điện thoại khách dưới bình luận công khai: trả lời khách qua tin nhắn riêng, dùng công cụ ẩn bình luận chứa số điện thoại nếu Fanpage có. Kẻ gian lấy mục tiêu chủ yếu từ bình luận công khai.",
+          "Đưa số Zalo chính thức và tên tài khoản nhận cọc lên ảnh bìa, bài ghim, phần giới thiệu Fanpage để khách đối chiếu trong vài giây. Thông tin đối chiếu càng dễ thấy, tài khoản giả càng khó qua mặt.",
+          "Theo dõi định kỳ tên shop trên Zalo, Facebook, TikTok trong mùa cao điểm. Tài khoản giả bị gỡ thường lập lại với số mới; phát hiện sớm trong ngày đầu tiên giúp cảnh báo trước khi có khách chuyển tiền."
+        ]
+      },
+      {
+        heading: "Giới hạn thật và khi nào cần hỗ trợ",
+        paragraphs: [
+          "Zalo quyết định khóa hay gỡ tài khoản giả mạo theo xét duyệt của họ; báo cáo thiếu bằng chứng hành vi lừa đảo thường chỉ bị xử lý nhẹ hoặc bị từ chối. Tiền khách đã chuyển vào tài khoản cá nhân lạ rất khó thu hồi, nên giá trị lớn nhất nằm ở tốc độ cảnh báo và chất lượng hồ sơ báo cáo trong những giờ đầu.",
+          "Cần hỗ trợ ngay khi: đã có khách mất tiền, tài khoản giả nhắn hàng loạt khách mỗi ngày, báo cáo trong ứng dụng bị từ chối, hoặc kẻ gian lập lại tài khoản mới liên tục. Crisis Shield kiểm tra miễn phí hồ sơ giả mạo trước khi nhận ca, chỉ đi kênh báo cáo chính thức, không hack, không mua chuộc, không hứa gỡ 100%. Giá gỡ bài, gỡ nội dung giả mạo đã công khai theo nền tảng, cọc 50% và hoàn cọc 100% nếu không gỡ được trong 30 ngày theo điều khoản đã duyệt; ca gấp, ca dễ thường xử lý trong 30 phút đến vài giờ, ca khó vài ngày."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Tài khoản Zalo trùng tên shop nhưng chưa nhắn ai thì có báo cáo được không? Có, báo cáo giả mạo kèm bằng chứng shop là chủ thương hiệu, tên gọi đang kinh doanh thật. Tuy nhiên hồ sơ có bằng chứng nhắn khách xin cọc luôn mạnh hơn hồ sơ chỉ trùng tên.",
+          "Khách đã chuyển cọc cho Zalo giả, shop có phải đền không? Về pháp lý shop không nhận số tiền đó, nhưng về uy tín nên hỗ trợ khách trình báo, cung cấp bằng chứng và cân nhắc chính sách thiện chí. Cách xử lý khéo quyết định khách ở lại hay đăng bài tố shop.",
+          "Báo cáo Zalo bao lâu thì tài khoản giả bị khóa? Không có mốc cam kết chung; hồ sơ đủ bằng chứng hành vi lừa đảo thường được xử lý nhanh hơn hồ sơ trùng tên đơn thuần. Trong lúc chờ, cảnh báo khách là việc không được dừng.",
+          "Có nên lập nhiều Zalo phụ mang tên shop để chiếm chỗ không? Không nên. Nhiều tài khoản trùng tên chính thức khiến khách càng khó phân biệt đâu là thật. Một số chính thức duy nhất, công bố rõ ràng, dễ bảo vệ hơn."
+        ]
+      }
+    ],
+    related: ["go-tai-khoan-tiktok-gia-mao-ca-nhan-ban-hang-lua-khach", "tai-khoan-gia-mao-thuong-hieu-facebook-tiktok", "go-bai-boc-phot-trong-nhom-zalo-telegram", "bao-cao-noi-dung-sai-su-that-tren-facebook"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài viết, nội dung giả mạo — kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: "facebook-dinh-chi-180-ngay-livestream-ban-hang-tet-gian-doan",
+    kind: "huong-dan",
+    publishedAt: "2026-12-31T10:00:00+07:00",
+    title: "Facebook đình chỉ 180 ngày đúng mùa livestream bán hàng Tết: giữ đơn, giữ khách và kháng nghị thế nào?",
+    description: "Tài khoản quản trị bị đình chỉ 180 ngày ngay cao điểm bán hàng Tết, livestream gián đoạn, đơn chốt dở, khách nhắn không ai trả lời. Thứ tự xử lý: đọc đúng thông báo, giữ vận hành Fanpage bằng quản trị viên dự phòng hợp lệ, thông báo khách, và kháng nghị 180 ngày đúng hồ sơ.",
+    excerpt: "Đình chỉ 180 ngày vào tháng thường đã khó; vào đúng mùa livestream bán hàng Tết thì mỗi ngày mất tài khoản là mất doanh thu thật: phiên live đang chạy bị cắt, đơn chốt trong bình luận chưa kịp lưu, khách nhắn tin không thấy ai trả lời.",
+    category: "Khôi phục Facebook",
+    readTime: "6 phút",
+    image: "/article-images/facebook-dinh-chi-180-ngay-livestream-ban-hang-tet-gian-doan.svg",
+    keywords: ["facebook đình chỉ 180 ngày livestream bán hàng", "tài khoản bán hàng bị đình chỉ 180 ngày tết", "livestream facebook bị gián đoạn đình chỉ", "fanpage bán hàng quản trị viên bị đình chỉ 180 ngày", "kháng nghị 180 ngày tài khoản bán hàng"],
+    tags: ["Đình chỉ 180 ngày", "Khôi phục Facebook", "Kháng nghị", "Facebook"],
+    intro: [
+      "Cao điểm bán hàng Tết là lúc tài khoản Facebook làm việc nặng nhất: livestream nhiều giờ, đăng bài liên tục, nhắn tin chốt đơn, chạy quảng cáo. Đây cũng là lúc hệ thống tự động dễ gắn cờ bất thường nhất, và một thông báo đình chỉ 180 ngày có thể xuất hiện ngay giữa phiên live hoặc sáng hôm sau khi mở mắt.",
+      "Ca này cần xử lý hai đường cùng lúc: đường vận hành để không mất đơn, mất khách trong những ngày chờ; và đường kháng nghị để mở lại tài khoản gốc. Làm sai thứ tự, ví dụ dồn hết sức kháng nghị mà bỏ mặc Fanpage, khách sẽ tưởng shop biến mất. Bài này sắp xếp thứ tự đúng cho tài khoản bán hàng bị đình chỉ 180 ngày mùa Tết."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: đọc đúng thông báo và chụp lại toàn bộ",
+        bullets: [
+          "Chụp màn hình thông báo đình chỉ: lý do hiển thị, thời hạn 180 ngày, nút kháng nghị còn hay không, yêu cầu giấy tờ hay video selfie. Lý do quyết định hồ sơ kháng nghị, không đoán mò.",
+          "Xác định phạm vi ảnh hưởng: chỉ tài khoản cá nhân bị đình chỉ hay Fanpage, tài khoản quảng cáo, nhóm bán hàng cũng bị hạn chế theo. Kiểm tra bằng tài khoản quản trị viên khác nếu có.",
+          "Ghi lại thời điểm bị đình chỉ và việc đang làm lúc đó: đang livestream, vừa đăng bài, vừa chạy quảng cáo. Dòng thời gian này hữu ích khi trình bày hồ sơ và khi rà soát nguyên nhân."
+        ]
+      },
+      {
+        heading: "Bước 2: giữ vận hành bán hàng trong lúc chờ",
+        bullets: [
+          "Nếu Fanpage còn quản trị viên khác hợp lệ, người đó tiếp quản trả lời tin nhắn, đăng bài, livestream thay. Đây là lý do mọi Fanpage bán hàng cần ít nhất hai quản trị viên thật, tin cậy từ trước khi xảy ra sự cố.",
+          "Thông báo ngắn gọn trên Fanpage và các kênh còn lại: shop vẫn hoạt động, tạm thời liên hệ qua số điện thoại, Zalo chính thức nào, đơn đã chốt vẫn giao đúng hẹn. Khách sợ nhất là im lặng, không phải sự cố kỹ thuật.",
+          "Rà soát đơn chốt dở trong bình luận livestream, tin nhắn chưa trả lời, danh sách khách đã chuyển cọc. Lưu toàn bộ ra ngoài Facebook ngay, tránh phụ thuộc vào một tài khoản đang bị đình chỉ.",
+          "Không tạo tài khoản mới mang tên shop để livestream thay, không mượn tài khoản người khác đăng nhập thiết bị lạ hàng loạt. Tài khoản tạo trong thời gian đình chỉ dễ bị khóa liên đới và làm hồ sơ kháng nghị tài khoản gốc nặng hơn."
+        ]
+      },
+      {
+        heading: "Bước 3: kháng nghị 180 ngày đúng hồ sơ ngay từ đầu",
+        bullets: [
+          "Giấy tờ phải khớp tên, ngày sinh trên tài khoản. Tài khoản bán hàng hay dùng tên shop, biệt danh thay tên thật; đây là điểm vướng phổ biến nhất khiến kháng nghị bị từ chối. Chuẩn bị giấy tờ rõ nét, đủ góc, không cắt, không chói.",
+          "Video selfie quay đúng hướng dẫn, đủ sáng, chính chủ tài khoản quay, không đeo kính, mũ che mặt. Nhờ người khác quay thay hoặc quay qua màn hình khác gần như chắc chắn bị từ chối.",
+          "Chỉ gửi một hồ sơ đầy đủ qua kênh chính thức trong thông báo đình chỉ. Gửi trùng lặp nhiều lần, nhờ nhiều người gửi thay không tăng cơ hội và có thể khiến hồ sơ bị gắn cờ spam đúng lúc cần xét duyệt nhanh."
+        ]
+      },
+      {
+        heading: "Bước 4: những lỗi làm mất cơ hội mùa cao điểm",
+        bullets: [
+          "Đăng nhập tài khoản bị đình chỉ trên nhiều thiết bị, nhiều mạng lạ để 'thử xem mở chưa'. Hành vi đăng nhập bất thường trong thời gian xét duyệt làm hồ sơ xấu đi.",
+          "Thuê dịch vụ hứa mở khóa 180 ngày trong vài giờ, yêu cầu cung cấp mật khẩu, mã xác thực. Không ai ngoài Meta mở được tài khoản; đưa mật khẩu là mất luôn quyền kiểm soát kể cả khi kháng nghị thành công.",
+          "Bỏ mặc khách, đơn hàng để dồn toàn lực kháng nghị. Kháng nghị cần vài ngày đến vài tuần; doanh thu và uy tín mùa Tết mất theo từng ngày im lặng, không chờ được tới lúc tài khoản mở lại."
+        ]
+      },
+      {
+        heading: "Giới hạn thật và khi nào cần đánh giá hồ sơ",
+        paragraphs: [
+          "Không ai cam kết được thời gian Meta xét duyệt kháng nghị 180 ngày, kể cả mùa cao điểm. Điều kiểm soát được là hồ sơ đúng ngay lần đầu, vận hành bán hàng không đứt quãng và không tạo thêm liên đới khiến tài khoản bị đình chỉ nặng hơn.",
+          "Cần đánh giá hồ sơ ngay khi: không thấy nút kháng nghị, kháng nghị bị từ chối, giấy tờ không khớp tên trên tài khoản, Fanpage chỉ có một quản trị viên duy nhất bị đình chỉ, hoặc quảng cáo, tiền kiếm tiền bị giữ theo. Crisis Shield kiểm tra tình trạng và tư vấn hướng đi trước; giá khôi phục báo riêng qua tin nhắn sau khi xem hồ sơ. Không bao giờ cung cấp mật khẩu, mã xác thực cho bất kỳ ai, kể cả người tự xưng hỗ trợ mở khóa nhanh."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Tài khoản bị đình chỉ 180 ngày thì Fanpage còn livestream được không? Fanpage thường vẫn tồn tại; quản trị viên khác còn quyền vẫn đăng bài, livestream được. Nếu tài khoản bị đình chỉ là quản trị viên duy nhất, Fanpage gần như đóng băng cho tới khi tài khoản mở lại.",
+          "Kháng nghị mùa Tết có được xét nhanh hơn không? Không có cơ chế ưu tiên theo mùa bán hàng. Hồ sơ đầy đủ, giấy tờ khớp ngay từ đầu là cách rút ngắn thời gian thực tế nhất.",
+          "Đơn khách đã chuyển cọc mà tài khoản bị đình chỉ thì sao? Chủ động liên hệ khách qua kênh chính thức còn lại, xác nhận đơn và lịch giao. Im lặng khiến khách nghĩ bị lừa và đăng bài tố, thiệt hại uy tín lớn hơn nhiều so với một đơn hàng.",
+          "Mở lại rồi có nên livestream ngay như cũ không? Nên tăng hoạt động từ từ những ngày đầu, đăng nhập thiết bị quen thuộc, bật xác thực hai yếu tố, rà soát nội dung cũ rủi ro trước khi chạy quảng cáo ngân sách lớn trở lại."
+        ]
+      }
+    ],
+    related: ["tai-khoan-ban-hang-facebook-bi-dinh-chi-180-ngay-giu-don-hang-khach-hang", "quan-tri-vien-duy-nhat-fanpage-bi-dinh-chi-180-ngay", "facebook-dinh-chi-180-ngay-dang-chay-quang-cao-chien-dich-co-tiep-tuc-khong", "khoi-phuc-tai-khoan-facebook-bi-khoa"],
+    serviceLink: {
+      href: "/services/facebook-dinh-chi-180-ngay",
+      label: "Xem dịch vụ hỗ trợ kháng nghị Facebook đình chỉ 180 ngày"
+    }
+  },
+
+
+  {
+    slug: 'cong-an-ca-mau-canh-bao-link-li-xi-hoan-thue-apk-gia-mao-dip-tet',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-31T10:45:00+07:00',
+    sourceLabel: 'Báo Dân trí, bài “Công an hướng dẫn cách bảo vệ tiền trong tài khoản dịp Tết” đăng ngày 31/12/2026 lúc 09:14 giờ Việt Nam, dẫn khuyến cáo của Phòng An ninh mạng Công an tỉnh Cà Mau ngày 31/12/2026 về lừa đảo trên không gian mạng dịp cuối năm',
+    sourceUrl: 'https://dantri.com.vn/phap-luat/cong-an-huong-dan-cach-bao-ve-tien-trong-tai-khoan-dip-tet-20261231090104674.htm',
+    title: 'Công an Cà Mau cảnh báo ngày 31/12/2026: link lì xì, hoàn thuế và file APK qua Zalo, Facebook dịp Tết — vì sao chỉ một lần bấm có thể mất cả tài khoản?',
+    description: 'Ngày 31/12/2026, Phòng An ninh mạng Công an tỉnh Cà Mau khuyến cáo không truy cập link lạ thông báo trúng thưởng, nhận quà, nhận lì xì, hoàn thuế qua tin nhắn, Zalo, Facebook, Telegram; không cài file APK không rõ nguồn gốc; cơ quan chức năng không gọi yêu cầu chuyển tiền vào “tài khoản an toàn”. Crisis Shield phân tích chuỗi chiếm quyền tài khoản mạng xã hội rồi nhắn vay tiền người thân, và checklist dừng – xác minh ngoài kênh trước Tết.',
+    excerpt: 'Cuối năm là lúc tiền thưởng, lì xì, vé tàu xe và quà Tết dồn dập qua điện thoại. Khuyến cáo của Công an Cà Mau ngày 31/12/2026 chỉ ra đúng bốn cái bẫy đang chờ trong hộp thư Zalo, Facebook: link nhận quà, file APK, cuộc gọi giả danh và dịch vụ Tết giá rẻ bất thường.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/cong-an-ca-mau-canh-bao-link-li-xi-hoan-thue-apk-gia-mao-dip-tet.svg',
+    keywords: ['công an cà mau cảnh báo lừa đảo dịp tết 31/12/2026', 'link lì xì hoàn thuế giả mạo zalo facebook', 'file apk lừa đảo dịp tết chiếm tài khoản', 'giả danh cơ quan chức năng tài khoản an toàn', 'bảo vệ tài khoản facebook zalo trước tết'],
+    tags: ['Bảo mật tài khoản', 'Lừa đảo', 'Bị hack', 'Giả mạo thương hiệu', 'Facebook', 'Zalo'],
+    intro: [
+      'Ngày 31/12/2026, Công an tỉnh Cà Mau cho biết dịp cuối năm, nhu cầu mua sắm, đặt vé tàu xe, chuyển tiền, nhận quà và tiền thưởng tăng cao, và đây cũng là thời điểm các đối tượng lừa đảo trên không gian mạng gia tăng hoạt động. Phòng An ninh mạng Công an tỉnh Cà Mau khuyến cáo người dân chủ động bảo vệ tài sản, tài khoản ngân hàng và ví điện tử, vì chỉ một phút lơ là bấm vào đường link giả mạo hoặc làm theo hướng dẫn của kẻ gian, số tiền tích góp của gia đình có thể bị chiếm đoạt ngay trước thềm năm mới.',
+      'Bài viết này ghi đúng nội dung khuyến cáo chính thức được Báo Dân trí đăng ngày 31/12/2026 lúc 09:14 giờ Việt Nam, rồi tách riêng phần phân tích của Crisis Shield: vì sao cùng một đường link lì xì giả có thể dẫn tới mất tài khoản Facebook, Zalo, sau đó là tin nhắn vay tiền gửi cho người thân, và việc cần làm theo thứ tự nào nếu đã lỡ bấm, lỡ nhập mã OTP hay lỡ cài ứng dụng lạ.',
+    ],
+    sections: [
+      {
+        heading: 'Khuyến cáo chính thức của Công an Cà Mau ngày 31/12/2026',
+        bullets: [
+          'Không truy cập các đường link lạ được gửi qua tin nhắn điện thoại, Zalo, Facebook, Telegram với nội dung thông báo trúng thưởng, nhận quà, nhận lì xì, hoàn thuế hoặc yêu cầu cập nhật thông tin tài khoản.',
+          'Không tải, cài đặt ứng dụng không rõ nguồn gốc, đặc biệt là các tệp cài đặt định dạng APK được gửi qua tin nhắn hoặc mạng xã hội.',
+          'Cảnh giác thủ đoạn giả danh cơ quan chức năng, nhân viên ngân hàng: ngành chức năng không gọi điện yêu cầu người dân chuyển tiền vào “tài khoản an toàn”; tuyệt đối không cung cấp mã OTP, mật khẩu hoặc thực hiện xác thực sinh trắc học qua đường dẫn lạ theo yêu cầu của người khác.',
+          'Thận trọng với các dịch vụ quảng cáo hấp dẫn dịp Tết: lừa đảo đặt phòng, bán vé tàu xe giá rẻ bất thường, tuyển dụng lao động thời vụ với mức lương cao, hoặc “tín dụng đen” núp bóng dịch vụ “vay nhanh, giải ngân trong 5 phút”.',
+          'Trước khi giao dịch, kiểm tra kỹ thông tin: khi nhận tin nhắn đề nghị chuyển tiền, trực tiếp gọi điện đến số điện thoại của người đề nghị để xác minh, đối chiếu kỹ số tài khoản, tên chủ tài khoản, số tiền và nội dung giao dịch.',
+          'Kích hoạt xác thực hai yếu tố, không chia sẻ hình ảnh thẻ căn cước, thông tin thẻ ngân hàng, mật khẩu và mã OTP cho người khác.',
+          'Nếu nghi ngờ bị lừa đảo chiếm đoạt tài sản: nhanh chóng liên hệ ngân hàng để được hỗ trợ ngăn chặn giao dịch, lưu giữ tin nhắn, lịch sử giao dịch, số điện thoại, đường dẫn, tài khoản mạng xã hội và trình báo ngay cơ quan công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: một link giả, ba lớp thiệt hại nối nhau',
+        paragraphs: [
+          'Điểm đáng chú ý trong khuyến cáo là các thủ đoạn không đứng riêng lẻ. Một đường link “nhận lì xì” hoặc “hoàn thuế” thường mở ra trang đăng nhập giả giống Facebook, Zalo hoặc ngân hàng; thông tin nhập vào đó đủ để kẻ gian chiếm tài khoản mạng xã hội trước, rồi dùng chính tài khoản thật nhắn tin vay tiền, nhờ chuyển khoản cho bạn bè, người thân trong danh sách bạn bè. Người nhận tin thấy đúng tên, đúng ảnh đại diện, đúng lịch sử trò chuyện cũ nên mức cảnh giác thấp hơn nhiều so với một số lạ gọi tới.',
+          'File APK là lớp thứ hai nguy hiểm hơn. Ứng dụng cài ngoài kho chính thức có thể xin quyền đọc tin nhắn, thông báo, trợ năng; khi đó mã OTP ngân hàng, mã xác thực hai yếu tố gửi về máy có thể bị đọc lén mà chủ máy không biết. Đây là lý do khuyến cáo của Công an Cà Mau đặt file APK ngang hàng với link giả, và vì sao việc chỉ đổi mật khẩu sau khi đã cài ứng dụng lạ là chưa đủ nếu ứng dụng đó vẫn còn trong máy.',
+          'Lớp thứ ba là giả danh cơ quan chức năng, nhân viên ngân hàng với yêu cầu chuyển tiền vào “tài khoản an toàn” hoặc xác thực sinh trắc học qua đường dẫn lạ. Cụm từ “tài khoản an toàn” là dấu hiệu nhận diện rõ nhất: theo khuyến cáo chính thức, ngành chức năng không gọi điện yêu cầu người dân chuyển tiền như vậy. Bất kỳ cuộc gọi, đoạn chat nào dùng đúng cụm từ này đều nên bị dừng ngay tại đó, không cần nghe tiếp phần giải thích phía sau.',
+          'Với chủ Fanpage, người bán hàng dịp Tết, rủi ro còn thêm một chiều: tài khoản cá nhân quản trị bị chiếm qua link giả đồng nghĩa Fanpage, tài khoản quảng cáo, Business Manager gắn với tài khoản đó cũng nằm trong tay kẻ gian. Chúng có thể đổi tên Fanpage, chạy quảng cáo lừa đảo bằng chính uy tín của shop, hoặc nhắn khách chuyển cọc vào tài khoản cá nhân lạ. Bảo vệ tài khoản cá nhân quản trị trước Tết vì vậy không chỉ là việc riêng của một người.',
+        ],
+      },
+      {
+        heading: 'Checklist trước Tết: dừng – xác minh ngoài kênh – khóa lớp bảo vệ',
+        bullets: [
+          'Tin nhắn nhận quà, lì xì, hoàn thuế, trúng thưởng kèm đường link: không bấm trong đoạn chat. Muốn kiểm tra, tự mở ứng dụng ngân hàng, ví điện tử, Facebook, Zalo chính thức trên máy và xem thông báo trong đó; không có thông báo tương ứng thì coi như giả mạo.',
+          'Ai gửi file APK, yêu cầu cài ứng dụng để nhận tiền, xác thực tài khoản: từ chối. Ứng dụng ngân hàng, mạng xã hội chỉ cài từ kho ứng dụng chính thức của hệ điều hành.',
+          'Tin nhắn vay tiền, nhờ chuyển khoản từ tài khoản người thân: gọi điện trực tiếp đến số điện thoại đã lưu của người đó để xác minh bằng giọng nói, đối chiếu số tài khoản, tên chủ tài khoản trước khi chuyển, đúng như khuyến cáo của Công an Cà Mau.',
+          'Bật xác thực hai yếu tố cho Facebook, Zalo, email và ngân hàng; rà soát thiết bị đang đăng nhập, gỡ phiên lạ; không dùng chung một mật khẩu cho mạng xã hội và ngân hàng.',
+          'Chủ Fanpage, Business Manager: rà soát danh sách quản trị viên, gỡ người lạ, người đã nghỉ việc; bảo đảm còn ít nhất một quản trị viên dự phòng tin cậy để không mất toàn quyền nếu tài khoản chính bị chiếm hoặc bị đình chỉ.',
+          'Không gửi ảnh căn cước công dân, thẻ ngân hàng qua tin nhắn để “xác minh nhận thưởng”, “hoàn thuế”, “giữ vé”. Thông tin này một khi đã gửi đi không rút lại được và có thể bị dùng để giả mạo danh tính ở nơi khác.',
+        ],
+      },
+      {
+        heading: 'Nếu đã lỡ bấm link, nhập OTP hoặc cài ứng dụng lạ',
+        bullets: [
+          'Dừng mọi thao tác tiếp theo trong trang, ứng dụng lạ; không nhập thêm thông tin, không chuyển thêm tiền “phí xác thực” hay “tiền giữ tài khoản”.',
+          'Liên hệ ngay ngân hàng qua số điện thoại chính thức in trên thẻ hoặc trong ứng dụng để đề nghị hỗ trợ ngăn chặn giao dịch, khóa tài khoản, thẻ khi cần, như khuyến cáo của Công an Cà Mau.',
+          'Từ một thiết bị sạch khác, đổi mật khẩu Facebook, Zalo, email, ngân hàng; đăng xuất khỏi mọi thiết bị lạ; bật hoặc đặt lại xác thực hai yếu tố. Nếu đã cài file APK lạ, gỡ ứng dụng đó và cân nhắc khôi phục cài đặt gốc sau khi đã sao lưu dữ liệu quan trọng, vì đổi mật khẩu trên chính máy còn ứng dụng độc có thể không còn tác dụng.',
+          'Cảnh báo ngay bạn bè, người thân, khách hàng của Fanpage rằng tài khoản có thể đang bị kẻ khác sử dụng, dặn không chuyển tiền theo tin nhắn từ tài khoản đó cho tới khi xác minh bằng cuộc gọi trực tiếp.',
+          'Lưu giữ toàn bộ bằng chứng: tin nhắn, đường link, số điện thoại, tài khoản mạng xã hội gửi link, lịch sử giao dịch, thông tin tài khoản nhận tiền, rồi trình báo cơ quan công an gần nhất để được hướng dẫn xử lý.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên khuyến cáo của Phòng An ninh mạng Công an tỉnh Cà Mau ngày 31/12/2026 qua bài đăng của Báo Dân trí cùng ngày lúc 09:14 giờ Việt Nam. Phần bốn nhóm thủ đoạn và cách xử lý khi nghi ngờ bị lừa là nội dung khuyến cáo chính thức; phần chuỗi ba lớp thiệt hại, rủi ro với Fanpage, Business Manager và checklist thao tác là phân tích, khuyến nghị của Crisis Shield. Khuyến cáo không nêu một vụ việc cụ thể hay con số thiệt hại riêng tại Cà Mau, nên bài viết không suy diễn thêm về quy mô, và không khẳng định mọi đường link nhận quà dịp Tết đều là lừa đảo — điểm phân biệt là kênh gửi và yêu cầu nhập mật khẩu, mã OTP, cài ứng dụng lạ.',
+          'Crisis Shield kiểm tra miễn phí tình trạng tài khoản Facebook bị chiếm quyền, Fanpage bị đổi tên, mất quyền quản trị và nội dung giả mạo thương hiệu, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['facebook-bi-hack-bat-xac-thuc-hai-yeu-to', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'fanpage-website-gia-mao-thuong-hieu-mua-sam-tet-binh-luan-ao-gia-shipper-vinh-long', 'ung-dung-meta-ads-manager-gia-mao-app-store-danh-cap-phien-dang-nhap'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản Facebook bị hack, Fanpage bị chiếm quyền' },
+  },
+
+  {
     slug: 'lien-ket-vneid-tai-khoan-mang-xa-hoi-viet-nam-moc-31-12-2026-nghi-dinh-320',
     kind: 'tin-tuc',
     publishedAt: '2026-12-31T05:48:00+07:00',

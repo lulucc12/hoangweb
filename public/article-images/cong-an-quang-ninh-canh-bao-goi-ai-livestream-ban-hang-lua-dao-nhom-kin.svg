@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1e1033"/>
+  <circle cx="1150" cy="660" r="320" fill="#2e1a4d"/>
+  <circle cx="-60" cy="-70" r="260" fill="#281545"/>
+  <g>
+    <rect x="800" y="80" width="310" height="470" rx="46" fill="#fdf4ff"/>
+    <rect x="832" y="132" width="246" height="300" rx="22" fill="#3b0764"/>
+    <circle cx="955" cy="222" r="54" fill="#e879f9"/>
+    <rect x="925" y="196" width="60" height="44" rx="14" fill="#581c87"/>
+    <circle cx="940" cy="218" r="7" fill="#fae8ff"/>
+    <circle cx="970" cy="218" r="7" fill="#fae8ff"/>
+    <path d="M940 196 v-22 M955 174 h30" stroke="#e879f9" stroke-width="8" stroke-linecap="round"/>
+    <rect x="868" y="300" width="174" height="24" rx="12" fill="#f5d0fe"/>
+    <rect x="893" y="340" width="124" height="20" rx="10" fill="#d946ef"/>
+    <rect x="868" y="468" width="174" height="38" rx="19" fill="#a21caf"/>
+    <text x="955" y="494" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#ffffff">GÓI AI?</text>
+    <line x1="795" y1="555" x2="1115" y2="75" stroke="#fb7185" stroke-width="14" stroke-linecap="round" stroke-dasharray="28 18"/>
+  </g>
+  <text x="70" y="105" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#f0abfc">CÔNG AN QUẢNG NINH · 31/12/2026</text>
+  <text x="70" y="182" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#fdf4ff">“Gói AI” livestream:</text>
+  <text x="70" y="252" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#fdf4ff">rút nhỏ rồi mất lớn</text>
+  <text x="70" y="328" font-family="Arial, sans-serif" font-size="31" fill="#e9d5ff">Nhóm kín · giả danh chuyên gia bằng AI</text>
+  <text x="70" y="374" font-family="Arial, sans-serif" font-size="31" fill="#e9d5ff">Phí mở khóa khi rút tiền là điểm dừng</text>
+  <rect x="70" y="422" width="640" height="64" rx="32" fill="#fb7185"/>
+  <text x="390" y="464" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#2a0a12">Không nạp thêm để “mở khóa” tiền</text>
+  <text x="70" y="562" font-family="Arial, sans-serif" font-size="24" fill="#f0abfc">crisisshield.biz.vn</text>
+</svg>
