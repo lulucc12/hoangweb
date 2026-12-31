@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#042f2e"/>
+  <circle cx="1140" cy="-80" r="300" fill="#0b4f4a"/>
+  <circle cx="-70" cy="690" r="280" fill="#083f3c"/>
+  <g>
+    <rect x="790" y="90" width="330" height="450" rx="28" fill="#134e4a"/>
+    <rect x="790" y="90" width="330" height="450" rx="28" fill="none" stroke="#5eead4" stroke-width="6"/>
+    <circle cx="955" cy="300" r="118" fill="none" stroke="#99f6e4" stroke-width="14"/>
+    <circle cx="955" cy="300" r="34" fill="#facc15"/>
+    <g stroke="#99f6e4" stroke-width="16" stroke-linecap="round">
+      <line x1="955" y1="182" x2="955" y2="238"/>
+      <line x1="955" y1="362" x2="955" y2="418"/>
+      <line x1="837" y1="300" x2="893" y2="300"/>
+      <line x1="1017" y1="300" x2="1073" y2="300"/>
+    </g>
+    <rect x="845" y="458" width="220" height="44" rx="22" fill="#facc15"/>
+    <text x="955" y="488" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#422006">KHO TIỀN GIẢ</text>
+    <line x1="775" y1="555" x2="1135" y2="75" stroke="#fb7185" stroke-width="14" stroke-linecap="round" stroke-dasharray="28 18"/>
+  </g>
+  <text x="70" y="105" font-family="Arial, sans-serif" font-size="30" font-weight="bold" fill="#5eead4">CÔNG AN THÁI NGUYÊN · 31/12/2026</text>
+  <text x="70" y="185" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#f0fdfa">Đổi tiền lẻ trên Facebook:</text>
+  <text x="70" y="255" font-family="Arial, sans-serif" font-size="56" font-weight="bold" fill="#f0fdfa">“giám đốc kho” Zalo là giả</text>
+  <text x="70" y="330" font-family="Arial, sans-serif" font-size="31" fill="#ccfbf1">Ảnh kho tiền, giấy tờ, giao dịch đều dựng được</text>
+  <text x="70" y="376" font-family="Arial, sans-serif" font-size="31" fill="#ccfbf1">Phí ưu đãi khi chuyển khoản trước là mồi câu</text>
+  <rect x="70" y="424" width="650" height="64" rx="32" fill="#fb7185"/>
+  <text x="395" y="466" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#2a0a12">Không chuyển tiền trước cho tài khoản ẩn danh</text>
+  <text x="70" y="562" font-family="Arial, sans-serif" font-size="24" fill="#5eead4">crisisshield.biz.vn</text>
+</svg>

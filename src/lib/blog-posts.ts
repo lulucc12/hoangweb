@@ -35,6 +35,78 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'khoi-to-doi-tien-le-facebook-zalo-gia-danh-giam-doc-kho-thai-nguyen-146-ty',
+    kind: 'tin-tuc',
+    publishedAt: '2026-12-31T20:50:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử Công an tỉnh Thái Nguyên, bài “Khởi tố đối tượng lừa đảo chiếm đoạt tài sản thông qua dịch vụ đổi tiền lẻ dịp cuối năm”, quyết định khởi tố ngày 31/12/2026',
+    sourceUrl: 'https://congan.thainguyen.gov.vn/index.php/tin-tuc/an-ninh-trat-tu/khoi-to-doi-tuong-lua-dao-chiem-doat-tai-san-thong-qua-dich-vu-doi-tien-le-dip-cuoi-nam-8935.html',
+    title: 'Khởi tố vụ đổi tiền lẻ trên Facebook, Zalo giả danh “giám đốc kho” ngân hàng: một bị hại mất 1,46 tỷ đồng',
+    description: 'Ngày 31/12/2026, Công an tỉnh Thái Nguyên khởi tố vụ án lừa đảo qua dịch vụ đổi tiền lẻ quảng cáo trên các hội, nhóm Facebook: tài khoản ẩn danh tự giới thiệu làm ở kho tiền ngân hàng, dùng ảnh kho tiền, giấy tờ, giao dịch và Zalo giả danh “giám đốc kho” để củng cố lòng tin, nhận chuyển khoản trước rồi lấy tiền khách sau trả khách trước. Một bị hại ở Thái Nguyên mất 1,46 tỷ đồng. Crisis Shield phân tích vì sao ảnh kho tiền và vai “giám đốc” thứ hai trên Zalo không chứng minh được nguồn tiền thật.',
+    excerpt: 'Quảng cáo đổi tiền lẻ số lượng lớn trong hội, nhóm Facebook, phí ưu đãi nếu chuyển khoản trước, kèm ảnh kho tiền và một tài khoản Zalo “giám đốc kho” đứng ra xác nhận — theo Công an Thái Nguyên, toàn bộ lớp vỏ ngân hàng đó là giả, và tiền của khách sau được dùng để trả cho khách trước.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/khoi-to-doi-tien-le-facebook-zalo-gia-danh-giam-doc-kho-thai-nguyen-146-ty.svg',
+    keywords: ['khởi tố đổi tiền lẻ facebook zalo giả danh giám đốc kho thái nguyên', 'đổi tiền lẻ số lượng lớn facebook chuyển khoản trước lừa đảo', 'zalo giả danh giám đốc kho ngân hàng đổi tiền', 'ảnh kho tiền giấy tờ giao dịch tạo lòng tin lừa đảo', 'mất 1,46 tỷ đổi tiền lẻ cuối năm'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Bảo mật tài khoản', 'Facebook'],
+    intro: [
+      'Ngày 31/12/2026, Cơ quan Cảnh sát điều tra (Phòng Cảnh sát hình sự), Công an tỉnh Thái Nguyên ra quyết định khởi tố vụ án hình sự, khởi tố bị can và thi hành lệnh bắt bị can để tạm giam đối với Trần Thị Thanh Huyền (sinh năm 1989, trú tại tỉnh Thanh Hóa) về tội “Lừa đảo chiếm đoạt tài sản” theo Điều 174 Bộ luật Hình sự năm 2015, theo thông tin đăng trên Cổng thông tin điện tử Công an tỉnh Thái Nguyên. Vụ án bắt đầu từ việc Phòng Cảnh sát hình sự phát hiện một tài khoản Facebook “ẩn danh” thường xuyên đăng bài, quảng cáo dịch vụ đổi tiền lẻ với số lượng lớn trên các hội, nhóm mạng xã hội.',
+      'Bài viết này ghi đúng nội dung thông tin chính thức của Công an tỉnh Thái Nguyên, rồi tách riêng phần phân tích của Crisis Shield: vì sao ảnh kho tiền, ảnh giấy tờ, ảnh giao dịch và một tài khoản Zalo thứ hai mang danh “giám đốc kho” vẫn không chứng minh được nguồn tiền thật, vì sao cơ chế lấy tiền khách sau trả khách trước khiến những giao dịch đầu tiên trông có vẻ uy tín, và người cần đổi tiền dịp cuối năm nên kiểm chứng thế nào trước khi chuyển khoản.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức của Công an tỉnh Thái Nguyên ngày 31/12/2026',
+        bullets: [
+          'Qua công tác nắm tình hình trên không gian mạng, Phòng Cảnh sát hình sự phát hiện tài khoản Facebook “ẩn danh” thường xuyên đăng tải, quảng cáo dịch vụ đổi tiền lẻ với số lượng lớn trên các hội, nhóm mạng xã hội, có dấu hiệu bất thường và nguy cơ phát sinh tội phạm lừa đảo chiếm đoạt tài sản nên đã xác minh, thu thập thông tin để đấu tranh, làm rõ.',
+          'Quá trình điều tra xác định chủ tài khoản là Trần Thị Thanh Huyền, sinh năm 1989, trú tại tỉnh Thanh Hóa. Đối tượng sử dụng mạng xã hội quảng cáo có nguồn tiền lẻ số lượng lớn, tự giới thiệu làm việc tại kho tiền ngân hàng, có người thân là giám đốc ngân hàng để tạo lòng tin.',
+          'Huyền đưa ra mức phí đổi tiền ưu đãi nếu khách hàng chuyển khoản trước, đồng thời sử dụng hình ảnh kho tiền, giấy tờ cá nhân, hình ảnh giao dịch và tài khoản Zalo giả danh “giám đốc kho” để củng cố lòng tin của người giao dịch.',
+          'Thực tế, theo cơ quan công an, Huyền không làm việc trong lĩnh vực ngân hàng và không có nguồn tiền lẻ ổn định. Do không có vốn và nợ nần nhiều người, đối tượng dùng tiền nhận trước của khách hàng sau để đổi tiền trả cho khách hàng trước, đồng thời dùng một phần tiền vào mục đích cá nhân. Khi không còn khả năng xoay vòng tiền, Huyền không giao tiền theo cam kết và không hoàn trả số tiền đã nhận.',
+          'Mở rộng điều tra, cơ quan công an xác định một bị hại là bà T.T.H.Q, trú tại phường Phan Đình Phùng, tỉnh Thái Nguyên, với tổng số tiền bị chiếm đoạt 1,46 tỷ đồng; ngoài ra còn nhiều bị hại khác trên địa bàn cả nước. Vụ án đang tiếp tục được điều tra, mở rộng để làm rõ các cá nhân liên quan và những người bị hại khác.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: hai tài khoản, một người diễn hai vai',
+        paragraphs: [
+          'Chi tiết đáng chú ý nhất trong vụ án này là tài khoản Zalo giả danh “giám đốc kho”. Người giao dịch tưởng mình đang được hai phía xác nhận độc lập: một người rao đổi tiền trên Facebook và một “giám đốc” trên Zalo đứng ra bảo chứng nguồn tiền. Nhưng theo kết quả điều tra, cả hai vai đều nằm trong cùng một kịch bản do một đối tượng dựng lên. Đây là thủ đoạn tạo “bằng chứng xã hội giả”: khi thông tin đến từ hai tài khoản khác nhau, người nghe dễ hạ thấp cảnh giác, trong khi thực chất không có bên thứ ba độc lập nào kiểm chứng. Cùng một nguyên tắc áp dụng cho Fanpage giả mạo thương hiệu kèm tài khoản “nhân viên chăm sóc khách hàng”, nhóm chat toàn người của đường dây, hay bình luận khen ngợi do chính bên bán tự tạo.',
+          'Ảnh kho tiền, ảnh giấy tờ cá nhân và ảnh giao dịch cũng thuộc cùng một lớp vỏ. Ảnh chụp một kho tiền không cho biết ai chụp, chụp khi nào, ở đâu và người đăng có quyền gì với số tiền trong ảnh; ảnh giấy tờ có thể là của người khác, đã chỉnh sửa hoặc chụp từ một giao dịch không liên quan; ảnh giao dịch thành công, ngay cả khi là thật, cũng chỉ chứng minh một lần chuyển tiền đã xảy ra chứ không chứng minh người nhận sẽ giao tiền cho bạn. Trong vụ án này, cơ quan công an xác định rõ đối tượng không làm trong ngành ngân hàng và không có nguồn tiền lẻ ổn định — toàn bộ hình ảnh “nội bộ ngân hàng” chỉ phục vụ việc tạo lòng tin.',
+          'Cơ chế xoay vòng tiền giải thích vì sao dịch vụ lừa đảo vẫn có khách thật và phản hồi thật trong giai đoạn đầu. Tiền của khách sau được dùng để đổi trả cho khách trước, nên những người giao dịch sớm có thể nhận đủ tiền và sẵn sàng giới thiệu thêm người quen, đăng bài xác nhận uy tín trong hội, nhóm. Uy tín đó là thật ở bề mặt nhưng được nuôi bằng tiền của chính những khách hàng tiếp theo; khi lượng khách mới không còn đủ để bù, chuỗi sụp đổ và người chuyển tiền ở giai đoạn cuối mất toàn bộ. Đây cũng là lý do “phí ưu đãi nếu chuyển khoản trước” là chi tiết nguy hiểm nhất của quảng cáo: nó biến yêu cầu trả tiền trước — điều kiện để đường dây có dòng tiền xoay vòng — thành một món hời có vẻ hợp lý.',
+          'Nhu cầu đổi tiền lẻ, tiền mới dịp cuối năm và trước Tết là nhu cầu thật, và chính tính thời vụ đó làm quảng cáo trong hội, nhóm Facebook dễ tiếp cận đúng người đang cần gấp. Khi nhu cầu gấp, người mua thường kiểm chứng ít hơn: thấy tài khoản hoạt động lâu trong nhóm, có ảnh kho tiền, có “giám đốc” xác nhận, phí lại rẻ hơn mặt bằng thì chuyển khoản. Vụ án ở Thái Nguyên cho thấy cả bốn yếu tố đó đều có thể bị dựng lên, và số tiền thiệt hại của chỉ một bị hại đã lên tới 1,46 tỷ đồng.',
+        ],
+      },
+      {
+        heading: 'Checklist kiểm chứng trước khi đổi tiền qua mạng xã hội',
+        bullets: [
+          'Ưu tiên kênh chính thức: ngân hàng, tổ chức tín dụng hoặc điểm giao dịch có địa chỉ, pháp nhân rõ ràng và giao dịch trực tiếp. Dịch vụ đổi tiền số lượng lớn qua tài khoản Facebook ẩn danh trong hội, nhóm là dấu hiệu dừng lại ngay từ đầu.',
+          'Không chuyển khoản trước toàn bộ số tiền cho người lạ trên mạng, đặc biệt khi mức phí “ưu đãi” chỉ áp dụng cho hình thức trả trước. Phí rẻ bất thường kèm điều kiện chuyển tiền trước là cấu trúc của vụ án vừa bị khởi tố.',
+          'Không coi ảnh kho tiền, ảnh giấy tờ, ảnh giao dịch là bằng chứng nguồn tiền. Hãy hỏi thông tin kiểm chứng được ngoài cuộc trò chuyện: tên đơn vị, địa chỉ giao dịch trực tiếp, giấy tờ pháp nhân tra cứu được, và tự kiểm tra qua kênh chính thức của ngân hàng được nhắc tên.',
+          'Cảnh giác khi người bán giới thiệu thêm một tài khoản Zalo, Facebook “cấp trên”, “giám đốc”, “kế toán” để xác nhận. Hai tài khoản cùng một kịch bản không phải hai nguồn độc lập; hãy tự liên hệ ngân hàng qua số điện thoại, website chính thức thay vì số do người bán cung cấp.',
+          'Thận trọng với phản hồi tốt trong nhóm: giao dịch đầu thành công có thể được nuôi bằng tiền của khách sau như cơ quan công an đã xác định trong vụ án này. Uy tín trong hội, nhóm không thay được pháp nhân và địa điểm giao dịch thật.',
+          'Không gửi ảnh căn cước công dân, thông tin ngân hàng, mã OTP cho tài khoản đổi tiền. Giấy tờ cá nhân gửi đi có thể bị dùng lại để dựng lòng tin với nạn nhân tiếp theo, đúng cách ảnh giấy tờ đã bị lợi dụng trong vụ án.',
+        ],
+      },
+      {
+        heading: 'Nếu đã chuyển tiền cho dịch vụ đổi tiền trên Facebook, Zalo',
+        bullets: [
+          'Dừng chuyển thêm bất kỳ khoản nào, kể cả khi đối tượng yêu cầu bổ sung tiền để “giải ngân”, “đủ hạn mức kho” hoặc hoàn trả khoản cũ. Mỗi khoản chuyển thêm chỉ làm thiệt hại lớn hơn.',
+          'Lưu giữ toàn bộ bằng chứng trước khi tài khoản bị xóa, đổi tên: bài đăng quảng cáo trong hội, nhóm, đoạn chat Facebook và Zalo, ảnh kho tiền, giấy tờ, giao dịch đối tượng đã gửi, thông tin tài khoản nhận tiền và biên lai chuyển khoản.',
+          'Liên hệ ngân hàng qua kênh chính thức để đề nghị hỗ trợ tra soát, ngăn chặn giao dịch khi còn có thể, đồng thời trình báo cơ quan công an nơi gần nhất kèm bằng chứng đã lưu.',
+          'Cảnh báo trong hội, nhóm nơi quảng cáo xuất hiện và cho những người mình đã giới thiệu, để họ dừng giao dịch; báo cáo tài khoản, bài đăng lừa đảo qua kênh chính thức của Facebook, Zalo kèm bằng chứng.',
+          'Nếu đã gửi ảnh giấy tờ cá nhân cho đối tượng, theo dõi dấu hiệu tài khoản, Fanpage giả mạo dùng thông tin của mình để lừa người khác và báo cáo ngay khi phát hiện.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên thông tin đăng trên Cổng thông tin điện tử Công an tỉnh Thái Nguyên về quyết định khởi tố ngày 31/12/2026. Phần tài khoản Facebook ẩn danh quảng cáo đổi tiền lẻ, vai diễn kho tiền ngân hàng, Zalo giả danh “giám đốc kho”, cơ chế lấy tiền khách sau trả khách trước và số tiền 1,46 tỷ đồng của một bị hại là nội dung cơ quan công an công bố; vụ án đang tiếp tục điều tra, mở rộng nên số bị hại và tổng thiệt hại cuối cùng chưa được công bố. Phần giải thích “hai tài khoản một kịch bản”, giới hạn của ảnh kho tiền, giấy tờ, giao dịch và checklist kiểm chứng là phân tích, khuyến nghị của Crisis Shield. Bài viết không khẳng định mọi dịch vụ đổi tiền trên mạng xã hội đều là lừa đảo; điểm phân biệt nằm ở tài khoản ẩn danh, yêu cầu chuyển khoản trước với phí ưu đãi, danh tính ngân hàng không kiểm chứng được qua kênh chính thức và không có địa điểm, pháp nhân giao dịch thật.',
+          'Crisis Shield kiểm tra miễn phí tài khoản, Fanpage giả mạo thương hiệu, giả danh ngân hàng, doanh nghiệp và nội dung lừa đảo trên Facebook, TikTok, Zalo, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['go-tai-khoan-zalo-gia-mao-shop-nhan-coc-khach', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết, tài khoản lừa đảo giả mạo — kiểm tra ca miễn phí' },
+  },
+
+
+  {
     slug: 'cong-an-quang-ninh-canh-bao-goi-ai-livestream-ban-hang-lua-dao-nhom-kin',
     kind: 'tin-tuc',
     publishedAt: '2026-12-31T15:50:00+07:00',
