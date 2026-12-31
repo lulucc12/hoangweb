@@ -35,6 +35,80 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'vietnam-airlines-canh-bao-ma-dat-cho-chua-xuat-ve-fanpage-gia-mao-tet-2027',
+    kind: 'tin-tuc',
+    publishedAt: '2027-01-01T03:12:00+07:00',
+    sourceLabel: 'Heritage Vietnam Airlines (Trung tâm Heritage – Tổng công ty Hàng không Việt Nam), bài “Vietnam Airlines cảnh báo các thủ đoạn lừa đảo khi mua vé máy bay dịp Tết 2027” đăng ngày 31/12/2026 lúc 09:36 giờ Việt Nam, dẫn cảnh báo của Vietnam Airlines và Cục An ninh mạng (A05), Bộ Công an',
+    sourceUrl: 'https://heritagevietnamairlines.com/vietnam-airlines-canh-bao-cac-thu-doan-lua-dao-khi-mua-ve-may-bay-dip-tet-2027/',
+    title: 'Vietnam Airlines cảnh báo vé Tết 2027: có mã đặt chỗ chưa chắc đã xuất vé, Fanpage giả mạo hãng vẫn rao giá rẻ',
+    description: 'Ngày 31/12/2026, Vietnam Airlines cảnh báo thủ đoạn bán vé không hợp lệ dịp Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027: chào giá thấp bất thường, cấp mã đặt chỗ giả hoặc mã thật nhưng chưa xuất vé, lập website, Fanpage, tài khoản mạng xã hội giả mạo tên và logo của hãng hoặc đại lý chính thức để yêu cầu chuyển tiền vào tài khoản chưa xác minh. Hãng cho biết số vé điện tử gồm 13 chữ số bắt đầu bằng 738 và hành khách tra cứu được tại mục Quản lý đặt chỗ. Crisis Shield phân tích vì sao mã đặt chỗ là bằng chứng yếu nhất trong giao dịch mua vé qua mạng xã hội.',
+    excerpt: 'Người bán gửi một mã đặt chỗ trông rất thật, tra cứu còn thấy tên và hành trình — nhưng theo Vietnam Airlines, nếu chưa có số vé điện tử 13 chữ số bắt đầu bằng 738 thì vé có thể chưa hề được xuất, và tiền đã chuyển cho Fanpage giả mạo sẽ không đổi lại được chuyến bay nào.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/vietnam-airlines-canh-bao-ma-dat-cho-chua-xuat-ve-fanpage-gia-mao-tet-2027.svg',
+    keywords: ['vietnam airlines cảnh báo lừa đảo vé tết 2027 mã đặt chỗ chưa xuất vé', 'fanpage giả mạo vietnam airlines bán vé giá rẻ', 'số vé điện tử 13 chữ số bắt đầu bằng 738', 'mã đặt chỗ thật nhưng chưa xuất vé lừa đảo', 'mua vé máy bay tết qua facebook bị lừa'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 31/12/2026 lúc 09:36 giờ Việt Nam, Heritage Vietnam Airlines — ấn phẩm của Trung tâm Heritage, Tổng công ty Hàng không Việt Nam — đăng bài “Vietnam Airlines cảnh báo các thủ đoạn lừa đảo khi mua vé máy bay dịp Tết 2027”. Thông điệp mở đầu của bài cảnh báo rất ngắn: có mã đặt chỗ không đồng nghĩa với việc vé máy bay đã được xuất. Trước cao điểm Tết Dương lịch và Tết Nguyên đán Đinh Mùi 2027, hãng cảnh báo các thủ đoạn bán vé không hợp lệ, giả mạo website, đại lý, phòng vé và khuyến cáo hành khách kiểm tra kỹ trước khi giao dịch.',
+      'Bài viết này ghi đúng nội dung cảnh báo của Vietnam Airlines và Cục An ninh mạng (A05), Bộ Công an như nguồn chính thức đã đăng, rồi tách riêng phần phân tích của Crisis Shield: vì sao mã đặt chỗ — kể cả mã thật tra cứu ra tên và hành trình — vẫn là bằng chứng yếu nhất khi mua vé qua Fanpage, tài khoản mạng xã hội, và người mua cần kiểm chứng theo thứ tự nào để không mất tiền ngay trước chuyến bay về quê.',
+    ],
+    sections: [
+      {
+        heading: 'Cảnh báo chính thức của Vietnam Airlines và Cục A05 ngày 31/12/2026',
+        bullets: [
+          'Bối cảnh khan hiếm chỗ là thật: theo số liệu Cục Hàng không Việt Nam cập nhật ngày 25/12/2026, nhiều đường bay từ TP.HCM đi các địa phương trước Tết Nguyên đán có tỷ lệ đặt chỗ cao; với các chuyến khởi hành ngày 29/1/2027, chặng TP.HCM – Đồng Hới đạt 100% và TP.HCM – Huế đạt gần 98%, dù nhiều ngày và chiều bay khác vẫn còn chỗ.',
+          'Theo Cục An ninh mạng (A05), Bộ Công an, lừa đảo trực tuyến dịp cuối năm và cận Tết diễn biến phức tạp, đặc biệt trên mạng xã hội. Các đối tượng lợi dụng tâm lý muốn mua vé giá rẻ, lo ngại hết chỗ trên các chuyến bay cao điểm để dẫn dụ người dân chuyển tiền.',
+          'Một thủ đoạn phổ biến là chào bán vé với mức giá thấp bất thường so với các kênh bán chính thức. Người bán cung cấp mã đặt chỗ giả hoặc mã đặt chỗ có thật nhưng chưa xuất vé; sau khi nhận tiền, các đối tượng không xuất vé và cắt đứt liên lạc.',
+          'Một hình thức khác là sử dụng trái phép tên, logo và hình ảnh của Vietnam Airlines hoặc các đại lý chính thức để lập website, Fanpage, tài khoản mạng xã hội giả mạo. Dưới danh nghĩa nhân viên bán vé, người bán yêu cầu khách chuyển tiền vào tài khoản chưa được xác minh.',
+          'Cục A05 khuyến cáo cảnh giác với lời chào mời giá rẻ, chương trình tri ân, khuyến mại bất thường, yêu cầu chuyển tiền gấp hoặc nộp thêm tiền để được hoàn lại khoản đã thanh toán; hạn chế chia sẻ thông tin cá nhân và người thân trên không gian mạng; tuyệt đối không truy cập đường dẫn không rõ nguồn gốc, không cung cấp mật khẩu, mã OTP hay thông tin bảo mật tài khoản ngân hàng cho người lạ.',
+          'Vietnam Airlines khuyến nghị đối chiếu thông tin người bán với danh sách phòng vé, đại lý trên website của hãng và xác minh tài khoản nhận tiền trước khi thanh toán. Sau khi thanh toán, khách cần yêu cầu người bán cung cấp số vé điện tử và hóa đơn theo quy định: số vé điện tử do Vietnam Airlines xuất gồm 13 chữ số, bắt đầu bằng 738. Hành khách tra cứu tại mục Quản lý đặt chỗ trên website hoặc ứng dụng của hãng bằng số vé hoặc mã đặt chỗ cùng họ đã khai báo khi đặt vé; nếu chỉ thấy tên và hành trình mà không có số vé, vé có thể chưa được xuất. Khi còn nghi ngờ, liên hệ tổng đài 1900 1100 để xác thực.',
+          'Nếu nghi ngờ bị lừa đảo, người dân cần lập tức dừng giao dịch, liên hệ ngân hàng nếu đã chuyển tiền, lưu giữ bằng chứng và trình báo cơ quan công an gần nhất. Ông Lê Chí Quân, Phó Giám đốc Chi nhánh Vietnam Airlines khu vực Việt Nam, cho biết một tấm vé không hợp lệ có thể khiến hành khách mất tiền, lỡ chuyến bay và ảnh hưởng đến kế hoạch đi lại của cả gia đình trong dịp Tết; hãng sẽ tiếp tục phối hợp với cơ quan chức năng để phát hiện, ngăn chặn hành vi giả mạo thương hiệu.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: mã đặt chỗ là bằng chứng yếu nhất',
+        paragraphs: [
+          'Điểm mới và đáng giá nhất trong cảnh báo lần này là sự phân biệt giữa mã đặt chỗ và số vé. Mã đặt chỗ chỉ là một hồ sơ giữ chỗ trong hệ thống; nó có thể được tạo ra mà chưa cần thanh toán, chưa cần xuất vé. Vì vậy người bán lừa đảo hoàn toàn có thể gửi cho khách một mã thật, tra cứu trên kênh chính thức vẫn hiện đúng họ tên và hành trình, để khách yên tâm chuyển tiền — trong khi bước quyết định là xuất vé, gắn với số vé điện tử 13 chữ số bắt đầu bằng 738, không bao giờ xảy ra. Khách chỉ phát hiện khi gần ngày bay kiểm tra lại không thấy số vé, hoặc ra sân bay mới biết mình không có vé hợp lệ. Đây là lý do hãng nhấn mạnh: thấy tên và hành trình mà không có số vé thì vé có thể chưa được xuất.',
+          'Lớp vỏ thứ hai là thương hiệu. Website, Fanpage, tài khoản mạng xã hội giả mạo dùng đúng tên, logo, hình ảnh của hãng hoặc đại lý chính thức, đăng bài khuyến mại, trả lời tin nhắn như nhân viên bán vé thật. Người mua nhìn thấy logo quen thuộc và giá rẻ hơn kênh chính thức trong lúc chặng bay mình cần đã gần hết chỗ — hai yếu tố đó cộng lại đủ để bỏ qua bước kiểm chứng quan trọng nhất: đối chiếu người bán với danh sách phòng vé, đại lý trên website chính thức và xác minh tài khoản nhận tiền. Tài khoản nhận tiền là cá nhân, không khớp tên đại lý, chính là dấu hiệu mà cảnh báo gọi là “tài khoản chưa được xác minh”.',
+          'Yêu cầu “nộp thêm tiền để được hoàn lại khoản đã thanh toán” mà Cục A05 nhắc tới là dấu hiệu cho thấy giao dịch đã chuyển từ lừa bán vé sang lừa đảo hai lớp: nạn nhân đã mất tiền lần đầu vẫn bị dẫn dụ chuyển thêm với hy vọng gỡ lại. Nguyên tắc chung của mọi kịch bản lừa đảo trên mạng xã hội đều giống nhau ở điểm này — khoản tiền thứ hai không bao giờ cứu được khoản tiền thứ nhất, nó chỉ làm thiệt hại lớn hơn và kéo dài thời gian nạn nhân chưa trình báo, khiến khả năng ngăn chặn dòng tiền qua ngân hàng giảm đi.',
+          'Với doanh nghiệp, đại lý vé thật, cảnh báo này cũng là nhắc nhở về mặt trận giả mạo thương hiệu mùa cao điểm: Fanpage giả mạo không chỉ lừa khách mà còn làm khách thật mất niềm tin vào kênh chính thức, đổ khiếu nại về đại lý thật khi bị lừa. Việc ghim thông báo kênh bán chính thức, số tài khoản nhận tiền của công ty, rà soát Fanpage trùng tên, trùng logo và chuẩn bị hồ sơ khiếu nại giả mạo thương hiệu trước cao điểm là phần việc nên làm ngay trong những ngày này, thay vì chờ khách báo bị lừa mới xử lý.',
+        ],
+      },
+      {
+        heading: 'Checklist mua vé Tết qua mạng xã hội an toàn',
+        bullets: [
+          'Ưu tiên kênh chính thống: website www.vietnamairlines.com, ứng dụng Vietnam Airlines, hệ thống phòng vé và đại lý chính thức của hãng. Giá rẻ bất thường so với kênh chính thức trên chặng bay đang khan hiếm chỗ là dấu hiệu dừng lại, không phải cơ hội.',
+          'Đối chiếu người bán với danh sách phòng vé, đại lý trên website của hãng trước khi thanh toán, và xác minh tài khoản nhận tiền: tên chủ tài khoản phải khớp với đơn vị bán vé, không chuyển vào tài khoản cá nhân không rõ danh tính.',
+          'Sau khi thanh toán, yêu cầu ngay số vé điện tử và hóa đơn. Với Vietnam Airlines, số vé gồm 13 chữ số bắt đầu bằng 738; chỉ có mã đặt chỗ, ảnh chụp màn hình đặt chỗ hay ảnh vé tự dựng đều chưa đủ.',
+          'Tự tra cứu tại mục Quản lý đặt chỗ trên website hoặc ứng dụng chính thức bằng số vé hoặc mã đặt chỗ cùng họ đã khai báo. Nếu chỉ thấy tên và hành trình mà không có số vé, coi như vé chưa được xuất và liên hệ tổng đài 1900 1100 để xác thực ngay, không chờ tới gần ngày bay.',
+          'Không chuyển tiền gấp theo sức ép “sắp hết chỗ”, không nộp thêm tiền để được hoàn lại khoản đã thanh toán, không truy cập đường dẫn lạ và không cung cấp mật khẩu, mã OTP, thông tin bảo mật ngân hàng cho người bán qua tin nhắn.',
+          'Hạn chế đăng công khai lịch trình, ảnh vé, thông tin cá nhân và người thân trên mạng xã hội dịp Tết; thông tin này có thể bị dùng để dựng kịch bản giả mạo tiếp theo nhắm vào chính gia đình bạn.',
+        ],
+      },
+      {
+        heading: 'Nếu đã chuyển tiền cho Fanpage, website bán vé giả mạo',
+        bullets: [
+          'Dừng giao dịch ngay, không chuyển thêm bất kỳ khoản nào kể cả khi người bán hứa hoàn tiền, xuất vé bổ sung hay yêu cầu phí xác minh.',
+          'Liên hệ ngân hàng qua kênh chính thức để đề nghị hỗ trợ ngăn chặn, tra soát giao dịch khi còn có thể, đồng thời lưu giữ toàn bộ bằng chứng: đường link Fanpage, website giả mạo, đoạn chat, mã đặt chỗ đã nhận, thông tin tài khoản nhận tiền và biên lai chuyển khoản.',
+          'Tra cứu lại đặt chỗ trên kênh chính thức và gọi tổng đài 1900 1100 để xác nhận tình trạng vé thật, từ đó chủ động mua vé thay thế qua kênh chính thống nếu chuyến đi không thể lỡ.',
+          'Trình báo cơ quan công an gần nhất kèm bằng chứng đã lưu, đồng thời báo cáo Fanpage, website, tài khoản giả mạo qua kênh chính thức của nền tảng và cảnh báo người thân, hội nhóm nơi quảng cáo xuất hiện.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên cảnh báo của Vietnam Airlines và Cục An ninh mạng (A05), Bộ Công an, đăng trên Heritage Vietnam Airlines ngày 31/12/2026 lúc 09:36 giờ Việt Nam. Số liệu tỷ lệ đặt chỗ các chặng TP.HCM – Đồng Hới và TP.HCM – Huế là số liệu Cục Hàng không Việt Nam cập nhật ngày 25/12/2026 được bài cảnh báo dẫn lại; tỷ lệ này thay đổi theo ngày và chiều bay, không có nghĩa mọi chuyến Tết đều hết chỗ. Quy tắc số vé điện tử 13 chữ số bắt đầu bằng 738 là thông tin của riêng Vietnam Airlines, không áp dụng nguyên văn cho hãng khác. Phần giải thích mã đặt chỗ là bằng chứng yếu, cơ chế lừa đảo hai lớp và checklist kiểm chứng là phân tích, khuyến nghị của Crisis Shield. Bài viết không khẳng định mọi đại lý bán vé trên mạng xã hội đều lừa đảo; điểm phân biệt nằm ở giá rẻ bất thường, tài khoản nhận tiền không xác minh được, không cung cấp được số vé điện tử và hóa đơn, và người bán không đối chiếu được với danh sách đại lý chính thức.',
+          'Crisis Shield kiểm tra miễn phí Fanpage, website, tài khoản giả mạo thương hiệu doanh nghiệp, đại lý trên Facebook, TikTok, Zalo, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['gia-mao-fanpage-dai-ly-ve-may-bay-tau-xe-dip-tet-lua-chuyen-tien-giu-cho', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết, Fanpage giả mạo thương hiệu — kiểm tra ca miễn phí' },
+  },
+
+
+
+  {
     slug: 'khoi-to-doi-tien-le-facebook-zalo-gia-danh-giam-doc-kho-thai-nguyen-146-ty',
     kind: 'tin-tuc',
     publishedAt: '2026-12-31T20:50:00+07:00',
