@@ -35,6 +35,89 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'cong-an-ca-mau-canh-bao-6-nhom-lua-dao-sinh-trac-hoc-link-la-tai-khoan-an-toan',
+    kind: 'tin-tuc',
+    publishedAt: '2027-01-02T02:52:00+07:00',
+    sourceLabel: 'CafeF đăng ngày 01/01/2027 lúc 15:59 giờ Việt Nam, dẫn thông tin và khuyến cáo của Phòng An ninh mạng Công an tỉnh Cà Mau về 6 nhóm thủ đoạn lừa đảo trên không gian mạng dịp cuối năm và Tết',
+    sourceUrl: 'https://cafef.vn/cong-an-phat-thong-bao-den-nguoi-dan-nhan-duoc-cuoc-goi-tin-nhan-sms-zalo-facebook-telegram-co-noi-dung-sau-18827010114535028.chn',
+    title: 'Công an Cà Mau cảnh báo 6 nhóm lừa đảo cuối năm: không xác thực sinh trắc học qua link lạ, không có “tài khoản an toàn” để chuyển tiền xác minh',
+    description: 'Phòng An ninh mạng Công an tỉnh Cà Mau khuyến cáo 6 nội dung phòng ngừa lừa đảo dịp cuối năm và Tết: link lì xì, trúng thưởng, hoàn thuế và tệp APK gửi qua SMS, Zalo, Facebook, Telegram; giả danh Công an, Viện kiểm sát, Tòa án, nhân viên ngân hàng yêu cầu chuyển tiền vào “tài khoản an toàn”, cung cấp OTP, mật khẩu hoặc xác thực sinh trắc học qua đường dẫn lạ; trang bán vé, đặt phòng giả, tuyển dụng lương cao, vay tiền nhanh và dịch vụ “lấy lại tiền bị treo”, “lấy lại tiền bị lừa đảo”; xác minh bằng cách gọi trực tiếp số điện thoại quen thuộc; bật xác thực hai yếu tố, không chia sẻ ảnh căn cước; và trình báo ngay kèm chứng cứ. Crisis Shield phân tích vì sao sinh trắc học qua link lạ nguy hiểm hơn đưa OTP, và vì sao tài khoản mạng xã hội của người quen nhắn vay tiền vẫn phải xác minh ngoài kênh.',
+    excerpt: 'Điểm đáng chú ý nhất trong khuyến cáo của Công an tỉnh Cà Mau không nằm ở link lì xì giả, mà ở hai yêu cầu nghe rất “chính thống”: chuyển tiền vào “tài khoản an toàn” để phục vụ xác minh, và thực hiện xác thực sinh trắc học qua đường dẫn lạ theo hướng dẫn của người khác. Cả hai đều là dấu hiệu lừa đảo.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/cong-an-ca-mau-canh-bao-6-nhom-lua-dao-sinh-trac-hoc-link-la-tai-khoan-an-toan.svg',
+    keywords: ['công an cà mau cảnh báo 6 nhóm lừa đảo cuối năm 2027', 'xác thực sinh trắc học qua link lạ có lừa đảo không', 'chuyển tiền vào tài khoản an toàn xác minh điều tra', 'dịch vụ lấy lại tiền bị treo bị lừa đảo cảnh báo', 'tin nhắn người quen vay tiền gọi lại số quen thuộc xác minh'],
+    tags: ['Lừa đảo mở khóa', 'Bảo mật tài khoản', 'Bị hack', 'Giả mạo thương hiệu'],
+    intro: [
+      'Ngày 01/01/2027 lúc 15:59 giờ Việt Nam, CafeF đăng bài dẫn thông tin từ Công an tỉnh Cà Mau, trong đó Phòng An ninh mạng Công an tỉnh Cà Mau khuyến cáo người dân cảnh giác với 6 nhóm thủ đoạn lừa đảo phổ biến trên không gian mạng dịp cuối năm và Tết, khi nhu cầu mua sắm, đặt vé tàu xe, chuyển tiền, nhận quà và tiền thưởng tăng cao.',
+      'Khuyến cáo mở đầu bằng một nhận định ngắn gọn: chỉ một lần truy cập đường dẫn giả mạo, cài đặt ứng dụng không rõ nguồn gốc hoặc làm theo hướng dẫn của người lạ, người dân có thể bị đánh cắp thông tin cá nhân, bị chiếm quyền kiểm soát tài khoản ngân hàng và ví điện tử. Bài viết này ghi đúng 6 nội dung chính thức, rồi tách riêng phần phân tích của Crisis Shield về hai chi tiết dễ bị bỏ qua nhất: xác thực sinh trắc học qua link lạ, và yêu cầu chuyển tiền vào “tài khoản an toàn”.',
+    ],
+    sections: [
+      {
+        heading: '6 nội dung trong khuyến cáo chính thức của Công an tỉnh Cà Mau',
+        bullets: [
+          'Ưu đãi, lì xì, trúng thưởng cuối năm: đối tượng phát tán đường dẫn giả mạo với nội dung trúng thưởng, nhận quà, nhận lì xì, hoàn thuế hoặc yêu cầu cập nhật thông tin tài khoản. Không truy cập đường dẫn lạ gửi qua tin nhắn điện thoại, Zalo, Facebook, Telegram khi chưa xác minh nguồn gốc; không tải, cài đặt ứng dụng không rõ nguồn gốc, đặc biệt là tệp cài đặt định dạng APK gửi qua tin nhắn hoặc mạng xã hội.',
+          'Giả danh cơ quan chức năng, nhân viên ngân hàng: gọi điện, nhắn tin tự xưng cán bộ Công an, Viện kiểm sát, Tòa án hoặc nhân viên ngân hàng để yêu cầu cung cấp thông tin cá nhân, xác minh tài khoản hoặc chuyển tiền. Cơ quan chức năng và ngân hàng không yêu cầu người dân chuyển tiền vào “tài khoản an toàn” để phục vụ xác minh, điều tra. Tuyệt đối không cung cấp mã OTP, mật khẩu, và không thực hiện xác thực sinh trắc học qua các đường dẫn lạ theo hướng dẫn của người khác.',
+          'Dịch vụ quảng cáo hấp dẫn dịp Tết: trang bán vé tàu xe, đặt phòng giả mạo với giá rẻ bất thường để yêu cầu chuyển tiền đặt cọc; tin tuyển dụng lao động thời vụ lương cao; lời mời vay tiền nhanh, giải ngân trong vài phút núp bóng tín dụng đen. Đặc biệt tránh tin các dịch vụ quảng cáo hỗ trợ “lấy lại tiền bị treo”, “lấy lại tiền bị lừa đảo”, vì đây có thể là thủ đoạn lừa đảo tiếp nối nhằm chiếm đoạt thêm tài sản.',
+          'Kiểm tra kỹ trước khi giao dịch: khi nhận tin nhắn đề nghị chuyển tiền, kể cả từ tài khoản mạng xã hội của người quen, cần chủ động gọi điện trực tiếp đến số điện thoại quen thuộc của người đề nghị để xác minh, không chỉ căn cứ nội dung tin nhắn. Đối chiếu kỹ số tài khoản, tên chủ tài khoản, số tiền và nội dung chuyển khoản.',
+          'Tăng cường bảo mật tài khoản ngân hàng và ví điện tử: kích hoạt xác thực hai yếu tố với tài khoản có hỗ trợ; không tùy tiện chia sẻ hình ảnh thẻ căn cước, thông tin thẻ ngân hàng; tuyệt đối không tiết lộ mật khẩu, mã OTP. Khi tài khoản có dấu hiệu bất thường hoặc nghi ngờ thông tin đăng nhập bị lộ, nhanh chóng khóa thẻ hoặc dịch vụ ngân hàng điện tử qua ứng dụng chính thức và liên hệ tổng đài ngân hàng.',
+          'Trình báo nhanh khi có dấu hiệu lừa đảo: lập tức liên hệ ngân hàng đề nghị hỗ trợ ngăn chặn giao dịch; lưu giữ tin nhắn, lịch sử giao dịch, số điện thoại, đường dẫn, tài khoản mạng xã hội và thông tin trao đổi với đối tượng; nhanh chóng trình báo cơ quan Công an nơi gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: sinh trắc học qua link lạ nguy hiểm hơn đưa OTP',
+        paragraphs: [
+          'Nhiều người đã thuộc bài “không đưa OTP cho ai”, nhưng lại sẵn sàng đưa khuôn mặt vào camera khi một trang web lạ yêu cầu “xác thực sinh trắc học để mở khóa tài khoản”. Cần phân biệt rõ hai việc hoàn toàn khác nhau. Xác thực sinh trắc học hợp lệ diễn ra bên trong ứng dụng chính thức của ngân hàng, hoặc trên thiết bị của chính người dùng để mở khóa thiết bị, mở ứng dụng. Còn một đường dẫn gửi qua Zalo, Facebook, SMS yêu cầu quét khuôn mặt, chụp căn cước hai mặt, đọc mã số theo hướng dẫn của người đang gọi điện thì không phải quy trình của ngân hàng hay cơ quan nhà nước — đó là cách đối tượng mượn chính khuôn mặt và giấy tờ của nạn nhân để hoàn tất các bước xác minh mà chúng không tự làm được.',
+          'Hệ quả cũng nặng hơn việc lộ một mã OTP. OTP hết hạn sau ít phút và chỉ dùng được một lần. Ảnh căn cước, ảnh khuôn mặt, video quay mặt theo nhiều góc thì không “đổi” được như mật khẩu: chúng có thể bị dùng lại để mở tài khoản, đăng ký dịch vụ, vay tiền hoặc giả mạo danh tính ở nơi khác, và nạn nhân thường chỉ biết khi khoản vay hoặc tài khoản lạ đã tồn tại. Đó là lý do khuyến cáo của Công an Cà Mau đặt sinh trắc học qua đường dẫn lạ ngang hàng với việc cung cấp OTP, mật khẩu — và cũng là lý do không nên gửi ảnh căn cước qua tin nhắn cho người lạ dù lý do nghe hợp lý đến đâu, kể cả “xác minh để lấy lại tài khoản Facebook”, “xác minh để nhận tiền hoàn”.',
+          'Cụm từ “tài khoản an toàn” cũng cần được hiểu đúng bản chất. Nghe thì có vẻ là nơi cơ quan chức năng giữ tiền giúp trong lúc điều tra, nhưng theo khuyến cáo chính thức, cơ quan chức năng và ngân hàng không yêu cầu người dân chuyển tiền vào tài khoản như vậy để xác minh hay điều tra. Bất kỳ cuộc gọi, tin nhắn nào yêu cầu chuyển tiền để “chứng minh trong sạch”, “phong tỏa tạm thời”, “xác minh nguồn tiền” đều đi ngược quy trình thật. Tiền đã chuyển vào tài khoản do đối tượng chỉ định thì việc lấy lại phụ thuộc vào ngân hàng và cơ quan điều tra, không phụ thuộc vào lời hứa của người đang gọi.',
+        ],
+      },
+      {
+        heading: 'Tin nhắn từ “người quen” vay tiền: vì sao phải gọi lại số quen thuộc',
+        bullets: [
+          'Tài khoản mạng xã hội của người quen có thể đã bị chiếm quyền: kẻ chiếm quyền đọc được lịch sử trò chuyện, biết cách xưng hô, biết cả những việc riêng vừa trao đổi, nên tin nhắn vay tiền trông rất thật.',
+          'Ảnh đại diện, tên hiển thị, thậm chí giọng nói và hình ảnh trong cuộc gọi cũng có thể bị giả mạo; chỉ căn cứ vào nội dung tin nhắn là chưa đủ, đúng như khuyến cáo của Công an Cà Mau.',
+          'Cách xác minh đúng là rời khỏi kênh đang nhắn: gọi trực tiếp số điện thoại quen thuộc đã lưu từ trước, hoặc gặp trực tiếp, hoặc hỏi một chi tiết chỉ người thật mới biết mà không nằm trong lịch sử chat.',
+          'Trước khi chuyển, đối chiếu tên chủ tài khoản nhận tiền với người đang vay. Tài khoản nhận mang tên người lạ, lý do “tài khoản của em đang lỗi, chuyển tạm vào đây” là dấu hiệu cần dừng lại.',
+          'Nếu người quen thật sự bị chiếm tài khoản, việc cần làm song song là cảnh báo bạn bè chung, báo cáo tài khoản bị chiếm qua kênh chính thức của nền tảng và hỗ trợ chủ tài khoản khôi phục bằng giấy tờ chính chủ — không chuyển tiền “phí mở khóa” cho tài khoản lạ hứa xử lý nhanh.',
+        ],
+      },
+      {
+        heading: 'Checklist 2 phút trước Tết cho tài khoản mạng xã hội và ngân hàng',
+        bullets: [
+          'Bật xác thực hai yếu tố cho Facebook, Zalo, TikTok, email và ngân hàng; ưu tiên ứng dụng tạo mã hoặc khóa bảo mật, lưu mã khôi phục ở nơi an toàn ngoài điện thoại.',
+          'Rà soát thiết bị, phiên đăng nhập lạ trong cài đặt bảo mật; đăng xuất phiên không nhận ra, đổi mật khẩu nếu từng bấm link lạ hoặc dùng chung mật khẩu nhiều nơi.',
+          'Không lưu ảnh căn cước, ảnh thẻ ngân hàng trong album ảnh, tin nhắn đã gửi, thư mục tải xuống; xóa các bản đã gửi cho người lạ khi không còn cần thiết và cảnh giác nếu đã từng gửi.',
+          'Quy ước trong gia đình, trong shop: mọi yêu cầu chuyển tiền khẩn cấp đều gọi lại số quen thuộc xác minh, không có ngoại lệ vì “đang gấp”.',
+          'Chủ Fanpage, chủ shop: rà soát quyền quản trị, chỉ người có trách nhiệm giữ quyền cao nhất; ghim kênh chính thức duy nhất lên trang thật để khách không chuyển cọc cho trang giả dịp Tết.',
+          'Lưu sẵn số tổng đài chính thức của ngân hàng và số Công an nơi cư trú trong danh bạ, để khi có sự cố không phải tìm số qua kết quả tìm kiếm hoặc qua chính tin nhắn của đối tượng.',
+        ],
+      },
+      {
+        heading: 'Nếu đã lỡ quét mặt, gửi căn cước hoặc chuyển tiền',
+        bullets: [
+          'Dừng ngay, không chuyển thêm và không làm thêm bước xác thực nào theo hướng dẫn của đối tượng, kể cả khi chúng nói làm thêm mới hoàn được tiền.',
+          'Liên hệ ngân hàng qua ứng dụng chính thức hoặc số tổng đài trên thẻ để đề nghị khóa thẻ, khóa dịch vụ ngân hàng điện tử, tra soát và hỗ trợ ngăn chặn giao dịch.',
+          'Lưu toàn bộ chứng cứ trước khi chặn: đường dẫn, số điện thoại, tài khoản mạng xã hội, đoạn chat, biên lai, thời gian gọi. Không xóa tin nhắn, lịch sử giao dịch.',
+          'Trình báo cơ quan Công an nơi gần nhất kèm chứng cứ, nêu rõ đã cung cấp những gì: OTP, mật khẩu, ảnh căn cước, hình ảnh khuôn mặt hay tiền.',
+          'Đổi mật khẩu email trước, rồi tới mạng xã hội và ngân hàng; đăng xuất mọi phiên lạ, bật xác thực hai yếu tố. Nếu tài khoản Facebook bị chiếm và dùng để nhắn vay tiền bạn bè, cảnh báo ngay trên kênh khác và báo cáo qua kênh chính thức của Meta.',
+          'Cảnh giác vòng hai: sau khi mất tiền, lời mời “lấy lại tiền bị treo”, “lấy lại tiền bị lừa đảo” yêu cầu đóng phí trước rất dễ xuất hiện; khuyến cáo của Công an Cà Mau đã nêu thẳng đây có thể là lừa đảo tiếp nối.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên khuyến cáo của Phòng An ninh mạng Công an tỉnh Cà Mau được CafeF đăng ngày 01/01/2027 lúc 15:59 giờ Việt Nam. Đây là cảnh báo phòng ngừa theo mùa vụ, không công bố số vụ việc, số nạn nhân hay thiệt hại cụ thể tại Cà Mau, và Crisis Shield không bổ sung các con số đó. Phần giải thích về sinh trắc học qua link lạ, “tài khoản an toàn”, xác minh ngoài kênh và các checklist là phân tích, khuyến nghị của Crisis Shield.',
+          'Crisis Shield kiểm tra miễn phí tài khoản Facebook bị hack, bị khóa, Fanpage bị chiếm quyền hoặc bị giả mạo, và chuẩn bị hồ sơ qua kênh chính thức của nền tảng. Crisis Shield không yêu cầu mật khẩu, mã OTP hay quét khuôn mặt qua đường dẫn gửi qua tin nhắn, và không hứa lấy lại được tiền đã chuyển cho đối tượng lừa đảo — việc đó thuộc về ngân hàng và cơ quan điều tra.',
+        ],
+      },
+    ],
+    related: ['gia-danh-cong-an-huong-dan-vneid-zalo-link-dich-vu-cong-gia-gia-lai-mat-hon-15-ty', 'website-gia-mao-cong-dich-vu-cong-quet-cccd-camera-qr-ngan-hang', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản Facebook bị hack, bị khóa, Fanpage bị chiếm quyền hoặc giả mạo' },
+  },
+
+
+  {
     slug: 'cong-an-can-tho-canh-bao-8-thu-doan-lua-dao-tet-2027-phi-mo-khoa-lay-lai-tien',
     kind: 'tin-tuc',
     publishedAt: '2027-01-01T21:47:00+07:00',
