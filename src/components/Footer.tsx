@@ -83,6 +83,11 @@ export default function Footer() {
                 { label: 'Mất quyền quản trị Fanpage', href: '/services/mat-quyen-quan-tri-fanpage' },
                 { label: 'Mất quyền BM / tài khoản quảng cáo', href: '/services/mat-quyen-bm-tai-khoan-quang-cao' },
                 { label: 'Dịch vụ gỡ bài viết (giá công khai)', href: '/dich-vu-go-bai-viet' },
+                { label: 'Facebook bị đình chỉ 180 ngày', href: '/services/facebook-dinh-chi-180-ngay' },
+                { label: 'Xác minh danh tính Facebook bị khóa', href: '/services/xac-minh-danh-tinh-facebook' },
+                { label: 'Checkpoint 956 / khóa 282 Facebook', href: '/services/checkpoint-956-282' },
+                { label: 'Mất 2FA, email, số điện thoại', href: '/services/mat-2fa-email-so-dien-thoai' },
+                { label: 'Chi phí khôi phục Facebook', href: '/services/chi-phi-khoi-phuc-facebook' },
               ].map((item) => (
                 <li key={item.label}>
                   {item.href === '/services/defamation' ? (
@@ -117,6 +122,7 @@ export default function Footer() {
                 { label: 'Về chúng tôi', href: '/about' },
                 { label: 'Bài viết / Hướng dẫn', href: '/blog' },
                 { label: 'Tin tức bảo mật mạng xã hội', href: '/tin-tuc' },
+                { label: 'Mục lục toàn bộ bài viết', href: '/muc-luc-bai-viet' },
                 { label: 'FAQ', href: '/faq' },
                 { label: 'Liên hệ', href: '/contact' },
                 { label: 'Chính sách bảo mật', href: '/privacy' },

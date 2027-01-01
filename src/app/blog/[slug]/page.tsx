@@ -118,9 +118,29 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
   const pillar = pillarLinks(post);
   const serviceLink = inferredServiceLink(post);
   const heroAlt = `Ảnh minh họa: ${truncateAtWord(post.title, 110)}`;
-  const relatedPosts = post.related
+  const declaredRelated = post.related
     .map((relatedSlug) => getBlogPost(relatedSlug))
     .filter((relatedPost) => relatedPost !== undefined);
+  // Bổ sung bài cùng nhóm/thẻ khi bài khai báo ít liên quan, để mọi bài đều
+  // có đường liên kết nội bộ đi tiếp thay vì đứng một mình với Google.
+  const relatedSlugs = new Set([post.slug, ...declaredRelated.map((relatedPost) => relatedPost.slug)]);
+  const fallbackRelated = [...allBlogPosts]
+    .filter((candidate) => !relatedSlugs.has(candidate.slug))
+    .map((candidate) => ({
+      candidate,
+      score:
+        (candidate.category === post.category ? 2 : 0) +
+        candidate.tags.filter((tag) => post.tags.includes(tag)).length,
+    }))
+    .filter((item) => item.score > 0)
+    .sort((a, b) => b.score - a.score || b.candidate.publishedAt.localeCompare(a.candidate.publishedAt))
+    .slice(0, Math.max(0, 4 - declaredRelated.length))
+    .map((item) => item.candidate);
+  const relatedPosts = [...declaredRelated, ...fallbackRelated];
+  const chronological = [...allBlogPosts].sort((a, b) => a.publishedAt.localeCompare(b.publishedAt));
+  const postIndex = chronological.findIndex((candidate) => candidate.slug === post.slug);
+  const previousPost = postIndex > 0 ? chronological[postIndex - 1] : undefined;
+  const nextPost = postIndex >= 0 && postIndex < chronological.length - 1 ? chronological[postIndex + 1] : undefined;
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -286,6 +306,23 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             ))}
           </div>
         </section>
+      )}
+
+      {(previousPost || nextPost) && (
+        <nav aria-label="Bài trước và bài sau" className="mt-12 grid gap-3 sm:grid-cols-2">
+          {previousPost && (
+            <Link href={`/blog/${previousPost.slug}`} className="rounded-2xl border border-primary-200 bg-white px-5 py-4 font-semibold text-primary-900 transition hover:border-gold-500/60">
+              <span className="block text-sm font-bold uppercase tracking-wide text-neutral-500">Bài trước</span>
+              {previousPost.title}
+            </Link>
+          )}
+          {nextPost && (
+            <Link href={`/blog/${nextPost.slug}`} className="rounded-2xl border border-primary-200 bg-white px-5 py-4 font-semibold text-primary-900 transition hover:border-gold-500/60 sm:text-right">
+              <span className="block text-sm font-bold uppercase tracking-wide text-neutral-500">Bài sau</span>
+              {nextPost.title}
+            </Link>
+          )}
+        </nav>
       )}
 
       <nav aria-label="Liên kết liên quan" className="mt-12 flex flex-wrap gap-3">

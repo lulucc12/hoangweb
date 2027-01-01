@@ -17,6 +17,17 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      // URL cũ/thừa Google đã phát hiện: đưa về trang chuẩn thay vì 404
+      // để không lãng phí lượt thu thập và giữ tín hiệu liên kết.
+      { source: '/blog/blog', destination: '/blog', permanent: true },
+      { source: '/lien-he', destination: '/contact', permanent: true },
+      { source: '/dich-vu', destination: '/services', permanent: true },
+      { source: '/dich-vu/khang-nghi-facebook', destination: '/services/facebook-dinh-chi-180-ngay', permanent: true },
+      { source: '/dich-vu/:path*', destination: '/services/:path*', permanent: true },
+    ];
+  },
   async headers() {
     return [
       {
