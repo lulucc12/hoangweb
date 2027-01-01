@@ -35,6 +35,92 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'cong-an-can-tho-canh-bao-8-thu-doan-lua-dao-tet-2027-phi-mo-khoa-lay-lai-tien',
+    kind: 'tin-tuc',
+    publishedAt: '2027-01-01T21:47:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử Công an thành phố Cần Thơ (congan.cantho.gov.vn), bài “Cảnh giác với các thủ đoạn lừa đảo trên không gian mạng dịp cuối năm và tết Nguyên đán 2027”, khuyến cáo của Phòng An ninh mạng Công an thành phố Cần Thơ; trang nguồn không hiển thị ngày đăng trong bản đọc, Crisis Shield ghi nhận ngày 01/01/2027',
+    sourceUrl: 'https://congan.cantho.gov.vn/phong-chong-toi-pham/canh-giac-voi-cac-thu-doan-lua-dao-tren-khong-gian-mang-dip-cuoi-nam-va-tet-nguyen-dan-2027-13120.html',
+    title: 'Công an Cần Thơ cảnh báo 8 thủ đoạn lừa đảo dịp Tết 2027: không chuyển phí mở khóa tài khoản, cảnh giác dịch vụ “lấy lại tiền bị lừa”',
+    description: 'Phòng An ninh mạng Công an thành phố Cần Thơ cảnh báo 8 thủ đoạn lừa đảo trên không gian mạng dịp cuối năm và Tết Nguyên đán 2027: giả danh shipper, Fanpage, website giả mạo thương hiệu tặng quà, vé rẻ, giả danh cơ quan nhà nước và ngân hàng, tuyển cộng tác viên, deepfake giả giọng người thân, mã QR, đường link và ứng dụng độc hại, biên lai chuyển khoản giả cùng dịch vụ “lấy lại tiền bị lừa” giả danh luật sư, chuyên gia công nghệ. Khuyến cáo nêu rõ không chuyển tiền đặt cọc, phí nhận quà, phí xác minh, phí mở khóa tài khoản hay phí nhận việc theo yêu cầu của người lạ, và ghi nhớ thông điệp 5 không – 3 phải. Crisis Shield phân tích vì sao nạn nhân vừa mất tiền, vừa bị khóa tài khoản là đối tượng dễ bị lừa lần hai nhất.',
+    excerpt: 'Trong 8 thủ đoạn Công an Cần Thơ cảnh báo dịp Tết 2027, thủ đoạn cuối cùng nhắm vào chính người vừa bị lừa: giả danh luật sư, cơ quan chức năng, chuyên gia công nghệ quảng cáo “thu hồi tiền bị lừa” rồi yêu cầu đóng phí trước. Khuyến cáo đi kèm cũng nêu thẳng: không chuyển phí mở khóa tài khoản theo yêu cầu của người lạ.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/cong-an-can-tho-canh-bao-8-thu-doan-lua-dao-tet-2027-phi-mo-khoa-lay-lai-tien.svg',
+    keywords: ['công an cần thơ cảnh báo lừa đảo tết 2027 5 không 3 phải', 'không chuyển phí mở khóa tài khoản facebook người lạ', 'dịch vụ lấy lại tiền bị lừa đóng phí trước có lừa đảo không', 'biên lai chuyển khoản giả giao hàng trước tết', 'deepfake giả giọng người thân vay tiền xác minh thế nào'],
+    tags: ['Lừa đảo mở khóa', 'Giả mạo thương hiệu', 'Fanpage', 'Bảo mật tài khoản', 'Bị hack'],
+    intro: [
+      'Cổng thông tin điện tử Công an thành phố Cần Thơ đăng bài “Cảnh giác với các thủ đoạn lừa đảo trên không gian mạng dịp cuối năm và tết Nguyên đán 2027”, với khuyến cáo của Phòng An ninh mạng Công an thành phố Cần Thơ. Trang nguồn không hiển thị ngày đăng trong bản đọc; Crisis Shield ghi nhận và phân tích cảnh báo này ngày 01/01/2027, đúng dịp Tết Dương lịch và trước Tết Nguyên đán Đinh Mùi 2027.',
+      'Cảnh báo mở đầu bằng một câu rất đáng nhớ: chỉ một cuộc gọi, một đường link lạ, một mã QR hoặc một lần cung cấp mã OTP cũng có thể khiến người dân mất tiền trong tài khoản ngân hàng, bị chiếm quyền sử dụng tài khoản mạng xã hội hoặc lộ lọt thông tin cá nhân. Bài viết này ghi đúng 8 thủ đoạn và khuyến cáo chính thức, rồi tách riêng phần phân tích của Crisis Shield về điểm chung của cả 8 thủ đoạn, và vì sao người vừa bị lừa tiền hoặc vừa bị khóa tài khoản lại là người dễ mất thêm lần hai nhất.',
+    ],
+    sections: [
+      {
+        heading: '8 thủ đoạn trong cảnh báo chính thức của Công an thành phố Cần Thơ',
+        bullets: [
+          'Giả danh nhân viên giao hàng (shipper): thu thập thông tin đơn hàng, gọi điện thông báo có đơn cần thanh toán hoặc yêu cầu chuyển một khoản nhỏ; sau đó viện lý do người dân đăng ký nhầm dịch vụ thu phí định kỳ, hướng dẫn truy cập đường link, quét mã QR hoặc thao tác “hủy dịch vụ” để chiếm đoạt tiền trong tài khoản ngân hàng.',
+          'Khuyến mãi, tri ân, tặng quà dịp Tết: lập tài khoản, Fanpage, website giả mạo thương hiệu, ngân hàng, siêu thị, doanh nghiệp lớn, đăng chương trình tặng quà, lì xì, trúng thưởng cuối năm; khi người dân tham gia thì yêu cầu thông tin cá nhân, số tài khoản, mã OTP hoặc nộp phí nhận thưởng, phí vận chuyển, phí xác nhận.',
+          'Vé tàu, xe, máy bay và tour du lịch giá rẻ: tạo website, Fanpage giả mạo hãng vận tải, công ty du lịch, quảng cáo vé giá rẻ bất thường, vé thanh lý, vé nội bộ; yêu cầu chuyển tiền đặt cọc hoặc thanh toán trước, gửi mã vé, mã đặt chỗ giả rồi chặn liên lạc.',
+          'Giả danh Công an, cơ quan nhà nước, ngân hàng: gọi điện, nhắn tin giả danh cán bộ Công an, Viện kiểm sát, Tòa án, ngân hàng, cơ quan thuế, bảo hiểm xã hội, chính quyền địa phương; yêu cầu cung cấp căn cước công dân, tài khoản ngân hàng, mã OTP, cài ứng dụng giả mạo hoặc chuyển tiền vào tài khoản chỉ định với lý do xác minh, phục vụ điều tra, chứng minh tài chính.',
+          'Tuyển dụng, cộng tác viên trực tuyến, đầu tư sinh lời: đăng tin tuyển cộng tác viên bán hàng, làm nhiệm vụ trực tuyến, đánh giá sản phẩm, chốt đơn hưởng hoa hồng, hoặc mời đầu tư tài chính, tiền ảo cam kết lợi nhuận cao; ban đầu trả hoa hồng nhỏ để tạo lòng tin, sau đó yêu cầu nộp tiền ngày càng lớn rồi chiếm đoạt.',
+          'AI, deepfake giả giọng nói, hình ảnh người thân: tạo giọng nói, hình ảnh, video giả mạo người thân, bạn bè, đồng nghiệp, lãnh đạo cơ quan để vay tiền, nhờ chuyển khoản khẩn cấp. Cảnh báo nhấn mạnh cuộc gọi video, tin nhắn thoại có hình ảnh và giọng nói giống người quen chưa chắc đã là thật.',
+          'Mã QR, đường link giả mạo và ứng dụng độc hại: phát tán qua tin nhắn, mạng xã hội, email, hội nhóm với nội dung nhận quà, xem hóa đơn, tra cứu tiền thưởng, cập nhật thông tin, xác nhận đơn hàng; người truy cập bị dẫn tới website giả mạo đánh cắp thông tin đăng nhập hoặc bị dụ cài ứng dụng độc hại, ứng dụng điều khiển thiết bị từ xa.',
+          'Biên lai chuyển khoản giả và dịch vụ lấy lại tiền bị lừa: người mua dùng ảnh biên lai chuyển khoản giả để yêu cầu người bán giao hàng trước khi tiền vào tài khoản; đồng thời một số đối tượng giả danh luật sư, cơ quan chức năng, chuyên gia công nghệ quảng cáo dịch vụ hỗ trợ thu hồi tiền bị lừa, yêu cầu nạn nhân đóng phí trước để tiếp tục chiếm đoạt.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức: 5 không – 3 phải',
+        bullets: [
+          'Tuyệt đối không cung cấp mật khẩu, mã OTP, mã PIN, thông tin đăng nhập ngân hàng, mã CVV thẻ và thông tin bảo mật cho bất kỳ ai; không truy cập đường dẫn, quét mã QR, tải ứng dụng không rõ nguồn gốc gửi qua tin nhắn, mạng xã hội, email.',
+          'Không chuyển tiền đặt cọc, phí nhận quà, phí xác minh, phí mở khóa tài khoản hoặc phí nhận việc theo yêu cầu của người lạ.',
+          'Luôn xác minh lại khi nhận yêu cầu vay tiền, chuyển khoản từ người thân, bạn bè, kể cả khi có cuộc gọi video; chọn đơn vị bán hàng uy tín, kiểm tra thông tin người bán, chính sách giao hàng, thanh toán, đổi trả.',
+          'Dùng mật khẩu mạnh, khác nhau giữa các tài khoản; bật xác thực nhiều lớp; thường xuyên cập nhật hệ điều hành và ứng dụng; quan tâm hướng dẫn người cao tuổi, trẻ em và người ít tiếp cận công nghệ.',
+          'Khi phát hiện dấu hiệu lừa đảo hoặc đã chuyển tiền: ngừng trao đổi, không cung cấp thêm thông tin hay chuyển thêm tiền; liên hệ ngân hàng qua số điện thoại chính thức hoặc ứng dụng ngân hàng để khóa tài khoản, dịch vụ liên quan, tra soát giao dịch; đổi mật khẩu ngân hàng, email, mạng xã hội, thu hồi phiên đăng nhập lạ, gỡ ứng dụng độc hại sau khi được hướng dẫn an toàn.',
+          'Lưu giữ bằng chứng gồm tin nhắn, số điện thoại, tài khoản ngân hàng nhận tiền, đường link, hình ảnh, nội dung trao đổi, biên lai giao dịch; không xóa tin nhắn, lịch sử giao dịch trước khi lưu chứng cứ; nhanh chóng trình báo cơ quan Công an gần nhất. Không tin lời mời chào dịch vụ lấy lại tiền đã mất trên mạng.',
+          'Thông điệp ghi nhớ: Không cung cấp OTP, mật khẩu; Không bấm đường link lạ; Không quét mã QR không rõ nguồn gốc; Không chuyển tiền khi chưa xác minh; Không cài ứng dụng theo hướng dẫn của người lạ. Phải kiểm tra, xác minh thông tin; Phải bảo vệ thông tin cá nhân, tài khoản; Phải trình báo Công an khi phát hiện hoặc bị lừa đảo.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: cả 8 thủ đoạn đều bán một thứ — sự vội vàng',
+        paragraphs: [
+          'Đọc kỹ 8 thủ đoạn sẽ thấy chúng không khác nhau ở công nghệ, mà giống nhau ở thời điểm ra đòn. Shipper gọi đúng lúc chờ hàng Tết. Fanpage tặng quà xuất hiện đúng lúc mua sắm cuối năm. Vé rẻ đánh vào nỗi lo hết chỗ về quê. Cuộc gọi giả danh cơ quan nhà nước đánh vào nỗi sợ liên quan vụ án. Deepfake người thân đánh vào tình cảm và chữ “khẩn cấp”. Điểm chung là nạn nhân bị đặt vào tình huống phải quyết định ngay, trong vài phút, trên chính chiếc điện thoại đang cầm — và mọi bước xác minh đều bị khung cảnh đó làm cho có vẻ thừa.',
+          'Đó là lý do khuyến cáo “phí mở khóa tài khoản” trong cảnh báo này rất quan trọng với người dùng Facebook, TikTok, Zalo. Khi tài khoản bị khóa, bị đình chỉ 180 ngày hoặc Fanpage bị chiếm quyền, chủ tài khoản cũng ở đúng trạng thái vội vàng như vậy: mất kênh bán hàng dịp Tết, mất liên lạc với khách, sợ mất luôn tài khoản. Một tài khoản lạ nhắn “nộp phí, bên em mở khóa trong 30 phút, không cần giấy tờ” nghe rất hấp dẫn trong trạng thái đó. Nhưng Meta không thu phí mở khóa qua tin nhắn cá nhân, và người lạ nhận tiền xong chặn liên lạc thì nạn nhân mất thêm một khoản mà không có bất kỳ hồ sơ khiếu nại nào được gửi đi thật.',
+          'Thủ đoạn thứ tám — dịch vụ “lấy lại tiền bị lừa” giả danh luật sư, chuyên gia — là vòng lừa thứ hai dựng trên chính thiệt hại của vòng đầu. Nạn nhân vừa mất tiền thường tự trách mình, muốn lấy lại nhanh và ngại trình báo vì sợ bị cười. Kẻ lừa đảo thứ hai chỉ cần hứa đúng điều nạn nhân đang muốn nghe, rồi thu “phí hồ sơ”, “phí xác minh” trước. Cảnh báo của Công an Cần Thơ nói thẳng không tin lời mời chào dịch vụ lấy lại tiền đã mất trên mạng; đường đúng sau khi chuyển tiền nhầm cho kẻ lừa đảo là ngân hàng và cơ quan Công an, kèm bằng chứng đã lưu, chứ không phải một tài khoản mạng xã hội hứa thu hồi.',
+        ],
+      },
+      {
+        heading: 'Chủ shop, chủ Fanpage dịp Tết: hai thủ đoạn nhắm thẳng vào người bán',
+        bullets: [
+          'Biên lai chuyển khoản giả: chỉ giao hàng, chỉ xác nhận đơn khi tiền đã thật sự vào tài khoản, kiểm tra trong ứng dụng ngân hàng của chính mình — không căn cứ ảnh chụp biên lai khách gửi, nhất là đơn giá trị lớn, giao gấp dịp Tết.',
+          'Shipper giả và “hủy dịch vụ thu phí”: shop cần quy ước rõ với nhân viên đóng gói, trực page — không bấm link, không quét QR, không cài ứng dụng theo hướng dẫn qua điện thoại, kể cả người gọi đọc đúng tên shop, đúng mã đơn hàng.',
+          'Fanpage giả mạo thương hiệu tặng quà, lì xì: rà soát tên shop, logo trên Facebook, TikTok, Zalo trong mùa cao điểm; ghim bài trên trang thật ghi rõ kênh chính thức duy nhất và chương trình khuyến mãi thật, để khách đối chiếu trước khi cung cấp thông tin, nộp phí nhận quà cho trang giả.',
+          'Bảo vệ tài khoản quản trị: mật khẩu riêng cho từng tài khoản, xác thực hai yếu tố, rà soát thiết bị đăng nhập, chỉ người có trách nhiệm giữ quyền quản trị Fanpage, Business Manager. Tài khoản quản trị bị chiếm qua link giả đồng nghĩa trang thật cũng thành công cụ lừa khách của chính mình.',
+          'Nhân viên, người thân trong gia đình cùng biết quy tắc xác minh ngoài kênh: yêu cầu chuyển tiền khẩn cấp, kể cả video call giống người quen, đều gọi lại bằng số đã lưu hoặc hỏi một chi tiết chỉ người thật mới biết trước khi chuyển.',
+        ],
+      },
+      {
+        heading: 'Nếu đã lỡ bấm link, đưa OTP hoặc chuyển tiền: thứ tự việc cần làm',
+        bullets: [
+          'Dừng ngay: không chuyển thêm, không cung cấp thêm thông tin, kể cả khi đối tượng nói chuyển thêm mới hoàn được khoản cũ, mới mở được khóa, mới rút được tiền.',
+          'Liên hệ ngân hàng qua số điện thoại chính thức trên thẻ, website ngân hàng hoặc trong ứng dụng ngân hàng để đề nghị khóa tài khoản, dịch vụ liên quan và tra soát giao dịch càng sớm càng tốt.',
+          'Đổi mật khẩu email trước, rồi tới Facebook, Zalo, TikTok, ngân hàng; đăng xuất mọi phiên lạ, bật xác thực hai yếu tố; gỡ ứng dụng lạ sau khi được hướng dẫn an toàn, tránh tự xóa mất chứng cứ.',
+          'Lưu toàn bộ bằng chứng trước khi chặn đối tượng: đường link, mã QR, số điện thoại, tài khoản nhận tiền, ảnh chụp đoạn chat, biên lai. Không xóa tin nhắn, lịch sử giao dịch.',
+          'Trình báo cơ quan Công an gần nhất kèm bằng chứng. Nếu Fanpage, tài khoản thương hiệu bị giả mạo để lừa khách, đồng thời báo cáo giả mạo qua kênh chính thức của nền tảng bằng hồ sơ đúng.',
+          'Cảnh giác vòng hai: sau khi mất tiền, mọi lời mời “thu hồi tiền”, “mở khóa tài khoản trong 30 phút” yêu cầu đóng phí trước đều cần kiểm chứng độc lập; không ai lấy lại được tiền đã chuyển cho kẻ lừa đảo chỉ bằng một khoản phí nộp qua tin nhắn.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên cảnh báo của Phòng An ninh mạng Công an thành phố Cần Thơ đăng trên Cổng thông tin điện tử Công an thành phố Cần Thơ; trang nguồn không hiển thị ngày đăng trong bản đọc nên bài viết không gán ngày đăng cụ thể cho nguồn, chỉ ghi rõ ngày Crisis Shield ghi nhận là 01/01/2027. Đây là cảnh báo phòng ngừa theo mùa vụ, không công bố số vụ việc, số nạn nhân hay thiệt hại cụ thể, và Crisis Shield không bổ sung các con số đó. Phần điểm chung của 8 thủ đoạn, rủi ro phí mở khóa, vòng lừa thứ hai và các checklist là phân tích, khuyến nghị của Crisis Shield.',
+          'Crisis Shield kiểm tra miễn phí tài khoản Facebook bị hack, bị khóa, Fanpage bị chiếm quyền hoặc bị giả mạo, và chuẩn bị hồ sơ qua kênh chính thức của nền tảng. Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, không thu phí “mở khóa trong 30 phút” và không hứa thu hồi được tiền đã chuyển cho đối tượng lừa đảo — việc đó thuộc về ngân hàng và cơ quan điều tra.',
+        ],
+      },
+    ],
+    related: ['tin-nhan-gia-danh-facebook-doa-xoa-trang-ca-nhan-link-xac-minh-chiem-tai-khoan-can-tho', 'bien-lai-chuyen-khoan-gia-ma-qr-thanh-toan-trao-chiem-tai-khoan-ban-hang-livestream-xuan-mai', 'deepfake-goi-video-gia-mao-nguoi-than-facebook-zalo-chiem-tai-khoan', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản Facebook bị hack, bị khóa, Fanpage bị chiếm quyền hoặc giả mạo' },
+  },
+
+
+  {
     slug: 'cong-an-tuyen-quang-canh-bao-gia-mao-co-so-luu-tru-facebook-zalo-tet-2027',
     kind: 'tin-tuc',
     publishedAt: '2027-01-01T16:46:00+07:00',
