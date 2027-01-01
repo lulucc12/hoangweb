@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2b0f1e"/>
+  <circle cx="1140" cy="-70" r="300" fill="#4a1530"/>
+  <circle cx="-70" cy="690" r="270" fill="#3d1228"/>
+  <g stroke="#f59e0b" stroke-width="3" opacity="0.28">
+    <line x1="0" y1="120" x2="1200" y2="170"/>
+    <line x1="0" y1="530" x2="1200" y2="480"/>
+  </g>
+  <g>
+    <rect x="790" y="95" width="340" height="380" rx="28" fill="#fff7ed"/>
+    <rect x="790" y="95" width="340" height="70" rx="28" fill="#9d174d"/>
+    <text x="960" y="141" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">FACEBOOK VIDEO</text>
+    <circle cx="960" cy="255" r="58" fill="#f59e0b"/>
+    <path d="M940 220 L1000 255 L940 290 Z" fill="#2b0f1e"/>
+    <text x="960" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" font-weight="bold" fill="#831843">5 video</text>
+    <text x="960" y="410" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" fill="#475569">hơn 4,2 triệu lượt xem</text>
+    <rect x="825" y="505" width="270" height="58" rx="29" fill="#facc15"/>
+    <text x="960" y="543" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#422006">ĐĂNG LẠI CŨNG CÓ TRÁCH NHIỆM</text>
+  </g>
+  <text x="70" y="100" font-family="Arial, sans-serif" font-size="29" font-weight="bold" fill="#fbbf24">BỘ CÔNG AN · 31/12/2026</text>
+  <text x="70" y="178" font-family="Arial, sans-serif" font-size="53" font-weight="bold" fill="#fff7ed">Câu view, kiếm tiền</text>
+  <text x="70" y="245" font-family="Arial, sans-serif" font-size="53" font-weight="bold" fill="#fff7ed">không đứng ngoài pháp luật</text>
+  <text x="70" y="320" font-family="Arial, sans-serif" font-size="30" fill="#fbcfe8">Chủ tài khoản Facebook bị tạm giữ để điều tra</text>
+  <text x="70" y="365" font-family="Arial, sans-serif" font-size="30" fill="#fbcfe8">Chia sẻ lại nội dung vi phạm vẫn có thể bị xử lý</text>
+  <rect x="70" y="415" width="620" height="64" rx="32" fill="#f59e0b"/>
+  <text x="380" y="457" text-anchor="middle" font-family="Arial, sans-serif" font-size="26" font-weight="bold" fill="#2b0f1e">Kiểm chứng trước khi đăng, bình luận, chia sẻ</text>
+  <text x="70" y="562" font-family="Arial, sans-serif" font-size="24" fill="#fbbf24">crisisshield.biz.vn</text>
+</svg>

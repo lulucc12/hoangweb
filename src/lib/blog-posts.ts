@@ -35,6 +35,388 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'tam-giu-chu-tai-khoan-facebook-tan-nguyen-5-video-42-trieu-luot-xem-cau-view-kiem-tien',
+    kind: 'tin-tuc',
+    publishedAt: '2027-01-01T12:12:00+07:00',
+    sourceLabel: 'Cổng thông tin điện tử Bộ Công an (mps.gov.vn), bài “Tạm giữ chủ tài khoản Facebook “Tần Nguyễn” để điều tra về hành vi đưa trái phép thông tin trên mạng máy tính, mạng viễn thông”, siêu dữ liệu trang ghi Published 31/12/2026 lúc 05:11 UTC, tức 12:11 giờ Việt Nam, dẫn thông tin Công an TP. Hồ Chí Minh',
+    sourceUrl: 'https://mps.gov.vn/bai-viet/bat-giu-nguyen-van-tan-chu-tai-khoan-facebook-tan-nguyen-de-dieu-tra-ve-hanh-vi-dua-trai-phep-thong-tin-tren-mang-may-tinh-mang-vien-thong-1798693884',
+    title: 'Tạm giữ chủ tài khoản Facebook “Tần Nguyễn” để điều tra: 5 video, hơn 4,2 triệu lượt xem và cảnh báo đăng lại cũng có thể chịu trách nhiệm',
+    description: 'Bộ Công an dẫn thông tin Công an TP. Hồ Chí Minh: trong hai ngày 28 và 29/12/2026, tài khoản Facebook “Tần Nguyễn” đăng 5 video kèm bài viết, thu hút hơn 4,2 triệu lượt xem, hơn 16.800 bình luận và hàng trăm lượt chia sẻ. Cơ quan điều tra đã ra quyết định tạm giữ Nguyễn Văn Tần để điều tra hành vi đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông theo khoản 2 Điều 288 Bộ luật Hình sự; vụ việc đang tiếp tục điều tra, chưa phải bản án. Công an cảnh báo người đăng lại, sao chép, cắt ghép, chia sẻ nội dung vi phạm cũng không đương nhiên được loại trừ trách nhiệm pháp lý. Crisis Shield phân tích rủi ro với chủ kênh, Fanpage doanh nghiệp kiếm tiền từ nội dung gây tranh luận.',
+    excerpt: 'Hơn 4,2 triệu lượt xem trong hai ngày không chỉ là con số tương tác. Theo Công an TP. Hồ Chí Minh, chủ tài khoản đã bị tạm giữ để điều tra, và cảnh báo đi kèm nhắm thẳng vào người đăng lại: chỉ sao chép, chia sẻ, phát tán nội dung vi phạm cũng không phải căn cứ để loại trừ trách nhiệm pháp lý.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/tam-giu-chu-tai-khoan-facebook-tan-nguyen-5-video-42-trieu-luot-xem-cau-view-kiem-tien.svg',
+    keywords: ['tạm giữ chủ tài khoản facebook tần nguyễn 5 video 4,2 triệu lượt xem', 'đăng lại chia sẻ nội dung vi phạm facebook trách nhiệm pháp lý', 'câu view kiếm tiền facebook thông tin chưa kiểm chứng điều 288', 'chủ kênh fanpage doanh nghiệp kiểm chứng nội dung trước khi đăng', 'công an tp hồ chí minh cảnh báo đăng lại video vi phạm'],
+    tags: ['Bảo mật tài khoản', 'Fanpage', 'Nội dung sai sự thật', 'Kiếm tiền Facebook'],
+    intro: [
+      'Cổng thông tin điện tử Bộ Công an đã đăng bài “Tạm giữ chủ tài khoản Facebook “Tần Nguyễn” để điều tra về hành vi đưa trái phép thông tin trên mạng máy tính, mạng viễn thông”, siêu dữ liệu trang ghi Published ngày 31/12/2026 lúc 05:11 UTC, tức 12:11 giờ Việt Nam. Bài viết dẫn thông tin của Công an TP. Hồ Chí Minh về 5 video đăng trong hai ngày 28 và 29/12/2026, thu hút hơn 4,2 triệu lượt xem, hơn 16.800 lượt bình luận và hàng trăm lượt chia sẻ.',
+      'Bài viết này ghi đúng thông tin cơ quan công an đã công bố, nhấn rõ đây là giai đoạn tạm giữ để điều tra, chưa phải bản án của tòa án, rồi tách riêng phần phân tích của Crisis Shield: vì sao động cơ câu view, kiếm tiền và đánh bóng tên tuổi làm tăng rủi ro cho chính chủ tài khoản, Fanpage doanh nghiệp, và vì sao cảnh báo “đăng lại cũng có thể chịu trách nhiệm” là điểm người làm nội dung, người quản trị trang cần đọc kỹ nhất.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin Công an TP. Hồ Chí Minh công bố qua Bộ Công an',
+        bullets: [
+          'Qua rà soát không gian mạng, Công an TP. Hồ Chí Minh phát hiện trong hai ngày 28 và 29/12/2026, tài khoản Facebook “Tần Nguyễn” liên tục đăng tải 5 video kèm bài viết liên quan đến tình hình giữa Mỹ và Cuba. Theo cơ quan công an, các nội dung này có nhiều phần suy diễn chủ quan, chưa được kiểm chứng, dùng ngôn từ thiếu chuẩn mực, có nội dung gây chia rẽ và ảnh hưởng bất lợi đến quan hệ đối ngoại của Việt Nam.',
+          'Các video thu hút hơn 4,2 triệu lượt xem, hơn 16.800 lượt bình luận và hàng trăm lượt chia sẻ. Cơ quan công an đã thu thập tài liệu, chứng cứ và làm rõ người trực tiếp quản trị, sử dụng tài khoản, đăng tải nội dung.',
+          'Kết quả điều tra ban đầu xác định Nguyễn Văn Tần là Giám đốc Công ty Cổ phần Đầu tư giá trị toàn cầu Tần Nguyễn, hoạt động chủ yếu trong lĩnh vực đào tạo, tư vấn đầu tư chứng khoán, trực tiếp quản trị, sử dụng 7 tài khoản trên Facebook, TikTok, YouTube và Zalo để đăng tải thông tin, xây dựng hình ảnh cá nhân và phục vụ hoạt động kinh doanh.',
+          'Theo thông tin công bố, tại cơ quan công an, Nguyễn Văn Tần khai nhận là người trực tiếp soạn thảo, biên tập và đăng tải toàn bộ 5 video; thừa nhận mục đích câu view, câu like, tạo tranh luận, thu hút người xem, gia tăng tương tác để khai thác tính năng kiếm tiền trên Facebook, thu lợi bất chính, đồng thời tạo dựng hình ảnh, đánh bóng tên tuổi cá nhân phục vụ hoạt động kinh doanh của công ty.',
+          'Cơ quan Cảnh sát điều tra Công an TP. Hồ Chí Minh đã ra quyết định tạm giữ đối với Nguyễn Văn Tần để điều tra về hành vi “Đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông”, quy định tại khoản 2 Điều 288 Bộ luật Hình sự. Vụ việc đang tiếp tục được điều tra, củng cố hồ sơ, tài liệu, chứng cứ.',
+          'Công an TP. Hồ Chí Minh cảnh báo không gian mạng không nằm ngoài sự điều chỉnh của pháp luật; người có sức ảnh hưởng, nhà sáng tạo nội dung, chủ kênh, chủ tài khoản nhiều người theo dõi không được vì lợi ích kinh tế, doanh thu quảng cáo, câu view, câu like hay đánh bóng tên tuổi mà đăng tải thông tin sai sự thật, phát ngôn thiếu trách nhiệm.',
+          'Cảnh báo về đăng lại rất cụ thể: tuyệt đối không đăng tải lại, sao chép, cắt ghép, trích dẫn, chia sẻ, phát tán các video, bài viết có nội dung vi phạm pháp luật của Nguyễn Văn Tần dưới bất kỳ hình thức nào; người đã đăng lại, chia sẻ, phát tán cần chủ động rà soát, gỡ bỏ và chấm dứt ngay. Việc không trực tiếp tạo lập nội dung mà chỉ sao chép, đăng tải lại, chia sẻ hoặc phát tán không phải căn cứ để loại trừ trách nhiệm pháp lý; tùy tính chất, mức độ, hậu quả và yếu tố cấu thành vi phạm, tổ chức, cá nhân có thể bị xử phạt vi phạm hành chính hoặc bị truy cứu trách nhiệm hình sự.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: tương tác cao làm rủi ro lớn hơn, không làm nội dung đúng hơn',
+        paragraphs: [
+          'Điểm cần tách bạch đầu tiên là trạng thái pháp lý của vụ việc. Quyết định tạm giữ để điều tra và lời khai được cơ quan công an công bố không đồng nghĩa đã có bản án kết tội. Bài viết này không kết luận thay cơ quan điều tra hay tòa án. Điều người đọc rút ra được ở thời điểm này là cơ chế rủi ro: một tài khoản gắn với tên tuổi cá nhân và doanh nghiệp, quản trị nhiều kênh cùng lúc, đăng nội dung chưa kiểm chứng trong thời gian ngắn, đạt tương tác rất lớn, rồi toàn bộ chuỗi đó trở thành hồ sơ để cơ quan chức năng xác định ai quản trị, ai soạn, ai đăng và đăng vì mục đích gì.',
+          'Động cơ kiếm tiền là chi tiết làm vụ việc khác với một bài đăng bột phát. Khi nội dung gây tranh luận được dùng để tăng lượt xem, khai thác tính năng kiếm tiền, quảng bá doanh nghiệp, thì mỗi video không còn là ý kiến cá nhân tách rời: nó gắn với doanh thu, thương hiệu và hoạt động kinh doanh phía sau tài khoản. Với chủ Fanpage, chủ kênh, người bán hàng, bài học quản trị là phải có hàng rào kiểm chứng trước khi đăng, nhất là với chủ đề chính trị, quan hệ quốc tế, an ninh, tài chính, sức khỏe — những chủ đề càng dễ kéo bình luận tranh cãi thì càng dễ vượt khỏi kiểm soát của người đăng.',
+          'Cảnh báo về đăng lại chạm đúng thói quen phổ biến nhất trên mạng xã hội: thấy video đang nóng thì tải về, cắt đoạn, đăng lại lên trang của mình để kéo tương tác, kèm câu “sưu tầm”, “nguồn trên mạng” hoặc chỉ chia sẻ mà không bình luận. Theo cảnh báo chính thức, các cách đó không tự động loại trừ trách nhiệm. Người đăng lại đã tạo thêm một điểm phát tán mới, bằng tài khoản, Fanpage của chính mình, tới nhóm người theo dõi của mình. Nếu trang đó còn bật kiếm tiền, chạy quảng cáo hoặc bán hàng, rủi ro không dừng ở một bài đăng: uy tín doanh nghiệp, khả năng kiếm tiền của trang và hồ sơ quản trị đều bị kéo vào.',
+          'Một rủi ro phụ thường bị bỏ qua là tài khoản vệ tinh. Thông tin công bố cho biết một người trực tiếp quản trị 7 tài khoản trên bốn nền tảng. Khi một nội dung gây tranh cãi được đăng chéo, cắt ngắn, đăng lại trên nhiều kênh, việc gỡ bỏ, đính chính và kiểm soát bình luận trở nên khó hơn nhiều, đồng thời dấu vết phát tán cũng rộng hơn. Doanh nghiệp nên biết chính xác ai giữ quyền quản trị từng trang, kênh, nhóm; ai được phép đăng; nội dung nào phải qua kiểm chứng nguồn chính thống trước khi lên lịch đăng.',
+        ],
+      },
+      {
+        heading: 'Checklist cho chủ kênh, Fanpage doanh nghiệp trước khi đăng nội dung nóng',
+        bullets: [
+          'Kiểm chứng nguồn trước khi viết tiêu đề: thông tin có đến từ nguồn chính thống, văn bản chính thức, cơ quan có thẩm quyền hay chỉ là video, ảnh chụp màn hình, bài đăng lại không rõ nguồn. Chưa kiểm chứng được thì không đăng dưới dạng khẳng định.',
+          'Tách rõ sự kiện, ý kiến và suy diễn. Không dùng ngôn từ kích động, gây chia rẽ, thù hận để kéo bình luận; tranh luận đông không bảo vệ được tài khoản khi nội dung bị xác định là vi phạm.',
+          'Không đăng lại, cắt ghép, trích dẫn video, bài viết đang bị cơ quan chức năng cảnh báo là vi phạm, kể cả để phê phán, câu tương tác hay “cảnh báo mọi người” bằng chính nội dung đó. Muốn cảnh báo, hãy dẫn thông báo chính thức và tóm tắt bằng lời của mình trong giới hạn cần thiết.',
+          'Rà soát quyền quản trị Fanpage, kênh, nhóm, tài khoản quảng cáo: chỉ người có trách nhiệm mới được đăng; bật xác thực hai yếu tố cho tài khoản quản trị; ghi lại quy trình duyệt bài với chủ đề nhạy cảm.',
+          'Lưu hồ sơ nguồn cho bài quan trọng: đường link nguồn chính thống, ngày giờ truy cập, bản chụp nội dung đã đối chiếu. Khi có tranh cãi, hồ sơ này giúp doanh nghiệp giải trình mình đã kiểm chứng điều gì, thay vì chỉ nói “thấy trên mạng”.',
+          'Theo dõi bình luận sau khi đăng. Bình luận kích động, thông tin sai sự thật lan dưới bài của trang cũng cần được kiểm soát theo quy tắc cộng đồng của trang, tránh để Fanpage doanh nghiệp thành nơi phát tán tiếp.',
+        ],
+      },
+      {
+        heading: 'Nếu đã đăng lại nội dung vi phạm, hoặc bị đăng thông tin sai sự thật',
+        bullets: [
+          'Chủ động rà soát trang cá nhân, Fanpage, kênh, nhóm mình quản trị; gỡ bỏ, chấm dứt phát tán nội dung đã bị cảnh báo vi phạm theo đúng khuyến cáo của Công an TP. Hồ Chí Minh. Không đổi tiêu đề, cắt ngắn hay đăng lại dưới dạng khác để né rà soát.',
+          'Lưu lại bằng chứng nội bộ về thời điểm đã gỡ, phạm vi đã đăng, người phụ trách đăng, để doanh nghiệp tự đánh giá thiệt hại uy tín và trả lời khi cần. Không xóa dấu vết nhằm che giấu khi cơ quan chức năng đang xác minh; việc cần làm là chấm dứt phát tán và hợp tác theo quy định.',
+          'Nếu doanh nghiệp, cá nhân là bên bị đăng thông tin sai sự thật, bóc phốt xuyên tạc: giữ đường link, ảnh chụp màn hình kèm ngày giờ, bằng chứng thiệt hại, báo cáo qua kênh chính thức của nền tảng và cân nhắc trình báo cơ quan công an khi nội dung có dấu hiệu vi phạm pháp luật.',
+          'Không thuê dịch vụ “gỡ bài”, “đánh sập trang” bằng cách spam báo cáo, giả mạo danh tính hay đe dọa người đăng. Cách làm đó tạo thêm vi phạm mới và làm hồ sơ khiếu nại chính đáng của bạn yếu đi.',
+          'Khi phát hiện hành vi có dấu hiệu vi phạm pháp luật trên không gian mạng, thông báo cho cơ quan công an để xác minh, xử lý như cảnh báo chính thức đã nêu, thay vì tự tổ chức tranh cãi, tấn công cá nhân trên mạng xã hội.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên thông tin Cổng thông tin điện tử Bộ Công an đăng, siêu dữ liệu trang ghi Published ngày 31/12/2026 lúc 05:11 UTC, tức 12:11 giờ Việt Nam, dẫn thông tin Công an TP. Hồ Chí Minh. Đây là thông tin về quyết định tạm giữ để điều tra theo khoản 2 Điều 288 Bộ luật Hình sự, kết quả điều tra ban đầu và lời khai được cơ quan công an công bố; vụ việc đang tiếp tục điều tra và bài viết này không thay thế kết luận của cơ quan điều tra, viện kiểm sát hay tòa án. Con số hơn 4,2 triệu lượt xem, hơn 16.800 bình luận, hàng trăm lượt chia sẻ và 7 tài khoản do một người quản trị là số liệu cơ quan công an công bố tại thời điểm đó. Phần phân tích về động cơ kiếm tiền, rủi ro đăng lại, quản trị Fanpage doanh nghiệp và checklist kiểm chứng là phân tích, khuyến nghị của Crisis Shield.',
+          'Crisis Shield kiểm tra miễn phí bài viết, Fanpage, tài khoản đăng thông tin sai sự thật, giả mạo thương hiệu doanh nghiệp trên Facebook, TikTok, Zalo, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng. Crisis Shield không hỗ trợ gỡ bỏ thông tin chính thức của cơ quan nhà nước, không can thiệp quá trình điều tra và không yêu cầu mật khẩu hay mã OTP qua tin nhắn.',
+        ],
+      },
+    ],
+    related: ['bao-cao-noi-dung-sai-su-that-tren-facebook', 'luat-an-ninh-mang', 'go-bai-dang-lai-chup-man-hinh-lan-truyen-nhieu-noi-facebook-tiktok', 'social-monitoring'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết sai sự thật, giả mạo thương hiệu — kiểm tra ca miễn phí' },
+  },
+
+
+  {
+    slug: "facebook-dinh-chi-180-ngay-video-selfie-bi-yeu-cau-quay-lai-nhieu-lan",
+    kind: "huong-dan",
+    publishedAt: "2027-01-01T10:00:00+07:00",
+    title: "Kháng nghị Facebook 180 ngày, video selfie bị yêu cầu quay lại nhiều lần: lỗi ở đâu?",
+    description: "Quay video selfie kháng nghị đình chỉ 180 ngày hết lần này đến lần khác vẫn bị yêu cầu quay lại hoặc từ chối. Nguyên nhân thường gặp: ánh sáng, góc mặt, giấy tờ không khớp, quay thay người khác. Cách quay đúng một lần và giới hạn thật khi hệ thống không còn cho quay lại.",
+    excerpt: "Video selfie là bước nhiều người vấp nhất khi kháng nghị 180 ngày: quay đi quay lại vẫn bị báo không đạt, trong khi thời hạn kháng nghị vẫn đang chạy. Phần lớn lỗi nằm ở điều kiện quay và độ khớp giữa khuôn mặt, giấy tờ, thông tin tài khoản.",
+    category: "Khôi phục Facebook",
+    readTime: "6 phút",
+    image: "/article-images/facebook-dinh-chi-180-ngay-video-selfie-bi-yeu-cau-quay-lai-nhieu-lan.svg",
+    keywords: [
+      "video selfie kháng nghị facebook bị yêu cầu quay lại",
+      "quay video selfie facebook 180 ngày không đạt",
+      "kháng nghị 180 ngày video selfie bị từ chối",
+      "cách quay video selfie xác minh facebook đúng",
+      "facebook yêu cầu quay video selfie nhiều lần"
+    ],
+    tags: ["Đình chỉ 180 ngày", "Khôi phục Facebook", "Kháng nghị", "Video selfie"],
+    intro: [
+      "Trong hồ sơ kháng nghị đình chỉ 180 ngày, video selfie là bước khiến nhiều người mất nhiều lượt nhất: quay xong bị báo không rõ, yêu cầu quay lại; quay lại lần nữa vẫn không đạt; đến khi hệ thống không còn cho quay nữa thì hồ sơ gần như bế tắc, trong khi thời hạn kháng nghị vẫn đang đếm ngược.",
+      "Bài này chỉ rõ các lỗi quay phổ biến nhất khiến video selfie bị trả lại, cách chuẩn bị điều kiện quay đúng ngay từ đầu, độ khớp cần có giữa khuôn mặt, giấy tờ và thông tin trên tài khoản, cùng giới hạn thật khi hệ thống đã đóng lượt quay lại."
+    ],
+    sections: [
+      {
+        heading: "Vì sao video selfie bị yêu cầu quay lại nhiều lần?",
+        bullets: [
+          "Điều kiện quay kém: thiếu sáng, ngược sáng, mặt bị bóng đổ một nửa, camera mờ, rung, quay quá xa hoặc quá gần khiến khuôn mặt không đủ rõ để hệ thống đối chiếu. Đây là nhóm lỗi phổ biến nhất và cũng dễ sửa nhất.",
+          "Không làm đúng hướng dẫn trên màn hình: yêu cầu quay đầu sang trái, phải, ngẩng lên, cúi xuống nhưng quay quá nhanh, quay thiếu hướng, đeo kính râm, đội mũ, khẩu trang che một phần mặt, hoặc dùng bộ lọc làm đẹp khiến khuôn mặt khác ảnh giấy tờ.",
+          "Không khớp danh tính: người quay không phải chủ tài khoản, nhờ người thân quay thay; ảnh đại diện, tên, ngày sinh trên tài khoản lệch giấy tờ; khuôn mặt hiện tại khác nhiều so với ảnh trên giấy tờ do thay đổi ngoại hình, ảnh giấy tờ chụp đã lâu. Hệ thống đối chiếu cả ba lớp này, lệch một lớp cũng có thể bị trả lại.",
+          "Quay qua màn hình, dùng ảnh, video có sẵn thay vì quay trực tiếp theo hướng dẫn. Hệ thống yêu cầu chuyển động thật theo thời gian thực; quay lại màn hình hoặc phát video cũ gần như chắc chắn bị từ chối và có thể làm hồ sơ bị gắn cờ."
+        ]
+      },
+      {
+        heading: "Bước 1: chuẩn bị trước khi bấm quay",
+        bullets: [
+          "Chọn nơi đủ sáng, ánh sáng chiếu đều vào mặt, không ngược cửa sổ. Lau sạch camera, giữ điện thoại ngang tầm mắt, khoảng cách vừa đủ để khuôn mặt chiếm phần lớn khung hình theo khung hướng dẫn trên màn hình.",
+          "Bỏ kính râm, mũ, khẩu trang; buộc tóc gọn để lộ rõ trán, hai bên mặt. Không dùng bộ lọc, không trang điểm quá đậm khác hẳn ảnh giấy tờ. Nếu đeo kính cận thường xuyên, thử quay không kính trước vì kính phản sáng dễ làm mờ vùng mắt.",
+          "Rà soát thông tin tài khoản trước khi quay: tên, ngày sinh trên tài khoản có khớp giấy tờ bạn sẽ nộp không. Nếu lệch, chuẩn bị tinh thần hồ sơ cần giải trình thêm; quay video đạt mà giấy tờ không khớp vẫn bị từ chối ở bước sau."
+        ]
+      },
+      {
+        heading: "Bước 2: quay đúng hướng dẫn, chậm và đủ chuyển động",
+        bullets: [
+          "Làm đúng từng chuyển động hệ thống yêu cầu: quay đầu chậm sang từng bên, giữ mỗi hướng một nhịp ngắn, không quay quá nhanh, không bỏ qua bước nào. Chuyển động chậm, rõ giúp hệ thống lấy đủ góc mặt để đối chiếu.",
+          "Giữ điện thoại ổn định, không rung, không đổi khoảng cách đột ngột giữa chừng. Nếu hệ thống báo chưa đạt ngay trong lúc quay, dừng lại sửa điều kiện sáng, góc quay rồi mới quay tiếp thay vì cố quay hết trong điều kiện kém.",
+          "Chỉ quay bằng chính khuôn mặt chủ tài khoản, trực tiếp trên thiết bị theo hướng dẫn. Không nhờ người khác quay thay, không quay qua màn hình, không gửi video có sẵn. Mỗi lượt quay sai cách không chỉ mất lượt mà còn để lại dấu hiệu bất thường trong hồ sơ."
+        ]
+      },
+      {
+        heading: "Bước 3: khi đã quay lại nhiều lần vẫn không đạt",
+        bullets: [
+          "Đọc kỹ thông báo trả lại: hệ thống thường gợi ý lý do như không rõ mặt, không khớp, hoặc yêu cầu bổ sung giấy tờ. Sửa đúng điểm đó trước lượt quay tiếp theo; quay lại y hệt điều kiện cũ thường nhận cùng kết quả.",
+          "Đối chiếu lại ba lớp khớp: khuôn mặt người quay, ảnh trên giấy tờ, thông tin tên và ngày sinh trên tài khoản. Nếu giấy tờ cũ, ảnh khác nhiều so với hiện tại, chuẩn bị thêm giấy tờ thứ hai hoặc giấy tờ mới hơn nếu hệ thống cho phép bổ sung.",
+          "Giới hạn thật: số lượt quay lại không vô hạn, và khi hệ thống đóng kháng nghị hoặc chuyển sang quyết định cuối cùng, việc quay thêm không còn ý nghĩa. Không ai ngoài Meta quyết định mở lại tài khoản. Điều kiểm soát được là mỗi lượt quay đều đạt điều kiện tốt nhất và hồ sơ giấy tờ khớp tuyệt đối."
+        ]
+      },
+      {
+        heading: "Lỗi làm mất cơ hội cần tránh",
+        bullets: [
+          "Quay vội trong điều kiện kém chỉ để \"gửi cho xong\", làm cháy các lượt quay đầu tiên — những lượt thường được xét kỹ nhất.",
+          "Nhờ người khác quay thay, quay qua màn hình, dùng ảnh, video cũ. Đây là nhóm hành vi khiến hồ sơ bị coi là không trung thực và khó cứu hơn nhiều so với video mờ.",
+          "Gửi trùng lặp nhiều hồ sơ, nhờ nhiều người cùng gửi thay trong cùng thời gian. Gửi dồn dập không tăng cơ hội, ngược lại có thể khiến hồ sơ bị gắn cờ spam. Chỉ gửi một hồ sơ đầy đủ qua kênh chính thức."
+        ]
+      },
+      {
+        heading: "Khi nào cần đánh giá lại hồ sơ",
+        paragraphs: [
+          "Cần đánh giá lại ngay khi: video selfie bị trả lại nhiều lần dù đã sửa điều kiện quay, hệ thống không còn cho quay lại, kháng nghị bị từ chối, hoặc giấy tờ không khớp tên, ngày sinh trên tài khoản. Crisis Shield kiểm tra tình trạng và tư vấn hướng đi trước; giá khôi phục báo riêng qua tin nhắn sau khi xem hồ sơ.",
+          "Không bao giờ cung cấp mật khẩu, mã xác thực cho bất kỳ ai, kể cả người tự xưng hỗ trợ khôi phục. Video selfie và giấy tờ chỉ nộp qua biểu mẫu chính thức của Meta trong chính tài khoản của bạn."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Quay video selfie bao nhiêu lần thì bị khóa lượt? Không có con số chung công bố. Nguyên tắc an toàn là coi mỗi lượt đều quan trọng: chuẩn bị điều kiện tốt nhất ngay từ lượt đầu, sửa đúng lý do bị trả lại trước khi quay tiếp.",
+          "Mặt thay đổi so với ảnh CCCD, quay selfie có đạt không? Thay đổi nhẹ theo thời gian thường vẫn đối chiếu được nếu quay rõ, đủ sáng, đủ góc. Thay đổi lớn hoặc ảnh giấy tờ quá cũ thì nên chuẩn bị giấy tờ mới hơn hoặc giấy tờ bổ sung nếu hệ thống cho phép.",
+          "Nhờ người thân giống mình quay thay được không? Không. Video selfie nhằm chứng minh chính chủ tài khoản đang kháng nghị; quay thay người khác là hành vi không trung thực, có thể khiến hồ sơ bị từ chối vĩnh viễn.",
+          "Video đạt rồi mà hồ sơ vẫn bị từ chối thì sao? Kiểm tra các lớp còn lại: giấy tờ có khớp tên, ngày sinh trên tài khoản không, ảnh giấy tờ có rõ, đủ góc không, lý do đình chỉ gốc là gì. Video chỉ là một phần của hồ sơ; phần còn lại vẫn quyết định kết quả."
+        ]
+      }
+    ],
+    related: ["video-selfie-khang-nghi-facebook-bi-tu-choi-lan-hai", "anh-giay-to-mo-cat-goc-selfie-khong-duoc-chap-nhan-facebook", "khang-nghi-facebook-bi-tu-choi-con-duong-nao", "khoi-phuc-tai-khoan-facebook-bi-khoa"],
+    serviceLink: {
+      href: "/services/facebook-dinh-chi-180-ngay",
+      label: "Xem dịch vụ hỗ trợ kháng nghị Facebook đình chỉ 180 ngày"
+    }
+  },
+
+  {
+    slug: "fanpage-gia-mao-shop-chay-quang-cao-tet-nhan-coc-go-the-nao",
+    kind: "huong-dan",
+    publishedAt: "2027-01-01T09:56:00+07:00",
+    title: "Fanpage giả mạo shop chạy quảng cáo Tết, nhận cọc của khách: gỡ thế nào?",
+    description: "Fanpage giả lấy tên, logo, ảnh sản phẩm của shop, chạy quảng cáo Facebook mùa Tết, nhận cọc rồi chặn khách, khách quay lại tố shop thật. Cách giữ bằng chứng quảng cáo giả mạo, báo cáo Meta đúng chuyên mục, cảnh báo khách và xử lý khi trang giả lập lại liên tục.",
+    excerpt: "Khách chuyển cọc qua một quảng cáo Facebook mang đúng tên và logo shop của bạn, rồi bị chặn. Trang giả còn chạy quảng cáo trả tiền nên tiếp cận nhanh hơn cả trang thật. Xử lý mạo danh có quảng cáo cần bằng chứng trang giả đang dùng thương hiệu của bạn để lừa tiền.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/fanpage-gia-mao-shop-chay-quang-cao-tet-nhan-coc-go-the-nao.svg",
+    keywords: ["fanpage giả mạo shop chạy quảng cáo", "gỡ fanpage giả mạo thương hiệu facebook", "quảng cáo facebook giả mạo shop nhận cọc", "báo cáo mạo danh fanpage meta", "trang giả lấy logo shop lừa khách tết"],
+    tags: ["Gỡ bài viết", "Giả mạo", "Fanpage", "Mạo danh"],
+    intro: [
+      "Dịp Tết, nhu cầu mua sắm tăng cao cũng là lúc Fanpage giả mạo hoạt động mạnh nhất. Kẻ gian lấy tên gần giống shop của bạn, sao chép logo, ảnh sản phẩm, bài đăng bán chạy, rồi chạy quảng cáo Facebook nhắm đúng khách đang tìm mua. Khách thấy quảng cáo, nhắn tin, chuyển cọc giữ hàng Tết, sau đó bị chặn. Người họ tìm đến để tố là shop thật.",
+      "Mạo danh kèm quảng cáo trả tiền nguy hiểm hơn trang giả thông thường vì tốc độ lan nhanh và trông chuyên nghiệp. Bài này hướng dẫn cách giữ bằng chứng trước khi trang giả đổi tên, báo cáo Meta theo đúng chuyên mục mạo danh và quảng cáo lừa đảo, cảnh báo khách trên kênh chính thức, và xử lý vòng lặp khi trang giả bị gỡ rồi lập lại."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: giữ bằng chứng quảng cáo và trang giả ngay khi phát hiện",
+        bullets: [
+          "Chụp màn hình, quay màn hình trang giả: tên trang, đường dẫn, ảnh đại diện, ảnh bìa, số người theo dõi, bài đăng sao chép từ shop bạn, thông tin nhận cọc, số điện thoại, tài khoản ngân hàng hiển thị. Ghi lại thời gian phát hiện.",
+          "Lưu bằng chứng quảng cáo: chụp màn hình quảng cáo khi thấy trong bảng tin, vào thư viện quảng cáo của Meta tìm tên trang giả để lưu các mẫu quảng cáo đang chạy. Quảng cáo đang chạy là bằng chứng trang giả không chỉ sao chép hình ảnh mà đang chủ động tiếp cận khách để nhận tiền.",
+          "Lưu bằng chứng bạn là chủ thương hiệu thật: Fanpage chính thức lập trước, giấy đăng ký kinh doanh, đăng ký nhãn hiệu nếu có, hóa đơn, bao bì, hình ảnh gốc. Lưu cả tin nhắn khách bị lừa gửi cho bạn kèm biên lai chuyển cọc nếu khách chia sẻ — thiệt hại tiền thật giúp hồ sơ được xét nghiêm trọng hơn."
+        ]
+      },
+      {
+        heading: "Bước 2: báo cáo Meta đúng chuyên mục mạo danh và lừa đảo",
+        bullets: [
+          "Báo cáo trực tiếp tại trang giả, chọn lý do mạo danh doanh nghiệp, thương hiệu nếu hệ thống hiển thị; báo cáo riêng từng quảng cáo, bài đăng nhận cọc theo lý do lừa đảo, gian lận. Nêu ngắn gọn: trang này dùng tên, logo, ảnh của shop tôi, đang chạy quảng cáo nhận cọc, tôi không liên quan.",
+          "Nếu báo cáo trong ứng dụng bị từ chối hoặc trang giả vẫn chạy quảng cáo, gửi thêm yêu cầu qua biểu mẫu báo cáo vi phạm quyền sở hữu trí tuệ, mạo danh của Meta trên web, đính kèm bằng chứng thương hiệu và thiệt hại của khách. Một hồ sơ tổng hợp đầy đủ thường hiệu quả hơn báo cáo rời rạc.",
+          "Giới hạn thật: Meta xét theo chính sách của họ; trang chỉ giống tên nhưng không dùng logo, hình ảnh của bạn, không gây nhầm lẫn rõ ràng thì khó gỡ hơn. Trang sao chép nguyên nhận diện, chạy quảng cáo, nhận cọc là nhóm có căn cứ mạnh nhất. Không ai cam kết thời gian gỡ cố định, và gỡ một trang không tự động chặn kẻ gian lập trang mới."
+        ]
+      },
+      {
+        heading: "Bước 3: cảnh báo khách và cắt đường nhận cọc",
+        bullets: [
+          "Đăng bài cảnh báo ghim đầu Fanpage thật và mọi kênh shop đang hoạt động: nêu rõ shop chỉ dùng Fanpage nào, số điện thoại, tài khoản ngân hàng chính thức nào, mọi trang khác nhận cọc đều là giả mạo. Chạy quảng cáo cảnh báo nhắm cùng tệp khách nếu ngân sách cho phép, nhất là trong mùa Tết.",
+          "Nhờ khách bị lừa giữ biên lai, trình báo ngân hàng và cơ quan công an nơi họ cư trú; mất tiền cọc là vụ việc lừa đảo, không chỉ vi phạm chính sách nền tảng. Bạn cung cấp thêm bằng chứng mạo danh nếu cơ quan chức năng yêu cầu.",
+          "Rà soát dấu vết của shop: chèn tên shop, số điện thoại chính thức lên ảnh sản phẩm từ nay, hạn chế đăng ảnh giấy tờ, thông tin nội bộ. Kiểm tra xem trang giả lấy nội dung từ đâu và có tài khoản nhân viên nào bị chiếm quyền hay không."
+        ]
+      },
+      {
+        heading: "Bước 4: trang giả lập lại liên tục thì xử lý theo vòng",
+        bullets: [
+          "Kẻ gian mùa Tết thường chuẩn bị sẵn nhiều trang, bị gỡ một trang lại chạy quảng cáo bằng trang khác, đổi vài ký tự trong tên. Chuẩn bị sẵn bộ hồ sơ mẫu: bằng chứng thương hiệu, mẫu nội dung báo cáo, ảnh chụp trang giả trước. Mỗi trang mới chỉ cần bổ sung đường dẫn và ảnh chụp mới.",
+          "Đặt lịch rà soát định kỳ trong mùa cao điểm: tìm tên shop, tên gần giống trên Facebook và trong thư viện quảng cáo của Meta. Phát hiện sớm khi quảng cáo vừa chạy giúp thiệt hại dừng ở mức thấp và hồ sơ báo cáo có thêm bằng chứng quảng cáo đang hoạt động.",
+          "Nếu mạo danh kèm đe dọa, tống tiền, đăng thông tin cá nhân, hoặc số tiền khách bị lừa lớn, trình báo cơ quan công an kèm toàn bộ hồ sơ. Báo cáo nền tảng gỡ trang giả, còn xử lý hành vi lừa đảo thuộc về cơ quan chức năng."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi chỉ một trang giả và Meta phản hồi tốt. Nên nhờ hỗ trợ khi trang giả lập lại nhiều lần, chạy quảng cáo liên tục, lan sang TikTok, Zalo, YouTube, hoặc báo cáo tự làm bị từ chối dù bằng chứng rõ.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của nền tảng, không thuê người tấn công ngược trang giả."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Trang giả có tích xanh, nhiều người theo dõi hơn trang thật, báo cáo được không? Được. Tích xanh và số người theo dõi không làm trang giả thành chính chủ. Căn cứ nằm ở bằng chứng thương hiệu của bạn có trước và trang kia đang dùng nhận diện của bạn để nhận tiền.",
+          "Quảng cáo giả mạo đã tắt, chỉ còn trang, có gỡ được không? Có căn cứ báo cáo mạo danh như bình thường. Bằng chứng quảng cáo đã lưu từ trước vẫn dùng được trong hồ sơ, nên việc lưu quảng cáo ngay khi phát hiện rất quan trọng.",
+          "Khách bị lừa đòi shop thật bồi thường thì sao? Giải thích rõ đó là trang giả, cung cấp bài cảnh báo, hướng dẫn khách trình báo ngân hàng và công an kèm biên lai. Giữ thái độ hỗ trợ vì khách cũng là nạn nhân, và lời chứng của họ giúp hồ sơ mạo danh mạnh hơn.",
+          "Có nên nhắn tin trực tiếp yêu cầu trang giả gỡ xuống không? Không nên. Kẻ gian thường xóa dấu vết, đổi tên, chặn bạn ngay khi bị phát hiện, khiến bằng chứng mất trước khi bạn kịp lưu. Giữ bằng chứng và báo cáo nền tảng trước."
+        ]
+      }
+    ],
+    related: ["tai-khoan-gia-mao-thuong-hieu-facebook-tiktok", "go-tai-khoan-zalo-gia-mao-shop-nhan-coc-khach", "go-tai-khoan-tiktok-gia-mao-ca-nhan-ban-hang-lua-khach", "bao-cao-noi-dung-sai-su-that-tren-facebook"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ Fanpage giả mạo, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: "go-bai-to-danh-gia-xau-shopee-lazada-shop-bi-boc-phot-tren-san",
+    kind: "huong-dan",
+    publishedAt: "2027-01-01T09:52:00+07:00",
+    title: "Shop bị tố, đánh giá xấu trên Shopee, Lazada: gỡ thế nào cho đúng kênh?",
+    description: "Đánh giá 1 sao, bài tố trên Shopee, Lazada khiến shop mất đơn dù đã hoàn tiền hoặc khách chưa từng mua. Cách phân biệt đánh giá thật với đánh giá sai sự thật, giữ bằng chứng đơn hàng, khiếu nại qua kênh chính thức của sàn và giới hạn thật khi khách kể trải nghiệm đúng.",
+    excerpt: "Một đánh giá 1 sao kèm câu \"shop lừa đảo\" nằm ngay đầu trang sản phẩm mùa Tết có thể làm mất nhiều đơn hơn cả tiền quảng cáo. Nhưng không phải đánh giá xấu nào cũng gỡ được: sàn chỉ can thiệp khi có căn cứ sai sự thật, không có giao dịch thật hoặc vi phạm quy định.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-bai-to-danh-gia-xau-shopee-lazada-shop-bi-boc-phot-tren-san.svg",
+    keywords: ["gỡ đánh giá xấu shopee lazada", "shop bị tố trên shopee xử lý thế nào", "xóa đánh giá 1 sao shopee", "khiếu nại đánh giá sai sự thật lazada", "đánh giá ảo đối thủ chơi xấu shop"],
+    tags: ["Gỡ bài viết", "Shop bán hàng", "Shopee", "Lazada"],
+    intro: [
+      "Mùa bán hàng Tết, shop nào cũng sợ một đánh giá 1 sao kèm nội dung tố \"hàng giả\", \"shop lừa đảo\", \"đừng mua\" nằm ngay trên trang sản phẩm. Khách mới đọc được là bỏ giỏ hàng. Tệ hơn, có đánh giá đến từ tài khoản chưa từng đặt hàng, đối thủ chơi xấu, hoặc khách đã được hoàn tiền đầy đủ nhưng vẫn giữ nguyên bài tố.",
+      "Bài này hướng dẫn thứ tự đúng: xác định đánh giá thuộc nhóm nào, giữ bằng chứng đơn hàng và quá trình xử lý, khiếu nại qua kênh chính thức của Shopee, Lazada theo đúng căn cứ, đồng thời nói rõ giới hạn thật — đánh giá kể trải nghiệm đúng sự thật thì sàn thường không gỡ, và cố gỡ bằng mọi giá có thể khiến shop bị phạt ngược."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: phân loại đánh giá trước khi khiếu nại",
+        bullets: [
+          "Đánh giá từ đơn hàng thật, nội dung đúng trải nghiệm: giao chậm, hàng lỗi, đóng gói kém. Nhóm này sàn gần như không gỡ chỉ vì shop đã xin lỗi hay hoàn tiền. Việc cần làm là phản hồi công khai tử tế và cải thiện vận hành, không phải khiếu nại gỡ.",
+          "Đánh giá sai sự thật hoặc đã lỗi thời nghiêm trọng: khẳng định \"shop không hoàn tiền\" khi đã hoàn đủ qua sàn, bịa tình tiết không có trong đơn, dùng hình ảnh của shop khác, đăng số điện thoại, địa chỉ cá nhân của chủ shop, nhân viên. Đây là nhóm có căn cứ khiếu nại mạnh nhất.",
+          "Đánh giá không có giao dịch thật, dấu hiệu đối thủ chơi xấu: nhiều đánh giá 1 sao dồn dập trong thời gian ngắn, nội dung giống nhau, tài khoản mới, không kèm hình ảnh sản phẩm thật, hoặc khách đòi tiền, đòi tặng hàng ngoài chính sách mới sửa đánh giá. Nhóm này cần bằng chứng về mẫu hình bất thường, không chỉ một đánh giá đơn lẻ."
+        ]
+      },
+      {
+        heading: "Bước 2: giữ hồ sơ đơn hàng và quá trình xử lý",
+        bullets: [
+          "Lưu mã đơn, trạng thái giao hàng, đoạn chat với khách trên sàn, bằng chứng hoàn tiền, đổi hàng, hình ảnh đóng gói, video đóng gói nếu có. Chụp màn hình đánh giá kèm thời gian đăng, tên tài khoản, nội dung nguyên văn trước khi nội dung bị sửa hoặc xóa.",
+          "Nếu khách nhắn đòi thêm tiền mới sửa, gỡ đánh giá, giữ nguyên toàn bộ tin nhắn. Đây là bằng chứng phân biệt khiếu nại chính đáng với hành vi ép buộc, và là căn cứ quan trọng khi khiếu nại lên sàn.",
+          "Không nhắn tin đe dọa, không mua chuộc khách sửa đánh giá, không nhờ người quen đặt đơn ảo để đánh giá 5 sao bù. Các hành vi này vi phạm quy định của sàn, có thể khiến shop bị khóa tính năng, giảm hiển thị hoặc khóa gian hàng — thiệt hại lớn hơn một đánh giá xấu."
+        ]
+      },
+      {
+        heading: "Bước 3: khiếu nại qua kênh chính thức của sàn",
+        bullets: [
+          "Dùng chức năng báo cáo đánh giá, khiếu nại trong trang quản lý bán hàng của Shopee, Lazada, chọn đúng lý do: nội dung sai sự thật, không liên quan sản phẩm, chứa thông tin cá nhân, ngôn từ xúc phạm, hoặc dấu hiệu gian lận đánh giá. Nêu ngắn gọn câu nào sai, bằng chứng ngược lại là gì, mốc thời gian xử lý.",
+          "Nếu khiếu nại lần đầu bị từ chối tự động, gửi lại qua kênh hỗ trợ người bán kèm hồ sơ đầy đủ hơn: mã đơn, biên lai hoàn tiền, đoạn chat. Một hồ sơ có trình tự rõ ràng luôn mạnh hơn nhiều khiếu nại rời rạc cùng một lý do.",
+          "Giới hạn thật: sàn xét theo quy định của họ và thường ưu tiên quyền đánh giá của người mua. Đánh giá đúng sự thật, kể cả gay gắt, thường được giữ lại. Kết quả thực tế với nhóm này là phản hồi công khai tốt, đánh giá thật từ khách khác và điểm uy tín hồi phục theo thời gian. Dịch vụ nào hứa xóa mọi đánh giá 1 sao trên sàn đều đáng ngờ."
+        ]
+      },
+      {
+        heading: "Bước 4: phản hồi công khai và chặn lan sang Facebook, TikTok",
+        bullets: [
+          "Phản hồi ngay dưới đánh giá: thừa nhận phần đúng, nêu đã xử lý thế nào, mời khách liên hệ qua chat của sàn. Phản hồi này viết cho khách tương lai đọc, không phải để thắng tranh luận với người đánh giá. Ngắn, lịch sự, không công kích cá nhân.",
+          "Bài tố trên sàn thường bị chụp màn hình đăng lại lên nhóm Facebook, TikTok. Khi đó xử lý từng bản đăng lại bằng chính hồ sơ đã chuẩn bị: bằng chứng hoàn tiền, kết quả khiếu nại của sàn nếu có. Chuẩn bị sẵn một bộ hồ sơ mẫu giúp xử lý bản sao nhanh hơn nhiều.",
+          "Rà soát nguyên nhân gốc: tỷ lệ giao chậm, hàng lỗi, chat chậm mùa cao điểm. Đánh giá xấu dồn dập đôi khi là tín hiệu vận hành quá tải thật; gỡ được một đánh giá mà không sửa vận hành thì đánh giá tiếp theo sẽ đến."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi chỉ một vài đánh giá và sàn phản hồi tốt. Nên nhờ hỗ trợ khi bài tố lan nhiều nền tảng, kèm đòi tiền, đăng thông tin cá nhân, hoặc đánh giá ảo dồn dập có dấu hiệu đối thủ tổ chức và khiếu nại tự làm bị từ chối dù bằng chứng rõ.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của sàn và nền tảng, không đặt đơn ảo, không mua đánh giá."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Đã hoàn tiền qua sàn rồi, khách có phải sửa đánh giá không? Không có quy định chung buộc khách sửa đánh giá kể trải nghiệm thật. Nhưng nội dung khẳng định sai sự thật, như nói chưa được hoàn tiền khi đã hoàn đủ, là căn cứ khiếu nại và yêu cầu sàn xem xét.",
+          "Đối thủ đặt hàng rồi đánh giá 1 sao chơi xấu, chứng minh thế nào? Khó chứng minh một đơn lẻ. Căn cứ nằm ở mẫu hình: nhiều đơn, đánh giá dồn dập, nội dung giống nhau, tài khoản mới, địa chỉ nhận hàng bất thường. Tổng hợp toàn bộ dấu hiệu thành một hồ sơ gửi sàn thay vì khiếu nại từng đánh giá.",
+          "Có nên tặng quà, chuyển tiền để khách sửa thành 5 sao không? Không nên và vi phạm quy định của sàn nếu là điều kiện đổi đánh giá. Khắc phục đúng chính sách như hoàn tiền, đổi hàng là việc nên làm; trả thêm để mua đánh giá tốt là rủi ro bị phạt và bị đòi tiếp.",
+          "Đánh giá xấu bị gỡ rồi nhưng ảnh chụp màn hình vẫn lan trên Facebook thì sao? Xử lý bản đăng lại bằng hồ sơ đã có: bằng chứng xử lý đơn hàng, kết quả khiếu nại. Nội dung sai sự thật trên Facebook, TikTok có căn cứ báo cáo riêng theo chính sách từng nền tảng."
+        ]
+      }
+    ],
+    related: ["go-bai-to-shop-sau-khi-da-hoan-tien-khach-van-dang-boc-phot", "go-review-xau-danh-gia-ao", "go-danh-gia-google-maps-sau-khi-da-xu-ly-khach-khong-sua", "bao-cao-noi-dung-sai-su-that-tren-facebook"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ bài tố, đánh giá xấu, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: 'fanpage-gia-mao-hang-bay-tich-xanh-98000-nguoi-theo-doi-khach-mat-95-trieu-lua-lay-lai-tien',
+    kind: 'tin-tuc',
+    publishedAt: '2027-01-01T06:50:00+07:00',
+    sourceLabel: 'Báo Dân trí, bài “Cảnh báo lừa đảo mua vé máy bay Tết, có khách mất trắng 95 triệu đồng” đăng ngày 30/12/2026 lúc 10:18 giờ Việt Nam, dẫn cảnh báo của Sun PhuQuoc Airways, Cục Hàng không Việt Nam và Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (Bộ Công an)',
+    sourceUrl: 'https://dantri.com.vn/kinh-doanh/canh-bao-lua-dao-mua-ve-may-bay-tet-co-khach-mat-trang-95-trieu-dong-20261230095920228.htm',
+    title: 'Fanpage giả mạo hãng bay có tích xanh, gần 98.000 người theo dõi: khách mất 95 triệu, rồi còn bị mời đóng phí “lấy lại tiền”',
+    description: 'Báo Dân trí ngày 30/12/2026 dẫn cảnh báo của Sun PhuQuoc Airways: một trang Facebook sao chép hình ảnh, nội dung từ Fanpage chính thức, có dấu tích xanh và gần 98.000 người theo dõi, đã tiếp cận khách hàng và hãng ghi nhận một hành khách bị lừa chuyển khoản tới 95 triệu đồng khi mua vé qua trang này. Cục An ninh mạng (Bộ Công an) cảnh báo thêm lớp lừa thứ hai: khi nạn nhân lên mạng xã hội tìm trợ giúp, đối tượng mạo danh cơ quan chức năng hoặc bộ phận hỗ trợ an ninh mạng, cam kết truy vết, thu hồi tiền rồi yêu cầu đóng phí trung gian. Crisis Shield phân tích vì sao tích xanh và lượng người theo dõi không thay được bước xác minh ngoài Fanpage.',
+    excerpt: 'Tích xanh, gần 98.000 người theo dõi, nội dung sao chép y hệt trang chính thức — theo Sun PhuQuoc Airways, đó vẫn là một Fanpage giả mạo, và một khách đã chuyển tới 95 triệu đồng. Cục An ninh mạng cảnh báo tiếp: nạn nhân đi tìm người giúp lấy lại tiền trên mạng xã hội còn có thể gặp lớp lừa thứ hai đòi phí trung gian.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/fanpage-gia-mao-hang-bay-tich-xanh-98000-nguoi-theo-doi-khach-mat-95-trieu-lua-lay-lai-tien.svg',
+    keywords: ['fanpage giả mạo hãng bay có tích xanh lừa mua vé', 'sun phuquoc airways cảnh báo fanpage giả 98.000 người theo dõi', 'khách mất 95 triệu mua vé qua fanpage giả', 'lừa đảo phí trung gian lấy lại tiền bị lừa', 'tích xanh facebook không phải trang chính thức'],
+    tags: ['Lừa đảo', 'Giả mạo thương hiệu', 'Fanpage', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 30/12/2026 lúc 10:18 giờ Việt Nam, Báo Dân trí đăng bài “Cảnh báo lừa đảo mua vé máy bay Tết, có khách mất trắng 95 triệu đồng”. Trong bài, Sun PhuQuoc Airways cho biết hãng từng phát cảnh báo về một Fanpage giả mạo thương hiệu: trang Facebook này sử dụng hình ảnh, nội dung sao chép từ Fanpage chính thức, có dấu tích xanh và gần 98.000 người theo dõi, đã tiếp cận khách hàng; hãng ghi nhận một trường hợp hành khách bị lừa chuyển khoản tới 95 triệu đồng khi mua vé qua trang này.',
+      'Bài viết này ghi đúng thông tin Dân trí đã dẫn từ Sun PhuQuoc Airways, Cục Hàng không Việt Nam và Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (Bộ Công an), rồi tách riêng phần phân tích của Crisis Shield: vì sao tích xanh, lượng người theo dõi và bình luận tương tác là những tín hiệu nằm ngay trong Fanpage nên không tự chứng minh được người đang cầm trang là ai, và vì sao lời mời “hỗ trợ lấy lại tiền” xuất hiện đúng lúc nạn nhân hoảng loạn lại là điểm dừng bắt buộc thứ hai.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức được Dân trí dẫn ngày 30/12/2026',
+        bullets: [
+          'Bối cảnh nhu cầu thật: theo Cục Hàng không Việt Nam, ngày 29/1/2027 (22 tháng Chạp), chặng TP.HCM – Đồng Hới đã kín chỗ, TP.HCM – Huế đạt gần 98%, TP.HCM – Thanh Hóa và TP.HCM – Vinh đều trên 92%; chiều về TP.HCM ngày 10/2/2027 (mùng 5 Tết) có 7/15 đường bay từ các địa phương đạt tỷ lệ đặt chỗ trên 90%.',
+          'Sun PhuQuoc Airways từng phát cảnh báo về Fanpage giả mạo thương hiệu. Theo hãng, một trang Facebook sử dụng hình ảnh, nội dung sao chép từ Fanpage chính thức, có dấu tích xanh và gần 98.000 người theo dõi đã tiếp cận khách hàng. Hãng ghi nhận trường hợp hành khách bị lừa chuyển khoản tới 95 triệu đồng khi mua vé qua trang này.',
+          'Cục Hàng không Việt Nam khuyến cáo hành khách đặt vé qua website, ứng dụng chính thức hoặc đại lý được hãng ủy quyền; kiểm tra tổng giá vé, điều kiện vé và chính sách hành lý trước khi thanh toán.',
+          'Theo Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (Bộ Công an), dịp cuối năm các đối tượng lợi dụng nhu cầu mua vé máy bay tăng cao và tâm lý lo ngại khan hiếm vé để lập website, Fanpage giả mạo đại lý, đăng thông tin chào bán vé giá rẻ nhằm chiếm đoạt tài sản. Các trang giả mạo thường kèm thông tin “đang khan vé”, “sắp hết chỗ các chặng cao điểm” để thúc giục khách chuyển tiền nhanh; để tăng độ tin cậy, một số trang còn sử dụng dấu tích xanh, lượng người theo dõi lớn và bình luận tương tác ảo.',
+          'Sau khi khách cung cấp thông tin cá nhân, các đối tượng tạo mã đặt chỗ, phiếu xác nhận vé có giao diện tương tự hãng hàng không. Khi nạn nhân đã chuyển khoản, chúng viện lý do sai cú pháp, sai nội dung chuyển tiền hoặc giao dịch bị treo để yêu cầu chuyển thêm tiền xác minh, từ đó tiếp tục chiếm đoạt tài sản.',
+          'Lớp lừa thứ hai: khi nạn nhân phát hiện bị lừa và tìm kiếm sự trợ giúp trên mạng xã hội, các đối tượng mạo danh cơ quan chức năng hoặc bộ phận hỗ trợ an ninh mạng, cam kết truy vết, thu hồi tiền đã mất rồi yêu cầu nạn nhân đóng phí trung gian.',
+          'Khuyến cáo của cơ quan an ninh mạng: chỉ đặt vé qua website, ứng dụng, phòng vé hoặc đại lý chính thức của hãng hàng không; không tin tưởng tuyệt đối vào dấu tích xanh hay lượng tương tác trên mạng xã hội; kiểm tra kỹ thông tin đơn vị cung cấp và gọi tổng đài chính thức của hãng để xác thực mã đặt chỗ trước khi thanh toán. Người dân cũng cần cảnh giác với những lời mời hỗ trợ lấy lại tiền bị lừa trên không gian mạng; khi phát hiện dấu hiệu lừa đảo hoặc đã chuyển tiền, lưu giữ tin nhắn, thông tin tài khoản nhận tiền, sao kê giao dịch và trình báo cơ quan Công an gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: tín hiệu nằm trong trang không kiểm chứng được chính trang đó',
+        paragraphs: [
+          'Điểm cần đọc kỹ trong cảnh báo của Sun PhuQuoc Airways là cả ba tín hiệu khiến khách yên tâm đều nằm bên trong chính Fanpage giả: hình ảnh và nội dung sao chép từ trang chính thức, dấu tích xanh, gần 98.000 người theo dõi. Nguồn tin không giải thích trang giả có tích xanh bằng cách nào, và bài viết này không suy đoán điều đó. Điều rút ra được chỉ là: tích xanh và số người theo dõi, kể cả khi nhìn thấy thật trên màn hình, không trả lời được câu hỏi quyết định trong một giao dịch mua vé — người đang nhắn tin với bạn hôm nay có phải hãng, hay đại lý được hãng ủy quyền, hay không. Cục An ninh mạng nói cùng một ý bằng khuyến cáo không tin tưởng tuyệt đối vào dấu tích xanh hay lượng tương tác, và bình luận tương tác ảo là lớp vỏ thứ ba được dựng sẵn để trang trông có khách thật.',
+          'Vì vậy bước xác minh phải bước ra ngoài Fanpage. Kênh kiểm chứng độc lập gồm website, ứng dụng chính thức của hãng tự tìm từ nguồn chính thống, tổng đài chính thức gọi để xác thực mã đặt chỗ trước khi thanh toán như cơ quan an ninh mạng khuyến cáo, và tên chủ tài khoản nhận tiền đối chiếu với đơn vị bán vé. Nếu mọi đường kiểm chứng đều quay lại cùng một Fanpage — link trong bài đăng, số điện thoại trong phần giới thiệu, người tự xưng nhân viên trong hộp thư — thì thực chất chưa có kiểm chứng nào xảy ra, chỉ có một trang tự giới thiệu về chính nó nhiều lần.',
+          'Lớp lừa thứ hai nguy hiểm ở thời điểm nó xuất hiện. Nạn nhân vừa mất tiền, thường đăng bài hoặc bình luận công khai trên mạng xã hội để hỏi cách lấy lại; chính bài đăng đó cho kẻ gian biết ai vừa bị lừa, mất bao nhiêu và đang cần gấp một lối thoát. Lời mạo danh cơ quan chức năng hoặc bộ phận hỗ trợ an ninh mạng, cam kết truy vết và thu hồi tiền, rồi yêu cầu phí trung gian, đánh đúng vào hy vọng gỡ lại khoản đã mất. Nguyên tắc dừng rất rõ: khoản phí đóng trước cho một lời hứa thu hồi tiền qua mạng xã hội không làm khoản tiền đầu tiên quay lại, nó chỉ tạo thêm một khoản mất thứ hai và làm chậm việc trình báo cơ quan Công an gần nhất cùng liên hệ ngân hàng — hai việc mà khuyến cáo chính thức yêu cầu làm ngay, kèm tin nhắn, thông tin tài khoản nhận tiền và sao kê giao dịch đã lưu giữ.',
+          'Với doanh nghiệp, hãng bay và đại lý thật, vụ việc này cho thấy Fanpage giả mạo mùa cao điểm không còn là trang mới lập vài người theo dõi: nó có thể mang tích xanh, gần trăm nghìn người theo dõi và nội dung sao chép nguyên vẹn. Việc ghim kênh bán chính thức, tài khoản nhận tiền của công ty ngay trên trang thật, rà soát định kỳ các trang trùng tên, trùng hình ảnh và chuẩn bị sẵn hồ sơ khiếu nại giả mạo thương hiệu trước cao điểm là phần việc cần làm trước khi khách bị lừa, vì khi một khách đã chuyển 95 triệu đồng thì thiệt hại uy tín đổ về thương hiệu thật dù tiền không hề vào tay hãng.',
+        ],
+      },
+      {
+        heading: 'Checklist xác minh trước khi chuyển tiền mua vé qua Fanpage',
+        bullets: [
+          'Không dùng tích xanh, số người theo dõi, bình luận khen hay ảnh chụp giao dịch thành công làm căn cứ chuyển tiền; cả bốn thứ đó đều nằm trong trang và đều sao chép hoặc dựng được.',
+          'Tự tìm website, ứng dụng và tổng đài chính thức của hãng từ nguồn chính thống, không bấm link, không gọi số điện thoại do chính Fanpage đang chào bán cung cấp.',
+          'Gọi tổng đài chính thức để xác thực mã đặt chỗ trước khi thanh toán theo khuyến cáo của cơ quan an ninh mạng; đồng thời kiểm tra tổng giá vé, điều kiện vé và chính sách hành lý như Cục Hàng không Việt Nam khuyến cáo.',
+          'Đối chiếu tên chủ tài khoản nhận tiền với hãng hoặc đại lý được ủy quyền; tài khoản cá nhân không khớp tên đơn vị bán vé là điểm dừng, kể cả khi trang có tích xanh.',
+          'Cảnh giác lời thúc giục “đang khan vé”, “sắp hết chỗ” kèm giá rẻ bất thường: khan hiếm chỗ trên một số chặng cao điểm là thật, nhưng chính điều đó được dùng làm sức ép để khách bỏ qua bước xác minh.',
+          'Không chuyển thêm tiền với lý do sai cú pháp, sai nội dung chuyển khoản hay giao dịch bị treo cần tiền xác minh; đây là bước chiếm đoạt tiếp theo đã được cơ quan an ninh mạng chỉ rõ.',
+        ],
+      },
+      {
+        heading: 'Nếu đã chuyển tiền, và cách tránh lớp lừa “lấy lại tiền”',
+        bullets: [
+          'Dừng mọi khoản chuyển tiếp theo, kể cả tiền xác minh, phí mở khóa giao dịch hay phí trung gian thu hồi tiền; không khoản đóng trước nào qua mạng xã hội làm tiền đã mất quay lại.',
+          'Lưu giữ tin nhắn, đường link Fanpage giả mạo, thông tin tài khoản nhận tiền và sao kê giao dịch, rồi trình báo cơ quan Công an gần nhất để được tiếp nhận, xử lý như khuyến cáo chính thức; đồng thời liên hệ ngân hàng qua kênh chính thức để đề nghị hỗ trợ ngăn chặn, tra soát khi còn có thể.',
+          'Không đăng công khai số tiền đã mất, số điện thoại và chi tiết vụ việc trong các hội nhóm tìm người giúp lấy lại tiền; thông tin đó giúp kẻ gian dựng đúng kịch bản mạo danh cơ quan chức năng nhắm vào bạn.',
+          'Bất kỳ tài khoản nào tự xưng cơ quan chức năng, bộ phận hỗ trợ an ninh mạng mà cam kết truy vết, thu hồi tiền kèm yêu cầu đóng phí đều phải dừng lại và kiểm chứng trực tiếp tại cơ quan Công an gần nhất, không làm việc qua tin nhắn.',
+          'Báo cáo Fanpage giả mạo qua kênh chính thức của nền tảng và cảnh báo người thân, hội nhóm nơi quảng cáo xuất hiện, để khách tiếp theo không lặp lại cùng một giao dịch.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên bài của Báo Dân trí đăng ngày 30/12/2026 lúc 10:18 giờ Việt Nam, dẫn cảnh báo của Sun PhuQuoc Airways, Cục Hàng không Việt Nam và Cục An ninh mạng và phòng, chống tội phạm sử dụng công nghệ cao (Bộ Công an). Nguồn tin không nêu thời điểm Sun PhuQuoc Airways phát cảnh báo, không giải thích Fanpage giả có dấu tích xanh bằng cách nào và không khẳng định mọi Fanpage có tích xanh đều giả mạo; con số gần 98.000 người theo dõi và khoản chuyển tới 95 triệu đồng là thông tin hãng ghi nhận được Dân trí dẫn lại. Tỷ lệ đặt chỗ các chặng bay là số liệu tại thời điểm bài báo đăng, thay đổi theo ngày và chiều bay. Phần giải thích tín hiệu trong trang không tự kiểm chứng được trang, cơ chế lớp lừa thứ hai và checklist xác minh là phân tích, khuyến nghị của Crisis Shield.',
+          'Crisis Shield kiểm tra miễn phí Fanpage, website, tài khoản giả mạo thương hiệu doanh nghiệp, đại lý trên Facebook, TikTok, Zalo, chuẩn bị hồ sơ và xử lý qua kênh chính thức của nền tảng; Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn, và không cam kết thu hồi tiền đã chuyển cho kẻ lừa đảo.',
+        ],
+      },
+    ],
+    related: ['vietnam-airlines-canh-bao-ma-dat-cho-chua-xuat-ve-fanpage-gia-mao-tet-2027', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết, Fanpage giả mạo thương hiệu — kiểm tra ca miễn phí' },
+  },
+
+
+  {
     slug: 'vietnam-airlines-canh-bao-ma-dat-cho-chua-xuat-ve-fanpage-gia-mao-tet-2027',
     kind: 'tin-tuc',
     publishedAt: '2027-01-01T03:12:00+07:00',
