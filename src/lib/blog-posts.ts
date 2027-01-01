@@ -35,6 +35,80 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'cong-an-tuyen-quang-canh-bao-gia-mao-co-so-luu-tru-facebook-zalo-tet-2027',
+    kind: 'tin-tuc',
+    publishedAt: '2027-01-01T16:46:00+07:00',
+    sourceLabel: 'Diễn đàn Pháp luật (diendanphapluat.nguoiduatin.vn), bài “Cảnh báo thủ đoạn giả mạo cơ sở lưu trú để lừa tiền du khách dịp Tết”, siêu dữ liệu trang ghi Published 29/12/2026 lúc 20:30 giờ Việt Nam, dẫn thông tin Cổng thông tin điện tử Công an tỉnh Tuyên Quang',
+    sourceUrl: 'https://diendanphapluat.nguoiduatin.vn/canh-bao-thu-doan-gia-mao-co-so-luu-tru-de-lua-tien-du-khach-dip-tet-a50906.html',
+    title: 'Công an Tuyên Quang cảnh báo giả mạo cơ sở lưu trú trên Facebook, Zalo dịp Tết 2027: sao chép tên, logo, ảnh phòng thật để nhận tiền cọc',
+    description: 'Ngày 29/12/2026, Diễn đàn Pháp luật dẫn thông tin Cổng thông tin điện tử Công an tỉnh Tuyên Quang cảnh báo thủ đoạn giả mạo cơ sở lưu trú dịp Tết Dương lịch, Tết Nguyên đán Đinh Mùi và mùa lễ hội đầu xuân 2027: đối tượng sao chép tên gọi, logo, hình ảnh phòng nghỉ, dịch vụ của cơ sở kinh doanh có thật để lập tài khoản Facebook, Zalo tương tự trang chính thức, quảng cáo giảm giá sâu, tạo tâm lý khan hiếm phòng, thúc giục chuyển tiền đặt cọc giữ chỗ; sau khi nhận tiền thì chặn liên lạc, xóa tài khoản hoặc viện lý do yêu cầu chuyển thêm, một số trường hợp gửi đường dẫn giả mạo dụ cung cấp thông tin ngân hàng, mật khẩu, mã OTP. Crisis Shield phân tích vì sao cơ sở bị mạo danh mất khách lẫn uy tín, và checklist cho du khách cùng chủ khách sạn, nhà nghỉ, nhà hàng.',
+    excerpt: 'Ảnh phòng là ảnh thật, tên và logo cũng là của cơ sở thật — chỉ có tài khoản nhận tiền cọc là giả. Theo cảnh báo của Công an tỉnh Tuyên Quang, đó là điểm khiến du khách khó phân biệt thật, giả nhất trong mùa đặt phòng Tết 2027.',
+    category: 'Tin tức bảo mật',
+    readTime: '5 phút',
+    image: '/article-images/cong-an-tuyen-quang-canh-bao-gia-mao-co-so-luu-tru-facebook-zalo-tet-2027.svg',
+    keywords: ['công an tuyên quang cảnh báo giả mạo cơ sở lưu trú tết 2027', 'fanpage zalo giả mạo khách sạn nhà nghỉ nhận tiền cọc', 'đặt phòng tết chuyển cọc bị lừa trang giả mạo', 'chủ khách sạn nhà nghỉ bị mạo danh facebook xử lý thế nào', 'kiểm tra trang đặt phòng chính thức trước khi chuyển cọc'],
+    tags: ['Giả mạo thương hiệu', 'Fanpage', 'Lừa đảo mở khóa', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 29/12/2026 lúc 20:30 giờ Việt Nam, Diễn đàn Pháp luật đăng bài “Cảnh báo thủ đoạn giả mạo cơ sở lưu trú để lừa tiền du khách dịp Tết”, dẫn thông tin từ Cổng thông tin điện tử Công an tỉnh Tuyên Quang. Cảnh báo được phát đi trước thềm Tết Dương lịch, Tết Nguyên đán Đinh Mùi và mùa lễ hội đầu xuân năm 2027, khi nhu cầu đặt phòng nghỉ, ăn uống và dịch vụ du lịch dự kiến tăng cao.',
+      'Bài viết này ghi đúng nội dung cảnh báo chính thức, rồi tách riêng phần phân tích của Crisis Shield: vì sao trang giả mạo cơ sở lưu trú thuyết phục hơn trang bán hàng giả thông thường, thiệt hại kép mà cơ sở thật phải gánh khi khách chuyển cọc cho kẻ mạo danh, và việc chủ khách sạn, nhà nghỉ, nhà hàng cần làm ngay trong mùa cao điểm để khách tìm đúng kênh chính thức.',
+    ],
+    sections: [
+      {
+        heading: 'Cảnh báo chính thức của Công an tỉnh Tuyên Quang',
+        bullets: [
+          'Đối tượng sử dụng hình ảnh, thông tin của các cơ sở kinh doanh dịch vụ lưu trú để lập trang mạng xã hội giả mạo, quảng cáo dịch vụ giá rẻ, yêu cầu khách hàng chuyển tiền đặt cọc rồi chiếm đoạt tài sản.',
+          'Thủ đoạn cụ thể: sao chép tên gọi, logo, hình ảnh phòng nghỉ và các dịch vụ của cơ sở kinh doanh có thật để lập tài khoản Facebook, Zalo giả mạo với hình thức tương tự trang chính thức. Các trang này đăng thông tin khuyến mãi, giảm giá sâu, đưa ra gói dịch vụ hấp dẫn, đồng thời tạo tâm lý khan hiếm phòng nghỉ, thúc giục khách nhanh chóng chuyển tiền đặt cọc để giữ chỗ.',
+          'Sau khi nhận được tiền, đối tượng lập tức chặn liên lạc, xóa tài khoản hoặc tiếp tục viện nhiều lý do để yêu cầu nạn nhân chuyển thêm tiền. Một số trường hợp còn gửi đường dẫn giả mạo, dụ dỗ khách cung cấp thông tin tài khoản ngân hàng, mật khẩu và mã OTP để chiếm đoạt tài sản.',
+          'Cơ quan công an nhấn mạnh: việc sử dụng hình ảnh, thông tin của cơ sở đang hoạt động khiến người dân, du khách khó phân biệt thật, giả; hành vi này không chỉ gây thiệt hại tài sản cho khách mà còn ảnh hưởng trực tiếp đến uy tín, hoạt động kinh doanh của cơ sở bị mạo danh.',
+          'Khuyến cáo với người dân, du khách: kiểm tra kỹ thông tin trước khi đặt phòng, sử dụng dịch vụ; chủ động liên hệ qua số điện thoại, trang thông tin hoặc kênh chính thức đã được xác minh; không vội chuyển tiền đặt cọc trước lời mời chào giá rẻ bất thường; không cung cấp mật khẩu, mã OTP, thông tin tài khoản ngân hàng; không truy cập đường dẫn không rõ nguồn gốc.',
+          'Khuyến cáo với cơ sở kinh doanh dịch vụ lưu trú, nhà hàng, nhà nghỉ: chủ động bảo vệ tài khoản mạng xã hội, thường xuyên rà soát, phát hiện trang giả mạo; công khai kênh liên hệ chính thức và kịp thời thông báo để khách hàng nhận biết, phòng tránh.',
+          'Khi phát hiện dấu hiệu lừa đảo: lưu giữ hình ảnh, đường dẫn, nội dung trao đổi, thông tin tài khoản nhận tiền và chứng từ giao dịch, đồng thời nhanh chóng trình báo cơ quan công an để được hỗ trợ, xử lý theo quy định.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: vì sao trang lưu trú giả khó nhận diện hơn trang bán hàng giả',
+        paragraphs: [
+          'Với hàng hóa, người mua còn có thể so giá, hỏi địa chỉ kho, yêu cầu giao hàng thu tiền. Với phòng nghỉ dịp Tết, quyết định mua bị nén lại bởi hai áp lực cùng lúc: sợ hết phòng và sợ giá tăng. Kẻ mạo danh chỉ cần sao chép đúng ảnh phòng, đúng tên cơ sở, đúng logo, rồi thêm hai dòng “giảm giá sâu” và “chỉ còn ít phòng” là đã dựng đủ bối cảnh để khách tự thúc mình chuyển cọc. Nội dung trên trang giả phần lớn là thật — chỉ có người cầm tài khoản và tài khoản ngân hàng nhận cọc là giả — nên kiểm tra bằng cách xem ảnh, đọc mô tả phòng gần như không phát hiện được gì.',
+          'Thiệt hại của cơ sở thật cũng khác hẳn một vụ mạo danh thông thường. Khách đã chuyển cọc cho trang giả thường đến tận nơi vào ngày nhận phòng, hoặc gọi điện đòi hoàn tiền, đánh giá một sao, đăng bài tố “khách sạn lừa đảo” lên mạng xã hội. Cơ sở thật vừa mất doanh thu phòng, vừa phải xử lý khủng hoảng uy tín trong đúng những ngày đông khách nhất, trong khi kẻ mạo danh đã xóa tài khoản hoặc đổi tên trang. Đó là lý do cảnh báo của Công an Tuyên Quang dành riêng một phần cho phía cơ sở kinh doanh, không chỉ cho du khách: rà soát trang giả mạo và công khai kênh liên hệ chính thức là việc của chủ cơ sở, làm trước mùa cao điểm rẻ hơn nhiều so với xử lý hậu quả.',
+          'Một lớp rủi ro nữa nằm ở đường dẫn giả mạo xin mật khẩu, mã OTP được nhắc trong cảnh báo. Khách đặt phòng thường đang vội, đang dùng điện thoại, lại vừa chuyển cọc nên tâm lý “làm nốt thủ tục xác nhận” rất dễ thắng cảnh giác. Chỉ một lần nhập thông tin ngân hàng, OTP vào trang giả, thiệt hại không còn dừng ở tiền cọc phòng. Quy tắc cần nhớ: cơ sở lưu trú thật không cần mật khẩu, mã OTP ngân hàng của khách để giữ phòng; bất kỳ yêu cầu nào như vậy đều là dấu hiệu dừng giao dịch ngay.',
+        ],
+      },
+      {
+        heading: 'Checklist cho du khách trước khi chuyển tiền đặt cọc phòng Tết',
+        bullets: [
+          'Tìm kênh chính thức từ nguồn độc lập: website, số điện thoại trên Google Maps, biển hiệu, hóa đơn cũ, kênh đặt phòng uy tín — không lấy số điện thoại, đường link từ chính trang đang chào giá rẻ để tự xác minh trang đó.',
+          'Gọi trực tiếp số điện thoại chính thức để xác nhận: còn phòng không, giá bao nhiêu, đặt cọc vào tài khoản nào, tên chủ tài khoản là gì. Tài khoản nhận cọc mang tên cá nhân lạ, không liên quan tên cơ sở là dấu hiệu cần dừng lại kiểm tra thêm.',
+          'So sánh giá với kênh chính thức. Giá rẻ bất thường kèm thúc giục “chuyển ngay kẻo hết phòng” là đúng kịch bản cảnh báo đã mô tả; phòng Tết khan hiếm thật nhưng cơ sở thật vẫn xác nhận được qua điện thoại chính thức.',
+          'Không cung cấp mật khẩu, mã OTP, thông tin thẻ, tài khoản ngân hàng qua đường dẫn do trang đặt phòng gửi; không cài ứng dụng lạ để “xác nhận đặt phòng”.',
+          'Lưu lại đường link trang, ảnh chụp nội dung trao đổi, thông tin tài khoản nhận tiền và chứng từ chuyển khoản ngay từ đầu, để có đủ bằng chứng nếu cần trình báo.',
+          'Nếu đã chuyển tiền và bị chặn liên lạc: liên hệ ngân hàng ngay để đề nghị hỗ trợ ngăn chặn, tra soát giao dịch, đồng thời trình báo cơ quan công an gần nhất kèm toàn bộ bằng chứng đã lưu.',
+        ],
+      },
+      {
+        heading: 'Chủ khách sạn, nhà nghỉ, nhà hàng: việc cần làm khi bị mạo danh',
+        bullets: [
+          'Rà soát định kỳ Facebook, Zalo, TikTok, Google Maps bằng tên cơ sở, số điện thoại, địa chỉ để phát hiện trang, tài khoản sao chép tên, logo, ảnh phòng. Mùa Tết nên rà soát thường xuyên hơn vì trang giả thường xuất hiện đúng lúc nhu cầu đặt phòng tăng.',
+          'Công khai kênh liên hệ chính thức ở mọi nơi khách nhìn thấy: Fanpage thật ghim bài ghi rõ số điện thoại, tài khoản Zalo chính thức, tài khoản ngân hàng nhận cọc; website, Google Maps, biển hiệu tại cơ sở ghi cùng một thông tin để khách đối chiếu chéo.',
+          'Bảo vệ tài khoản quản trị Fanpage, Zalo của cơ sở: mật khẩu riêng, xác thực hai yếu tố, chỉ người có trách nhiệm giữ quyền quản trị, rà soát thiết bị đang đăng nhập. Trang thật bị chiếm quyền còn nguy hiểm hơn trang giả, vì khách không còn kênh nào để đối chiếu.',
+          'Khi phát hiện trang giả: chụp màn hình kèm đường link, ngày giờ; báo cáo giả mạo qua kênh chính thức của Facebook, Zalo; đăng thông báo cảnh báo trên trang thật nêu rõ kênh chính thức duy nhất, không đăng lại số tài khoản của kẻ lừa đảo theo cách khiến khách chuyển nhầm.',
+          'Khách đã chuyển cọc cho trang giả liên hệ cơ sở: tiếp nhận bình tĩnh, ghi lại thông tin vụ việc, hướng dẫn khách trình báo công an và liên hệ ngân hàng, cung cấp xác nhận bằng văn bản rằng tài khoản nhận tiền không phải của cơ sở nếu đúng sự thật. Cách xử lý này vừa giúp khách, vừa bảo vệ uy tín cơ sở trước đánh giá, bài đăng tố cáo nhầm.',
+          'Không thuê dịch vụ “đánh sập trang” bằng spam báo cáo, giả mạo danh tính hay đe dọa. Báo cáo giả mạo thương hiệu bằng hồ sơ đúng — giấy phép kinh doanh, hình ảnh cơ sở, bằng chứng sử dụng tên, logo — qua kênh chính thức của nền tảng mới là đường bền.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên cảnh báo của Công an tỉnh Tuyên Quang được Diễn đàn Pháp luật đăng ngày 29/12/2026 lúc 20:30 giờ Việt Nam. Đây là cảnh báo phòng ngừa theo mùa vụ, không công bố số vụ việc, số nạn nhân hay số tiền thiệt hại cụ thể, và Crisis Shield không bổ sung các con số đó. Phần giải thích vì sao trang lưu trú giả khó nhận diện, thiệt hại kép với cơ sở thật và các checklist là phân tích, khuyến nghị của Crisis Shield.',
+          'Crisis Shield kiểm tra miễn phí Fanpage, tài khoản Facebook, Zalo, TikTok giả mạo khách sạn, nhà nghỉ, nhà hàng, shop và thương hiệu doanh nghiệp, chuẩn bị hồ sơ báo cáo giả mạo qua kênh chính thức của nền tảng. Crisis Shield không yêu cầu mật khẩu hay mã OTP qua tin nhắn và không hứa thu hồi được tiền cọc đã chuyển cho đối tượng lừa đảo — việc đó thuộc về ngân hàng và cơ quan điều tra.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'go-tai-khoan-zalo-gia-mao-shop-nhan-coc-khach', 'fanpage-gia-mao-shop-chay-quang-cao-tet-nhan-coc-go-the-nao', 'bao-cao-noi-dung-sai-su-that-tren-facebook'],
+    serviceLink: { href: '/dich-vu-go-bai-viet', label: 'Xem dịch vụ gỡ bài viết, trang giả mạo thương hiệu — kiểm tra ca miễn phí' },
+  },
+
+
+  {
     slug: 'tam-giu-chu-tai-khoan-facebook-tan-nguyen-5-video-42-trieu-luot-xem-cau-view-kiem-tien',
     kind: 'tin-tuc',
     publishedAt: '2027-01-01T12:12:00+07:00',
