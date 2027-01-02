@@ -35,6 +35,382 @@ export type BlogPost = {
 export const blogPosts: BlogPost[] = [
 
   {
+    slug: 'cong-an-hung-yen-canh-bao-lua-trung-thuong-livestream-phi-nhan-thuong-chiem-tai-khoan',
+    kind: 'tin-tuc',
+    publishedAt: '2027-01-02T12:52:00+07:00',
+    sourceLabel: 'Công an tỉnh Hưng Yên, bài “Công an tỉnh Hưng Yên cảnh báo thủ đoạn lừa đảo trúng thưởng trên các phiên Livestream” đăng ngày 01/01/2027 lúc 19:37 giờ Việt Nam, cập nhật ngày 02/01/2027 lúc 09:58 giờ Việt Nam',
+    sourceUrl: 'https://congan.hungyen.gov.vn/cong-an-tinh-hung-yen-canh-bao-thu-doan-lua-dao-trung-thuong-tren-cac-phien-livestream-c244282.html',
+    title: 'Công an Hưng Yên cảnh báo lừa trúng thưởng trên livestream: tích xanh giả, bình luận ảo, giải nhỏ chuyển tiền thật rồi đòi phí nối phí, lấy OTP và chiếm tài khoản',
+    description: 'Ngày 01/01/2027 lúc 19:37 giờ Việt Nam, Công an tỉnh Hưng Yên cảnh báo thủ đoạn lừa đảo trúng thưởng trên các phiên livestream Facebook, TikTok, YouTube, cập nhật ngày 02/01/2027 lúc 09:58. Đối tượng mạo danh thương hiệu, siêu thị, ngân hàng, sàn thương mại điện tử hoặc người nổi tiếng, dùng tài khoản “tích xanh” giả, lượng xem và bình luận ảo, tài khoản đóng vai người chơi khoe đã trúng thưởng, đã nhận tiền; gọi tên người trúng, yêu cầu để lại số điện thoại, Zalo, có trường hợp cho trúng giải nhỏ và chuyển tiền thật để tạo niềm tin rồi mới đưa ra giải lớn; sau đó nhắn riêng qua Zalo, Telegram, Messenger, gửi link, mã QR, ứng dụng lạ và đòi phí vận chuyển, thuế thu nhập, phí xác nhận, phí bảo hiểm, nạp tiền kích hoạt, hết khoản này đến khoản khác; qua link giả mạo lấy số căn cước, OTP, thông tin ngân hàng, chiếm quyền tài khoản mạng xã hội để lừa người quen, và sau khi nạn nhân mất tiền còn mạo danh Công an, luật sư hứa “thu hồi tiền treo”. Crisis Shield phân tích vì sao giải nhỏ chuyển tiền thật là chi phí mua lòng tin, và vì sao để lại số điện thoại dưới livestream là bước mở đầu của cả chuỗi.',
+    excerpt: 'Điểm tinh vi nhất trong cảnh báo của Công an tỉnh Hưng Yên không phải lời báo trúng thưởng, mà là phần thưởng nhỏ được chuyển tiền thật. Khi tiền thật đã về tài khoản một lần, yêu cầu đóng “phí vận chuyển”, “thuế thu nhập” cho giải lớn nghe hợp lý hơn rất nhiều — và đó chính là lúc nạn nhân bắt đầu nộp phí nối phí.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/cong-an-hung-yen-canh-bao-lua-trung-thuong-livestream-phi-nhan-thuong-chiem-tai-khoan.svg',
+    keywords: ['công an hưng yên cảnh báo lừa trúng thưởng livestream 2027', 'livestream báo trúng thưởng đóng phí vận chuyển thuế thu nhập', 'tích xanh giả bình luận ảo livestream tri ân khách hàng lừa đảo', 'trúng thưởng giải nhỏ chuyển tiền thật rồi đòi phí', 'để lại số điện thoại dưới livestream bị chiếm tài khoản otp'],
+    tags: ['Giả mạo thương hiệu', 'Lừa đảo', 'Bảo mật tài khoản', 'Bị hack'],
+    intro: [
+      'Ngày 01/01/2027 lúc 19:37 giờ Việt Nam, Công an tỉnh Hưng Yên đăng cảnh báo về thủ đoạn lừa đảo trúng thưởng trên các phiên livestream, cập nhật ngày 02/01/2027 lúc 09:58 giờ Việt Nam. Theo cảnh báo, thời gian qua trên Facebook, TikTok, YouTube xuất hiện nhiều phiên livestream bán hàng, “tri ân khách hàng”, “quay số may mắn” với phần thưởng hấp dẫn như điện thoại, xe máy, vàng, tiền mặt, và thủ đoạn này liên tục biến tướng dưới các hình thức “cào thẻ trúng thưởng”, “cắt đá tìm ngọc”, “mổ trai lấy ngọc”. Cuối tháng 11/2026, Công an tỉnh Hưng Yên đã cảnh báo chiêu “mổ trai lấy ngọc” hứa hẹn trúng thưởng tiền tỷ; trước diễn biến phức tạp, Công an tỉnh tiếp tục khuyến cáo người dân nâng cao cảnh giác.',
+      'Bài viết này ghi đúng thủ đoạn, dấu hiệu nhận biết và khuyến cáo chính thức, rồi tách riêng phần phân tích của Crisis Shield: vì sao một giải thưởng nhỏ chuyển tiền thật lại nguy hiểm hơn lời hứa suông, vì sao “tích xanh” và bình luận khoe trúng thưởng trong phiên live không chứng minh được gì, và người đã lỡ để lại số điện thoại, bấm link hay chuyển phí cần làm gì theo đúng thứ tự.',
+    ],
+    sections: [
+      {
+        heading: 'Thủ đoạn chính thức theo Công an tỉnh Hưng Yên (đăng 01/01/2027, cập nhật 02/01/2027)',
+        bullets: [
+          'Dựng livestream giả uy tín: đối tượng mạo danh thương hiệu, siêu thị, ngân hàng, sàn thương mại điện tử hoặc người nổi tiếng; sử dụng tài khoản “tích xanh” giả, lượng người xem và bình luận ảo để tạo lòng tin. Trong nhiều phiên phát, một số tài khoản đóng vai người chơi, liên tục khoe đã trúng thưởng, đã nhận được tiền.',
+          'Gọi tên “người trúng thưởng”: người dẫn thông báo người xem đã trúng thưởng, hoặc yêu cầu bình luận, để lại số điện thoại, Zalo để “nhận quà”. Có trường hợp đối tượng cho người tham gia trúng những phần thưởng nhỏ và chuyển tiền thật để tạo niềm tin, sau đó mới đưa ra “giải thưởng lớn”.',
+          'Nhắn tin riêng, đưa vào nhóm kín: đối tượng liên hệ qua Zalo, Telegram, Messenger, hướng dẫn “thủ tục nhận thưởng” và gửi đường link, mã QR hoặc ứng dụng lạ.',
+          'Yêu cầu nộp tiền trước: nạn nhân bị đòi đóng “phí vận chuyển”, “thuế thu nhập”, “phí xác nhận”, “phí bảo hiểm” hoặc “nạp tiền kích hoạt tài khoản”. Sau mỗi lần chuyển, đối tượng lại đưa ra một khoản phí khác; đến khi nạn nhân nghi ngờ hoặc không còn khả năng chuyển tiền, chúng chặn liên lạc, xóa tài khoản.',
+          'Đánh cắp thông tin: qua đường link giả mạo, đối tượng lấy số căn cước, mã OTP, thông tin tài khoản ngân hàng, thậm chí chiếm quyền tài khoản mạng xã hội để tiếp tục lừa người quen của nạn nhân.',
+          'Lừa thêm lần nữa: sau khi bị lừa, nhiều nạn nhân tiếp tục bị các trang mạo danh cơ quan Công an hoặc luật sư tiếp cận, hứa hỗ trợ “thu hồi tiền treo” rồi yêu cầu nộp phí xác minh.',
+        ],
+      },
+      {
+        heading: 'Dấu hiệu nhận biết và khuyến cáo chính thức',
+        bullets: [
+          'Dấu hiệu nhận biết: được báo trúng thưởng trong chương trình mình chưa từng đăng ký tham gia; phải nộp tiền, chuyển khoản hoặc cung cấp mã OTP mới được nhận thưởng; bị thúc giục “chỉ còn vài phút”, “nhận ngay kẻo hết”; được hướng dẫn chuyển tiền vào tài khoản cá nhân thay vì tài khoản của doanh nghiệp; đường link nhận thưởng lạ, tên miền khác trang chính thức của thương hiệu; giá trị giải thưởng lớn bất thường so với số tiền bỏ ra để tham gia.',
+          'Không nộp tiền để nhận thưởng: không có chương trình khuyến mại hợp pháp nào bắt người trúng thưởng phải nộp tiền trước. Không chuyển tiền cho tài khoản cá nhân khi chưa xác minh.',
+          'Bảo vệ thông tin cá nhân: không bấm đường link, không quét mã QR, không cài ứng dụng do người lạ gửi; tuyệt đối không cung cấp mã OTP, mật khẩu, số căn cước, thông tin thẻ ngân hàng; hạn chế để lại số điện thoại công khai trong phần bình luận của các phiên livestream.',
+          'Kiểm tra trước khi tham gia: xác minh chương trình khuyến mại qua kênh chính thức của thương hiệu như trang web, Fanpage có xác thực, tổng đài. Có thể dùng phần mềm nTrust của Hiệp hội An ninh mạng quốc gia để kiểm tra số điện thoại, số tài khoản, đường link, mã QR có dấu hiệu lừa đảo.',
+          'Nhắc nhở người thân, nhất là người cao tuổi và học sinh, sinh viên. Khi đã chuyển tiền hoặc nghi ngờ bị lừa: dừng ngay mọi giao dịch, liên hệ ngân hàng để yêu cầu hỗ trợ, lưu tin nhắn, hình ảnh, đường dẫn phiên livestream, chứng từ chuyển khoản, số tài khoản của đối tượng; nếu đã lộ mật khẩu, mã OTP thì đổi ngay mật khẩu và đề nghị ngân hàng tạm khóa tài khoản; không nộp tiền cho bất kỳ cá nhân, dịch vụ nào hứa “lấy lại tiền đã mất”. Trình báo cơ quan Công an nơi gần nhất hoặc Phòng An ninh mạng, Công an tỉnh Hưng Yên qua số điện thoại 0835112620.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: giải nhỏ chuyển tiền thật là chi phí mua lòng tin',
+        paragraphs: [
+          'Nhiều người tự bảo vệ bằng một phép thử nghe rất chắc: “đã nhận được tiền thật thì chắc là thật”. Cảnh báo của Công an Hưng Yên cho thấy phép thử đó đã bị đối tượng tính trước. Một khoản thưởng nhỏ chuyển thật chỉ tốn của nhóm lừa đảo một ít tiền, nhưng đổi lại nó vô hiệu hóa cảnh giác của nạn nhân ở đúng thời điểm quan trọng nhất — lúc giải thưởng lớn xuất hiện kèm yêu cầu đóng phí. Từ đó, mỗi khoản phí không còn được nhìn như tiền mất, mà như bước cuối để mở khóa một khoản tiền lớn hơn nhiều; nạn nhân càng đã đóng nhiều khoản, càng khó dừng, vì dừng lại đồng nghĩa chấp nhận toàn bộ số đã đóng là mất. Chuỗi “phí vận chuyển, thuế thu nhập, phí xác nhận, phí bảo hiểm, nạp kích hoạt” vì thế không phải thủ tục vụng về, mà là cơ chế giữ nạn nhân ở lại.',
+          'Lớp vỏ uy tín của phiên live cũng cần được đọc đúng. “Tích xanh” hiển thị trên màn hình, lượng người xem lớn, bình luận khoe đã trúng thưởng, đã nhận tiền — theo cảnh báo chính thức, tất cả đều có thể là giả hoặc do tài khoản đóng vai tạo ra. Người xem thường kiểm chứng bằng chính những gì phiên live tự trình diễn, trong khi kiểm chứng đúng phải rời khỏi phiên live: mở trang web, Fanpage chính thức của thương hiệu bằng cách tự gõ địa chỉ quen thuộc, hoặc gọi tổng đài, và hỏi chương trình tri ân đó có tồn tại không. Nếu chương trình chỉ tồn tại trong phiên live và trong đoạn chat riêng sau đó, đó đã là câu trả lời.',
+          'Bước mở đầu ít được để ý nhất là để lại số điện thoại, Zalo dưới phần bình luận. Từ một dòng bình luận công khai, đối tượng có kênh liên lạc riêng, biết nạn nhân đang quan tâm phần thưởng nào, và chuyển cuộc trò chuyện ra khỏi nơi đông người chứng kiến sang Zalo, Telegram, Messenger — nơi link giả, mã QR, ứng dụng lạ và yêu cầu OTP được gửi đi mà không ai khác nhìn thấy để cảnh báo. Nếu tài khoản mạng xã hội của nạn nhân bị chiếm quyền ở bước này, vòng lừa còn lan sang bạn bè, người quen bằng chính uy tín của nạn nhân. Vì vậy khuyến cáo “hạn chế để lại số điện thoại công khai dưới livestream” không phải lời khuyên phụ, mà là cắt chuỗi lừa đảo ở mắt xích đầu tiên.',
+        ],
+      },
+      {
+        heading: 'Nếu đã để lại số điện thoại, bấm link hoặc đã chuyển phí',
+        bullets: [
+          'Chưa chuyển tiền nhưng đã để lại số điện thoại, Zalo: coi mọi tin nhắn “thủ tục nhận thưởng”, link, mã QR, ứng dụng gửi tới sau đó là đáng ngờ; không bấm, không quét, không cài; chặn và báo cáo tài khoản liên lạc, cảnh báo người thân nếu có tin nhắn lạ mạo danh bạn.',
+          'Đã bấm link và nhập thông tin: đổi mật khẩu email trước, rồi tới Facebook, TikTok, Zalo và ngân hàng; đăng xuất mọi phiên đăng nhập lạ, bật xác thực hai yếu tố; nếu đã nhập OTP, mật khẩu ngân hàng hoặc thông tin thẻ, liên hệ ngay ngân hàng qua ứng dụng chính thức hoặc số tổng đài trên thẻ để tạm khóa và tra soát.',
+          'Đã chuyển phí: dừng ngay, không đóng thêm bất kỳ khoản nào dù được hứa hoàn lại toàn bộ khi nhận giải; liên hệ ngân hàng đề nghị hỗ trợ ngăn chặn, lưu chứng cứ gồm đường dẫn phiên livestream, tên tài khoản, đoạn chat, biên lai, số tài khoản nhận tiền, rồi trình báo cơ quan Công an nơi gần nhất.',
+          'Tài khoản mạng xã hội bị chiếm quyền và đang nhắn vay tiền, mời trúng thưởng bạn bè: cảnh báo ngay qua kênh khác, báo cáo qua kênh chính thức của nền tảng, và chuẩn bị hồ sơ khôi phục bằng giấy tờ chính chủ; không trả tiền cho người hứa “mở khóa trong vài phút” yêu cầu mật khẩu, OTP.',
+          'Cảnh giác vòng hai: trang mạo danh Công an, luật sư hứa “thu hồi tiền treo”, “lấy lại tiền đã mất” yêu cầu phí xác minh là đúng thủ đoạn Công an Hưng Yên đã nêu; cơ quan chức năng không thu phí qua tài khoản cá nhân để trả lại tiền cho nạn nhân.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên cảnh báo của Công an tỉnh Hưng Yên đăng ngày 01/01/2027 lúc 19:37 giờ Việt Nam, cập nhật ngày 02/01/2027 lúc 09:58 giờ Việt Nam. Đây là cảnh báo phòng ngừa, không công bố số vụ việc, số nạn nhân hay thiệt hại cụ thể, và Crisis Shield không bổ sung các con số đó. Phần giải thích về giải nhỏ chuyển tiền thật, kiểm chứng ngoài phiên live và chuỗi mắt xích từ bình luận để lại số điện thoại là phân tích, khuyến nghị của Crisis Shield.',
+          'Crisis Shield kiểm tra miễn phí tài khoản Facebook, TikTok, Fanpage bị giả mạo thương hiệu hoặc bị chiếm quyền sau khi tiếp xúc các phiên livestream, tài khoản lừa đảo, và chuẩn bị hồ sơ qua kênh chính thức của nền tảng. Crisis Shield không hứa lấy lại tiền đã chuyển cho đối tượng lừa đảo, không yêu cầu mật khẩu, mã OTP hay phí qua tài khoản cá nhân để “thu hồi tiền”.',
+        ],
+      },
+    ],
+    related: ['livestream-khui-ngoc-trai-facebook-trung-25-ty-dong-300-trieu-quang-ninh', 'tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản, Fanpage bị giả mạo hoặc bị chiếm quyền' },
+  },
+
+
+  {
+    slug: "facebook-dinh-chi-180-ngay-anh-dai-dien-khong-phai-mat-that-khang-nghi",
+    kind: "huong-dan",
+    publishedAt: "2027-01-02T10:00:00+07:00",
+    title: "Facebook đình chỉ 180 ngày, ảnh đại diện không phải mặt thật: kháng nghị thế nào?",
+    description: "Tài khoản dùng ảnh đại diện là logo shop, ảnh con, ảnh người nổi tiếng hoặc ảnh phong cảnh, nay bị đình chỉ 180 ngày và phải xác minh danh tính. Giấy tờ khớp tên, ngày sinh nhưng ảnh đại diện không khớp khuôn mặt thì hồ sơ xét ra sao, cần chuẩn bị gì và lỗi nào làm mất cơ hội.",
+    excerpt: "Rất nhiều tài khoản bán hàng dùng logo làm ảnh đại diện, tài khoản cá nhân dùng ảnh con hoặc ảnh phong cảnh. Khi bị đình chỉ 180 ngày và hệ thống yêu cầu xác minh danh tính, câu hỏi đầu tiên của chủ tài khoản là: ảnh đại diện không phải mặt mình thì kháng nghị còn cửa không?",
+    category: "Khôi phục Facebook",
+    readTime: "6 phút",
+    image: "/article-images/facebook-dinh-chi-180-ngay-anh-dai-dien-khong-phai-mat-that-khang-nghi.svg",
+    keywords: [
+      "facebook đình chỉ 180 ngày ảnh đại diện không phải mặt thật",
+      "kháng nghị 180 ngày ảnh đại diện logo shop",
+      "xác minh danh tính facebook ảnh đại diện khác giấy tờ",
+      "facebook 180 ngày ảnh đại diện ảnh con",
+      "giấy tờ khớp nhưng ảnh đại diện không khớp facebook"
+    ],
+    tags: ["Đình chỉ 180 ngày", "Khôi phục Facebook", "Kháng nghị", "Xác minh danh tính"],
+    intro: [
+      "Ảnh đại diện là logo shop, ảnh con nhỏ, ảnh thần tượng, ảnh phong cảnh — đây là tình trạng rất phổ biến ở tài khoản bán hàng và tài khoản cá nhân dùng lâu năm. Bình thường không sao, nhưng khi tài khoản bị đình chỉ 180 ngày và bước kháng nghị yêu cầu giấy tờ, video selfie, nhiều người mới lo: hệ thống đối chiếu khuôn mặt với ảnh đại diện không khớp thì hồ sơ có bị loại ngay không?",
+      "Bài này giải thích hệ thống thực sự đối chiếu những lớp thông tin nào, trường hợp ảnh đại diện không phải mặt thật còn xử lý được đến đâu, cách chuẩn bị hồ sơ giấy tờ và video selfie cho khớp, cùng những lỗi tự làm mất cơ hội thường gặp nhất."
+    ],
+    sections: [
+      {
+        heading: "Hệ thống đối chiếu những lớp thông tin nào?",
+        bullets: [
+          "Lớp thứ nhất là thông tin khai trên tài khoản: tên, ngày sinh có khớp giấy tờ bạn nộp không. Đây là lớp quan trọng nhất; tên biệt danh, ngày sinh khai sai lệch giấy tờ là nguyên nhân từ chối phổ biến hơn nhiều so với ảnh đại diện.",
+          "Lớp thứ hai là giấy tờ và người kháng nghị: ảnh trên giấy tờ có rõ không, video selfie có phải chính chủ tài khoản quay trực tiếp không, khuôn mặt hiện tại có đối chiếu được với ảnh giấy tờ không.",
+          "Lớp thứ ba là dấu vết sử dụng lâu dài của tài khoản: lịch sử đăng bài, bạn bè, thiết bị, địa điểm đăng nhập quen thuộc, nội dung từng đăng có hình ảnh thật của chủ tài khoản hay không. Ảnh đại diện chỉ là một tín hiệu trong tổng thể này, không phải điều kiện duy nhất quyết định kết quả."
+        ]
+      },
+      {
+        heading: "Ảnh đại diện không phải mặt thật: còn cửa kháng nghị không?",
+        bullets: [
+          "Ảnh đại diện là logo shop, ảnh sản phẩm: đây là trường hợp thường gặp nhất ở tài khoản bán hàng. Nếu tên, ngày sinh trên tài khoản khớp giấy tờ của người đứng tên và video selfie quay đúng chính chủ, hồ sơ vẫn có căn cứ xét. Điểm yếu nằm ở chỗ tài khoản trông giống tài khoản doanh nghiệp nhưng đăng ký dưới danh tính cá nhân.",
+          "Ảnh đại diện là ảnh con, ảnh người thân: rủi ro cao hơn, vì hệ thống và người xét có thể hiểu tài khoản thuộc về người trong ảnh, nhất là khi tên tài khoản cũng là tên con. Nếu tên và ngày sinh trên tài khoản là của bạn, hãy chuẩn bị tinh thần hồ sơ cần giải trình rõ quan hệ giữa chủ tài khoản và ảnh đại diện.",
+          "Ảnh đại diện là ảnh người nổi tiếng, nhân vật hư cấu, ảnh lấy trên mạng: đây là nhóm bất lợi nhất, vì nó giống dấu hiệu mạo danh hoặc tài khoản không chính chủ. Hồ sơ khi đó phải dựa nhiều hơn vào độ khớp giấy tờ, video selfie và lịch sử sử dụng thật của tài khoản.",
+          "Giới hạn thật: không ai ngoài Meta quyết định mở lại tài khoản, và không có công thức nào bảo đảm kết quả chỉ từ việc đổi ảnh đại diện. Điều kiểm soát được là hồ sơ giấy tờ khớp tuyệt đối, video selfie đạt điều kiện tốt nhất và không để lại dấu hiệu không trung thực nào trong quá trình kháng nghị."
+        ]
+      },
+      {
+        heading: "Bước 1: rà soát độ khớp trước khi nộp hồ sơ",
+        bullets: [
+          "Kiểm tra tên và ngày sinh trên tài khoản so với giấy tờ bạn sẽ nộp. Nếu lệch, xác định rõ lệch ở đâu: tên biệt danh, thiếu dấu, đảo thứ tự họ tên, hay ngày sinh khai khác hẳn. Mức lệch càng lớn, hồ sơ càng cần chuẩn bị kỹ và càng không nên nộp vội.",
+          "Chuẩn bị giấy tờ rõ nét, đủ góc, không mờ, không cắt góc, thông tin đọc được. Nếu giấy tờ cũ, ảnh khác nhiều so với hiện tại, chuẩn bị thêm giấy tờ thứ hai hoặc giấy tờ mới hơn nếu hệ thống cho phép bổ sung.",
+          "Chuẩn bị điều kiện quay video selfie: đủ sáng, mặt rõ, không bộ lọc, quay trực tiếp theo hướng dẫn, chính chủ tài khoản quay. Video selfie đạt là bằng chứng mạnh nhất rằng người kháng nghị là người thật đứng sau tài khoản, bù lại phần nào cho ảnh đại diện không phải mặt thật."
+        ]
+      },
+      {
+        heading: "Bước 2: nộp một hồ sơ đầy đủ qua kênh chính thức",
+        bullets: [
+          "Chỉ nộp hồ sơ qua biểu mẫu, quy trình kháng nghị chính thức của Meta trong chính tài khoản của bạn. Không gửi giấy tờ, video selfie qua tin nhắn cho người lạ tự xưng hỗ trợ; giấy tờ tùy thân lọt ra ngoài có thể bị dùng để mạo danh, vay tiền, mở tài khoản khác.",
+          "Nộp một hồ sơ đầy đủ thay vì nhiều hồ sơ trùng lặp. Gửi dồn dập, nhờ nhiều người cùng gửi thay trong cùng thời gian không tăng cơ hội, ngược lại có thể khiến hồ sơ bị gắn cờ spam và làm loãng thông tin xét duyệt.",
+          "Đọc kỹ thông báo trả lại nếu bị yêu cầu bổ sung: hệ thống thường gợi ý điểm chưa đạt như giấy tờ mờ, thông tin không khớp, cần quay lại video. Sửa đúng điểm đó trước lượt nộp tiếp theo; nộp lại nguyên trạng thường nhận cùng kết quả và tốn lượt xét."
+        ]
+      },
+      {
+        heading: "Lỗi làm mất cơ hội cần tránh",
+        bullets: [
+          "Vội đổi tên, đổi ngày sinh, đổi ảnh đại diện liên tục ngay trước hoặc trong lúc kháng nghị với hy vọng \"làm cho khớp\". Thay đổi dồn dập trên một tài khoản đang bị đình chỉ có thể bị hiểu là dấu hiệu bất thường, và thông tin sau khi đổi vẫn phải khớp giấy tờ thật mới có ý nghĩa.",
+          "Nhờ người khác quay video selfie thay, quay qua màn hình, dùng ảnh, video có sẵn. Đây là nhóm hành vi khiến hồ sơ bị coi là không trung thực và khó cứu hơn nhiều so với việc ảnh đại diện là logo.",
+          "Tạo tài khoản mới cùng tên, cùng ảnh để \"dùng tạm\" rồi dùng tài khoản đó nhắn tin, đăng bài thay tài khoản đang kháng nghị. Việc này không giúp hồ sơ cũ, còn có thể tạo thêm dấu hiệu vi phạm nếu hệ thống liên kết hai tài khoản."
+        ]
+      },
+      {
+        heading: "Khi nào cần đánh giá lại hồ sơ",
+        paragraphs: [
+          "Cần đánh giá lại ngay khi: giấy tờ không khớp tên, ngày sinh trên tài khoản; ảnh đại diện là người khác kèm tên tài khoản cũng là tên người đó; kháng nghị đã bị từ chối; hoặc hệ thống không còn cho bổ sung, quay lại. Crisis Shield kiểm tra tình trạng và tư vấn hướng đi trước; giá khôi phục báo riêng qua tin nhắn sau khi xem hồ sơ.",
+          "Không bao giờ cung cấp mật khẩu, mã xác thực cho bất kỳ ai, kể cả người tự xưng hỗ trợ khôi phục. Giấy tờ và video selfie chỉ nộp qua biểu mẫu chính thức của Meta trong chính tài khoản của bạn."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Ảnh đại diện là logo shop, tên tài khoản là tên mình, giấy tờ khớp thì sao? Đây là trường hợp có căn cứ xét tốt nhất trong nhóm ảnh đại diện không phải mặt thật. Chuẩn bị giấy tờ rõ, video selfie chính chủ quay đạt, nộp một hồ sơ đầy đủ qua kênh chính thức.",
+          "Có nên đổi ảnh đại diện thành ảnh mặt thật trước khi kháng nghị không? Nếu tài khoản đang bị đình chỉ, bạn thường không thao tác được như bình thường, và việc đổi ảnh không thay thế được độ khớp giấy tờ. Đừng đổi thông tin dồn dập; ưu tiên hồ sơ giấy tờ và video selfie đúng chuẩn.",
+          "Ảnh đại diện là ảnh con, tên tài khoản cũng là tên con thì thế nào? Đây là trường hợp khó hơn, vì cả ảnh và tên đều hướng tới một người khác, lại có thể liên quan điều kiện độ tuổi. Cần đánh giá hồ sơ cụ thể trước khi nộp để tránh nộp sai làm mất lượt xét.",
+          "Kháng nghị bị từ chối rồi, ảnh đại diện có phải nguyên nhân duy nhất không? Thường không. Hãy rà soát lại toàn bộ các lớp: tên, ngày sinh, giấy tờ, video selfie, lý do đình chỉ gốc. Chỉ nhìn vào ảnh đại diện dễ bỏ sót điểm lệch thật sự quyết định kết quả."
+        ]
+      }
+    ],
+    related: ["facebook-dinh-chi-180-ngay-video-selfie-bi-yeu-cau-quay-lai-nhieu-lan", "giay-to-khong-khop-ten-ngay-sinh-khang-nghi-facebook", "khang-nghi-facebook-bi-tu-choi-con-duong-nao", "khoi-phuc-tai-khoan-facebook-bi-khoa"],
+    serviceLink: {
+      href: "/services/facebook-dinh-chi-180-ngay",
+      label: "Xem dịch vụ hỗ trợ kháng nghị Facebook đình chỉ 180 ngày"
+    }
+  },
+
+  {
+    slug: "khach-san-nha-nghi-bi-danh-gia-gia-booking-agoda-mua-tet-go-the-nao",
+    kind: "huong-dan",
+    publishedAt: "2027-01-02T09:56:00+07:00",
+    title: "Khách sạn, nhà nghỉ bị đánh giá giả trên Booking, Agoda mùa Tết: gỡ thế nào?",
+    description: "Đánh giá điểm thấp trên Booking, Agoda từ khách chưa từng ở, nhầm cơ sở, hoặc kèm đòi tiền mới sửa, xuất hiện đúng mùa Tết khi khách đặt phòng nhiều nhất. Cách giữ bằng chứng đặt phòng, khiếu nại qua kênh đối tác chính thức của nền tảng và giới hạn thật với đánh giá trải nghiệm đúng.",
+    excerpt: "Mùa Tết, một đánh giá điểm thấp kèm câu \"phòng bẩn, chủ lừa cọc\" trên Booking hoặc Agoda có thể làm cơ sở lưu trú mất hàng loạt lượt đặt. Nhưng nền tảng chỉ can thiệp khi đánh giá sai sự thật, không có lưu trú thật hoặc vi phạm quy định của họ.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/khach-san-nha-nghi-bi-danh-gia-gia-booking-agoda-mua-tet-go-the-nao.svg",
+    keywords: ["đánh giá giả booking agoda khách sạn gỡ thế nào", "xóa đánh giá xấu agoda nhà nghỉ", "khiếu nại đánh giá sai sự thật booking", "khách chưa ở đánh giá 1 sao khách sạn", "đánh giá ảo đối thủ khách sạn mùa tết"],
+    tags: ["Gỡ bài viết", "Khách sạn", "Booking", "Agoda"],
+    intro: [
+      "Dịp Tết, khách đặt phòng chủ yếu dựa vào điểm đánh giá và vài nhận xét mới nhất. Một đánh giá điểm thấp xuất hiện đúng lúc này, nhất là kèm cáo buộc \"lừa cọc\", \"phòng không như hình\", \"chủ đuổi khách\", có thể kéo điểm trung bình xuống và làm mất nhiều lượt đặt hơn bất kỳ quảng cáo nào bù lại được.",
+      "Bài này hướng dẫn thứ tự xử lý đúng cho cơ sở lưu trú: phân loại đánh giá, đối chiếu với hồ sơ đặt phòng thật, khiếu nại qua kênh đối tác chính thức của Booking, Agoda theo đúng căn cứ, đồng thời nói rõ giới hạn thật — đánh giá kể trải nghiệm lưu trú đúng sự thật thì nền tảng thường không gỡ."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: phân loại đánh giá trước khi khiếu nại",
+        bullets: [
+          "Đánh giá từ khách có đặt phòng và lưu trú thật, nội dung đúng trải nghiệm: phòng ồn, nước yếu, chờ nhận phòng lâu. Nhóm này nền tảng gần như không gỡ chỉ vì cơ sở đã xin lỗi hay giảm giá. Việc cần làm là phản hồi công khai tử tế và sửa vận hành.",
+          "Đánh giá sai sự thật hoặc nhầm cơ sở: mô tả tiện ích, vị trí, hình ảnh không phải của bạn; khẳng định \"không được hoàn cọc\" khi đã hoàn đủ; bịa tình tiết không có trong hồ sơ đặt phòng; đăng số điện thoại, thông tin cá nhân của chủ cơ sở, nhân viên. Đây là nhóm có căn cứ khiếu nại mạnh nhất.",
+          "Đánh giá không có lưu trú thật, dấu hiệu đối thủ chơi xấu: nhiều đánh giá điểm thấp dồn dập trong thời gian ngắn, nội dung giống nhau, không kèm chi tiết lưu trú cụ thể, hoặc khách nhắn đòi tiền, đòi ở miễn phí mới sửa đánh giá. Nhóm này cần bằng chứng về mẫu hình bất thường, không chỉ một đánh giá đơn lẻ."
+        ]
+      },
+      {
+        heading: "Bước 2: giữ hồ sơ đặt phòng và quá trình xử lý",
+        bullets: [
+          "Lưu mã đặt phòng, ngày nhận và trả phòng, loại phòng, đoạn trao đổi với khách trên nền tảng, bằng chứng hoàn cọc, đổi phòng, nâng hạng nếu có. Chụp màn hình đánh giá kèm thời gian đăng, tên hiển thị, nội dung nguyên văn trước khi nội dung bị sửa.",
+          "Đối chiếu chi tiết trong đánh giá với thực tế cơ sở: số tầng, loại giường, tiện ích được nhắc tới có tồn tại không, thời gian khách nói đã ở có khớp lịch phòng trống không. Một chi tiết sai rõ ràng, chứng minh được bằng hồ sơ, có giá trị hơn nhiều lời khẳng định chung chung.",
+          "Nếu khách nhắn đòi thêm tiền mới sửa, gỡ đánh giá, giữ nguyên toàn bộ tin nhắn. Không chuyển tiền để mua việc sửa đánh giá, không nhờ người quen đặt phòng ảo để đánh giá điểm cao bù; các hành vi này vi phạm quy định của nền tảng và có thể khiến cơ sở bị giảm hiển thị hoặc khóa kênh bán phòng."
+        ]
+      },
+      {
+        heading: "Bước 3: khiếu nại qua kênh đối tác chính thức của nền tảng",
+        bullets: [
+          "Dùng chức năng báo cáo đánh giá trong trang quản lý đối tác của Booking, Agoda, chọn đúng lý do: nội dung sai sự thật, không liên quan cơ sở, chứa thông tin cá nhân, ngôn từ xúc phạm, hoặc dấu hiệu gian lận đánh giá. Nêu ngắn gọn câu nào sai, bằng chứng ngược lại là gì, mốc thời gian xử lý.",
+          "Nếu khiếu nại lần đầu bị từ chối tự động, gửi lại qua kênh hỗ trợ đối tác kèm hồ sơ đầy đủ hơn: mã đặt phòng, biên lai hoàn cọc, đoạn trao đổi với khách, đối chiếu chi tiết sai trong đánh giá. Một hồ sơ có trình tự rõ ràng luôn mạnh hơn nhiều khiếu nại rời rạc cùng một lý do.",
+          "Giới hạn thật: nền tảng xét theo quy định của họ và thường ưu tiên quyền đánh giá của khách. Đánh giá đúng sự thật, kể cả gay gắt, thường được giữ lại; kết quả thực tế với nhóm này là phản hồi công khai tốt và điểm số hồi phục nhờ đánh giá thật tiếp theo. Dịch vụ nào hứa xóa mọi đánh giá điểm thấp trên Booking, Agoda đều đáng ngờ."
+        ]
+      },
+      {
+        heading: "Bước 4: phản hồi công khai và chặn lan sang mạng xã hội",
+        bullets: [
+          "Phản hồi ngay dưới đánh giá: thừa nhận phần đúng, nêu đã xử lý thế nào, mời khách liên hệ qua kênh chính thức. Phản hồi viết cho khách tương lai đọc, ngắn, lịch sự, không công kích cá nhân, không tiết lộ thông tin riêng của khách.",
+          "Đánh giá xấu trên nền tảng đặt phòng thường bị chụp màn hình đăng lại lên nhóm du lịch Facebook, TikTok. Khi đó xử lý từng bản đăng lại bằng chính hồ sơ đã chuẩn bị: bằng chứng hoàn cọc, kết quả khiếu nại của nền tảng nếu có.",
+          "Rà soát nguyên nhân gốc mùa cao điểm: quá tải nhận phòng, phòng chưa kịp dọn, thông tin trên trang đặt phòng lệch thực tế. Đánh giá xấu dồn dập đôi khi là tín hiệu vận hành quá tải thật; gỡ được một đánh giá mà không sửa vận hành thì đánh giá tiếp theo sẽ đến đúng mùa Tết sau."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi chỉ một vài đánh giá và nền tảng phản hồi tốt. Nên nhờ hỗ trợ khi bài tố lan nhiều nền tảng, kèm đòi tiền, đăng thông tin cá nhân, hoặc đánh giá ảo dồn dập có dấu hiệu đối thủ tổ chức và khiếu nại tự làm bị từ chối dù bằng chứng rõ.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của nền tảng, không đặt phòng ảo, không mua đánh giá."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "Đã hoàn cọc đầy đủ, khách có phải sửa đánh giá không? Không có quy định chung buộc khách sửa đánh giá kể trải nghiệm thật. Nhưng nội dung khẳng định sai sự thật, như nói chưa được hoàn cọc khi đã hoàn đủ, là căn cứ khiếu nại để nền tảng xem xét.",
+          "Khách chưa từng ở mà vẫn có đánh giá trên nền tảng thì sao? Đối chiếu mã đặt phòng, lịch phòng, chi tiết trong nội dung. Nếu không có lưu trú thật hoặc chi tiết mô tả không thuộc cơ sở của bạn, đó là căn cứ khiếu nại mạnh; hãy trình bày đối chiếu cụ thể thay vì chỉ nói \"khách này không ở đây\".",
+          "Đối thủ đặt phòng rồi đánh giá điểm thấp chơi xấu, chứng minh thế nào? Khó chứng minh một lượt đơn lẻ. Căn cứ nằm ở mẫu hình: nhiều lượt dồn dập, nội dung giống nhau, tài khoản mới, chi tiết lưu trú mơ hồ. Tổng hợp toàn bộ dấu hiệu thành một hồ sơ gửi nền tảng.",
+          "Đánh giá bị gỡ trên Booking nhưng ảnh chụp vẫn lan trên Facebook thì sao? Xử lý bản đăng lại bằng hồ sơ đã có: bằng chứng xử lý đặt phòng, kết quả khiếu nại. Nội dung sai sự thật trên Facebook, TikTok có căn cứ báo cáo riêng theo chính sách từng nền tảng."
+        ]
+      }
+    ],
+    related: ["go-danh-gia-google-maps-1-sao-ao-khong-phai-khach-that", "go-danh-gia-google-maps-sau-khi-da-xu-ly-khach-khong-sua", "go-bai-to-danh-gia-xau-shopee-lazada-shop-bi-boc-phot-tren-san", "go-review-xau-danh-gia-ao"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ đánh giá giả, bài tố sai sự thật, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: "go-zalo-oa-gia-mao-doanh-nghiep-gui-tin-nhan-nhan-tien-khach",
+    kind: "huong-dan",
+    publishedAt: "2027-01-02T09:52:00+07:00",
+    title: "Zalo OA giả mạo doanh nghiệp gửi tin nhắn, nhận tiền khách: gỡ thế nào?",
+    description: "Một Zalo Official Account dùng đúng tên, logo doanh nghiệp của bạn, gửi tin nhắn chăm sóc khách, báo chương trình Tết và yêu cầu chuyển khoản. Cách phân biệt OA thật với OA giả, giữ bằng chứng, báo cáo Zalo đúng căn cứ mạo danh và cảnh báo khách trước khi tiền bị chuyển đi.",
+    excerpt: "Khách nhận tin nhắn từ một Zalo OA mang đúng tên và logo công ty của bạn, nội dung rất giống thông báo chính thức, chỉ khác số tài khoản nhận tiền. OA giả nguy hiểm hơn tài khoản cá nhân giả vì khách mặc định tin đây là kênh doanh nghiệp đã xác thực.",
+    category: "Gỡ bài viết",
+    readTime: "6 phút",
+    image: "/article-images/go-zalo-oa-gia-mao-doanh-nghiep-gui-tin-nhan-nhan-tien-khach.svg",
+    keywords: ["zalo oa giả mạo doanh nghiệp gỡ thế nào", "báo cáo zalo official account giả mạo", "oa giả mạo gửi tin nhắn nhận tiền khách", "mạo danh doanh nghiệp trên zalo oa", "phân biệt zalo oa thật giả"],
+    tags: ["Gỡ bài viết", "Giả mạo", "Zalo OA", "Mạo danh"],
+    intro: [
+      "Nhiều doanh nghiệp chỉ phát hiện Zalo OA giả khi khách gọi điện hỏi vì sao đã chuyển tiền đặt cọc, thanh toán đơn hàng mà chưa được xác nhận. OA giả sao chép tên gần giống, logo, ảnh bìa, thậm chí đăng lại bài viết từ OA thật, rồi chủ động nhắn tin cho khách với giọng văn chăm sóc khách hàng rất chuyên nghiệp.",
+      "Bài này hướng dẫn cách kiểm tra một OA có phải của doanh nghiệp bạn hay không, giữ bằng chứng trước khi OA giả đổi tên, báo cáo Zalo theo đúng căn cứ mạo danh, và cảnh báo khách trên kênh chính thức. Điểm cần nhớ: xử lý OA giả phải nhanh hơn tài khoản cá nhân giả, vì mỗi tin nhắn gửi đi đều có thể là một khoản tiền sắp chuyển."
+    ],
+    sections: [
+      {
+        heading: "Bước 1: xác định OA giả khác OA thật ở điểm nào",
+        bullets: [
+          "Đối chiếu tên hiển thị từng ký tự: OA giả thường thêm dấu chấm, khoảng trắng, chữ viết tắt, hoặc thêm từ như \"chính thức\", \"hỗ trợ\", \"CSKH\" vào tên thương hiệu. Đối chiếu ảnh đại diện, ảnh bìa, mô tả, địa chỉ, số điện thoại, website nếu OA hiển thị các thông tin này.",
+          "Kiểm tra lịch sử nội dung: OA thật có bài đăng đều đặn, thông tin nhất quán với website và Fanpage. OA giả thường mới lập, ít bài, bài sao chép nguyên văn từ kênh thật, hoặc chỉ tập trung vào một nội dung duy nhất là nhận tiền, nhận cọc, xác nhận đơn.",
+          "Điểm phân biệt quyết định nhất là thông tin thanh toán: số tài khoản, tên chủ tài khoản, số điện thoại nhận tiền mà OA giả đưa ra có khớp thông tin chính thức của doanh nghiệp không. Chỉ cần lệch ở điểm này, hãy coi là giả mạo cho đến khi chứng minh ngược lại."
+        ]
+      },
+      {
+        heading: "Bước 2: giữ bằng chứng trước khi báo cáo",
+        bullets: [
+          "Chụp màn hình, quay màn hình OA giả: tên, ảnh đại diện, trang giới thiệu, toàn bộ đoạn tin nhắn gửi cho khách, nội dung yêu cầu chuyển khoản, số tài khoản và tên người nhận hiển thị. Ghi lại thời gian khách nhận tin và thời gian bạn phát hiện.",
+          "Lưu bằng chứng doanh nghiệp thật: giấy đăng ký kinh doanh, đăng ký nhãn hiệu nếu có, OA chính thức lập trước, website, Fanpage cùng thương hiệu. Nếu khách đã chuyển tiền, xin khách giữ biên lai và chia sẻ bản chụp để đưa vào hồ sơ; thiệt hại tiền thật giúp vụ việc được xét nghiêm trọng hơn.",
+          "Không nhắn tin vào OA giả để chất vấn, không báo trước cho kẻ gian. Việc đầu tiên họ làm khi bị phát hiện là đổi tên, xóa tin nhắn, xóa thông tin tài khoản nhận tiền — đúng những bằng chứng bạn cần."
+        ]
+      },
+      {
+        heading: "Bước 3: báo cáo Zalo đúng căn cứ mạo danh doanh nghiệp",
+        bullets: [
+          "Dùng chức năng báo cáo ngay trong trang OA giả và trong đoạn hội thoại, chọn lý do mạo danh, giả mạo doanh nghiệp, thương hiệu nếu hệ thống hiển thị. Nêu ngắn gọn: OA này dùng tên, logo của doanh nghiệp tôi, đang nhắn tin yêu cầu khách chuyển tiền vào tài khoản không phải của chúng tôi.",
+          "Nếu báo cáo trong ứng dụng bị từ chối hoặc OA giả vẫn tiếp tục nhắn tin, gửi thêm yêu cầu qua kênh hỗ trợ doanh nghiệp của Zalo kèm hồ sơ tổng hợp: bằng chứng thương hiệu, ảnh chụp OA giả, đoạn tin nhắn, biên lai của khách bị hại nếu có. Một hồ sơ đầy đủ, có trình tự rõ ràng mạnh hơn nhiều báo cáo rời rạc.",
+          "Giới hạn thật: Zalo xét theo quy định của họ; OA chỉ giống tên nhưng không dùng logo, không gây nhầm lẫn, không nhận tiền thì khó xử lý hơn. OA sao chép nguyên nhận diện và đang nhận tiền của khách là nhóm có căn cứ mạnh nhất. Không ai cam kết được thời gian gỡ cố định, và gỡ một OA không tự động ngăn kẻ gian lập OA mới."
+        ]
+      },
+      {
+        heading: "Bước 4: cảnh báo khách và khóa đường nhận tiền",
+        bullets: [
+          "Đăng thông báo cảnh báo trên OA thật, Fanpage, website: nêu rõ doanh nghiệp chỉ dùng OA nào, số điện thoại nào, tài khoản ngân hàng chính thức nào; mọi yêu cầu chuyển khoản ngoài các thông tin đó đều là giả mạo. Ghim thông báo ở vị trí khách dễ thấy nhất trong mùa cao điểm.",
+          "Hướng dẫn khách đã chuyển tiền: giữ biên lai, liên hệ ngay ngân hàng của họ để hỏi khả năng tra soát, phong tỏa giao dịch, và trình báo cơ quan công an nơi cư trú. Đây là hành vi lừa đảo chiếm đoạt tài sản, không chỉ là vi phạm quy định nền tảng.",
+          "Rà soát lại cách khách tìm thấy bạn: nếu khách tìm tên doanh nghiệp trên Zalo và thấy OA giả trước OA thật, hãy đưa đường dẫn, mã QR của OA thật lên website, hóa đơn, bao bì, chữ ký email để khách không phải tự tìm. Kẻ gian thắng ở khâu khách tìm nhầm kênh."
+        ]
+      },
+      {
+        heading: "Khi nào nên nhờ hỗ trợ chuyên nghiệp, chi phí ra sao?",
+        paragraphs: [
+          "Tự xử lý phù hợp khi chỉ một OA giả và Zalo phản hồi tốt. Nên nhờ hỗ trợ khi OA giả lập lại nhiều lần, mạo danh đồng thời trên Zalo, Facebook, TikTok, khách đã mất tiền, hoặc báo cáo tự làm bị từ chối dù bằng chứng rõ.",
+          "Crisis Shield kiểm tra ca miễn phí trước khi báo giá. Giá dịch vụ gỡ bài công khai: Facebook, TikTok từ 1.990.000–2.990.000đ; YouTube từ 2.490.000–3.490.000đ; gỡ thông tin khỏi kết quả tìm kiếm Google 1.490.000đ cho mỗi đường dẫn. Đặt cọc 50%, hoàn cọc 100% nếu không gỡ được trong 30 ngày. Ca cấp bách, dễ xử lý thường xong trong 30 phút đến vài giờ; ca khó mất vài ngày. Chỉ đi đường chính thức của nền tảng, không thuê người tấn công ngược OA giả."
+        ]
+      },
+      {
+        heading: "Câu hỏi thường gặp",
+        bullets: [
+          "OA giả có dấu tích, trông như đã xác thực thì báo cáo được không? Được. Căn cứ nằm ở bằng chứng thương hiệu của bạn có trước và OA kia đang dùng nhận diện của bạn để nhận tiền. Hãy chụp lại toàn bộ dấu hiệu xác thực hiển thị trên OA giả để đưa vào hồ sơ.",
+          "Khách chuyển tiền cho OA giả, doanh nghiệp có phải bồi thường không? Về nguyên tắc đó là tiền chuyển cho kẻ lừa đảo, không phải cho doanh nghiệp. Việc cần làm là hỗ trợ khách trình báo ngân hàng và công an, cung cấp bằng chứng mạo danh, đồng thời cảnh báo công khai để không thêm khách bị hại.",
+          "OA giả bị gỡ rồi lại lập OA mới gần giống thì sao? Chuẩn bị sẵn bộ hồ sơ mẫu gồm bằng chứng thương hiệu và mẫu nội dung báo cáo; mỗi OA mới chỉ cần bổ sung ảnh chụp mới. Đồng thời rà soát định kỳ tên thương hiệu trên Zalo trong mùa cao điểm để phát hiện sớm.",
+          "Có nên tự lập thêm nhiều OA giữ tên gần giống để chặn kẻ gian không? Không hiệu quả và có thể gây nhầm lẫn cho khách. Cách bền hơn là một OA thật được quảng bá rõ ràng ở mọi điểm chạm, kèm thông tin thanh toán chính thức công khai để khách đối chiếu."
+        ]
+      }
+    ],
+    related: ["go-tai-khoan-zalo-gia-mao-shop-nhan-coc-khach", "tai-khoan-gia-mao-thuong-hieu-facebook-tiktok", "fanpage-gia-mao-shop-chay-quang-cao-tet-nhan-coc-go-the-nao", "bao-cao-noi-dung-sai-su-that-tren-facebook"],
+    serviceLink: {
+      href: "/dich-vu-go-bai-viet",
+      label: "Xem dịch vụ gỡ Zalo OA giả mạo, kiểm tra ca miễn phí"
+    }
+  },
+
+  {
+    slug: 'website-ca-cuoc-gia-mao-tiktok-zalo-telegram-doc-lenh-keo-keo-phu-tho-35-ty',
+    kind: 'tin-tuc',
+    publishedAt: '2027-01-02T07:47:00+07:00',
+    sourceLabel: 'VTV.vn đăng ngày 02/01/2027 lúc 06:34 giờ Việt Nam, dẫn thông tin của Công an tỉnh Phú Thọ về đường dây lừa đảo qua website cá cược giả mạo; Cơ quan Cảnh sát điều tra Công an tỉnh Phú Thọ khởi tố vụ án và 4 bị can ngày 28/12/2026',
+    sourceUrl: 'https://vtv.vn/triet-pha-duong-day-lua-dao-qua-website-ca-cuoc-gia-mao-chiem-doat-35-ty-dong-100270101230148756.htm',
+    title: 'Website cá cược giả mạo, “đọc lệnh, kéo kèo” trên TikTok, Zalo, Telegram: kết quả thắng thua bị can thiệp, số dư hiển thị không rút được',
+    description: 'Ngày 02/01/2027 lúc 06:34 giờ Việt Nam, VTV.vn dẫn thông tin Công an tỉnh Phú Thọ: một đường dây thuê website mô phỏng giao diện cổng game đánh bạc trực tuyến Sunwin nhưng tự kiểm soát hệ thống, can thiệp kết quả thắng thua và phê duyệt rút tiền; qua TikTok, Zalo, Telegram quảng cáo “đọc lệnh”, “kéo kèo” dụ người chơi nạp tiền đánh tài xỉu, ban đầu cho thắng và rút được tiền để tạo lòng tin, khi nạn nhân nạp lớn thì can thiệp cho thua và không rút được số dư hiển thị. Từ tháng 2/2026 đến khi bị phát hiện, đường dây bị cáo buộc lừa hàng nghìn người, chiếm đoạt khoảng 3,5 tỷ đồng; ngày 28/12/2026, 4 bị can bị khởi tố về tội lừa đảo chiếm đoạt tài sản theo Điều 174 Bộ luật Hình sự. Crisis Shield phân tích vì sao số dư trên trang giả không phải tiền, và vì sao nạn nhân dễ mất thêm lần hai với dịch vụ “lấy lại tiền”.',
+    excerpt: 'Điểm nguy hiểm nhất của vụ việc không phải lời mời cá cược, mà là cảm giác “mình đã thắng và đã rút được tiền thật”. Theo Công an tỉnh Phú Thọ, cả kết quả thắng thua lẫn việc phê duyệt rút tiền đều nằm trong tay nhóm vận hành website giả mạo.',
+    category: 'Tin tức bảo mật',
+    readTime: '6 phút',
+    image: '/article-images/website-ca-cuoc-gia-mao-tiktok-zalo-telegram-doc-lenh-keo-keo-phu-tho-35-ty.svg',
+    keywords: ['website cá cược giả mạo đọc lệnh kéo kèo tiktok zalo telegram', 'công an phú thọ website cá cược giả mạo 3,5 tỷ đồng', 'số dư hiển thị không rút được tiền lừa đảo cá cược', 'giả mạo thương hiệu cổng game đánh bạc trực tuyến', 'dịch vụ lấy lại tiền bị lừa cá cược cảnh báo'],
+    tags: ['Giả mạo thương hiệu', 'Lừa đảo', 'Bảo mật tài khoản'],
+    intro: [
+      'Ngày 02/01/2027 lúc 06:34 giờ Việt Nam, VTV.vn đăng bài dẫn thông tin từ Công an tỉnh Phú Thọ về một đường dây lừa đảo qua website cá cược giả mạo. Theo thông tin đã công bố, nhóm đối tượng thuê website có giao diện mô phỏng cổng game đánh bạc trực tuyến Sunwin, nhưng hệ thống thực chất do chính chúng kiểm soát và có thể can thiệp kết quả thắng, thua cũng như phê duyệt rút tiền.',
+      'Bài viết này ghi đúng diễn biến và khuyến cáo chính thức, rồi tách riêng phần phân tích của Crisis Shield: vì sao một lần rút tiền thành công ban đầu lại là cái bẫy, vì sao số dư hiển thị trên trang giả không có giá trị, và người đã lỡ nạp tiền cần làm gì để không mất thêm lần hai.',
+    ],
+    sections: [
+      {
+        heading: 'Thông tin chính thức từ Công an tỉnh Phú Thọ (VTV.vn đăng 02/01/2027)',
+        bullets: [
+          'Phòng An ninh mạng phối hợp Công an xã Bình Xuyên phát hiện dấu hiệu lừa đảo qua website cá cược giả mạo, kiểm tra nơi ở của 2 đối tượng tại thôn Thiện Kế, xã Bình Xuyên, thu giữ nhiều máy tính, điện thoại và tài liệu liên quan; mở rộng điều tra xác định người tổ chức, điều hành đường dây và người tham gia lôi kéo người chơi, dùng tài khoản ngân hàng luân chuyển tiền.',
+          'Ngày 25/12/2026, lực lượng Công an khám xét nơi ở của người điều hành tại một khu đô thị trên địa bàn thành phố Hà Nội, thu giữ nhiều phương tiện điện tử phục vụ điều tra.',
+          'Tại cơ quan điều tra, người điều hành khai nhận từ tháng 2/2026 đến khi bị phát hiện, đường dây đã lừa đảo hàng nghìn người, chiếm đoạt khoảng 3,5 tỷ đồng, riêng người này hưởng lợi khoảng 1 tỷ đồng. Đây là lời khai được công bố trong quá trình điều tra, chưa phải kết luận cuối cùng của tòa án.',
+          'Ngày 28/12/2026, Cơ quan Cảnh sát điều tra Công an tỉnh Phú Thọ khởi tố vụ án, khởi tố 4 bị can về tội “Lừa đảo chiếm đoạt tài sản” theo Điều 174 Bộ luật Hình sự để điều tra.',
+          'Các đối tượng từng làm việc tại các cơ sở lừa đảo trực tuyến ở Campuchia, khi về nước phân công nhiệm vụ từ quản lý hệ thống, chạy quảng cáo, tìm kiếm nạn nhân đến tiếp nhận, luân chuyển và ăn chia tiền chiếm đoạt; nhóm thường xuyên thay đổi địa điểm, thuê căn hộ có an ninh kiểm soát chặt chẽ để né tránh cơ quan chức năng.',
+          'Thủ đoạn: thuê website mô phỏng giao diện cổng game đánh bạc trực tuyến Sunwin nhưng tự kiểm soát hệ thống, can thiệp kết quả thắng thua và phê duyệt rút tiền. Qua TikTok, Zalo và Telegram, nhóm quảng cáo khả năng dự đoán chính xác kết quả, dùng chiêu “đọc lệnh”, “kéo kèo” để lôi kéo người chơi đăng ký tài khoản, nạp tiền đánh tài xỉu.',
+          'Ban đầu hệ thống cố tình cho người chơi thắng cược, thậm chí rút được tiền để tạo lòng tin. Khi nạn nhân tăng mức cược và nạp thêm số tiền lớn, đối tượng can thiệp kết quả theo hướng bất lợi; dù tài khoản vẫn hiển thị số dư, người chơi không thể tự rút tiền. Dòng tiền chiếm đoạt được luân chuyển qua nhiều tài khoản ngân hàng, một phần chuyển đổi sang tiền mã hóa để che giấu nguồn gốc.',
+        ],
+      },
+      {
+        heading: 'Khuyến cáo chính thức của Công an tỉnh Phú Thọ',
+        bullets: [
+          'Tuyệt đối không tham gia đánh bạc, cá cược trái phép; cảnh giác trước lời mời chào cam kết thắng cược, kiếm tiền nhanh trên mạng xã hội.',
+          'Không truy cập đường link lạ, không cung cấp thông tin cá nhân, tài khoản ngân hàng hay chuyển tiền theo hướng dẫn của người không quen biết.',
+          'Khi phát hiện dấu hiệu lừa đảo, dừng ngay giao dịch, lưu giữ toàn bộ tin nhắn, hình ảnh, thông tin tài khoản liên quan và kịp thời trình báo cơ quan Công an nơi gần nhất.',
+        ],
+      },
+      {
+        heading: 'Phân tích của Crisis Shield: số dư trên trang giả không phải tiền của bạn',
+        paragraphs: [
+          'Trong một hệ thống do đối tượng tự vận hành, con số hiển thị trong tài khoản chỉ là một dòng chữ trên màn hình. Nó không nằm ở ngân hàng, không có đơn vị trung gian giữ hộ và không ai ngoài nhóm vận hành có nghĩa vụ chi trả. Vì vậy “tài khoản còn số dư nhưng không rút được” không phải lỗi kỹ thuật, mà là trạng thái được thiết kế sẵn: số dư càng lớn, nạn nhân càng tiếc và càng dễ nạp thêm khi được yêu cầu đóng “phí rút”, “phí xác minh”, “nâng cấp tài khoản” hoặc nạp thêm để đủ điều kiện rút. Mỗi khoản nạp thêm đều là tiền thật đi vào tài khoản do đối tượng chỉ định, đổi lại chỉ là một con số hiển thị khác.',
+          'Lần rút tiền thành công ban đầu cũng cần được hiểu đúng. Theo thông tin Công an công bố, hệ thống cố tình cho thắng và rút được tiền để tạo lòng tin. Khoản tiền nhỏ rút được đó đóng vai trò chi phí quảng cáo: nó khiến nạn nhân tin rằng trang là thật, “chuyên gia đọc lệnh” là thật, rồi tự tăng mức nạp. Dấu hiệu nhận biết không nằm ở việc có rút được tiền hay không, mà nằm ở lời hứa ngay từ đầu: không ai dự đoán chính xác kết quả tài xỉu để chia sẻ miễn phí qua TikTok, Zalo, Telegram, và giao diện giống một thương hiệu nổi tiếng không chứng minh được trang thuộc về thương hiệu đó.',
+          'Một rủi ro đi kèm ít được nhắc tới là dữ liệu đã nộp khi đăng ký. Người chơi thường cung cấp số điện thoại, tài khoản mạng xã hội, thông tin ngân hàng, thậm chí ảnh giấy tờ khi được yêu cầu “xác minh để rút tiền”. Sau khi đường dây bị triệt phá hoặc trang biến mất, những thông tin đó vẫn có thể bị dùng cho vòng lừa đảo tiếp theo: giả danh cơ quan điều tra yêu cầu đóng phí nhận lại tiền, giả danh ngân hàng yêu cầu xác thực, hoặc mời vào một trang cá cược giả mạo khác. Đã từng cung cấp thông tin gì thì cần coi thông tin đó đã lộ và chủ động bảo vệ các tài khoản liên quan.',
+        ],
+      },
+      {
+        heading: 'Nếu đã lỡ nạp tiền vào trang cá cược giả mạo',
+        bullets: [
+          'Dừng ngay, không nạp thêm bất kỳ khoản nào để “gỡ”, “đủ điều kiện rút” hay “xác minh tài khoản”; yêu cầu nạp thêm để rút được tiền là dấu hiệu lừa đảo tiếp nối.',
+          'Lưu chứng cứ trước khi trang hoặc tài khoản liên lạc biến mất: đường link website, tên tài khoản TikTok, Zalo, Telegram, đoạn chat “đọc lệnh, kéo kèo”, ảnh chụp số dư, biên lai chuyển khoản, số tài khoản nhận tiền và thời gian giao dịch.',
+          'Liên hệ ngân hàng qua ứng dụng chính thức hoặc số tổng đài trên thẻ để thông báo giao dịch có dấu hiệu lừa đảo, đề nghị tra soát và hỗ trợ ngăn chặn nếu tiền chưa được rút khỏi tài khoản nhận.',
+          'Trình báo cơ quan Công an nơi gần nhất kèm chứng cứ, nêu rõ tổng số tiền đã nạp, số tiền đã rút được nếu có và thông tin cá nhân đã cung cấp.',
+          'Đổi mật khẩu email và các tài khoản mạng xã hội nếu đã dùng chung mật khẩu khi đăng ký trang giả; bật xác thực hai yếu tố, rà soát phiên đăng nhập lạ.',
+          'Cảnh giác với người chủ động liên hệ hứa “lấy lại tiền bị lừa”, “thu hồi tiền cá cược” yêu cầu đóng phí trước hoặc cung cấp OTP, ảnh căn cước, quét khuôn mặt qua link lạ. Cơ quan điều tra và ngân hàng không thu phí qua tài khoản cá nhân để trả lại tiền cho nạn nhân.',
+        ],
+      },
+      {
+        heading: 'Giới hạn cần nhớ',
+        paragraphs: [
+          'Bài viết dựa trên thông tin Công an tỉnh Phú Thọ được VTV.vn đăng ngày 02/01/2027 lúc 06:34 giờ Việt Nam. Con số khoảng 3,5 tỷ đồng và hàng nghìn người bị lừa là nội dung lời khai, kết quả điều tra ban đầu được công bố; vụ án đang trong giai đoạn điều tra sau khi khởi tố ngày 28/12/2026, và Crisis Shield không suy đoán kết quả xử lý cuối cùng hay số tiền từng nạn nhân có thể được thu hồi.',
+          'Crisis Shield không hỗ trợ tham gia cá cược, không hứa lấy lại tiền đã nạp vào trang giả mạo và không bao giờ yêu cầu mật khẩu, mã OTP hay phí qua tài khoản cá nhân để “thu hồi tiền”. Nếu tài khoản Facebook, TikTok, Fanpage của bạn bị giả mạo thương hiệu hoặc bị chiếm quyền sau khi tiếp xúc các trang, tài khoản lừa đảo, Crisis Shield kiểm tra miễn phí và chuẩn bị hồ sơ qua kênh chính thức của nền tảng.',
+        ],
+      },
+    ],
+    related: ['tai-khoan-gia-mao-thuong-hieu-facebook-tiktok', 'dau-hieu-lua-dao-dich-vu-lay-lai-tai-khoan-facebook', 'facebook-bi-hack-nhan-tin-vay-tien-ban-be', 'facebook-bi-hack-bat-xac-thuc-hai-yeu-to'],
+    serviceLink: { href: '/services/khoi-phuc-facebook-bi-hack', label: 'Kiểm tra miễn phí tài khoản, Fanpage bị giả mạo hoặc bị chiếm quyền' },
+  },
+
+
+  {
     slug: 'cong-an-ca-mau-canh-bao-6-nhom-lua-dao-sinh-trac-hoc-link-la-tai-khoan-an-toan',
     kind: 'tin-tuc',
     publishedAt: '2027-01-02T02:52:00+07:00',

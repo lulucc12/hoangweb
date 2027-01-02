@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#1e1b4b"/>
+  <circle cx="1120" cy="40" r="260" fill="#7c2d12" opacity="0.65"/>
+  <circle cx="60" cy="620" r="240" fill="#312e81"/>
+  <g>
+    <rect x="80" y="80" width="400" height="470" rx="28" fill="#fff7ed"/>
+    <rect x="80" y="80" width="400" height="64" rx="28" fill="#9a3412"/>
+    <text x="280" y="122" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#ffffff">WEBSITE CÁ CƯỢC GIẢ MẠO</text>
+    <g>
+      <rect x="140" y="185" width="120" height="120" rx="20" fill="#ffffff" stroke="#9a3412" stroke-width="5" transform="rotate(-8 200 245)"/>
+      <circle cx="175" cy="220" r="13" fill="#dc2626"/>
+      <circle cx="225" cy="270" r="13" fill="#dc2626"/>
+      <rect x="300" y="185" width="120" height="120" rx="20" fill="#ffffff" stroke="#9a3412" stroke-width="5" transform="rotate(9 360 245)"/>
+      <circle cx="330" cy="215" r="12" fill="#1e1b4b"/>
+      <circle cx="390" cy="215" r="12" fill="#1e1b4b"/>
+      <circle cx="360" cy="245" r="12" fill="#1e1b4b"/>
+      <circle cx="330" cy="275" r="12" fill="#1e1b4b"/>
+      <circle cx="390" cy="275" r="12" fill="#1e1b4b"/>
+    </g>
+    <text x="280" y="365" text-anchor="middle" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#7c2d12">“Đọc lệnh” · “Kéo kèo”</text>
+    <text x="280" y="408" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#431407">Thắng nhỏ để tạo lòng tin</text>
+    <rect x="130" y="445" width="300" height="58" rx="29" fill="#dc2626"/>
+    <text x="280" y="483" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">SỐ DƯ HIỂN THỊ ≠ TIỀN THẬT</text>
+  </g>
+  <text x="540" y="105" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#fdba74">CÔNG AN TỈNH PHÚ THỌ · VTV 02/01/2027</text>
+  <text x="540" y="185" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#fff7ed">Kết quả thắng thua</text>
+  <text x="540" y="252" font-family="Arial, sans-serif" font-size="52" font-weight="bold" fill="#fff7ed">bị can thiệp từ đầu</text>
+  <text x="540" y="330" font-family="Arial, sans-serif" font-size="29" fill="#ffedd5">TikTok · Zalo · Telegram dụ nạp tiền,</text>
+  <text x="540" y="375" font-family="Arial, sans-serif" font-size="29" fill="#ffedd5">hàng nghìn người, khoảng 3,5 tỷ đồng</text>
+  <rect x="540" y="420" width="590" height="62" rx="31" fill="#facc15"/>
+  <text x="835" y="461" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#422006">Không nạp thêm để “gỡ” hay rút tiền</text>
+  <text x="540" y="572" font-family="Arial, sans-serif" font-size="24" fill="#fdba74">crisisshield.biz.vn</text>
+</svg>

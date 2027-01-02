@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#2e1065"/>
+  <circle cx="1120" cy="40" r="280" fill="#7c3aed" opacity="0.45"/>
+  <circle cx="60" cy="620" r="260" fill="#4c1d95"/>
+  <g>
+    <rect x="80" y="60" width="380" height="510" rx="34" fill="#faf5ff"/>
+    <rect x="80" y="60" width="380" height="70" rx="34" fill="#dc2626"/>
+    <circle cx="130" cy="95" r="13" fill="#ffffff"/>
+    <text x="160" y="105" font-family="Arial, sans-serif" font-size="27" font-weight="bold" fill="#ffffff">LIVE · TRI ÂN KHÁCH HÀNG</text>
+    <g font-family="Arial, sans-serif" font-size="25" fill="#4c1d95">
+      <text x="120" y="190">“Chúc mừng bạn đã trúng</text>
+      <text x="120" y="228">xe máy / vàng / tiền mặt!”</text>
+      <text x="120" y="288">Để lại SĐT, Zalo nhận quà</text>
+      <text x="120" y="336">Đóng phí vận chuyển trước</text>
+      <text x="120" y="384">Thuế thu nhập · phí xác nhận</text>
+    </g>
+    <circle cx="270" cy="470" r="52" fill="none" stroke="#dc2626" stroke-width="7"/>
+    <line x1="234" y1="506" x2="306" y2="434" stroke="#dc2626" stroke-width="7"/>
+    <text x="270" y="462" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#991b1b">NỘP PHÍ</text>
+    <text x="270" y="490" text-anchor="middle" font-family="Arial, sans-serif" font-size="21" font-weight="bold" fill="#991b1b">NHẬN THƯỞNG?</text>
+  </g>
+  <text x="520" y="110" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#c4b5fd">CÔNG AN TỈNH HƯNG YÊN · 01/01/2027</text>
+  <text x="520" y="190" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#faf5ff">Trúng thưởng livestream</text>
+  <text x="520" y="258" font-family="Arial, sans-serif" font-size="54" font-weight="bold" fill="#faf5ff">mà phải nộp phí?</text>
+  <text x="520" y="335" font-family="Arial, sans-serif" font-size="29" fill="#ede9fe">Tích xanh giả, bình luận ảo, giải nhỏ</text>
+  <text x="520" y="380" font-family="Arial, sans-serif" font-size="29" fill="#ede9fe">chuyển tiền thật, rồi phí nối phí,</text>
+  <text x="520" y="425" font-family="Arial, sans-serif" font-size="29" fill="#ede9fe">OTP và tài khoản mạng xã hội bị lấy</text>
+  <rect x="520" y="460" width="600" height="62" rx="31" fill="#facc15"/>
+  <text x="820" y="501" text-anchor="middle" font-family="Arial, sans-serif" font-size="25" font-weight="bold" fill="#422006">Không nộp tiền để nhận thưởng</text>
+  <text x="520" y="575" font-family="Arial, sans-serif" font-size="24" fill="#c4b5fd">crisisshield.biz.vn</text>
+</svg>
